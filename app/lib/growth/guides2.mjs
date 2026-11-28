@@ -270,11 +270,11 @@ export const guides2 = [
   {
     slug: 'electrician-review-management',
     path: '/blog/electrician-review-management',
-    title: 'Electrician Review Management: Get More Google Reviews',
-    description: 'Review management for electricians: when to ask, what to text, how to reply to bad reviews, and whether you need review software or a done-for-you service.',
-    h1: 'Review management for electricians: get more Google reviews',
-    lede: 'Homeowners can\'t inspect your wiring, so they read your reviews instead. Here\'s a simple system for electricians to get a steady stream of Google reviews, reply to them well, and stay inside Google\'s rules.',
-    eyebrow: 'Electrician reviews', readMinutes: 7, article: { date: DATE },
+    title: 'Electrician Review Management: How to Get Google Reviews',
+    description: 'How electricians get more Google reviews: when to ask for each job type, texts you can copy, how to reply to bad reviews, and software vs. done for you.',
+    h1: 'Electrician review management: how to get more Google reviews',
+    lede: 'To get more Google reviews as an electrician, text every customer your direct Google review link the day the job is done (after the inspection for permitted work), send one reminder, ask past customers once, and reply to every review. Homeowners can\'t inspect your wiring, so they read your reviews instead. Here\'s the full system, with texts you can copy.',
+    eyebrow: 'Electrician reviews', readMinutes: 9, article: { date: DATE, updated: '2026-11-28' },
     ctaTitle: 'Want us to run your reviews for you?',
     content: `
 <div class="callout"><p><strong>Short version:</strong> text every customer a direct Google review link the day the job is done, mention the tech and the work, send one reminder, ask past customers once, and reply to every review within a few days. Never ask only the happy ones, and never offer anything in return.</p></div>
@@ -291,6 +291,26 @@ export const guides2 = [
 <p>Text works better than email for most homeowners. Use your direct "write a review" link: in your Google Business Profile, choose <em>Ask for reviews</em> to copy it. Keep the message short and personal:</p>
 <div class="callout"><p>"Hi Sarah, thanks for having Dave out to install your EV charger today. If you have a minute, a Google review helps other homeowners find a licensed electrician they can trust: [link]. Thanks! – Mike, Bright Line Electric"</p></div>
 <p>One reminder two or three days later is fine. More than that annoys people.</p>
+<h2>When to ask, by type of electrical job</h2>
+<table>
+<thead><tr><th>Job</th><th>When to send the request</th><th>What to mention</th></tr></thead>
+<tbody>
+<tr><td>Service call (outlet, breaker, troubleshooting)</td><td>Same day, when the job is closed or paid</td><td>The problem you found and fixed</td></tr>
+<tr><td>Panel upgrade or rewire</td><td>After the final inspection passes</td><td>The permit, the inspection, a clean job site</td></tr>
+<tr><td>EV charger install</td><td>After the charger is tested with their car</td><td>The charger and the tech's name</td></tr>
+<tr><td>Generator install</td><td>After start-up and the walkthrough</td><td>The walkthrough and how it runs</td></tr>
+<tr><td>Lighting or ceiling fans</td><td>Same day</td><td>The rooms and the finished look</td></tr>
+<tr><td>Commercial job</td><td>After sign-off, to the person you dealt with</td><td>Working around their hours</td></tr>
+</tbody>
+</table>
+<h2>Three texts you can copy</h2>
+<p><strong>After a service call:</strong></p>
+<div class="callout"><p>"Hi [name], thanks for having [tech] out today to fix the [breaker/outlet]. If you have a minute, a quick Google review helps other homeowners find us: [link]. Thank you! – [your name], [company]"</p></div>
+<p><strong>After a permitted job passes inspection:</strong></p>
+<div class="callout"><p>"Hi [name], good news: your [panel upgrade] passed inspection today. Thanks for trusting us with it. If you're happy with the work, would you leave a Google review? [link] – [your name]"</p></div>
+<p><strong>To past customers (send once):</strong></p>
+<div class="callout"><p>"Hi [name], it's [your name] from [company]. We did your [job] last [season]. We're asking past customers for honest Google reviews this month. If you have a minute: [link]. Thanks either way!"</p></div>
+<p>Send the same message to everyone. Don't add "if you were happy" filters or offer anything in return.</p>
 <h2>Automate it with the software you already use</h2>
 <p>Most electricians already run jobs in a field-service tool, and many of those can send review requests when a job closes. Check your plan first: see our guides for <a href="/blog/servicetitan-review-requests">ServiceTitan</a>, <a href="/blog/housecall-pro-google-reviews">Housecall Pro</a>, <a href="/blog/jobber-google-reviews">Jobber</a> and <a href="/blog/workiz-google-reviews">Workiz</a>.</p>
 <h2>Ask your past customers once</h2>
@@ -306,10 +326,21 @@ export const guides2 = [
 <h2>Stay inside Google\'s rules</h2>
 <p>Under ${POLICY}, you can\'t selectively ask only satisfied customers (review gating), offer discounts or gifts for reviews, or post reviews for yourself. Breaking these rules can get reviews removed or your profile restricted.</p>
 <h2>Review software or done for you?</h2>
-<p>If your field-service tool already sends requests and your reviews are growing, you may not need anything else. Standalone platforms such as Podium, Birdeye, NiceJob or GatherUp add messaging and dashboards, but someone still has to run them. See our <a href="/blog/best-review-software-for-contractors">honest comparison of review software</a>. If the problem is time, our <a href="/services/review-generation">done-for-you review generation</a> runs requests, past-customer campaigns and replies for you, connected to the software you already use.</p>`,
+<p>If your field-service tool already sends requests and your reviews are growing, you may not need anything else. Standalone platforms such as Podium, Birdeye, NiceJob or GatherUp add messaging and dashboards, but someone still has to run them. See our <a href="/blog/best-review-software-for-contractors">honest comparison of review software</a>. If the problem is time, our <a href="/services/review-generation">done-for-you review generation</a> runs requests, past-customer campaigns and replies for you, connected to the software you already use.</p>
+<h2>A 15-minute weekly routine</h2>
+<ol>
+<li>Check that every job closed this week got a review request.</li>
+<li>Send the one reminder to anyone who hasn't reviewed after three days.</li>
+<li>Reply to every new review, good or bad.</li>
+<li>Note your review count and newest review date next to the top three electricians near you.</li>
+<li>Share one new review with the crew. Techs ask more when they see their name in reviews.</li>
+</ol>
+<p>Reviews are only part of how you show up on Google Maps. Categories, services and photos matter too: see <a href="/marketing/electricians/google-business-profile">Google Business Profile for electricians</a>. To see where you stand against nearby electricians, get a <a href="/free-google-maps-audit">free Google Maps audit</a>, or see <a href="/pricing">our packages</a>.</p>`,
     faq: [
+      ['How do electricians get more Google reviews?', 'Text every customer a direct Google review link the day the job is done, or after the inspection for permitted work. Send one reminder, ask past customers once, and reply to every review. Asking everyone, every time, is what makes the count grow.'],
       ['How many Google reviews does an electrician need?', 'Enough to match or beat the top three electricians in your area, plus a steady flow of new ones. Recent reviews count, not just the total.'],
-      ['Should I ask for reviews on Yelp or Facebook too?', 'Google matters most for local calls. Once Google is steady, you can ask some customers for other sites, but don\'t split every request.'],
+      ['How do I get my Google review link?', 'Open your Google Business Profile from Google Search or Maps, choose "Ask for reviews" and copy the link. Use that link in every text and on your review cards.'],
+      ['Should I ask for reviews on Yelp or Facebook too?', 'Google matters most for local calls, because that\'s where homeowners find and compare electricians on the map. We send every review request to Google for that reason.'],
       ['Can I offer a discount for a review?', 'No. Incentives for reviews break Google\'s policy and can get reviews removed.'],
       ['Is it OK to ask only customers I know are happy?', 'No. That\'s review gating, which Google prohibits. Ask everyone the same way.'],
     ],
