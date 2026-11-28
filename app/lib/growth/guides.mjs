@@ -61,7 +61,7 @@ export const guides = [
     content: `
 <h2>Free (or nearly free)</h2>
 <ol>
-<li><strong>Fill out your Google Business Profile completely.</strong> Pick "Handyman" as your primary category if it fits, add every task as a service, and upload photos from real jobs.</li>
+<li><strong>Fill out your Google Business Profile completely.</strong> Pick "Handyman" as your primary category if it fits, add every task as a service, and upload photos from real jobs. Not sure which jobs to list? See <a href="/blog/handyman-seo-keywords">the best keywords for a handyman business</a>.</li>
 <li><strong>Ask every customer for a Google review.</strong> By text, the same day. Ask them to mention the job ("mounted the TV," "fixed the fence gate").</li>
 <li><strong>Reply to every review.</strong> It shows future customers that you care, and takes two minutes.</li>
 <li><strong>Post job photos weekly.</strong> Before/after shots of small jobs are great proof.</li>

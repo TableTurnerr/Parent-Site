@@ -136,6 +136,7 @@ export const guideTopics = {
   'landscaping-website-cost': ['seo', 'trades'],
   // Added 2026-11-27 (daily growth task).
   'why-isnt-my-phone-ringing': ['calls', 'maps'],
+  'handyman-seo-keywords': ['seo', 'trades'],
 };
 
 // service slug -> topic its guides come from
@@ -148,7 +149,7 @@ export const serviceTopics = {
 
 // trade slug -> guide slugs to feature on that trade page (most relevant first)
 export const tradeGuides = {
-  handyman: ['handyman-marketing-ideas', 'how-to-keep-track-of-customers', 'how-to-rank-higher-on-google-maps', 'missed-call-text-back-cost', 'handyman-website-cost', 'handyman-answering-service-cost'],
+  handyman: ['handyman-marketing-ideas', 'handyman-seo-keywords', 'how-to-keep-track-of-customers', 'how-to-rank-higher-on-google-maps', 'missed-call-text-back-cost', 'handyman-website-cost', 'handyman-answering-service-cost'],
   'fence-companies': ['fence-company-marketing-guide', 'how-to-rank-higher-on-google-maps', 'how-many-google-reviews-to-rank'],
   hvac: ['how-to-get-more-hvac-customers', 'why-isnt-my-phone-ringing', 'how-to-verify-google-business-profile', 'hvac-slow-season-marketing', 'hvac-csr-phone-script', 'how-to-sell-maintenance-plans', 'ask-past-customers-for-google-reviews', 'ai-receptionist-cost', 'hvac-website-cost', 'hvac-answering-service-cost'],
   plumbing: ['how-to-get-more-plumbing-customers', 'why-isnt-my-phone-ringing', 'flat-rate-vs-hourly-pricing', 'best-crm-for-plumbers', 'ask-past-customers-for-google-reviews', 'ai-receptionist-cost', 'plumber-website-cost', 'plumbing-answering-service-cost'],
