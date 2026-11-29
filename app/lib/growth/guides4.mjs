@@ -145,53 +145,73 @@ export const guides4 = [
   {
     slug: "google-reviews-not-showing-up",
     path: "/guides/google-reviews-not-showing-up",
-    title: "Google Reviews Not Showing Up? 9 Reasons and Fixes",
-    description: "Why your Google reviews aren't showing up or keep disappearing: the delays, filters and policy removals Google lists, and what you can do about each one.",
-    h1: "Google reviews not showing up? Why it happens and what to do",
-    lede: "A customer swears they left you a review and it isn't there. Or ten reviews vanished overnight. Here's what Google says causes it, and what you can fix.",
-    eyebrow: "Missing reviews", readMinutes: 3, article: { date: DATE },
+    title: "Google Reviews Not Showing Up? 11 Reasons and How to Fix It",
+    description: "Why a Google review isn't showing up, or why your review count dropped: the checks, filters and policy removals Google lists, how to tell which one hit you, and what to do.",
+    h1: "Google reviews not showing up? 11 reasons, and what to do about each",
+    lede: "Most missing Google reviews are either still being checked, which Google says can take a few days, or were removed for breaking its review policy, which Google says it won't undo. Below is how to tell which one you're dealing with, and what you can actually fix.",
+    eyebrow: "Missing reviews", readMinutes: 7, article: { date: DATE, updated: "2026-11-29" },
     ctaTitle: "Want us to look at your profile?",
     content: `
-<div class="callout"><p><strong>Short version:</strong> most missing reviews are either still being checked, which Google says can take a few days, or were removed for breaking its policy, which Google says it won't restore. Wait a few days, rule out the causes below, and contact Google Business Profile support if you think a real review was caught by mistake.</p></div>
-<h2>Reviews that haven't appeared yet</h2>
-<p>Google <a href="https://support.google.com/business/answer/10313341" rel="noopener">lists several reasons</a> a review can be late or missing:</p>
+<div class="callout"><p><strong>Short version:</strong> wait a few days first. If the review still isn't there, check that the customer reviewed the right profile, then look at how you ask for reviews: rewards, asking only happy customers, staff quotas and sudden bursts of reviews are the usual reasons Google removes them. If you think a genuine review was removed by mistake, contact Google Business Profile support. Removed-for-policy reviews don't come back, so the real fix is a steady, rule-following way to ask.</p></div>
+<h2>First: which problem do you have?</h2>
+<p>"Not showing up" means different things. Find your situation, then jump to the reasons that fit.</p>
+<table>
+<tr><th>What you see</th><th>Most likely cause</th><th>Start with</th></tr>
+<tr><td>One customer says they posted, but you can't see it</td><td>Still being checked, posted on the wrong profile, or filtered</td><td>Reasons 1, 3 and 6</td></tr>
+<tr><td>Your review count dropped overnight</td><td>Google removed reviews for a policy reason or as suspected spam</td><td>Reasons 7 to 11</td></tr>
+<tr><td>A batch of new reviews never appeared</td><td>Too many requests sent at once, or the requests broke a rule</td><td>Reasons 9 and 10</td></tr>
+<tr><td>No reviews show on your profile at all</td><td>Reviews switched off for now, a merge, or a recent reinstatement</td><td>Reasons 2, 4 and 5</td></tr>
+<tr><td>A bad review you think is fake is still there</td><td>It doesn't break policy in Google's eyes, or your report is still pending</td><td><a href="#what-about-fake-or-unfair-bad-reviews">Fake or unfair reviews</a></td></tr>
+</table>
+<h2>Why a Google review hasn't appeared yet</h2>
+<p>Google's help page <a href="https://support.google.com/business/answer/10313341" rel="noopener">About missing or delayed reviews</a> lists these reasons. None of them means you did something wrong.</p>
 <ol>
-<li><strong>It's still being checked.</strong> Every review is screened first. Google says that might take a few days.</li>
-<li><strong>Two profiles were merged.</strong> It can take a few days for the combined reviews to show.</li>
-<li><strong>The customer's phone or app is out of date.</strong> Ask them to update Google Maps and try again.</li>
-<li><strong>Google has switched reviews off for now.</strong> Google says it may temporarily disable reviews for certain profiles or whole categories.</li>
-<li><strong>Your profile was just reinstated.</strong> Google says reviews might be removed after a reinstatement, and to contact support if so. See <a href="/guides/google-business-profile-suspended">fixing a suspended profile</a>.</li>
+<li><strong>It's still being checked.</strong> Google checks every review against its policy before it shows. Google says this might take a few days.</li>
+<li><strong>Two profiles were merged.</strong> After a merge, Google says it might take a few days for reviews from both profiles to show on Search and Maps.</li>
+<li><strong>The customer's phone or app is out of date.</strong> Google says people on older phones or software can have trouble posting. Ask them to update Google Maps and try again.</li>
+<li><strong>Google switched reviews off for now.</strong> Google says it may temporarily turn off reviews for certain profiles or whole business categories, to protect business owners. You can't change this; it lifts on Google's side.</li>
+<li><strong>Your profile was just reinstated.</strong> Google says reviews are sometimes removed after a profile comes back from a suspension, and to contact support if that happens. If your profile is suspended right now, fix that first: <a href="/guides/google-business-profile-suspended">how to fix a suspended Google Business Profile</a>.</li>
+<li><strong>The customer reviewed the wrong profile.</strong> This one isn't on Google's list, but we see it often: an old listing from a previous address, a duplicate someone created, or a similarly named company nearby. Ask the customer for a screenshot of the review with the business name showing. If it's a duplicate of yours, sorting that out is a Business Profile job: see <a href="/services/google-business-profile">Google Business Profile management</a>.</li>
 </ol>
-<h2>Reviews that were removed</h2>
-<ol start="6">
-<li><strong>Something was offered for it.</strong> A discount, a gift card or a raffle entry.</li>
-<li><strong>It looks like a conflict of interest.</strong> Google names current and former employment.</li>
-<li><strong>The review was steered.</strong> Google prohibits collecting only positive reviews, giving staff a review quota, or having staff ask for specific content such as their own name.</li>
-<li><strong>The spam filter got it wrong.</strong> <a href="https://support.google.com/business/answer/4596773" rel="noopener">Google says</a> its system may occasionally remove real reviews by mistake, and to contact support.</li>
+<h2>Why Google removed reviews you already had</h2>
+<p>These come from <a href="https://support.google.com/contributionpolicy/answer/7400114" rel="noopener">Google's prohibited and restricted content policy</a>. Google says reviews removed for breaking policy won't be restored, so these are the ones to prevent.</p>
+<ol start="7">
+<li><strong>Something was offered for it.</strong> A discount, a free service, a gift card or a raffle entry in exchange for a review. Google removes reviews posted because of an incentive.</li>
+<li><strong>The reviewer is too close to you.</strong> Google treats reviews from current or former employees, contractors, family and competitors as a conflict of interest and removes them. Your brother-in-law's five stars won't last.</li>
+<li><strong>The asking was steered.</strong> Google doesn't allow asking only happy customers (often called review gating), discouraging bad reviews, giving staff a review quota, or asking people to include specific content such as a tech's name. Many "happy? leave a review; unhappy? tell us first" tools work exactly like that.</li>
+<li><strong>Too many reviews arrived too fast.</strong> Google's policy lists unusual volumes or patterns of reviews as manipulation. Texting your whole customer list on one afternoon can look like that to a filter, even if every review is real.</li>
+<li><strong>The spam filter made a mistake.</strong> <a href="https://support.google.com/business/answer/4596773" rel="noopener">Google says</a> its automated spam detection may occasionally remove real reviews. This is the one case where contacting support can help.</li>
 </ol>
-<p>Google says reviews removed for breaking policy won't be restored. The full list is in ${POLICY}.</p>
-<h2>What to do, in order</h2>
+<h2>What to do, step by step</h2>
 <ol>
-<li><strong>Wait a few days.</strong> Don't ask the customer to post again and again.</li>
-<li><strong>Ask for a screenshot.</strong> Have the customer check their own reviews in Google Maps. If they can see it and you can't, it's being held or filtered.</li>
-<li><strong>Check the profile.</strong> Make sure they reviewed the right one, especially if you have an old or duplicate listing.</li>
-<li><strong>Look at how you ask.</strong> Stop anything that could look like gating, rewards or quotas.</li>
-<li><strong>Contact support.</strong> If you believe real reviews were removed by mistake, contact Google Business Profile support with the reviewer's name, the date and a screenshot.</li>
+<li><strong>Wait three to five days.</strong> Don't ask the customer to post again and again. Repeat posts from one account can look like spam.</li>
+<li><strong>Ask the customer to check their own Google Maps.</strong> In the Maps app they can open their profile, then their contributions, and see the review. If they can see it and you can't, it's being held or was filtered.</li>
+<li><strong>Confirm the business name in their screenshot.</strong> If it's the wrong profile, send them your correct review link (in your Business Profile, choose <em>Ask for reviews</em>).</li>
+<li><strong>Look honestly at how you ask.</strong> Stop any reward, any happy-customers-only filter and any staff quota. These cost you more reviews than they ever bring in.</li>
+<li><strong>Contact Google Business Profile support</strong> through the <a href="https://support.google.com/business/gethelp" rel="noopener">Business Profile help contact page</a> if you believe genuine reviews were removed. Have ready: your profile link, the reviewer's name as it appears on Google, the date they posted, a screenshot, and any earlier case ID. Expect to wait, and keep a note of each case.</li>
 </ol>
 <h2>How to keep it from happening again</h2>
+<p>The businesses that rarely lose reviews all ask the same boring way:</p>
 <ul>
-<li>Ask every customer, with the same neutral message and the same link.</li>
-<li>Let people post from their own phone, at home, in their own words.</li>
-<li>Send requests as jobs finish instead of hundreds in one day.</li>
-<li>Don't run contests between techs for the most reviews.</li>
+<li><strong>Ask every customer</strong>, with the same neutral message and the same link. No screening for happy ones.</li>
+<li><strong>Ask as jobs finish</strong>, a few a day, not hundreds in one go. A steady flow also keeps your newest review recent, which customers notice.</li>
+<li><strong>Let people post from their own phone</strong>, at home, in their own words. Don't hand them your tablet in the driveway.</li>
+<li><strong>Never reward a review</strong>, and don't run review contests between techs.</li>
+<li><strong>Reply to every review</strong>, good and bad, within a few days.</li>
 </ul>
+<p>If you want copy-ready texts and timing by job type, see <a href="/guides/how-to-get-more-google-reviews">how to get more Google reviews</a> and <a href="/guides/ask-past-customers-for-google-reviews">how to ask past customers for reviews</a> without sending them all at once.</p>
 <h2>What about fake or unfair bad reviews?</h2>
-<p>You can <a href="https://support.google.com/business/answer/4596773" rel="noopener">report a review</a> only if it breaks Google's policy. Disagreeing with it isn't enough. Google says evaluation typically takes several days, and you can submit a one-time appeal if a report is turned down. While you wait, post a short, calm reply. The fastest way to soften a bad review is to have more good, recent ones above it: see <a href="/guides/how-to-get-more-google-reviews">how to get more Google reviews</a>.</p>`,
+<p>You can <a href="https://support.google.com/business/answer/4596773" rel="noopener">report a review</a> only if it breaks Google's policy: spam, a conflict of interest, off-topic content, harassment and so on. Disagreeing with it isn't enough. Google says checking a report typically takes several days, and you can appeal once if it's turned down. While you wait, post a short, calm reply that a future customer would respect. The fastest way to soften one bad review is several good, recent ones above it.</p>
+<h2>When to get help</h2>
+<p>If reviews keep vanishing, or your profile has been suspended, unverified or merged and you're not sure what's left, a second pair of eyes saves weeks. Our <a href="/free-google-maps-audit">free Google Maps audit</a> shows how your profile and reviews compare with the businesses winning calls in your area. If you'd rather hand it off, our <a href="/services/review-generation">review generation service</a> sends a request after every finished job, to Google only, the same way to every customer. Packages start at {{PRICE:from}} a month with no contract: <a href="/pricing">see pricing</a>.</p>`,
     faq: [
-      ["How long does it take for a Google review to show up?", "Often it's quick, but Google says checks might take a few days."],
-      ["Why are my Google reviews disappearing?", "Usually because Google removed them for breaking policy, such as incentives, conflicts of interest or steered reviews, or because its spam filter caught them by mistake."],
-      ["Can I get a removed Google review back?", "Google says reviews removed for policy violations won't be restored. If you think the spam filter made a mistake, contact Google Business Profile support."],
-      ["Why can a customer see their review but I can't?", "It's probably still being checked or has been filtered. Wait a few days, then contact support with a screenshot."],
+      ["How long does it take for a Google review to show up?", "Often it's quick, but Google says its policy checks might take a few days. If it still isn't there after about five days, it was probably filtered or posted on another profile."],
+      ["Why are my Google reviews disappearing?", "Usually because Google removed them for breaking its policy, such as incentives, reviews from employees or family, asking only happy customers, or an unusual burst of reviews, or because its spam filter caught real reviews by mistake."],
+      ["Can I get a removed Google review back?", "Google says reviews removed for policy violations won't be restored. If you believe the spam filter removed a genuine review by mistake, contact Google Business Profile support with the reviewer's name, the date and a screenshot."],
+      ["Why can a customer see their review but I can't?", "It's probably still being checked or has been filtered. Wait a few days. If it still doesn't show for anyone else, contact support."],
+      ["Why can't I see any reviews on my Google Business Profile?", "Google says it may temporarily turn off reviews for some profiles or business categories, and reviews can take a few days to show after a profile merge or reinstatement. If none of those apply, contact Business Profile support."],
+      ["Can sending too many review requests at once get reviews removed?", "It can. Google's policy lists unusual volumes or patterns of reviews as manipulation. Sending requests as jobs finish, a few a day, is safer than texting your whole list in one afternoon."],
+      ["Does Google remove reviews if I offer a discount?", "Yes. Google doesn't allow payments, discounts or free services in exchange for a review, and removes reviews posted because of one."],
     ],
   },
 
