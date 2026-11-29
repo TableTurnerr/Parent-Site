@@ -4,6 +4,9 @@ import AlternativePage from "@/app/components/site/AlternativePage";
 import { getAlternative, ALTERNATIVE_SLUGS } from "@/app/lib/alternatives";
 import { ALT_META } from "@/app/lib/alternatives-others";
 
+// Only the slugs built at deploy time exist; anything else is a real 404, not a soft 404.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return ALTERNATIVE_SLUGS.map((slug) => ({ slug }));
 }
