@@ -231,10 +231,10 @@ export const trades = [
   {
     slug: 'tree-service', name: 'Tree service', plural: 'tree service companies',
     path: '/marketing/tree-service',
-    title: 'Tree Service Marketing & SEO | TableTurnerr',
-    description: 'Marketing for tree service companies and arborists: rank for tree removal and storm work, show off your crew\'s skill, and earn reviews that build trust.',
-    h1: 'Tree service marketing that proves you\'re safe, insured and skilled',
-    lede: 'Tree work is dangerous, and homeowners know it. They want to see that you\'re insured, experienced and careful with their property. We put that proof in front of them on Google before they call anyone else.',
+    title: 'Tree Service SEO Company & Marketing | TableTurnerr',
+    description: 'Tree service SEO and marketing, done for you: rank on Google Maps for tree removal and storm work, get more Google reviews, and answer every call. Month to month.',
+    h1: 'Tree service SEO and marketing that proves you\'re safe, insured and skilled',
+    lede: 'TableTurnerr is a small, owner-run SEO and marketing company for tree service businesses. We manage your Google Business Profile, build the pages that rank for tree removal and storm work, and ask every customer for a Google review, so homeowners see you\'re insured, experienced and careful before they call anyone else.',
     problemHeading: 'What tree service buyers worry about',
     problemIntro: 'Homeowners hiring tree work worry about damage, safety and price. Your online presence should answer all three.',
     problems: [
@@ -255,9 +255,31 @@ export const trades = [
 <h2>Pricing pages for tree work</h2>
 <p>A "how much does tree removal cost in [your area]" page that explains the factors (height, access, proximity to structures, stump grinding, haul-away) ranks well and filters out bargain hunters. You decide whether to include ranges.</p>
 <h2>Arborist vs. tree service</h2>
-<p>Some homeowners search for "arborist" when they want health assessments or pruning, not removal. If you have certified arborists on staff, separate pages and the right profile categories help you capture that higher-value work.</p>`,
+<p>Some homeowners search for "arborist" when they want health assessments or pruning, not removal. If you have certified arborists on staff, separate pages and the right profile categories help you capture that higher-value work.</p>
+<h2>What a tree service SEO company should actually do</h2>
+<p>Most tree service calls from Google come from the map results, not the blue links below them. So good tree service SEO starts with your Google Business Profile, then your website, then reviews. A useful checklist:</p>
+<ol>
+<li><strong>Google Business Profile done right.</strong> The right primary category, your real service area, every service you offer (removal, trimming, stump grinding, emergency work, land clearing), photos of your own crews and equipment, and regular posts. Google explains how local results are ranked in its <a href="https://support.google.com/business/answer/7091" rel="noopener">local ranking help page</a>: relevance, distance and prominence.</li>
+<li><strong>One page per main service.</strong> Tree removal, trimming and pruning, stump grinding, emergency and storm work. Each page says what you do, where, how you price it and what insurance you carry.</li>
+<li><strong>Storm readiness.</strong> An emergency page and profile post ready before storm season, and a phone that gets answered when a crowd calls in one morning. See <a href="/services/missed-call-text-back">missed-call text-back</a>.</li>
+<li><strong>A steady flow of Google reviews.</strong> A request after every finished job, so new reviews keep coming and mention cleanup and care.</li>
+<li><strong>Reporting on calls, not just rankings.</strong> You should hear how many calls and jobs came from Google, not only where you rank for one phrase.</li>
+</ol>
+<h2>How to compare tree service SEO agencies</h2>
+<table>
+<tr><th>Ask them</th><th>A good answer</th><th>Our answer</th></tr>
+<tr><td>Who owns my Google Business Profile?</td><td>You do. They're added as a manager.</td><td>You own it, we manage it.</td></tr>
+<tr><td>Is there a contract?</td><td>Short or none, so they keep earning your business.</td><td>Month to month, no contract.</td></tr>
+<tr><td>What does it cost each month?</td><td>A fixed price you can see before you call.</td><td>Five packages from {{PRICE:from}}, listed on our <a href="/pricing">pricing page</a>.</td></tr>
+<tr><td>What happens to my website if I leave?</td><td>You can keep it or buy it out.</td><td>You can buy your website for a one-time fee. Ask us for the amount.</td></tr>
+<tr><td>How will I know it's working?</td><td>Calls, booked jobs and reviews, not only rankings.</td><td>You get a monthly report, and you can check your own Google profile numbers any time.</td></tr>
+</table>
+<p>Not sure where you stand today? Our <a href="/free-google-maps-audit">free Google Maps audit</a> shows how your profile compares with the tree companies getting the calls in your area. For the website side, read <a href="/guides/tree-service-website-cost">what a tree service website costs</a>.</p>`,
     ctaTitle: 'See how you rank for tree removal in your area',
     faq: [
+      ['What does a tree service SEO company do?', 'It gets your business found when people near you search for tree removal, trimming or emergency tree work. That mostly means managing your Google Business Profile, building service pages that rank, earning Google reviews and making sure calls get answered.'],
+      ['How much does tree service SEO cost?', 'Agency prices vary a lot, so ask for a fixed monthly price before you sign. Ours are five packages from {{PRICE:from}}, month to month, listed on our pricing page. For anything different, call us for custom pricing.'],
+      ['How long does tree service SEO take to work?', 'Answering missed calls helps right away. Ranking gains on Google Maps usually build over weeks to a few months.'],
       ['Can you help us get more commercial and HOA work?', 'Yes. Property managers and HOAs search differently and care about reliability and insurance. We build pages and proof aimed at them.'],
       ['We get most work from referrals. Why invest in Google?', 'Referrals still check Google before calling. A strong profile and reviews make referrals convert, and bring in the homeowners who don\'t have one.'],
       ['Do you post to our Google profile?', 'Yes. Regular posts with job photos keep the profile active and give searchers fresh proof.'],

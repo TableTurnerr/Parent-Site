@@ -4,6 +4,9 @@ import { notFound } from "next/navigation";
 import IntegrationPage from "@/app/components/site/IntegrationPage";
 import { getIntegration, INTEGRATION_SLUGS } from "@/app/lib/integrations";
 
+// Only the slugs built at deploy time exist; anything else is a real 404, not a soft 404.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return INTEGRATION_SLUGS.map((slug) => ({ slug }));
 }

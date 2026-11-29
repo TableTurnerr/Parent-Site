@@ -24,6 +24,9 @@ import { FSM, combosForService, getService, guidesInTopic, plain, serviceTopics,
 // Price line per service comes from app/lib/pricing.ts (one source for every page).
 const base = "https://www.tableturnerr.com";
 
+// Only the slugs built at deploy time exist; anything else is a real 404, not a soft 404.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return services.map((s) => ({ slug: s.slug }));
 }
