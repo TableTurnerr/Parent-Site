@@ -35,12 +35,12 @@ const tools1: Tool[] = [
     slug: "google-review-calculator",
     path: "/tools/google-review-calculator",
     name: "Google review calculator",
-    title: "Google Review Calculator: How Many Reviews Do You Need?",
+    title: "Google Review Calculator: How Many 5-Star Reviews You Need",
     description:
-      "Free calculator for home-service businesses: how many Google reviews you need to pass competitors and reach your target star rating, and how long it takes.",
-    h1: "Google review calculator",
+      "Free Google review calculator: how many 5-star reviews you need to raise your star rating (say from 4.2 to 4.5), how many to pass the top competitor, and how long it takes.",
+    h1: "Google review calculator: how many 5-star reviews you need",
     lede:
-      "Put in your review count, your rating and what the top competitors near you have. You get the number of reviews you need to pass them, the 5-star reviews it takes to reach your target rating, and how many months that takes at your job volume.",
+      "Example: with 50 reviews at 4.2 stars, you need 30 new 5-star reviews to reach 4.5. Put in your review count, your rating and what the top competitors near you have. You get the number of reviews you need to pass them, the 5-star reviews it takes to reach your target rating, and how many months that takes at your job volume.",
     card: "How many reviews you need to pass competitors and hit your target rating, and how long it takes.",
     method: [
       ["Reviews to pass the leader", "The leader's review count minus yours, plus one. Google doesn't rank on count alone, but in most map packs the top three have more reviews than the businesses below them."],
@@ -49,6 +49,8 @@ const tools1: Tool[] = [
     ],
     faq: [
       ["How many Google reviews does a home-service business need?", "Enough to sit with the top three in your area, and a steady flow of new ones. In a small town that can be 30 to 50. In a big metro the leaders can have several hundred. The number that matters is the gap to the businesses you're competing with, which is what this calculator works out."],
+      ["How many 5-star reviews do I need to go from 4.2 to 4.5?", "It depends on how many reviews you have now. With 50 reviews you need 30 more 5-star reviews, with 100 you need 60, and with 200 you need 120. The formula: (current rating × current reviews + 5 × N) ÷ (current reviews + N) has to reach your target. Solve for N and round up. Any review under 5 stars along the way means you need more."],
+      ["Can I get my Google rating back to 5.0?", "Not once you have a review below 5 stars. Every new 5-star review moves the average closer to 5.0, but it never quite gets there. Aim for a strong rating and a steady flow of recent reviews instead."],
       ["Do more reviews help me rank higher on Google Maps?", "Reviews are one of the main local ranking signals, along with relevance, distance and how complete your profile is. Count, rating, how recent the reviews are and whether you reply all play a part. More reviews also get you more calls from the people who do find you."],
       ["Can I buy reviews or only ask happy customers?", "No. Fake or paid reviews break Google's rules and can get reviews removed or your profile suspended. Asking only happy customers (review gating) is also against Google's policy. Ask every customer, the same way, and reply to every review."],
       ["How fast can I get more Google reviews?", "Most of the speed comes from asking every customer by text within an hour of finishing the job, plus a one-time campaign to past customers. One of our roofing clients went from 27 to 43 reviews in 20 days that way."],
