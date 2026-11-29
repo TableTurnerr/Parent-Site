@@ -10,6 +10,9 @@ import { getResult, results, trades } from "@/app/lib/growth";
 
 const base = "https://www.tableturnerr.com";
 
+// Only the slugs built at deploy time exist; anything else is a real 404, not a soft 404.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return results.map((r) => ({ slug: r.slug }));
 }

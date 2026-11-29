@@ -4,6 +4,9 @@ import { notFound } from "next/navigation";
 import IndustryPage from "@/app/components/site/IndustryPage";
 import { getIndustry, INDUSTRY_SLUGS } from "@/app/lib/industries";
 
+// Only the slugs built at deploy time exist; anything else is a real 404, not a soft 404.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return INDUSTRY_SLUGS.map((industry) => ({ industry }));
 }

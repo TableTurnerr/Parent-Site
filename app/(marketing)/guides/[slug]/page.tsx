@@ -12,6 +12,9 @@ import { getGuide, guides, plain, relatedGuides, services, slugify, topics, with
 const base = "https://www.tableturnerr.com";
 const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 
+// Only the slugs built at deploy time exist; anything else is a real 404, not a soft 404.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return guides.map((g) => ({ slug: g.slug }));
 }
