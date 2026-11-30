@@ -15,7 +15,8 @@ import Accordion from "@/app/components/site/Accordion";
 import JsonLd from "@/app/components/site/JsonLd";
 import { generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
 import ProductBento from "@/app/components/site/ProductBento";
-import { CustomPricingBar, PlanCards, PricingNote } from "@/app/components/growth/PricingTiers";
+import { CustomPricingBar, PricingNote } from "@/app/components/growth/PricingTiers";
+import PricingExplorer from "@/app/components/growth/PricingExplorer";
 import { HomeDoneForYou } from "@/app/components/growth/HomeSections";
 import AiAnsweringDemo from "@/app/components/growth/AiAnsweringDemo";
 import HowItWorksFlow, { type FlowStep } from "@/app/components/growth/HowItWorksFlow";
@@ -312,7 +313,7 @@ function Pricing() {
           </p>
         </div>
         <Reveal className="mt-12">
-          <PlanCards />
+          <PricingExplorer />
         </Reveal>
         <PricingNote />
         <CustomPricingBar />
