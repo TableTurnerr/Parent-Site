@@ -1,37 +1,43 @@
 "use client";
-// Interactive pricing: a monthly/yearly switch that shows the saving, a "what do you need?" builder that picks the
-// package for you (packages stay fixed: the builder only recommends one of the five, it never prices services one by
-// one), and the five package cards, which follow the switch and highlight the match. Prices come from app/lib/pricing.ts.
+// Interactive pricing: a monthly/yearly switch that shows the saving, and a "what do you need?" builder whose price
+// climbs in stages as needs are switched on (owner, 2026-11-30).
+//
+// The maths: price = the Reviews package price + the add-on value of every need switched on, capped at the price of the
+// smallest package that covers all of them. So "website" takes $97 to $197, adding "Google Business Profile" reaches
+// $297 (the full Starter price), reviews + "every call answered" is $497 (Growth not fully bought yet), and once enough
+// is on it locks to the package price ($597 for Growth). Adding a need never lowers the price. Package prices come from
+// app/lib/pricing.ts; the add-on values below only decide the steps between them.
 import { useEffect, useRef, useState } from "react";
-import {
-  ArrowRight, BarChart3, Bot, Check, FileText, Globe2, Inbox, MapPin, Megaphone, MessageSquareReply, Phone, PhoneCall,
-  PhoneMissed, Share2, Sparkles, Star, Target, Users,
-} from "lucide-react";
+import { ArrowRight, Globe2, MapPin, Megaphone, Phone, PhoneCall, Sparkles, Star, Target } from "lucide-react";
 import { growthSite } from "@/app/lib/growth";
-import { PLANS, yearlyPrice, type Plan } from "@/app/lib/pricing";
+import { PLANS, type Plan } from "@/app/lib/pricing";
 
 type Billing = "monthly" | "yearly";
-type Need = { id: string; plan: Plan["id"]; icon: typeof Star; t: string; b: string };
+type Need = { id: string; plan: Plan["id"]; add: number; icon: typeof Star; t: string; b: string };
 
-/** What an owner might want, and the first package that includes it (matches PLANS[].adds). */
+/** Always on: every plan starts with the Reviews package. */
+const BASE = { icon: Star, t: "More Google reviews", b: "Plus missed-call text-back. Included in every plan" };
+
+/** Kept short on purpose (owner: "simplify"): one switch per step up, each named after the package that first has it. */
 const NEEDS: Need[] = [
-  { id: "reviews", plan: "reviews", icon: Star, t: "More 5-star Google reviews", b: "Requests after every job, by text and email" },
-  { id: "textback", plan: "reviews", icon: PhoneMissed, t: "Text back every missed call", b: "So callers don't move on to the next company" },
-  { id: "replies", plan: "reviews", icon: MessageSquareReply, t: "Replies to every review", b: "Written by AI, in your voice" },
-  { id: "website", plan: "starter", icon: Globe2, t: "A website that brings calls", b: "Built for Google and AI search, hosting and edits included" },
-  { id: "gbp", plan: "starter", icon: MapPin, t: "Google Business Profile handled", b: "Kept accurate, with weekly posts" },
-  { id: "social", plan: "starter", icon: Share2, t: "Facebook and Instagram posts", b: "Posted for you, so you look active" },
-  { id: "ai", plan: "growth", icon: PhoneCall, t: "Every call answered, 24/7", b: "AI answering with 150 minutes a month included" },
-  { id: "followup", plan: "growth", icon: FileText, t: "Estimates followed up", b: "Reminders and AI follow-ups until they decide" },
-  { id: "inbox", plan: "growth", icon: Inbox, t: "One inbox and a CRM", b: "Calls, texts, chat and social messages in one place" },
-  { id: "pages", plan: "complete", icon: Target, t: "Show up in more towns", b: "4 new service-and-town pages every month" },
-  { id: "aeo", plan: "complete", icon: Bot, t: "Get named in ChatGPT and Google AI", b: "Optimization for AI search" },
-  { id: "ads", plan: "partner", icon: Megaphone, t: "Google Ads and Local Services Ads", b: "Managed for you (ad spend billed separately)" },
-  { id: "strategy", plan: "partner", icon: Users, t: "A monthly call with the founders", b: "Strategy, bigger jobs and membership plans" },
+  { id: "website", plan: "starter", add: 100, icon: Globe2, t: "A website", b: "Built to bring calls" },
+  { id: "gbp", plan: "starter", add: 100, icon: MapPin, t: "Google Business Profile handled", b: "Posts and updates done for you" },
+  { id: "calls", plan: "growth", add: 400, icon: PhoneCall, t: "Every call answered, 24/7", b: "AI answering, plus estimate follow-ups" },
+  { id: "towns", plan: "complete", add: 300, icon: Target, t: "Show up in more towns", b: "New town pages, plus ChatGPT and Google AI" },
+  { id: "ads", plan: "partner", add: 1000, icon: Megaphone, t: "Google Ads, run for you", b: "Plus a monthly call with the founders (ad spend extra)" },
 ];
 
 const tierOf = (id: Plan["id"]) => PLANS.findIndex((p) => p.id === id);
 const money = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDigits: 2, minimumFractionDigits: Number.isInteger(n) ? 0 : 2 })}`;
+
+/** The monthly price for a set of needs, plus the package that covers them all. */
+function quote(picked: ReadonlySet<string>) {
+  const chosen = NEEDS.filter((n) => picked.has(n.id));
+  const tier = chosen.reduce((m, n) => Math.max(m, tierOf(n.plan)), 0);
+  const plan = PLANS[tier];
+  const sum = PLANS[0].price + chosen.reduce((s, n) => s + n.add, 0);
+  return { chosen, tier, plan, price: Math.min(sum, plan.price), full: sum >= plan.price };
+}
 
 /** Counts from the old number to the new one; jumps straight there for people who prefer less motion. */
 function useCountTo(target: number) {
@@ -85,19 +91,19 @@ function BillingSwitch({ billing, setBilling }: { billing: Billing; setBilling: 
   );
 }
 
-function PriceTag({ p, billing, light = false }: { p: Plan; billing: Billing; light?: boolean }) {
+function PriceTag({ monthly, billing }: { monthly: number; billing: Billing }) {
   const yearly = billing === "yearly";
-  const big = useCountTo(yearly ? yearlyPrice(p) : p.price);
+  const big = useCountTo(yearly ? monthly * 10 : monthly);
   return (
     <div>
       <p className="flex items-baseline gap-1.5">
-        <span className={`font-display text-4xl font-bold tabular-nums ${light ? "text-white" : "text-ink"}`}>${big.toLocaleString("en-US")}</span>
-        <span className={`text-sm ${light ? "text-white/70" : "text-ink-soft"}`}>{yearly ? "/yr" : "/mo"}</span>
+        <span className="font-display text-5xl font-bold tabular-nums text-white">${big.toLocaleString("en-US")}</span>
+        <span className="text-sm text-white/70">{yearly ? "/yr" : "/mo"}</span>
       </p>
-      <p className={`mt-0.5 text-xs ${light ? "text-white/70" : "text-muted"}`}>
+      <p className="mt-1 text-xs text-white/70">
         {yearly
-          ? <>Works out to {money(yearlyPrice(p) / 12)}/mo · <span className={light ? "font-semibold text-white" : "font-semibold text-success"}>save {money(p.price * 2)}</span></>
-          : <>or {money(yearlyPrice(p))}/yr, 2 months free</>}
+          ? <>Works out to {money((monthly * 10) / 12)}/mo · <span className="font-semibold text-white">save {money(monthly * 2)}</span></>
+          : <>or {money(monthly * 10)}/yr, 2 months free</>}
       </p>
     </div>
   );
@@ -111,18 +117,31 @@ function Switch({ on }: { on: boolean }) {
   );
 }
 
+/** How far along each package step the price is: full steps up to the last package reached, part of the next one. */
+function fillFor(i: number, price: number) {
+  const lo = i === 0 ? 0 : PLANS[i - 1].price;
+  const hi = PLANS[i].price;
+  return Math.max(0, Math.min(1, (price - lo) / (hi - lo)));
+}
+
 function Builder({ billing, picked, toggle }: { billing: Billing; picked: Set<string>; toggle: (id: string) => void }) {
-  const chosen = NEEDS.filter((n) => picked.has(n.id));
-  const tier = chosen.reduce((m, n) => Math.max(m, tierOf(n.plan)), 0);
-  const plan = PLANS[tier];
+  const { tier, plan, price, full } = quote(picked);
+  const shownPrice = billing === "yearly" ? `$${(price * 10).toLocaleString("en-US")}/yr` : `$${price.toLocaleString("en-US")}/mo`;
   return (
     <div className="grid gap-5 lg:grid-cols-12">
       <div className="card p-4 sm:p-6 lg:col-span-7">
-        <div className="flex items-baseline justify-between gap-3 px-1">
-          <h3 className="text-lg font-bold text-ink">What do you need?</h3>
-          <span className="text-xs text-muted">{chosen.length} picked</span>
-        </div>
-        <ul className="mt-4 grid gap-2">
+        <h3 className="px-1 text-lg font-bold text-ink">What do you need?</h3>
+        <ul className="mt-4 grid gap-2.5">
+          <li className="flex items-center gap-3 rounded-xl border border-primary/40 bg-primary-soft/60 p-3.5">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-primary text-primary-ink">
+              <BASE.icon className="h-5 w-5" aria-hidden />
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block font-semibold text-ink">{BASE.t}</span>
+              <span className="block text-xs text-ink-soft">{BASE.b}</span>
+            </span>
+            <span className="shrink-0 rounded-full bg-primary px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-primary-ink">Included</span>
+          </li>
           {NEEDS.map((n) => {
             const on = picked.has(n.id);
             const Icon = n.icon;
@@ -133,16 +152,15 @@ function Builder({ billing, picked, toggle }: { billing: Billing; picked: Set<st
                   role="switch"
                   aria-checked={on}
                   onClick={() => toggle(n.id)}
-                  className={`flex w-full items-center gap-3 rounded-xl border p-3 text-left transition-colors ${on ? "border-primary/40 bg-primary-soft/60" : "border-line bg-bg hover:border-primary/30 hover:bg-surface"}`}
+                  className={`flex w-full items-center gap-3 rounded-xl border p-3.5 text-left transition-colors ${on ? "border-primary/40 bg-primary-soft/60" : "border-line bg-bg hover:border-primary/30 hover:bg-surface"}`}
                 >
-                  <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-lg ${on ? "bg-primary text-primary-ink" : "bg-surface text-ink-soft"}`}>
-                    <Icon className="h-4 w-4" aria-hidden />
+                  <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-lg ${on ? "bg-primary text-primary-ink" : "bg-surface text-ink-soft"}`}>
+                    <Icon className="h-5 w-5" aria-hidden />
                   </span>
                   <span className="min-w-0 flex-1">
-                    <span className="block text-sm font-semibold text-ink">{n.t}</span>
+                    <span className="block font-semibold text-ink">{n.t}</span>
                     <span className="block text-xs text-ink-soft">{n.b}</span>
                   </span>
-                  <span className="hidden text-[10px] font-bold uppercase tracking-wide text-muted sm:inline">{PLANS[tierOf(n.plan)].name}+</span>
                   <Switch on={on} />
                 </button>
               </li>
@@ -155,11 +173,11 @@ function Builder({ billing, picked, toggle }: { billing: Billing; picked: Set<st
           className="sticky bottom-[5.25rem] z-10 mt-4 flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-night px-4 py-3 text-white shadow-lg lg:hidden"
         >
           <span>
-            <span className="block text-[10px] font-semibold uppercase tracking-[0.12em] text-white/60">Your package</span>
-            <span className="block font-bold">{plan.name}</span>
+            <span className="block text-[10px] font-semibold uppercase tracking-[0.12em] text-white/60">Your price</span>
+            <span className="block font-bold">{full ? `${plan.name} package` : "Your custom plan"}</span>
           </span>
           <span className="flex items-center gap-2 font-bold tabular-nums">
-            {billing === "yearly" ? `$${yearlyPrice(plan).toLocaleString("en-US")}/yr` : `$${plan.price.toLocaleString("en-US")}/mo`}
+            {shownPrice}
             <ArrowRight className="h-4 w-4 rotate-90" aria-hidden />
           </span>
         </a>
@@ -170,47 +188,40 @@ function Builder({ billing, picked, toggle }: { billing: Billing; picked: Set<st
           <div aria-hidden className="hero-grid pointer-events-none absolute inset-0 opacity-40" />
           <div className="relative">
             <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-white/70">
-              <Sparkles className="h-4 w-4" aria-hidden /> Your package
+              <Sparkles className="h-4 w-4" aria-hidden /> Your price
             </p>
-            <p className="mt-3 text-3xl font-bold">{plan.name}</p>
-            <p className="mt-1 text-sm text-white/70">{plan.forWho}</p>
-            <div className="mt-5"><PriceTag p={plan} billing={billing} light /></div>
+            <p className="mt-3 text-2xl font-bold">{full ? `The full ${plan.name} package` : "Your custom plan"}</p>
+            <div className="mt-4"><PriceTag monthly={price} billing={billing} /></div>
 
-            <ol className="mt-6 grid grid-cols-5 gap-1.5" aria-label={`Package ${tier + 1} of ${PLANS.length}`}>
+            <ol className="mt-6 grid grid-cols-5 gap-1.5" aria-label={`Price stage: ${full ? plan.name : `on the way to ${plan.name}`}`}>
               {PLANS.map((p, i) => (
                 <li key={p.id} className="min-w-0">
-                  <span className={`block h-1.5 rounded-full transition-colors duration-300 ${i <= tier ? "bg-[#ffffff]" : "bg-[#ffffff]/15"}`} />
+                  <span className="block h-1.5 overflow-hidden rounded-full bg-[#ffffff]/15">
+                    <span
+                      className="block h-full rounded-full bg-[#ffffff] transition-[width] duration-500 ease-out motion-reduce:transition-none"
+                      style={{ width: `${fillFor(i, price) * 100}%` }}
+                    />
+                  </span>
                   <span className={`mt-1.5 block truncate text-[10px] font-semibold ${i === tier ? "text-white" : "text-white/50"}`}>{p.name}</span>
                 </li>
               ))}
             </ol>
 
-            <div className="mt-6 border-t border-white/10 pt-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-white/60">Covers what you picked</p>
-              {chosen.length ? (
-                <ul className="mt-3 space-y-2">
-                  {chosen.map((n) => (
-                    <li key={n.id} className="flex items-start gap-2 text-sm text-white/90">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-success" aria-hidden /> {n.t}
-                    </li>
-                  ))}
-                </ul>
-              ) : (
-                <p className="mt-3 text-sm text-white/70">Switch on what you need and we&apos;ll show the package that covers it.</p>
-              )}
-              <p className="mt-4 text-xs text-white/60">
-                Plus everything else in {plan.name}{tier > 0 ? ` and the ${tier} package${tier > 1 ? "s" : ""} before it` : ""}. Packages are fixed, so you never pay extra per feature.
+            {!full && (
+              <p className="mt-5 rounded-xl bg-[#ffffff]/10 px-4 py-3 text-sm text-white/90">
+                For {money(plan.price - price)} more a month, get the full <strong className="text-white">{plan.name}</strong> package with everything in it.
               </p>
-            </div>
+            )}
 
             <div className="mt-6 flex flex-col gap-2.5">
               <a href={growthSite.bookingUrl} className="btn btn-light w-full">
-                Book a call about {plan.name} <ArrowRight className="h-4 w-4" aria-hidden />
+                Book a call about this plan <ArrowRight className="h-4 w-4" aria-hidden />
               </a>
               <a href={`tel:${growthSite.phoneE164}`} className="btn btn-outline-light w-full">
                 <Phone className="h-4 w-4" aria-hidden /> Call {growthSite.phoneDisplay}
               </a>
             </div>
+            <p className="mt-4 text-center text-xs text-white/60">Month to month, no contract. We confirm your price on a quick call.</p>
           </div>
         </div>
       </div>
@@ -218,84 +229,10 @@ function Builder({ billing, picked, toggle }: { billing: Billing; picked: Set<st
   );
 }
 
-function Feature({ children, strong = false }: { children: React.ReactNode; strong?: boolean }) {
-  return (
-    <li className={`flex items-start gap-2 text-sm ${strong ? "font-semibold text-ink" : "text-ink-soft"}`}>
-      <Check className="mt-0.5 h-4 w-4 shrink-0 text-success" aria-hidden /> {children}
-    </li>
-  );
-}
-
-function Badge({ children, tone }: { children: React.ReactNode; tone: "primary" | "match" }) {
-  return (
-    <span className={`absolute -top-3 left-6 rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide ${tone === "match" ? "bg-success text-bg" : "bg-primary text-primary-ink"}`}>
-      {children}
-    </span>
-  );
-}
-
-function Cards({ billing, match }: { billing: Billing; match: Plan["id"] }) {
-  const main = PLANS.slice(0, -1);
-  const top = PLANS[PLANS.length - 1];
-  return (
-    <div className="space-y-4">
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {main.map((p, i) => {
-          const isMatch = p.id === match;
-          return (
-            <div
-              key={p.id}
-              className={`card relative flex flex-col p-6 transition-shadow duration-300 ${isMatch ? "ring-2 ring-success shadow-lg" : p.popular ? "ring-2 ring-primary" : ""}`}
-            >
-              {isMatch ? <Badge tone="match">Your match</Badge> : p.popular ? <Badge tone="primary">Most popular</Badge> : null}
-              <div className="flex items-center justify-between gap-2">
-                <h3 className="text-lg font-bold text-ink">{p.name}</h3>
-                {p.aiMinutes > 0 && (
-                  <span className="inline-flex items-center gap-1 rounded-full bg-primary-soft px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-primary">
-                    <PhoneCall className="h-3 w-3" aria-hidden /> AI 24/7
-                  </span>
-                )}
-              </div>
-              <div className="mt-3"><PriceTag p={p} billing={billing} /></div>
-              <p className="mt-3 text-sm leading-relaxed text-ink-soft">{p.forWho}</p>
-              <ul className="mt-4 flex-1 space-y-2">
-                {i > 0 && <Feature strong>Everything in {main[i - 1].name}</Feature>}
-                {p.adds.map((f) => <Feature key={f}>{f}</Feature>)}
-              </ul>
-              <a href={growthSite.bookingUrl} className={`btn mt-6 w-full ${isMatch || p.popular ? "btn-primary" : "btn-ghost"}`}>
-                Get {p.name}
-              </a>
-            </div>
-          );
-        })}
-      </div>
-
-      <div className={`card relative grid gap-6 p-6 transition-shadow duration-300 md:grid-cols-12 md:p-8 ${match === top.id ? "ring-2 ring-success shadow-lg" : ""}`}>
-        {match === top.id && <Badge tone="match">Your match</Badge>}
-        <div className="md:col-span-4">
-          <div className="flex items-center gap-2">
-            <h3 className="text-lg font-bold text-ink">{top.name}</h3>
-            <span className="inline-flex items-center gap-1 rounded-full bg-primary-soft px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-primary">
-              <BarChart3 className="h-3 w-3" aria-hidden /> Ads + strategy
-            </span>
-          </div>
-          <div className="mt-3"><PriceTag p={top} billing={billing} /></div>
-          <p className="mt-3 text-sm leading-relaxed text-ink-soft">{top.forWho}</p>
-          <a href={growthSite.bookingUrl} className={`btn mt-5 w-full ${match === top.id ? "btn-primary" : "btn-ghost"}`}>Get {top.name}</a>
-        </div>
-        <ul className="grid content-start gap-2 sm:grid-cols-2 md:col-span-8">
-          <Feature strong>Everything in {PLANS[PLANS.length - 2].name}</Feature>
-          {top.adds.map((f) => <Feature key={f}>{f}</Feature>)}
-        </ul>
-      </div>
-    </div>
-  );
-}
-
-/** The whole pricing block: billing switch, package builder and the five cards. */
-export default function PricingExplorer({ builder = true }: { builder?: boolean }) {
+/** The pricing block: billing switch and the build-your-plan calculator. */
+export default function PricingExplorer() {
   const [billing, setBilling] = useState<Billing>("monthly");
-  const [picked, setPicked] = useState<Set<string>>(() => new Set(["reviews", "textback"]));
+  const [picked, setPicked] = useState<Set<string>>(() => new Set());
   const toggle = (id: string) =>
     setPicked((s) => {
       const next = new Set(s);
@@ -303,23 +240,16 @@ export default function PricingExplorer({ builder = true }: { builder?: boolean 
       else next.add(id);
       return next;
     });
-  const tier = NEEDS.filter((n) => picked.has(n.id)).reduce((m, n) => Math.max(m, tierOf(n.plan)), 0);
 
   return (
     <div>
       <BillingSwitch billing={billing} setBilling={setBilling} />
-      {builder && (
-        <div className="mt-10">
-          <div className="mx-auto mb-6 max-w-2xl text-center">
-            <h3 className="text-2xl font-bold text-ink sm:text-3xl">Build your package</h3>
-            <p className="mt-2 text-sm text-ink-soft sm:text-base">Switch on what your business needs. We&apos;ll show the package that covers all of it, and its price.</p>
-          </div>
-          <Builder billing={billing} picked={picked} toggle={toggle} />
+      <div className="mt-10">
+        <div className="mx-auto mb-6 max-w-2xl text-center">
+          <h3 className="text-2xl font-bold text-ink sm:text-3xl">Build your plan</h3>
+          <p className="mt-2 text-sm text-ink-soft sm:text-base">Switch on what you need and watch the price.</p>
         </div>
-      )}
-      <div className="mt-12">
-        {builder && <h3 className="mb-6 text-center text-2xl font-bold text-ink sm:text-3xl">Or compare all five</h3>}
-        <Cards billing={billing} match={builder ? PLANS[tier].id : "growth"} />
+        <Builder billing={billing} picked={picked} toggle={toggle} />
       </div>
     </div>
   );
