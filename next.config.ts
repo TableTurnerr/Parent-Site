@@ -64,6 +64,13 @@ const nextConfig: NextConfig = {
       { source: "/medspa", destination: "/", permanent: true },
       { source: "/case-studies", destination: "/results", permanent: true },
       { source: "/locations/restaurants/:path*", destination: "/restaurants", permanent: true },
+      // Old restaurant-era blog posts (removed). Search Console (Nov 2026) still crawls them.
+      {
+        source:
+          "/blog/:slug(how-to-rank-restaurant-google-maps|restaurant-website-design-that-converts|how-to-get-more-google-reviews-restaurant|doordash-ubereats-grubhub-real-cost|google-ads-for-restaurants-cost|restaurant-seo-checklist)",
+        destination: "/restaurants",
+        permanent: true,
+      },
       // /pricing is now a real page; only redirect stray sub-paths to it.
       // `:path+` (one or more segments): `:path*` also matched /pricing itself and looped.
       { source: "/pricing/:path+", destination: "/pricing", permanent: true },
