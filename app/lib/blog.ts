@@ -1,4 +1,21 @@
-import { createClient, createAdminClient } from "@/app/lib/supabase/server";
+import { createClient as createSupabaseClient } from "@supabase/supabase-js";
+import { createAdminClient } from "@/app/lib/supabase/server";
+import type { Database } from "@/app/lib/supabase/types";
+
+/**
+ * Public blog reads use a cookie-less anon client. The cookie-based server client
+ * calls cookies(), which makes these cached (ISR) pages dynamic: an unknown or
+ * removed slug then crashed with a 500 instead of returning a 404, and Search
+ * Console reported those URLs as server errors. Only public rows are read here,
+ * so the visitor session is never needed.
+ */
+function createPublicClient() {
+  return createSupabaseClient<Database>(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
+    { auth: { autoRefreshToken: false, persistSession: false } }
+  );
+}
 
 /** A published post as shown in the public list (no body). */
 export interface BlogListItem {
@@ -27,7 +44,7 @@ const PUBLIC_FILTER = { status: "published", visibility: "public" } as const;
 
 /** All publicly visible posts, newest first. Returns [] on any error. */
 export async function getPublishedPosts(): Promise<BlogListItem[]> {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data, error } = await supabase
     .from("blog_posts")
     .select(
@@ -45,7 +62,7 @@ export async function getPublishedPosts(): Promise<BlogListItem[]> {
 export async function getPublishedPostSlugs(): Promise<
   { slug: string; updated_at: string }[]
 > {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data, error } = await supabase
     .from("blog_posts")
     .select("slug, updated_at")
@@ -80,7 +97,7 @@ export async function getPublishedPostSlugsForBuild(): Promise<{ slug: string }[
 
 /** A single public post by slug, or null if not found / not public. */
 export async function getPostBySlug(slug: string): Promise<BlogPost | null> {
-  const supabase = await createClient();
+  const supabase = createPublicClient();
   const { data, error } = await supabase
     .from("blog_posts")
     .select(
