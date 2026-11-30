@@ -591,6 +591,18 @@
 }
 .growth-prose .callout > * + * { margin-top: 0.6em; }
 
+/* Simple horizontal cost bars drawn in HTML (e.g. /guides/answering-service-cost). Widths are set inline per bar. */
+.growth-prose .cost-bars { padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .cost-bars-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .cost-bar { display: grid; grid-template-columns: 6.5rem 1fr 3.6rem; align-items: center; gap: 0.6rem; font-size: 0.95rem; }
+.growth-prose .cost-bar + .cost-bar { margin-top: 0.55rem; }
+.growth-prose .cost-bar-label { color: var(--color-ink); font-weight: 600; }
+.growth-prose .cost-bar-track { display: block; height: 0.85rem; border-radius: 999px; background: var(--color-primary-soft); overflow: hidden; }
+.growth-prose .cost-bar-fill { display: block; height: 100%; border-radius: 999px; background: var(--color-primary); }
+.growth-prose .cost-bar-fill.is-ai { background: color-mix(in oklab, var(--color-primary) 45%, #10b981); }
+.growth-prose .cost-bar-value { color: var(--color-ink); font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+.growth-prose .cost-bars-note { margin: 0.9rem 0 0; color: var(--color-muted); font-size: 0.85rem; line-height: 1.5; }
+
 /* Example audit report screenshots on /free-google-maps-audit */
 .audit-shot a { display: block; background: var(--color-surface-2); border-bottom: 1px solid var(--color-line); }
 .audit-shot img { display: block; width: 100%; height: auto; max-height: 34rem; object-fit: cover; object-position: top; }
