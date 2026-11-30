@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { toolsForPage } from "@/app/lib/growth/tools";
 import JsonLd from "@/app/components/site/JsonLd";
 import { AuditBand, Crumbs, FaqSection, ToolCallout, GuideCards, Html, InlineHtml, SectionHead, TradeChips, faqSchemaItems } from "@/app/components/growth/Growth";
+import { EndContactOptions, ServicePlug, TopContactOptions, plugFor, splitForPlug } from "@/app/components/growth/GuidePlugs";
 import { generateArticleSchema, generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
 import { getGuide, guides, plain, relatedGuides, services, slugify, topics, withToc } from "@/app/lib/growth";
 
@@ -40,6 +41,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const updated = g.article.updated ?? g.article.date;
   const pillarLabel = primary.pillar === "/marketing" ? "marketing plans by trade" : services.find((s) => s.path === primary.pillar)?.short ?? "our services";
   const related = relatedGuides(g);
+  const [firstHalf, secondHalf] = splitForPlug(html);
+  const plug = plugFor(g.slug, g.topics);
   const crumbLabel = plain(g.h1).split(":")[0].replace(/\?$/, "");
 
   return (
@@ -66,6 +69,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <p className="mt-6 text-sm text-muted">
               By the <Link href="/about" className="font-semibold text-primary">TableTurnerr team</Link> · <time dateTime={updated}>Updated {fmt(updated)}</time> · {g.readMinutes} min read
             </p>
+            <TopContactOptions />
           </div>
         </section>
         <section className="pb-16">
@@ -78,7 +82,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 </ol>
               </nav>
             )}
-            <Html html={html} />
+            <Html html={firstHalf} />
+            <ServicePlug plug={plug} />
+            {secondHalf && <Html html={secondHalf} />}
+            <EndContactOptions />
             <p className="mt-10 text-sm text-muted">
               Part of our guides on <Link href={`/guides#${slugify(primary.name)}`} className="font-semibold text-primary">{softLower(primary.name)}</Link>. Want it done for you? See <Link href={primary.pillar} className="font-semibold text-primary">{pillarLabel}</Link>.
             </p>

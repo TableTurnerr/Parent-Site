@@ -3,10 +3,12 @@ import Image from "next/image";
 import Container from "@/app/components/ui/Container";
 import { AuditBand } from "@/app/components/growth/Growth";
 import { BookCallBand } from "@/app/components/growth/ContactCtas";
+import { EndContactOptions, ServicePlug, TopContactOptions, plugFor, splitForPlug } from "@/app/components/growth/GuidePlugs";
 import ReadingProgress from "@/app/components/blog/ReadingProgress";
 import ArticleShare from "@/app/components/blog/ArticleShare";
 import ArticleToc from "@/app/components/blog/ArticleToc";
 import { SITE_CONFIG } from "@/app/lib/constants";
+import { AUDIT_PATH, growthSite } from "@/app/lib/growth";
 import { buildArticle, formatPostDate, type BlogPost, type BlogListItem } from "@/app/lib/blog";
 
 /**
@@ -25,6 +27,8 @@ export default function BlogPostView({
 }) {
   const { html: articleHtml, toc } = buildArticle(post.content_html ?? "");
   const url = `${SITE_CONFIG.url}/blog/${post.slug}`;
+  const [firstHalf, secondHalf] = splitForPlug(articleHtml);
+  const plug = plugFor(post.slug);
 
   return (
     <>
@@ -77,6 +81,7 @@ export default function BlogPostView({
             <h1 className="font-display font-bold text-[clamp(2rem,4vw,3.25rem)] leading-[1.1] tracking-tight text-charcoal mb-8">
               {post.title}
             </h1>
+            <div className="-mt-4 mb-8"><TopContactOptions /></div>
           </div>
 
           {post.featured_image && (
@@ -123,10 +128,20 @@ export default function BlogPostView({
               )}
 
               {post.content_html ? (
-                <div
-                  className="prose prose-lg max-w-none prose-headings:font-display prose-headings:text-charcoal prose-p:text-warm-gray prose-a:text-accent prose-strong:text-charcoal"
-                  dangerouslySetInnerHTML={{ __html: articleHtml }}
-                />
+                <>
+                  <div
+                    className="prose prose-lg max-w-none prose-headings:font-display prose-headings:text-charcoal prose-p:text-warm-gray prose-a:text-accent prose-strong:text-charcoal"
+                    dangerouslySetInnerHTML={{ __html: firstHalf }}
+                  />
+                  <ServicePlug plug={plug} />
+                  {secondHalf && (
+                    <div
+                      className="prose prose-lg max-w-none prose-headings:font-display prose-headings:text-charcoal prose-p:text-warm-gray prose-a:text-accent prose-strong:text-charcoal"
+                      dangerouslySetInnerHTML={{ __html: secondHalf }}
+                    />
+                  )}
+                  <EndContactOptions />
+                </>
               ) : (
                 <p className="text-warm-gray">{post.excerpt}</p>
               )}
@@ -144,15 +159,14 @@ export default function BlogPostView({
                     Grow your business
                   </p>
                   <p className="mt-2 text-sm leading-relaxed text-warm-gray">
-                    Want more reviews and calls? Book a 15-minute call with an
-                    owner and we&apos;ll tell you what we&apos;d fix first.
+                    Want more reviews and calls? Start with a free audit, book a
+                    15-minute call with an owner, or just call us.
                   </p>
-                  <Link
-                    href="/contact"
-                    className="btn btn-primary mt-4 text-sm"
-                  >
-                    Book a call
-                  </Link>
+                  <div className="mt-4 flex flex-col gap-2.5">
+                    <Link href={AUDIT_PATH} className="btn btn-primary text-sm">Free Google Maps audit</Link>
+                    <a href={growthSite.bookingUrl} className="btn btn-ghost text-sm">Book a 15-minute call</a>
+                    <a href={`tel:${growthSite.phoneE164}`} className="text-center text-sm font-semibold text-charcoal hover:text-accent">Call {growthSite.phoneDisplay}</a>
+                  </div>
                 </div>
               </div>
             </aside>
