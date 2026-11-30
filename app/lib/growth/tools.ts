@@ -151,6 +151,7 @@ export const getTool = (slug: string) => tools.find((t) => t.slug === slug);
 
 /** Pages that link to a matching free tool just above their audit band. Keyed by page path. */
 const RELATED: Record<string, ToolSlug[]> = {
+  "/guides/answering-service-cost": ["missed-call-calculator", "phone-scripts"],
   "/services/review-generation": ["google-review-calculator", "review-request-templates"],
   "/services/missed-call-text-back": ["missed-call-calculator", "missed-call-text-templates"],
   "/services/local-seo": ["marketing-roi-calculator"],

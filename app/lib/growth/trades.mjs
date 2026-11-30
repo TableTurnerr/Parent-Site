@@ -24,10 +24,10 @@ export const trades = [
   {
     slug: 'handyman', name: 'Handyman', plural: 'handyman businesses',
     path: '/marketing/handyman',
-    title: 'Handyman Marketing That Fills Your Schedule | TableTurnerr',
-    description: 'Done-for-you handyman marketing: rank in Google Maps for the small jobs homeowners search, collect reviews after every visit, and never miss a call.',
+    title: 'Handyman Marketing: Google Maps, Reviews & Calls | TableTurnerr',
+    description: 'Handyman marketing, done for you: rank in Google Maps for the tasks homeowners search, get a Google review after every visit and answer every call. Fixed monthly prices.',
     h1: 'Handyman marketing that turns small jobs into a full schedule',
-    lede: 'Homeowners don\'t search "handyman" as often as you\'d think. They search "drywall repair near me," "TV mounting," "door won\'t latch." We make sure your business shows up for those searches, looks like the obvious pick, and answers when they call.',
+    lede: 'Handyman marketing that pays back is mostly Google: a Business Profile that lists every task you do, a steady flow of fresh reviews, and someone who answers the phone. Homeowners don\'t search "handyman" as often as you\'d think. They search "drywall repair near me," "TV mounting," "door won\'t latch." We make sure your business shows up for those searches, looks like the obvious pick, and answers when they call.',
     problemHeading: 'Why handyman marketing is its own problem',
     problemIntro: 'A $250 job can\'t carry a $90 lead. Handyman businesses win on volume, repeat customers and referrals, so the marketing has to be cheap per job and built for trust.',
     problems: [
@@ -55,10 +55,41 @@ export const trades = [
   <li><strong>Give price ranges or a minimum.</strong> Homeowners worry small jobs aren\'t worth your time. Saying "most small repairs are done in one visit" removes that doubt.</li>
   <li><strong>Prove it with photos and reviews from the same town.</strong> Local proof converts better than a generic testimonial.</li>
 </ul>
+<h2>Google Maps marketing for handyman businesses</h2>
+<p>The map pack is where most small-job calls start, so it\'s where we start. Google says local results are based mainly on relevance, distance and prominence (<a href="https://support.google.com/business/answer/7091" rel="noopener">Google's local ranking help page</a>). For a handyman, that means:</p>
+<ol>
+  <li><strong>Relevance:</strong> pick "Handyman" as the primary category if it fits, then add every task you want as a service with a one-line description. A task that isn\'t on your profile or site is a search you can\'t show up for.</li>
+  <li><strong>Distance:</strong> you can\'t move your business, but you can set a realistic service area and build pages for the towns you actually drive to.</li>
+  <li><strong>Prominence:</strong> reviews, photos and mentions on other sites. A review after every visit is the cheapest way to build it, because handyman work is high-volume.</li>
+</ol>
+<p>Want the full checklist? Read <a href="/guides/how-to-rank-higher-on-google-maps">how to rank higher on Google Maps</a> and <a href="/guides/handyman-seo-keywords">the best keywords for a handyman business</a>.</p>
+<h2>Handyman marketing channels compared</h2>
+<p>Every channel has a different cost model. On small tickets, the cost model matters more than the channel.</p>
+<table>
+<tr><th>Channel</th><th>How you pay</th><th>Good for</th><th>Watch out for</th></tr>
+<tr><td>Google Business Profile</td><td>Free (your time, or a manager)</td><td>Most small-job calls from people nearby</td><td>Needs constant upkeep: photos, services, reviews, replies</td></tr>
+<tr><td>Google reviews</td><td>Free to ask</td><td>Winning the call once you show up</td><td>Asking only happy customers breaks Google\'s policy. Ask everyone.</td></tr>
+<tr><td>Website with task pages</td><td>Build and hosting cost</td><td>Ranking for "drywall repair near me" and similar tasks</td><td>One generic "services" page ranks for almost nothing</td></tr>
+<tr><td>Lead sites (Angi, Thumbtack)</td><td>Per lead or subscription</td><td>Filling gaps when you\'re new</td><td>The same homeowner may be sold to several pros</td></tr>
+<tr><td>Google Ads</td><td>Per click</td><td>Bigger, planned jobs</td><td>Clicks can cost more than a small job earns</td></tr>
+<tr><td>Repeat and referral follow-up</td><td>Texts and emails you already send</td><td>The cheapest jobs you\'ll ever book</td><td>Nobody does it unless it\'s automated</td></tr>
+<tr><td>Truck, yard signs, door hangers</td><td>One-time print cost</td><td>Neighbors of jobs you\'re already doing</td><td>Hard to track. Add a QR code or a separate number.</td></tr>
+</table>
+<h2>A first 90 days for a small handyman business</h2>
+<ol>
+  <li><strong>Week 1:</strong> fix the Google profile. Category, every task as a service, hours, service area, 10 real job photos.</li>
+  <li><strong>Week 1:</strong> turn on missed-call text-back so no caller hears voicemail and moves on.</li>
+  <li><strong>Weeks 2 to 4:</strong> ask every past customer for a Google review once, then ask after every job from then on.</li>
+  <li><strong>Month 2:</strong> add pages for your five best-paying tasks and the towns you serve.</li>
+  <li><strong>Month 3:</strong> start a simple follow-up so past customers hear from you a few times a year.</li>
+</ol>
+<p>That\'s exactly what our packages do for you, at fixed monthly prices on the <a href="/pricing">pricing page</a>. Not sure where you stand? Get a <a href="/free-google-maps-audit">free Google Maps audit</a> first.</p>
 <h2>What we don\'t recommend</h2>
 <p>Buying shared leads for jobs under a few hundred dollars, or spreading thin across 30 city pages you\'ve never worked in. Both look busy and rarely pay back. Start with the towns within your drive radius and the tasks you make the most money on.</p>`,
     ctaTitle: 'See which handyman jobs you\'re missing in your area',
     faq: [
+      ['What is the best marketing for a handyman business?', 'For most small handyman businesses it\'s a complete Google Business Profile, a review after every job and answering every call. Those bring in local small-job calls at the lowest cost per job. Paid leads and ads can fill gaps, but on small tickets they often cost more than they earn.'],
+      ['How much does a handyman marketing company cost?', 'Prices vary a lot, so ask for a fixed monthly price and a written list of what\'s included before you sign. Ours are five packages from {{PRICE:from}}, month to month, listed on our pricing page. For anything different, call us for custom pricing.'],
       ['How long does handyman SEO take to work?', 'Profile and review improvements often show up in map rankings within a few weeks. Task pages usually take 2 to 4 months to rank, depending on how competitive your town is.'],
       ['Do I need a new website?', 'Not always. If your current site is fast and you can add pages to it, we work with it. If it\'s slow or locked inside a builder we can\'t edit, we\'ll recommend a rebuild and explain why.'],
       ['Should I use Thumbtack or Angi?', 'They can fill gaps when you\'re starting out. Long term, owning your Google presence is cheaper per job, and those customers are yours, not the platform\'s.'],

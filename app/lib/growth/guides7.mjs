@@ -225,23 +225,47 @@ export const guides7 = [
   {
     slug: "answering-service-cost",
     path: "/guides/answering-service-cost",
-    title: "How Much Does an Answering Service Cost? (2026)",
-    description: "Live answering service prices for contractors, checked November 2026: per-minute and per-call plans, real cost per minute, hidden fees and how AI compares.",
+    title: "How Much Does an Answering Service Cost? Contractor Prices 2026",
+    description: "Live answering services cost about $1.40 to $5 a minute or $7 to $11.50 a call (checked Nov 30, 2026). Cost at your call volume, storm weeks, hidden fees and AI.",
     h1: "How much does an answering service cost a contractor?",
-    lede: "A live answering service puts a person on your calls. That's worth a lot on some calls and costs a lot on all of them. Here are real plans, checked on November 25, 2026, what a minute really costs, and when AI makes more sense.",
-    eyebrow: "Answering service costs", readMinutes: 5, article: { date: DATE },
+    lede: "A live answering service costs most small contractors about $190 to $730 a month for 100 to 200 minutes of calls, or $1.40 to $5 a minute. AI answering costs a fraction of that per minute. Below: real plans re-checked on November 30, 2026, what you'd pay at your call volume, what a storm week does to the bill, and when a person is worth it.",
+    eyebrow: "Answering service costs", readMinutes: 10, article: { date: DATE, updated: "2026-11-30" },
     ctaTitle: "Compare a person with our AI on one call.",
     content: `
-<div class="callout"><p><strong>Short version:</strong> the live answering services we checked cost about $1.40 to $5 a minute, or $7 to $11.50 a call. A small contractor using 200 minutes a month would pay about $349 to $726. Self-serve AI plans worked out to about 15 to 20 cents a minute when fully used. Use people for emergencies and big-ticket calls, and AI or text-back for the rest.</p></div>
+<div class="callout"><p><strong>Short version:</strong> the live answering services we checked cost about $1.40 to $5 a minute, or $7 to $11.50 a call. At 200 minutes a month (about 67 three-minute calls) that's $349 to $726. A busy storm month can double the bill because extra minutes cost more than plan minutes. Self-serve AI plans worked out to about 15 to 20 cents a minute when fully used. Use people for emergencies and big-ticket calls, and AI or text-back for the rest.</p></div>
 <h2>Prices we checked</h2>
-<p>All from each company's own pricing page on November 25, 2026.</p>
+<p>From each company's own pricing page. PATLive, Ruby and Smith.ai were re-checked on November 30, 2026. Rosie was checked on November 25, 2026.</p>
 <table>
 <tr><th>Service</th><th>Plans</th><th>Extra</th><th>Notes</th></tr>
-<tr><td>${PATLIVE()}</td><td>$49 pay-as-you-go, $99 (50 min), $189 (100), $349 (200), $479 (300), $759 (500), $1,499 (1,000)</td><td>$2.99 to $1.69 a minute, lower on bigger plans</td><td>Prices exclude taxes and government fees. $50 one-time texting review fee.</td></tr>
+<tr><td>${PATLIVE()}</td><td>$49 pay-as-you-go, $99 (50 min), $189 (100), $349 (200), $479 (300), $759 (500), $1,499 (1,000)</td><td>$2.99 a minute on pay-as-you-go, $1.99 on the 200-minute plan, $1.69 on the 1,000-minute plan</td><td>Plus government taxes and fees, per the page. PATLive estimates 200 minutes at about 80 calls.</td></tr>
 <tr><td>${RUBY()}</td><td>$250 (50 min), $395 (100), $720 (200), $1,725 (500)</td><td>Not listed</td><td>No setup fees, per the page. Optional AI at no extra cost.</td></tr>
-<tr><td>${SMITH()}</td><td>$300 (30 calls), $810 (90), $2,100 (300)</td><td>$11.50 to $8.50 a call</td><td>Per call, not per minute. AI-first, hybrid and human-first modes offered.</td></tr>
+<tr><td>${SMITH()}</td><td>$300 (30 calls), $810 (90), $2,100 (300)</td><td>$11.50 a call over 30, $10.50 over 90, $8.50 over 300</td><td>Per call, not per minute. AI-first, hybrid and human-first modes offered.</td></tr>
 </table>
 <p>AnswerConnect only gives prices through a quote form, so it isn't in the table.</p>
+<h2>What would you pay at your call volume?</h2>
+<p>Monthly cost on the cheapest plan that fits, assuming three-minute calls. Per-call services are converted at the same three minutes.</p>
+<table>
+<tr><th>Calls a month (minutes)</th><th>PATLive</th><th>Ruby</th><th>Smith.ai</th></tr>
+<tr><td>About 33 calls (100 min)</td><td>$189</td><td>$395</td><td>About $335 ($300 + 3 extra calls)</td></tr>
+<tr><td>About 67 calls (200 min)</td><td>$349</td><td>$720</td><td>About $726 ($300 + 37 extra calls)</td></tr>
+<tr><td>About 167 calls (500 min)</td><td>$759</td><td>$1,725</td><td>About $1,619 ($810 + 77 extra calls)</td></tr>
+</table>
+<div class="cost-bars" role="img" aria-label="Monthly cost at about 200 minutes: Rosie AI $49, PATLive $349, Ruby $720, Smith.ai about $726">
+<p class="cost-bars-title">Monthly cost at about 200 minutes of calls</p>
+<div class="cost-bar"><span class="cost-bar-label">Rosie (AI)</span><span class="cost-bar-track"><span class="cost-bar-fill is-ai" style="width:7%"></span></span><span class="cost-bar-value">$49</span></div>
+<div class="cost-bar"><span class="cost-bar-label">PATLive</span><span class="cost-bar-track"><span class="cost-bar-fill" style="width:48%"></span></span><span class="cost-bar-value">$349</span></div>
+<div class="cost-bar"><span class="cost-bar-label">Ruby</span><span class="cost-bar-track"><span class="cost-bar-fill" style="width:99%"></span></span><span class="cost-bar-value">$720</span></div>
+<div class="cost-bar"><span class="cost-bar-label">Smith.ai</span><span class="cost-bar-track"><span class="cost-bar-fill" style="width:100%"></span></span><span class="cost-bar-value">~$726</span></div>
+<p class="cost-bars-note">Plan prices from each company's pricing page, November 2026. Rosie's $49 plan covers up to 250 minutes and texts a booking link; direct booking starts at $149.</p>
+</div>
+<h3>How to find your own number</h3>
+<ol>
+<li>Open your phone carrier's call log or app for the last 30 days.</li>
+<li>Count the calls you missed, plus the calls that came in after hours and on weekends. Those are the calls a service would take.</li>
+<li>Look at the length of a few typical calls. Booking calls are often short. Insurance or estimate calls run longer.</li>
+<li>Multiply calls by average minutes. Then add a cushion for your busy season.</li>
+</ol>
+<p>Our <a href="/tools/missed-call-calculator">missed call calculator</a> shows what those unanswered calls cost you in jobs, which is the other half of the math.</p>
 <h2>What a minute really costs</h2>
 <table>
 <tr><th>Plan</th><th>Cost per included minute or call</th></tr>
@@ -249,30 +273,57 @@ export const guides7 = [
 <tr><td>PATLive 500 minutes</td><td>About $1.52 a minute</td></tr>
 <tr><td>PATLive 5,000 minutes ($6,899)</td><td>About $1.38 a minute</td></tr>
 <tr><td>Ruby 50 minutes</td><td>$5.00 a minute</td></tr>
-<tr><td>Ruby 500 minutes</td><td>About $3.45 a minute</td></tr>
+<tr><td>Ruby 500 minutes</td><td>$3.45 a minute</td></tr>
 <tr><td>Smith.ai 30 calls</td><td>$10 a call</td></tr>
 <tr><td>Smith.ai 300 calls</td><td>$7 a call</td></tr>
 <tr><td>${ROSIE("Rosie")} (AI), 1,000 minutes for $149</td><td>About 15¢ a minute</td></tr>
 <tr><td>Our AI, past the 150 included</td><td>{{PRICE:minute}} a minute</td></tr>
 </table>
 <p>These rates assume you use every minute you pay for. Use half and the real rate doubles.</p>
-<h2>Example: 200 minutes a month</h2>
-<p>About 67 calls at three minutes each. Check your own call lengths first.</p>
+<h2>What does a storm week do to the bill?</h2>
+<p>Home-service calls come in waves: the first heat wave, a hard freeze, a hail storm. Extra minutes are billed at the overage rate, which is higher than what you pay per minute inside the plan. Two examples if a 200-minute month suddenly becomes 400 minutes:</p>
 <ul>
-<li><strong>PATLive:</strong> $349 on the 200-minute plan.</li>
-<li><strong>Smith.ai:</strong> about $726, the $300 plan plus 37 extra calls at $11.50.</li>
-<li><strong>Ruby:</strong> $720 on the 200-minute plan.</li>
-<li><strong>Rosie (AI):</strong> $49 for up to 250 minutes, or $149 if you want direct booking and transfers.</li>
-<li><strong>Our AI:</strong> {{PRICE:aiShort}}, so 200 minutes means 50 extra minutes.</li>
+<li><strong>PATLive 200-minute plan:</strong> $349, plus 200 extra minutes at $1.99 = <strong>$747</strong>. More than double the usual bill.</li>
+<li><strong>Smith.ai at about 134 calls:</strong> the 90-call plan at $810 plus 44 extra calls at $10.50 = <strong>about $1,272</strong>.</li>
 </ul>
+<p>Before you sign, ask every provider one question: "What would my bill be in a month with double my normal calls?" Get the answer in writing. A storm month is also when you can least afford to lose a caller, so don't pick a plan that makes you want to turn the service off.</p>
+<h2>Is an answering service worth it? The one-job test</h2>
+<p>Divide the monthly cost by the profit on one typical job. If one booked job a month covers the service, it's an easy yes for calls you would otherwise miss.</p>
+<table>
+<tr><th>Your numbers</th><th>Example</th></tr>
+<tr><td>Monthly cost of the service</td><td>$349 (PATLive, 200 minutes)</td></tr>
+<tr><td>Gross profit on one typical job</td><td>Say $250 on a repair</td></tr>
+<tr><td>Jobs a month needed to break even</td><td>$349 ÷ $250 = 1.4 jobs</td></tr>
+</table>
+<p>The example job profit is made up to show the math. Use your own. The test fails when most of the calls the service takes are spam, suppliers or existing customers asking about an appointment. That's why the call log count above matters.</p>
+<h2>What should happen on an emergency call?</h2>
+<p>This is where a cheap plan can cost you the most. Whoever answers, a person or AI, should do these five things on every urgent call:</p>
+<ol>
+<li><strong>Get the basics first:</strong> name, callback number, service address and what's wrong.</li>
+<li><strong>Sort it:</strong> emergency now (water pouring in, no heat in a freeze, sparking panel), today, or can be booked.</li>
+<li><strong>Safety first on gas or burning smells:</strong> tell the caller to get everyone out and call the gas utility or 911 from outside, then alert you.</li>
+<li><strong>Reach a real person fast:</strong> text and call you or your on-call tech with the address and problem, and keep trying the next person if nobody answers.</li>
+<li><strong>Write it down where you work:</strong> the call lands in your CRM or job software, not just an email you'll read tomorrow.</li>
+</ol>
+<p>Ask each provider how they handle step 4 when your on-call tech doesn't pick up. Some only take a message.</p>
 <h2>What pushes the bill up</h2>
 <ul>
 <li><strong>Rounding.</strong> Ask whether calls are billed by the second or rounded up.</li>
-<li><strong>What counts.</strong> Ask about spam, wrong numbers, hold time and transfers.</li>
-<li><strong>Overage.</strong> A busy storm week can cost more than the plan.</li>
-<li><strong>Taxes and fees.</strong> PATLive's page says prices exclude them.</li>
-<li><strong>Extras.</strong> Extra numbers, texting, bilingual answering and extra integrations are often separate. PATLive lists $5 a month per extra number, and Smith.ai $0.50 a call per extra CRM.</li>
+<li><strong>What counts.</strong> Ask about spam, wrong numbers, hang-ups, hold time and transfers, and whether the agent's note-writing time after the call counts as minutes.</li>
+<li><strong>Overage.</strong> See the storm week math above.</li>
+<li><strong>Taxes and fees.</strong> PATLive's page says prices exclude government taxes and fees.</li>
+<li><strong>Extras.</strong> Extra numbers, texting, bilingual answering and extra integrations are often separate. Smith.ai's page includes one free transfer destination on its $300 plan and more on bigger plans.</li>
 <li><strong>Scripts that go stale.</strong> If the service books the wrong job or quotes old prices, the cost is a lost customer.</li>
+</ul>
+<h2>Questions to ask before you sign</h2>
+<ul>
+<li>Is there a contract, a setup fee or a cancellation fee?</li>
+<li>Can calls ring my phone first and only go to you when I don't pick up?</li>
+<li>Can you book straight into my calendar or job software (Jobber, Housecall Pro, ServiceTitan), or only send me a message?</li>
+<li>Do I keep my own business number?</li>
+<li>Do you answer in Spanish, and does it cost more?</li>
+<li>Can I hear recordings of my calls?</li>
+<li>What would my bill be in a month with double my normal calls?</li>
 </ul>
 <h2>Person or AI?</h2>
 <table>
@@ -283,15 +334,30 @@ export const guides7 = [
 <tr><td>Nights, weekends and overflow</td><td>AI, with a transfer for emergencies</td></tr>
 <tr><td>Calls you miss on the job</td><td><a href="/guides/missed-call-text-back-cost">Text-back</a> or AI</td></tr>
 </table>
-<p>Many shops mix them: AI answers first and passes real emergencies to a person. See <a href="/guides/missed-call-text-back-vs-ai-receptionist">text-back vs AI vs answering service</a> and <a href="/guides/best-ai-receptionist-for-contractors">six AI options compared</a>.</p>
+<p>Many shops mix them: AI answers first and passes real emergencies to a person. See <a href="/guides/missed-call-text-back-vs-ai-receptionist">text-back vs AI vs answering service</a>, <a href="/guides/ai-receptionist-cost">what an AI receptionist costs</a> and <a href="/guides/best-ai-receptionist-for-contractors">six AI options compared</a>.</p>
+<h2>Answering service costs by trade</h2>
+<p>Call patterns differ by trade, so we wrote trade-specific versions:</p>
+<ul>
+<li><a href="/guides/hvac-answering-service-cost">HVAC answering service cost</a></li>
+<li><a href="/guides/plumbing-answering-service-cost">Plumbing answering service cost</a></li>
+<li><a href="/guides/roofing-answering-service-cost">Roofing answering service cost</a></li>
+<li><a href="/guides/electrician-answering-service-cost">Electrician answering service cost</a></li>
+<li><a href="/guides/handyman-answering-service-cost">Handyman answering service cost</a></li>
+<li><a href="/guides/landscaping-answering-service-cost">Landscaping answering service cost</a></li>
+<li><a href="/guides/garage-door-answering-service-cost">Garage door answering service cost</a></li>
+<li><a href="/guides/pest-control-answering-service-cost">Pest control answering service cost</a></li>
+<li><a href="/guides/cleaning-business-answering-service-cost">Cleaning business answering service cost</a></li>
+</ul>
 <h2>Our option</h2>
-<p>We don't run a staffed answering service. Our <a href="/services/ai-answering-service">AI answering service</a> is {{PRICE:ai}}, and urgent calls go straight to you or your on-call tech. Call our demo line at {{DEMO}} and judge it against a person yourself. Plans are on the <a href="/pricing">pricing page</a>.</p>`,
+<p>We don't run a staffed answering service. Our <a href="/services/ai-answering-service">AI answering service</a> is {{PRICE:ai}}. It answers in your business name, handles several calls at once, takes the job details and sends urgent calls straight to you or your on-call tech. Call our demo line at {{DEMO}} and judge it against a person yourself. Plans are on the <a href="/pricing">pricing page</a>, month to month. Not sure the phone is your real problem? Start with a <a href="/free-google-maps-audit">free Google Maps audit</a>.</p>`,
     faq: [
-      ["How much does an answering service cost per month?", "Live plans we checked in November 2026 started at $99 for 50 minutes and ran to $1,725 for 500 minutes, or $300 for 30 calls. Pay-as-you-go started at $49 a month plus $2.99 a minute."],
+      ["How much does an answering service cost per month?", "Live plans we checked in November 2026 started at $99 for 50 minutes and ran to $1,725 for 500 minutes, or $300 for 30 calls. Pay-as-you-go started at $49 a month plus $2.99 a minute. Most small contractors using 100 to 200 minutes would pay about $190 to $730."],
       ["How much does an answering service cost per minute?", "About $1.40 to $5 a minute on the live plans we checked, depending on the provider and plan size. Per-call services worked out to $7 to $11.50 a call."],
+      ["How much does an answering service cost for a small contractor?", "At about 67 three-minute calls a month, the live services we checked cost $349 to $726. Self-serve AI answering for the same volume was $49 to $149, more if someone sets it up and manages it for you."],
+      ["Per-minute or per-call: which is cheaper?", "Per-minute is usually cheaper if your calls are short. Per-call is safer if calls are long, like insurance or estimate calls. Short spam and wrong-number calls cost a full call on per-call plans, so ask how those are handled."],
       ["Is an AI answering service cheaper than a live one?", "Yes, usually by many times. Self-serve AI plans were around 15 to 20 cents a minute when fully used. A person is still better for emergencies and upset callers."],
-      ["What's the cheapest answering service for a small business?", "For very few calls, a pay-as-you-go live plan or a low-cost AI plan. Compare by the minutes you actually use, not the plan headline."],
-      ["Do answering services charge for spam calls?", "Policies differ, and the pricing pages we read didn't all say. Ask before you sign, along with how they round call time."],
+      ["Is an answering service worth it for a contractor?", "Divide the monthly cost by the profit on one typical job. If one or two booked jobs a month cover it, and you really are missing calls, it usually pays. Check your call log first so you know how many calls you miss."],
+      ["Do answering services charge for spam calls?", "Policies differ, and the pricing pages we read didn't all say. Ask before you sign, along with how they round call time and whether note-writing time after a call counts."],
     ],
   },
   {

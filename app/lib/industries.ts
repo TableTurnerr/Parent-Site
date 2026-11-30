@@ -430,6 +430,19 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
 <p>${GATING_LINE}</p>`,
       },
       {
+        h: "How to set up HVAC review automation, step by step",
+        html: `<p>HVAC review automation means a Google review request goes out by itself when a tech closes a job, with nobody on your team having to remember. Setting it up takes six steps:</p>
+<ol>
+<li><strong>Get your Google review link.</strong> Copy it from your Business Profile, or use our free <a href="/tools/google-review-link-generator">Google review link generator</a>.</li>
+<li><strong>Pick the trigger in your job software.</strong> "Job completed" in Jobber, Housecall Pro or ServiceTitan, or "Job Is Done" in Workiz. Not "invoice created": that fires before the work is finished.</li>
+<li><strong>Set timing by job type.</strong> Same day for repairs, after the walkthrough for installs, first visit only for maintenance members (see below).</li>
+<li><strong>Write a short text.</strong> Your business name, the tech's name, one line of thanks and the link. Our <a href="/tools/review-request-templates">review request templates</a> have HVAC versions.</li>
+<li><strong>Add one reminder.</strong> A single follow-up a few days later if there's no review. More than one starts to annoy people.</li>
+<li><strong>Send it to everyone, then watch the replies.</strong> Every customer gets asked, and every review gets an answer within a day or two.</li>
+</ol>
+<p>That's what we set up and run for you. If you'd rather start with the numbers, the <a href="/tools/google-review-calculator">Google review calculator</a> shows how many 5-star reviews it takes to move your rating.</p>`,
+      },
+      {
         h: "Seasons, tech names and install photos",
         html: `<p>HVAC review volume follows the weather. Spring and fall tune-up season gives you a lot of easy, happy visits to ask about. The first heat wave or cold snap brings emergency calls, and that's also when homeowners compare profiles before they call. A slow month is the right time to <a href="/guides/ask-past-customers-for-google-reviews">ask past customers who were never asked</a>.</p>
 <p>Name the technician or install lead in the request ("Thanks for having Marcus out today"). Customers often mention that name in their review, and the next homeowner reads it as a real person they could get. For installs, say photos are welcome: a clean new condenser pad or a tidy furnace closet is proof of the work. You can't tell customers what to write, but a clear, personal request gets more detailed reviews.</p>`,
@@ -464,6 +477,7 @@ ${table([ROW.servicetitan, ROW.hcp, ROW.jobber, ROW.workiz, other("FieldEdge, Su
     ],
     faqs: [
       { q: "What is the best HVAC review software?", a: "The best HVAC review software sends a request automatically after every completed job, follows up once and helps you reply. It should connect to the job software you already use, such as ServiceTitan, Housecall Pro, Jobber or Workiz." },
+      { q: "What do I need to set up HVAC review automation?", a: "Your Google review link and access to your job software. With Jobber it's an official integration. Housecall Pro connects on its plan that allows integrations, and ServiceTitan and Workiz connect through Zapier. Without job software, we import your customer list and start from there." },
       { q: "How does HVAC review automation work?", a: "When a tech closes a job in your software, a text and email go out asking for a Google review, usually the same day. If the customer doesn't respond, one reminder follows a few days later. We set it up and run it for you." },
       { q: "When should I ask for a review after an HVAC install?", a: "After the system is running and the walkthrough is done, or when the final invoice is paid if you bill later. For repairs, ask the same day the job is closed." },
       { q: "Does TableTurnerr work with ServiceTitan?", a: "Yes, through Zapier. ServiceTitan offers a Zapier connection on some of its packages, and we set up the trigger so a completed job sends the request." },
