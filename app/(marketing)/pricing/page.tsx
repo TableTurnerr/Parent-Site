@@ -24,7 +24,8 @@ const OFFERS = {
 };
 import AiAnsweringDemo from "@/app/components/growth/AiAnsweringDemo";
 import { VideoSection } from "@/app/components/growth/Growth";
-import { CustomPricingBar, PlanCards, PricingNote } from "@/app/components/growth/PricingTiers";
+import { CustomPricingBar, PricingNote } from "@/app/components/growth/PricingTiers";
+import PricingExplorer from "@/app/components/growth/PricingExplorer";
 import { AUDIT_PATH, getResult, growthSite } from "@/app/lib/growth";
 
 export const metadata: Metadata = {
@@ -72,7 +73,7 @@ export default function PricingPage() {
       {/* The packages */}
       <section className="section pt-0" id="plans">
         <div className="container-tt">
-          <PlanCards />
+          <PricingExplorer />
           <div className="card mt-4 grid items-center gap-8 p-6 sm:p-8 md:grid-cols-12">
             <div className="md:col-span-7">
               <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-primary">
