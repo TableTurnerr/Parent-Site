@@ -225,14 +225,25 @@ export const guides7 = [
   {
     slug: "answering-service-cost",
     path: "/guides/answering-service-cost",
-    title: "How Much Does an Answering Service Cost? Contractor Prices 2026",
-    description: "Live answering services cost about $1.40 to $5 a minute or $7 to $11.50 a call (checked Nov 30, 2026). Cost at your call volume, storm weeks, hidden fees and AI.",
-    h1: "How much does an answering service cost a contractor?",
-    lede: "A live answering service costs most small contractors about $190 to $730 a month for 100 to 200 minutes of calls, or $1.40 to $5 a minute. AI answering costs a fraction of that per minute. Below: real plans re-checked on November 30, 2026, what you'd pay at your call volume, what a storm week does to the bill, and when a person is worth it.",
+    title: "Answering Service Cost in 2026: Per Month, Minute and Call",
+    description: "Answering service cost in 2026: live plans run about $190 to $730 a month, or $1.40 to $5 a minute. Per-call rates, hidden fees, and what AI answering costs.",
+    h1: "How much does an answering service cost? Prices per month, per minute and per call",
+    lede: "An answering service costs most small businesses about $190 to $730 a month for 100 to 200 minutes of calls, or $1.40 to $5 a minute, based on PATLive, Ruby and Smith.ai's own pricing pages (checked November 30, 2026). Per-call services charge about $7 to $11.50 a call, and AI answering costs a fraction of that per minute. Below: real plans re-checked on November 30, 2026, what you'd pay at your call volume, what a storm week does to the bill, and when a person is worth it.",
     eyebrow: "Answering service costs", readMinutes: 10, article: { date: DATE, updated: "2026-11-30" },
     ctaTitle: "Compare a person with our AI on one call.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> the live answering services we checked cost about $1.40 to $5 a minute, or $7 to $11.50 a call. At 200 minutes a month (about 67 three-minute calls) that's $349 to $726. A busy storm month can double the bill because extra minutes cost more than plan minutes. Self-serve AI plans worked out to about 15 to 20 cents a minute when fully used. Use people for emergencies and big-ticket calls, and AI or text-back for the rest.</p></div>
+<h2>What is the average cost of an answering service?</h2>
+<p>Across the three live services we checked, the average works out to about <strong>$306 a month at 100 minutes</strong> (about 33 three-minute calls) and about <strong>$598 a month at 200 minutes</strong> (about 67 calls). The cheapest plan at 100 minutes was ${PATLIVE()} at $189 and the most expensive was ${RUBY()} at $395. The averages are our math from the tables below, not a figure any provider publishes.</p>
+<h2>How do answering services charge? The pricing models compared</h2>
+<table>
+<tr><th>Pricing model</th><th>How it works</th><th>Typical rate we found</th><th>Good fit when</th></tr>
+<tr><td>Per minute (bundled plan)</td><td>A monthly plan with a set number of minutes, then an overage rate</td><td>About $1.40 to $5 a minute (PATLive, Ruby)</td><td>Your calls are short and steady</td></tr>
+<tr><td>Per call</td><td>A monthly plan with a set number of calls, then a per-call charge</td><td>About $7 to $11.50 a call (Smith.ai)</td><td>Calls run long, like estimates or insurance questions</td></tr>
+<tr><td>Pay as you go</td><td>A small base fee plus every minute at a higher rate</td><td>$49 a month plus $2.99 a minute (PATLive)</td><td>You only need cover a few times a month</td></tr>
+<tr><td>AI answering</td><td>A flat plan with a minute allowance, then a low per-minute rate</td><td>About 15 to 20 cents a minute fully used (Rosie); ours is {{PRICE:aiShort}}</td><td>Routine booking, after hours and overflow</td></tr>
+</table>
+<p>For a trade-by-trade look at what a contractor should expect from the service itself, see <a href="/guides/answering-service-for-contractors">answering services for contractors</a>.</p>
 <h2>Prices we checked</h2>
 <p>From each company's own pricing page. PATLive, Ruby and Smith.ai were re-checked on November 30, 2026. Rosie was checked on November 25, 2026.</p>
 <table>
@@ -358,6 +369,8 @@ export const guides7 = [
       ["Is an AI answering service cheaper than a live one?", "Yes, usually by many times. Self-serve AI plans were around 15 to 20 cents a minute when fully used. A person is still better for emergencies and upset callers."],
       ["Is an answering service worth it for a contractor?", "Divide the monthly cost by the profit on one typical job. If one or two booked jobs a month cover it, and you really are missing calls, it usually pays. Check your call log first so you know how many calls you miss."],
       ["Do answering services charge for spam calls?", "Policies differ, and the pricing pages we read didn't all say. Ask before you sign, along with how they round call time and whether note-writing time after a call counts."],
+      ["What is the average cost of an answering service?", "Across PATLive, Ruby and Smith.ai in November 2026, the average was about $306 a month for 100 minutes of calls and about $598 a month for 200 minutes. That's our math from their published plans."],
+      ["Is there a setup fee to hire an answering service?", "It depends on the provider. Ruby's pricing page says it has no setup fees. Ask every provider about setup, cancellation and contract terms in writing before you sign."],
     ],
   },
   {

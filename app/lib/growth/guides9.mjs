@@ -353,11 +353,11 @@ export const guides9 = [
   {
     slug: "facebook-and-nextdoor-ads-for-contractors",
     path: "/guides/facebook-and-nextdoor-ads-for-contractors",
-    title: "Do Facebook and Nextdoor Ads Work for Contractors?",
-    description: "Do Facebook, Instagram and Nextdoor ads work for contractors? What they're good at, 2026 costs from official and benchmark sources, and how to run a small test.",
+    title: "Facebook and Nextdoor Ads for Contractors: Do They Work?",
+    description: "Facebook and Nextdoor ads for contractors: what they're good at, 2026 costs, Nextdoor vs Facebook, ad examples to copy, and how to run a small, tracked test.",
     h1: "Do Facebook and Nextdoor ads work for contractors?",
-    lede: "They work for some jobs and waste money on others. Social ads are good at reaching homeowners before they need you. They're poor at catching someone whose basement is flooding right now.",
-    eyebrow: "Paid social", readMinutes: 6, article: { date: DATE },
+    lede: "Yes, for seasonal offers, planned projects like fences and decks, and retargeting past customers; no, for emergency repairs, where homeowners search Google instead. Benchmarks updated September 2026 put Facebook lead campaigns for home and home improvement at about $43 per lead, and Nextdoor advertises small-business ads for under $5 a day. Here's when each works, what to say in the ad, and how to test without wasting money.",
+    eyebrow: "Paid social", readMinutes: 8, article: { date: DATE, updated: "2026-11-30" },
     ctaTitle: "Want campaigns that reach your past customers first?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> yes, for the right jobs. Facebook, Instagram and Nextdoor ads work best for seasonal offers, planned projects and retargeting people who already know you. They're weak for emergency repairs, where people search Google instead. Benchmarks updated September 2026 put Facebook lead-campaign costs for home and home improvement at $42.95 per lead. Test with a small, tracked budget before spending more.</p></div>
@@ -391,6 +391,23 @@ export const guides9 = [
 <li>Targeting covers location, demographics such as homeownership and income, and interests. Ads Manager also offers lead-gen ad formats and lookalike audiences built from a customer list.</li>
 </ul>
 <p>Don't skip the free side. A free Nextdoor business page and neighbor recommendations often do more for a local plumber or handyman than paid ads do.</p>
+<h2>Nextdoor vs. Facebook ads: which is better for contractors?</h2>
+<table>
+<tr><th></th><th>Nextdoor</th><th>Facebook and Instagram</th></tr>
+<tr><td>Audience</td><td>Verified neighbors; Nextdoor says 77% of members are homeowners</td><td>Almost everyone, so targeting matters more</td></tr>
+<tr><td>Best for</td><td>Tight service areas, trust-based trades (handyman, plumbing, cleaning)</td><td>Retargeting past customers and site visitors, seasonal offers, project trades with good photos</td></tr>
+<tr><td>Small-budget start</td><td>Ads advertised at under $5 a day</td><td>Meta suggests at least $5 a day for six days or more</td></tr>
+<tr><td>Free side</td><td>Business page and neighbor recommendations</td><td>Business page, local groups</td></tr>
+</table>
+<p>If your area is a handful of neighborhoods, test Nextdoor first. If you have a big past-customer list, test Facebook retargeting first, because people who already know you are the cheapest to convert.</p>
+<h2>Contractor ad examples you can copy</h2>
+<p>One offer, one area, one clear next step. Use a real photo of your truck, crew or a local job.</p>
+<blockquote class="callout"><p><strong>HVAC, spring:</strong> "Is your AC ready for summer? [Company] is booking spring tune-ups in [towns] now. Book by May 15 and skip the July wait. Call or tap to pick a time."</p></blockquote>
+<blockquote class="callout"><p><strong>Fence or deck:</strong> "Planning a new fence this year? See the cedar and vinyl fences we've built around [neighborhood]. Free estimates in [towns], booked two weeks out. Tap for a quote."</p></blockquote>
+<blockquote class="callout"><p><strong>Handyman, Nextdoor:</strong> "Hi neighbors, I'm [Name], a local handyman in [neighborhood]. TV mounting, drywall patches, doors that stick, the whole list. Message me or call [phone]."</p></blockquote>
+<p>Don't promise prices you can't hold, and keep any claims in the ad true. If you offer a discount, put the end date in the ad.</p>
+<h2>Facebook ads vs. Google ads for contractors</h2>
+<p>Google catches demand that already exists: someone typing "water heater repair near me." Facebook and Nextdoor create demand: someone scrolling who hadn't thought about a new fence until they saw yours. For emergency trades, Google, including <a href="/guides/local-services-ads-vs-google-ads">Local Services Ads vs. Google Ads</a>, should come first. For project and seasonal trades, social ads are a good second channel once your Google profile and reviews are in shape. For a handyman's full list of options, see <a href="/guides/handyman-marketing-ideas">handyman marketing and advertising ideas</a>.</p>
 <h2>How to run a small test</h2>
 <ol>
 <li><strong>Pick one offer and one season.</strong> "Spring AC tune-up, book by May 15" with a clear price beats a general "call us" ad.</li>
@@ -426,6 +443,9 @@ export const guides9 = [
       ["What's the minimum budget for Nextdoor ads?", "Nextdoor advertises small-business ads for under $5 a day. The daily budget is multiplied by 30 and billed every 30 days until you cancel."],
       ["How long should I test social ads?", "About 30 days with a fixed budget and one offer. That's long enough to get leads and see which ones book."],
       ["Should I use Facebook lead forms or send people to my website?", "Lead forms are easier to fill out but often bring colder leads. Either works if the lead reaches you instantly and you call back within minutes."],
+      ["Is Nextdoor or Facebook better for advertising a contractor business?", "Nextdoor suits a tight service area because members are verified neighbors and mostly homeowners. Facebook suits retargeting your past customers and promoting seasonal offers. Test the one that fits your area and list first."],
+      ["What should a contractor's Facebook ad say?", "One offer, one area and one next step, with a real photo. For example: Is your AC ready for summer? We're booking spring tune-ups in your town now. Book by May 15 and skip the July wait."],
+      ["Are Facebook ads better than Google ads for contractors?", "Not for emergency work, where people search Google. Facebook is better at reaching homeowners before they need you, for seasonal offers and planned projects. Most contractors should get Google right first."],
     ],
   },
   {

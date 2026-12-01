@@ -423,8 +423,8 @@ export const trades2 = [
     deepDive: `
 <h2>EV chargers, panels and generators are where the growth is</h2>
 <p>A lot of electrician websites still list "residential, commercial, industrial" and stop there. Homeowners search for the job: "EV charger installation", "panel upgrade", "standby generator". Each of those is a higher-ticket job, and each deserves its own page with the questions people ask: how long it takes, whether a permit is needed, what affects the price, and whether the panel can handle it. That page, linked from your Google profile, is what ranks.</p>
-<h2>Local Services Ads and the Google Guaranteed badge</h2>
-<p>Electricians are eligible for <a href="https://ads.google.com/local-services-ads/" rel="noopener">Local Services Ads</a>, which sit above the map pack and charge per lead. Google runs license and background checks before you can advertise, and your review count and rating affect where you show. Good reviews pay off twice. See our <a href="/blog/local-services-ads-vs-google-ads">comparison of LSA and Google Ads</a>.</p>
+<h2>Local Services Ads and the Google Verified badge</h2>
+<p>Electricians are eligible for <a href="https://ads.google.com/local-services-ads/" rel="noopener">Local Services Ads</a>, which sit above the map pack, carry a Google Verified badge and charge per lead. Google runs license and background checks before you can advertise, and your review count and rating affect where you show. Good reviews pay off twice. See our <a href="/blog/local-services-ads-vs-google-ads">comparison of LSA and Google Ads</a>.</p>
 <h2>Reviews: ask every customer, mention the work</h2>
 <p>The fastest wins usually come from asking every customer by text the same day, plus a one-time request to past customers. Our <a href="/blog/electrician-review-management">guide to review management for electricians</a> covers timing, wording, and how to reply when a review goes wrong.</p>`,
     ctaTitle: 'See who\'s getting the electrical calls in your area',

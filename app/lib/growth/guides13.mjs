@@ -331,11 +331,11 @@ export const guides13 = [
   {
     slug: "landscaping-website-cost",
     path: "/guides/landscaping-website-cost",
-    title: "How Much Does a Landscaping Website Cost? (2026)",
-    description: "Landscaping and lawn care website cost in 2026: builder, freelancer, agency and monthly prices, plus recurring sign-up, seasonal pages and before/after photos.",
+    title: "How Much Does a Landscaping Website Cost? 2026 Prices",
+    description: "Landscaping website cost in 2026: $17 to $49 a month on a builder, $150 to $8,000 from a freelancer, $5,800+ from an agency. Lawn care sites and must-haves.",
     h1: "How much does a landscaping website cost?",
-    lede: "A lawn care company and a design-build landscaper need different websites, even if they share a truck. Here's what each costs and what belongs on it.",
-    eyebrow: "Website costs", readMinutes: 6, article: { date: DATE },
+    lede: "A landscaping website costs about $17 to $49 a month on an AI builder, $150 to $750 for a basic marketplace freelancer site, about $2,200 to $8,000 from an experienced freelancer, or about $5,800 to $18,850 from an agency, based on prices checked in November 2026. A lawn care company and a design-build landscaper need different websites, even if they share a truck. Here's what each costs and what belongs on it.",
+    eyebrow: "Website costs", readMinutes: 8, article: { date: DATE, updated: "2026-11-30" },
     ctaTitle: "Want a landscaping site that fills your spring schedule?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> AI website builders cost about $17 to $49 a month on yearly plans. A marketplace freelancer charges about $150 to $750 for a basic site, and an experienced freelancer about $2,200 to $8,000 for a full landscaping site. Agencies quote about $5,800 to $18,850. With a done-for-you plan you pay monthly instead; ours is {{PRICE:website}}.</p></div>
@@ -373,6 +373,10 @@ export const guides13 = [
 <li><strong>Irrigation start-up, repair and winterization</strong> if you do it. ${EPA_OUTDOOR()} says residential outdoor water use is nearly 8 billion gallons a day, mostly landscape irrigation, and that the average household uses more water outdoors than for showering and laundry combined. Smart controller and drip upgrade pages speak to homeowners watching their water bills.</li>
 <li><strong>A service-area map,</strong> kept tight. Lawn care profits come from route density, so say clearly which neighborhoods you cover.</li>
 </ul>
+<h2>How much does a landscaping website cost per month?</h2>
+<p>The build is only part of it. Per month, expect about $17 to $49 for a builder plan, or $30 to $150 to run a freelancer- or agency-built site (hosting, updates and small fixes, per ${PCE_LAND()}). A done-for-you plan rolls design, hosting and edits into one monthly fee: ${NICEJOB()} listed $99 a month plus $199 setup, and ours is {{PRICE:planStarter}}, with review requests and missed-call text-back included. Add a domain and email at your domain on any route.</p>
+<h2>Do you need a website for a lawn care business, or is a Facebook page enough?</h2>
+<p>A Facebook page alone leaves out the people searching Google for "lawn mowing near me" or "spring cleanup in [town]." Your Google Business Profile catches many of those searches, but a simple website with your services, service area and a sign-up form gives Google and AI assistants something to point to, and gives the customer somewhere to sign up at 9pm. A solo operator with a full route can get by on a Google profile and a basic page. Once you want another crew, a real site starts paying for itself. See <a href="/guides/landscaping-reputation-management">landscaping reputation management</a> for the review side, which matters as much as the site.</p>
 <h2>The spring rush is when sites earn their keep</h2>
 <p>Most landscaping companies get a year's worth of estimate requests in a few weeks. Every unanswered form in March is a customer who signs with the next company and stays with them all season, maybe for years. That's why the site's job doesn't end at "looks good." Forms need an instant reply, and the seasonal banner should change from "Book spring cleanup" to "Aeration slots open" to "Leaf cleanup" without waiting for a developer.</p>
 <h2>What makes a landscaping site cost more</h2>
@@ -407,6 +411,8 @@ export const guides13 = [
       ["What should a landscaping portfolio include?", "Before-and-after photos sorted by project type, such as patios, walls, planting and lighting, with the town named. Compress the images so the gallery loads fast on a phone."],
       ["Can customers sign up for weekly mowing on my website?", "Yes. A sign-up form that asks for address, lot size and preferred day lets you quote without driving out. Recurring billing flows add about $400 to $1,200 to a freelancer build."],
       ["When should a landscaping website be updated?", "Before each season. Change the banner and offers for spring cleanup, summer maintenance, fall aeration and leaf cleanup, and winter work if you plow."],
+      ["How much does a landscaping website cost per month?", "About $17 to $49 a month on a builder plan, or about $30 to $150 a month to run a custom-built site. Done-for-you plans that include design, hosting and edits started around $99 a month in our November 2026 checks."],
+      ["Do I need a website for my lawn care business?", "Not on day one if your route is full from referrals, but a Google Business Profile plus a simple site with services, service area and a sign-up form brings in customers who search Google, and gives AI assistants something to cite."],
     ],
   },
 ];
