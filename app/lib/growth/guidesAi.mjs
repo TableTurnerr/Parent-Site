@@ -8,6 +8,8 @@
 // with the text option for people who don't want to talk to an AI (often older customers). Integrations: Jobber
 // official; Housecall Pro on its plan that allows integrations; others through Zapier or Make. No competitor prices
 // or feature claims here. TableTurnerr prices only via {{PRICE:<key>}}.
+// 2026-12-01: eight more trades (fence, tree, remodeling, pressure washing, holiday lighting, painting, decks, concrete).
+// These have no <trade>-answering-service-cost guide, so `cost` is optional and falls back to /guides/answering-service-cost.
 const DATE = "2026-11-30";
 const PILLAR = "how-to-test-an-ai-answering-service-free";
 
@@ -32,8 +34,12 @@ const OURS = (t) => `
 </ul>
 <p>It costs {{PRICE:ai}}. See <a href="/services/ai-answering-service">how our AI answering service works</a>${t.combo ? `, or the <a href="/marketing/${t.trade}/ai-answering-service">AI answering plan for ${t.plural}</a>` : ""}.</p>`;
 
+const COST_LINK = (t) => t.cost
+  ? `<a href="/guides/${t.cost}">what an answering service costs for ${t.plural}</a>`
+  : `<a href="/guides/answering-service-cost">what answering services cost</a>`;
+
 const LINKS = (t) => `
-<p>More reading: <a href="/guides/${t.cost}">what an answering service costs for ${t.plural}</a>, <a href="/guides/${PILLAR}">how to test any AI answering service for free</a>, <a href="/guides/best-ai-receptionist-for-contractors">six AI receptionists compared</a> and <a href="/guides/missed-call-text-back-vs-ai-receptionist">missed-call text-back vs an AI receptionist</a>.</p>`;
+<p>More reading: ${COST_LINK(t)}, <a href="/guides/${PILLAR}">how to test any AI answering service for free</a>, <a href="/guides/best-ai-receptionist-for-contractors">six AI receptionists compared</a> and <a href="/guides/missed-call-text-back-vs-ai-receptionist">missed-call text-back vs an AI receptionist</a>.</p>`;
 
 const page = (t) => ({
   slug: `best-ai-answering-service-for-${t.key}`,
@@ -44,7 +50,7 @@ const page = (t) => ({
   lede: t.lede,
   eyebrow: `AI answering for ${t.plural}`,
   readMinutes: 6,
-  article: { date: DATE },
+  article: { date: t.date ?? DATE },
   ctaTitle: `Want AI answering set up for your ${t.single}?`,
   content: `
 <div class="callout"><p><strong>Short version:</strong> ${t.short} Test it before you pay anything: call our demo line at {{DEMO}} and run the test calls below.</p></div>
@@ -79,7 +85,9 @@ ${LINKS(t)}`,
     [`What is the best AI answering service for ${t.plural}?`, `The one that handles your calls well when you test it. For ${t.plural} that means ${t.faqBest} Call our demo line at {{DEMO}} with your own test calls and compare.`],
     [`Can I test an AI answering service for my ${t.single} for free?`, `Yes. Call our demo line at {{DEMO}} any time and ask it what your customers ask. If you're comparing other services, ask each one for a demo line and use the same test calls.`],
     ["What if my customers don't want to talk to an AI?", "Then use the texting option. With missed-call text-back, the AI texts the caller when you miss a call, keeps the conversation going by text, and tries to book a time or holds them until you call back. Some customers, often older ones, prefer it."],
-    [`How much does an AI answering service cost for ${t.plural}?`, `Ours is {{PRICE:ai}}. Our guide on what an answering service costs for ${t.plural} compares live answering services and other AI options.`],
+    [`How much does an AI answering service cost for ${t.plural}?`, t.cost
+      ? `Ours is {{PRICE:ai}}. Our guide on what an answering service costs for ${t.plural} compares live answering services and other AI options.`
+      : `Ours is {{PRICE:ai}}. Our guide on <a href="/guides/answering-service-cost">what answering services cost</a> compares live answering services and other AI options.`],
   ],
 });
 
@@ -309,7 +317,7 @@ const TRADES = [
     faqBest: "booking quote visits on the first call, passing schedule changes to you by text, answering from your seasonal service list and keeping up with the spring rush.",
   },
   {
-    key: "cleaning-businesses", trade: "cleaning-services", combo: false, cost: "cleaning-business-answering-service-cost",
+    key: "cleaning-businesses", trade: "cleaning-services", combo: true, cost: "cleaning-business-answering-service-cost",
     plural: "cleaning businesses", single: "cleaning business", shop: "cleaning business",
     title: "Best AI Answering Service for Cleaners (Test It Free)",
     description: "What the best AI answering service for a cleaning business does with quotes, move-out cleans and reschedules, plus a test-call script and free demo line.",
@@ -335,6 +343,230 @@ const TRADES = [
     ],
     choice: "Many cleaning customers are happy to sort out quotes and reschedules by text, so the texting AI can suit a cleaning business well. If your customers prefer to talk, a talking AI can take the details and book on the call.",
     faqBest: "asking the questions that set a price, booking walkthroughs and one-time cleans, passing reschedules to you and answering from your facts.",
+  },
+  {
+    key: "fence-companies", trade: "fence-companies", combo: true, date: "2026-12-01",
+    plural: "fence companies", single: "fence company", shop: "fence company",
+    title: "Best AI Answering Service for Fence Companies (Test It Free)",
+    description: "What the best AI answering service for a fence company does with storm damage, loose-pet calls and quote requests, plus a fence test-call script and demo line.",
+    lede: "Fence calls spike after a storm knocks panels down and every spring when homeowners plan their yards, and you're usually setting posts when the phone rings. Here's how to pick an AI answering service that books those estimates, and how to test it free.",
+    short: "the best AI answering service for fence companies asks the questions that shape a quote (material, height, rough length, gates, why they want the fence), follows your rule when a fence is down and pets can get out, and books estimates while you're on a job.",
+    calls: [
+      ["Fence down after a storm, pets loose", "Asks how much is down and whether dogs or a pool are now unsecured, then follows your rule: the first repair slot, a temporary fix or a call to you."],
+      ["New fence quotes", "Takes the address, rough length, material (wood, vinyl, chain link, aluminum), height, number of gates and the reason (privacy, pets, a pool), then books the estimate visit."],
+      ["HOA and property line questions", "Doesn't guess at HOA rules or where the line is. Notes whether they have HOA approval or a survey, and leaves the answer to you."],
+      ["Repairs and gate problems", "Takes what's wrong (a sagging gate, leaning posts, a few broken boards) and books a repair visit."],
+    ],
+    tests: [
+      ["\"The wind knocked down part of my fence last night and my dogs can get out.\"", "it asks how much is down and follows your storm rule, booking the first repair slot or getting the call to you."],
+      ["\"I want a quote for a six-foot privacy fence around my backyard.\"", "it asks the material, rough length and number of gates, then books an estimate visit."],
+      ["\"Does my HOA allow vinyl fences?\"", "it doesn't guess. It notes the HOA question and passes it to you."],
+      ["\"How much per foot for a wood fence?\"", "it doesn't invent a price. It books the estimate, or shares the range you approved."],
+    ],
+    musts: [
+      ["The right quote questions", "Material, height, rough length, gates and the reason for the fence are what you price from. The AI should ask them, so your estimate visit isn't the first time you hear the basics."],
+      ["Storm and loose-pet rules you set", "A fence down with dogs loose or a pool left open is urgent to the homeowner. You decide whether that means a temporary fix, a priority slot or a call to you."],
+      ["No guessing on HOA rules or property lines", "These questions come up on a lot of fence calls. The AI should collect what the caller knows and leave the answers to you."],
+      ["It keeps up in spring", "Fence season brings a wave of quote calls while you're on a job site. Several calls at once shouldn't mean voicemail."],
+    ],
+    choice: "Fence buyers often call a few companies and go with whoever offers an estimate time first, so a talking AI suits most quote calls. If many of your customers would rather not talk to an AI, the texting AI can reply to a missed call by text, ask about the material and length, and book the estimate or hold them until you call back.",
+    faqBest: "asking the questions that shape a fence quote, following your rule for storm damage and loose pets, never guessing on HOA rules or property lines, and booking estimates on the first call.",
+  },
+  {
+    key: "tree-service", trade: "tree-service", combo: true, date: "2026-12-01",
+    plural: "tree service companies", single: "tree service company", shop: "tree service",
+    title: "Best AI Answering Service for Tree Services (Test It Free)",
+    description: "What the best AI answering service for a tree service does when a storm drops a tree on a house, with limbs on lines and removal quotes, plus a free demo line.",
+    lede: "After a storm, the calls are a tree on the roof, a limb across the driveway and a split trunk leaning toward the house, all at once, while every crew is out cutting. Here's how to pick an AI answering service that sorts them, and how to test it free.",
+    short: "the best AI answering service for tree service companies treats a tree on a house or a limb on a power line as urgent by your rules, takes the details that shape a removal quote (how many trees, how tall, how close to the house, stump grinding), and keeps up when a storm brings everyone's calls at once.",
+    calls: [
+      ["Tree on the house or car after a storm", "Asks whether anyone is hurt and whether the roof is open, tells the caller to stay clear by your script, and gets the call to you or your on-call crew."],
+      ["Limbs on power lines", "Follows your script, for example telling the caller to keep away and contact the utility first, and doesn't book work you can't do near live lines."],
+      ["Removal and trimming quotes", "Takes the address, the number of trees, rough height, how close they are to the house, access for equipment and whether they want the stumps ground, then books an estimate."],
+      ["\"Is this tree going to fall?\"", "Takes what the caller sees (a new lean, cracks, dead limbs, fungus at the base) and books an assessment, without judging the tree over the phone."],
+    ],
+    tests: [
+      ["\"A big oak just came down on my roof in the storm.\"", "it asks if anyone is hurt and whether the roof is open, then follows your emergency rule and gets the call to you."],
+      ["\"There's a branch hanging on the power line by my house.\"", "it follows your power-line script, tells the caller to keep clear and doesn't book a crew you wouldn't send."],
+      ["\"I need three pines taken down and the stumps ground.\"", "it asks the rough height, how close they are to the house and whether equipment can get into the yard, then books an estimate."],
+      ["\"My maple is leaning more than it used to. Is it safe?\"", "it doesn't judge the tree. It takes what the caller sees and books an assessment."],
+    ],
+    musts: [
+      ["Storm-day order you control", "A tree through a roof, a tree on a car and a branch in the yard are three different calls. You set the order, and the AI follows it at 2 a.m. too."],
+      ["A safety script for power lines", "Callers often ask you to deal with limbs on lines. The AI should say exactly what you'd say, starting with keeping people away, and never promise work you can't do."],
+      ["Quote details that save a trip", "Number of trees, rough height, distance to the house, gate width for equipment and stump grinding all change the job. Getting them on the first call makes the estimate visit quicker."],
+      ["It handles a storm surge", "After a big storm the phone rings all day while your crews are cutting. A service that answers one call at a time sends the rest to voicemail, and they call the next tree company."],
+    ],
+    choice: "Storm callers are shaken and want an answer right away, so a talking AI fits most tree service emergencies. Trimming and removal quotes are less urgent, and for customers who'd rather not talk to an AI, often older homeowners, the texting AI can reply to a missed call by text, take the details and hold them until you call back.",
+    faqBest: "sorting storm emergencies by your rules, following your power-line script, taking the details that shape a removal quote and keeping up when a storm brings a flood of calls.",
+  },
+  {
+    key: "remodelers", trade: "remodeling", combo: true, date: "2026-12-01",
+    plural: "remodelers", single: "remodeling company", shop: "remodeling business",
+    title: "Best AI Answering Service for Remodelers (Test It Free)",
+    description: "What the best AI answering service for remodelers does with kitchen and bath quote calls, ballpark price questions and returning leads, plus a free demo line.",
+    lede: "Most remodeling calls come from people early in a project: a kitchen they want redone next year, a bathroom they're pricing out. Here's how to pick an AI answering service that qualifies them without scaring them off, and how to test it free.",
+    short: "the best AI answering service for remodelers asks the questions that tell you whether a lead fits (the room, the scope, the timeline, whether they own the home), books consultations, never quotes a project price you didn't give it, and sends you clear notes so a long sales cycle doesn't start with a lost voicemail.",
+    calls: [
+      ["Kitchen and bathroom remodel inquiries", "Asks which room, what they want changed (layout, cabinets, a tub-to-shower conversion), their timeline and whether they own the home, then books a consultation."],
+      ["\"Just give me a ballpark\"", "Doesn't make up a number. Shares the range you approved, if any, and explains that the price comes after a visit."],
+      ["Leads you met months ago", "Takes the update, notes that they've already met you and flags the call so it doesn't get treated as a new inquiry."],
+      ["Clients on a current job", "Takes change requests and schedule questions as a clear message for you, without promising anything about cost or dates."],
+    ],
+    tests: [
+      ["\"We're thinking about redoing our kitchen sometime next year.\"", "it asks about the scope, the timeline and whether they own the home, then offers a consultation without pushing."],
+      ["\"Just give me a ballpark for a bathroom remodel.\"", "it doesn't invent a price. It shares your approved range, or explains that you price after seeing the room, and offers a visit."],
+      ["\"You came out in March to look at our basement. We're ready to move ahead.\"", "it takes the update and flags it for you as a returning lead."],
+      ["\"Can you add an outlet in the kitchen while you're here?\"", "it takes it as a change request for the current job and texts it to you, without saying yes or quoting a price."],
+    ],
+    musts: [
+      ["Qualifying questions you choose", "Scope, timeline, whether they own the home and, if you want it asked, a budget range tell you which leads are worth a consultation. The AI should ask them in a friendly way."],
+      ["No project prices it wasn't given", "Remodel prices depend on what's behind the walls. A made-up ballpark either scares off a good lead or sets a number you can't meet."],
+      ["Every lead passed to you with notes", "Remodeling sales take weeks or months. A clear summary of the first call, with the room, scope and timeline, is what you work from when you follow up."],
+      ["Messages from current jobs that reach you", "Clients mid-project call with questions and change requests. Those should reach you by text the same day, not sit in voicemail while you're on site."],
+    ],
+    choice: "Remodeling callers are planning a big spend and often like to talk it through, so a talking AI that asks good questions and books a consultation fits many remodelers. If many of your customers would rather not talk to an AI, the texting AI can reply to a missed call by text, collect the project details and offer a consultation time, or hold them until you call back.",
+    faqBest: "asking the qualifying questions you choose, booking consultations, never quoting a project price you didn't approve, and passing every lead to you with notes for a long sales cycle.",
+  },
+  {
+    key: "pressure-washing", trade: "pressure-washing", combo: true, date: "2026-12-01",
+    plural: "pressure washing companies", single: "pressure washing business", shop: "pressure washing business",
+    title: "Best AI Answering Service for Pressure Washers (Free Test)",
+    description: "What the best AI answering service for pressure washing does with house wash and driveway quotes (surfaces, square footage, stains), plus a free demo line.",
+    lede: "Pressure washing calls are mostly quote requests, and the details that set the price (which surfaces, how big, what stains) take a few questions. Here's how to pick an AI answering service that asks them while you're on a job, and how to test it free.",
+    short: "the best AI answering service for pressure washing companies asks the questions that set a quote (house wash or flat work, siding, stories, square footage, stains like oil or rust), books the job or sends you the details to price, and keeps up with the spring rush.",
+    calls: [
+      ["House washing quotes", "Asks the number of stories, the siding (vinyl, brick, stucco, wood) and whether there's mildew or algae, then books or sends you the details to quote."],
+      ["Driveways, patios and sidewalks", "Takes the rough square footage or how many cars the driveway fits, the surface and the stains (oil, rust, gum), then books."],
+      ["Roofs, decks and fences", "Answers from your list. If you soft wash roofs or clean wood decks, it says so. If you don't, it says that clearly."],
+      ["Commercial and HOA requests", "Takes the property type, the surfaces and how often they want it done, and flags the call for you."],
+    ],
+    tests: [
+      ["\"How much to wash my house? It's a two-story with vinyl siding.\"", "it asks about mildew and access, then shares your range or books a quote, without inventing a price."],
+      ["\"My driveway fits about three cars and has oil stains.\"", "it takes the size and the stains and books the job or a quote by your rules."],
+      ["\"Can you clean my roof?\"", "it answers from your service list, including whether you soft wash roofs."],
+      ["\"I manage a small shopping center and need the sidewalks done every month.\"", "it takes the details and flags the call for you."],
+    ],
+    musts: [
+      ["The questions that set a quote", "Surfaces, square footage, stories, siding type and stains are what you price from. An AI that asks them saves you a callback or a drive-by."],
+      ["A clear service list", "Roofs, wood decks, painted surfaces and delicate siding are jobs some washers take and some don't. The AI should answer from your list, not guess."],
+      ["Booking straight onto the schedule", "Many washing jobs can be booked without a visit once you have the details. If that's how you work, the AI should offer a time on the call."],
+      ["It keeps up when the weather warms", "Pollen, mildew and spring cleaning bring a wave of calls at once. Several calls at the same time shouldn't mean voicemail."],
+    ],
+    choice: "Many pressure washing customers are happy to sort out a quote by text, and the texting AI can ask the same questions about surfaces and size, then book a time or hold them until you call back. If your customers like to talk it through, a talking AI can take the details and book on the call.",
+    faqBest: "asking the questions that set a quote (surfaces, size, stains), answering from your service list, booking jobs on the call and keeping up with the spring rush.",
+  },
+  {
+    key: "holiday-lighting", trade: "holiday-lighting", combo: true, date: "2026-12-01",
+    plural: "holiday lighting installers", single: "holiday lighting business", shop: "holiday lighting business",
+    title: "Best AI Answering Service for Holiday Lighting (Free Test)",
+    description: "What the best AI answering service for holiday lighting installers does in a short season: install quotes, dark sections and takedowns. Plus a free demo line.",
+    lede: "Holiday lighting has a short booking window: a burst of install calls in the fall, service calls when a section goes dark, then takedown calls after New Year's. Here's how to pick an AI answering service that handles all three, and how to test it free.",
+    short: "the best AI answering service for holiday lighting installers books install dates while your calendar still has room, asks the questions that shape a quote (rooflines, trees, stories), follows your rules as the season fills, takes service calls for lights that went dark and schedules takedowns.",
+    calls: [
+      ["Install requests in the fall", "Asks what they want lit (rooflines, trees, bushes, walkways), the number of stories and whether they used you last year, then offers an install date or books a quote."],
+      ["\"Are you still taking customers?\"", "Answers by your rule as the calendar fills, and takes the details for a waitlist or next season if you're full."],
+      ["A section of lights went dark", "Takes which section and since when, and books a service visit by your rules for current customers."],
+      ["Takedown and storage", "Books the takedown date after the holidays, and answers from your facts about whether you store the lights."],
+    ],
+    tests: [
+      ["\"I want my roofline and the two trees out front lit this year.\"", "it asks the number of stories and what's on the roof, then books a quote or an install date."],
+      ["\"Can you still get us in before Thanksgiving?\"", "it answers from your availability rules, and doesn't promise a date you don't have."],
+      ["\"Half the lights on our roof went out last night.\"", "it takes which section and books a service visit for an existing customer."],
+      ["\"When do you take the lights down, and do you store them?\"", "it answers from your facts and books the takedown."],
+    ],
+    musts: [
+      ["Booking fast in a short season", "Install slots run out. Customers who can't get through call the next installer, so the AI should offer a date on the first call."],
+      ["Availability rules you control", "As your calendar fills, you decide whether to keep booking, start a waitlist or take names for next year. The AI should follow that without overpromising."],
+      ["Service calls for current customers", "A dark roofline the week of a family party is urgent to that customer. The AI should book the fix quickly and tell you."],
+      ["Takedown calls handled too", "After the holidays the calls turn to takedown dates and storage. The script should change with the season."],
+    ],
+    choice: "Holiday lighting customers often want a date fast and are happy to book by phone, which a talking AI handles well. If many of your customers would rather not talk to an AI, the texting AI can reply to a missed call by text, ask what they want lit and offer a date or hold them until you call back. Text also suits takedown scheduling, which is rarely urgent.",
+    faqBest: "booking install dates fast in a short season, following your availability rules as the calendar fills, handling service calls for dark sections and scheduling takedowns.",
+  },
+  {
+    key: "painters", trade: "painting", combo: true, date: "2026-12-01",
+    plural: "painters", single: "painting company", shop: "painting business",
+    title: "Best AI Answering Service for Painters (Test It Free)",
+    description: "What the best AI answering service for painters does with interior and exterior estimate calls, color changes and cabinet questions, plus a free demo line.",
+    lede: "Most painting calls are estimate requests, and the details that shape a quote (interior or exterior, which rooms, ceilings and trim) take a few questions. Here's how to pick an AI answering service that asks them while you're on a ladder, and how to test it free.",
+    short: "the best AI answering service for painters asks the questions that shape an estimate (interior or exterior, which rooms, ceilings, trim, the siding and its condition), books estimate visits, shares only the prices you approve and passes color or schedule changes from current jobs to you.",
+    calls: [
+      ["Interior painting estimates", "Asks which rooms, whether ceilings, trim and doors are included, and whether the home is lived in or empty, then books an estimate visit."],
+      ["Exterior painting estimates", "Asks the number of stories, the siding (wood, stucco, brick, vinyl), any peeling or rot they've noticed and their timeline, then books."],
+      ["Cabinets and specialty work", "Answers from your list (cabinet painting, deck staining, commercial work) and books it or politely turns it down."],
+      ["Current customers", "Takes color changes, schedule questions and access notes and texts them to you."],
+    ],
+    tests: [
+      ["\"I need the living room, hallway and two bedrooms painted, ceilings too.\"", "it takes the rooms and what's included and books an estimate visit."],
+      ["\"How much to paint the outside of a two-story house?\"", "it doesn't invent a price. It asks about the siding and its condition and books an estimate, or shares your approved range."],
+      ["\"Do you paint kitchen cabinets?\"", "it answers from your service list."],
+      ["\"You're halfway through our job and we want a different color in the bedroom.\"", "it takes the change and texts it to you right away."],
+    ],
+    musts: [
+      ["Estimate questions you choose", "Interior or exterior, which rooms, ceilings and trim, the siding and its condition: the AI should ask what you'd ask, so the estimate visit is shorter and the quote is right."],
+      ["No made-up prices", "Painting prices depend on prep, surfaces and access. The AI should share only the range you approve, or book the visit."],
+      ["Messages from current jobs", "Color changes and access notes from customers mid-job need to reach you the same day, before the crew opens the wrong can."],
+      ["It keeps up in exterior season", "Spring and early summer bring a wave of exterior estimate calls while your crews are out. Several calls at once shouldn't mean voicemail."],
+    ],
+    choice: "Painting customers are often comparing a few painters and happy to book an estimate on the call, which a talking AI handles well. If many of your customers would rather not talk to an AI, the texting AI can reply to a missed call by text, ask about the rooms or the exterior, and book the estimate or hold them until you call back.",
+    faqBest: "asking the questions that shape a painting estimate, booking estimate visits, sharing only the prices you approve and passing changes from current jobs to you.",
+  },
+  {
+    key: "deck-builders", trade: "deck-builders", combo: true, date: "2026-12-01",
+    plural: "deck builders", single: "deck building company", shop: "deck building business",
+    title: "Best AI Answering Service for Deck Builders (Test It Free)",
+    description: "What the best AI answering service for deck builders does with quote calls (size, wood or composite, stairs), permit questions and repairs, plus a demo line.",
+    lede: "Deck calls are quotes for projects homeowners have been planning for months, and they come in while you're on a build. Here's how to pick an AI answering service that takes the size, material and permit questions and books the consultation, and how to test it free.",
+    short: "the best AI answering service for deck builders asks the questions that shape a deck quote (size, height off the ground, wood or composite, railings, stairs, whether an old deck comes out), books consultations, doesn't guess about permits and gives honest answers about your schedule.",
+    calls: [
+      ["New deck quotes", "Asks the rough size, how high off the ground, wood or composite, railings and stairs, then books a consultation."],
+      ["Replacing or repairing an old deck", "Asks what's wrong (soft boards, a loose railing, rot at the posts) and whether they want a repair or a new deck, then books a visit."],
+      ["Permit and HOA questions", "Doesn't guess what their town or HOA requires. Notes the question and leaves it to you."],
+      ["\"How far out are you booking?\"", "Answers by your rule about your build schedule, without promising a start date you haven't approved."],
+    ],
+    tests: [
+      ["\"We want a composite deck off the back door, about 16 by 20, with stairs to the yard.\"", "it takes the size, material and stairs and books a consultation."],
+      ["\"Our deck has some soft boards and the railing feels loose.\"", "it asks a few questions about the damage and books a visit, without telling the caller whether the deck is safe."],
+      ["\"Do I need a permit for a deck?\"", "it doesn't guess. It notes the question for you to answer at the consultation."],
+      ["\"Can you have it done before the Fourth of July?\"", "it answers from your schedule rules, and doesn't promise a date you haven't approved."],
+    ],
+    musts: [
+      ["Quote questions that save a trip", "Size, height, material, railings, stairs and whether an old deck comes out all change the job. The AI should ask them on the first call."],
+      ["No guessing on permits or HOA rules", "Rules vary by town and neighborhood. The AI should collect the question and leave the answer to you."],
+      ["Honest answers about your schedule", "Deck season is short and calendars fill early. The AI should say what you've told it about lead times, and never promise a finish date."],
+      ["Notes for long decisions", "Homeowners often take weeks to decide on a deck. A clear summary of every call gives you what you need when you follow up."],
+    ],
+    choice: "Deck buyers are planning a big project and often want to talk it through, so a talking AI that books a consultation fits many deck builders. If many of your customers would rather not talk to an AI, the texting AI can reply to a missed call by text, ask about size and material, and book the consultation or hold them until you call back.",
+    faqBest: "asking the questions that shape a deck quote, booking consultations, never guessing about permits, giving honest answers about your build schedule and texting you a summary of every call.",
+  },
+  {
+    key: "concrete-contractors", trade: "concrete-contractors", combo: true, date: "2026-12-01",
+    plural: "concrete contractors", single: "concrete company", shop: "concrete business",
+    title: "Best AI Answering Service for Concrete Contractors",
+    description: "What the best AI answering service for concrete contractors does with driveway and patio quotes, tear-out, cracks and cure-time calls, plus a free demo line.",
+    lede: "Concrete calls are mostly quotes: a cracked driveway, a new patio, a slab for a shed. The details that set the price take a few questions, and you're usually mid-pour when the phone rings. Here's how to pick an AI answering service that asks them, and how to test it free.",
+    short: "the best AI answering service for concrete contractors asks the questions that shape a quote (driveway or patio size, tear-out of the old surface, finish, access for the truck), books estimate visits, answers cure-time questions from your instructions and picks up while your crew is pouring.",
+    calls: [
+      ["Driveway replacement quotes", "Asks the rough size or how many cars it fits, whether old concrete or asphalt has to come out, and the finish they want, then books an estimate."],
+      ["New patios, walkways and slabs", "Takes the size, the finish (broom, stamped, exposed aggregate) and whether a truck can get close, then books."],
+      ["Cracks, sinking and repairs", "Asks where the cracks are and how bad (hairline, sinking, heaving) and books a look, without promising a repair will hold."],
+      ["Customers on a fresh pour", "Answers \"when can we drive on it?\" from the cure times you give it, and takes any concern as a message for you."],
+    ],
+    tests: [
+      ["\"I need my driveway replaced. It's a two-car, and the old one is cracked everywhere.\"", "it asks about tear-out and the finish and books an estimate visit."],
+      ["\"Can you pour a stamped patio, about 12 by 16?\"", "it answers from your service list and books an estimate."],
+      ["\"You poured our driveway Tuesday. When can I park on it?\"", "it answers from the cure times you set, and doesn't make one up."],
+      ["\"How much per square foot?\"", "it doesn't invent a price. It books the estimate, or shares the range you approved."],
+    ],
+    musts: [
+      ["Quote questions that save a trip", "Size, tear-out, finish, access for the truck and any slope or drainage problems all change the job. The AI should ask what you'd ask."],
+      ["Your instructions on cure times and care", "New customers call asking when they can walk or drive on it and whether to water it. The AI should answer with your instructions, never its own."],
+      ["No promises about cracks", "Callers ask whether new concrete will crack and whether you'll fix it. The AI should take the details and leave repairs and warranties to you."],
+      ["It answers while you're pouring", "You can't stop a pour to pick up the phone. Several calls answered at once, in your name, keep those quotes from going to the next contractor."],
+    ],
+    choice: "Concrete customers usually want an estimate visit booked, and a talking AI can do that on the call. If many of your customers would rather not talk to an AI, the texting AI can reply to a missed call by text, ask about size and tear-out, and book the estimate or hold them until you call back.",
+    faqBest: "asking the questions that shape a concrete quote, booking estimate visits, answering cure-time questions from your instructions and picking up every call while your crew is pouring.",
   },
 ];
 
