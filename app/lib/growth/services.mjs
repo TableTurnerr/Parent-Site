@@ -173,7 +173,9 @@ export const services = [
 <h2>Your domain, your asset</h2>
 <p>We build your site on your own domain, so every link and ranking you earn belongs to your business. If you ever leave us, the site and domain stay yours.</p>
 <h2>Redesigning an existing site?</h2>
-<p>Redesigns can lose rankings if old URLs aren\'t redirected properly. We map every existing page to its new home before launch so you keep what you\'ve earned.</p>`,
+<p>Redesigns can lose rankings if old URLs aren\'t redirected properly. We map every existing page to its new home before launch so you keep what you\'ve earned.</p>
+<h2>Not sure your site needs work?</h2>
+<p>Score it yourself first with our <a href="/guides/contractor-website-assessment">25-point contractor website assessment</a>. It takes about 30 minutes on your phone and shows which fixes matter most.</p>`,
     faq: [
       ['Do I own the website?', 'Yes. It\'s on your domain, and you own the content.'],
       ['How long does a build take?', 'Usually a few weeks, depending on how many services and areas you cover and how quickly we get photos.'],

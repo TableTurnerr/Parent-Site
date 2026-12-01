@@ -332,6 +332,7 @@ export const guides12 = [
     ctaTitle: "Want us to find the leak for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> most contractor sites that don't get calls fail in one of three places. They don't show up for "[service] near me," they're slow or hard to use on a phone, or form leads wait hours for a reply. Check each with free tools: an incognito Google search, PageSpeed Insights and Search Console. Then fix the biggest leak first.</p></div>
+<p>Want a score first? Our <a href="/guides/contractor-website-assessment">25-point contractor website assessment</a> grades your site in 30 minutes and ranks what to fix.</p>
 <h2>Problem 1: people can't find you</h2>
 <p><strong>How to check.</strong> Open an incognito window on your phone and search the way a customer would: "drain cleaning near me," "AC repair [your town]," "roof leak repair [your town]." Note whether your site or your Google Business Profile shows up, and where. Then open ${GSC()} (free). It shows which searches you appeared for, how often and how often people clicked.</p>
 <p><strong>Common causes:</strong></p>

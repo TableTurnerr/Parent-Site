@@ -339,7 +339,7 @@ export const guides19 = [
 <li>Business name, phone and address match your Google profile exactly.</li>
 <li>It loads in a few seconds on mobile data.</li>
 </ul>
-<p>If it fails several of these, read <a href="/guides/why-your-website-isnt-getting-leads">why your website isn't getting leads</a>.</p>
+<p>If it fails several of these, read <a href="/guides/why-your-website-isnt-getting-leads">why your website isn't getting leads</a>. For a full score, use the <a href="/guides/contractor-website-assessment">contractor website assessment</a>.</p>
 <h2>How to ask for reviews and reply</h2>
 <p>Ask in person at the end of the job, then send the link by text the same day. Something like: "Thanks for having us out today. If we did a good job, a quick Google review helps a small business like ours a lot: [link]." Ask every customer, not only the happy ones. Selective asking is called review gating; see <a href="/guides/is-review-gating-allowed">whether review gating is allowed</a>.</p>
 <p>Reply to every review, good or bad. Google lets owners reply publicly (${G_REPLY()}). Thank people by name and mention the job. For bad ones, stay calm and offer to fix it offline: <a href="/guides/how-to-respond-to-negative-google-reviews">how to respond to negative reviews</a>.</p>
