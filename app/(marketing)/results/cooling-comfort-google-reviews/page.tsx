@@ -2,7 +2,7 @@
 // 30 Google reviews in 25 days on the newly verified profile (see /results/cooling-comfort for the verification), asked
 // from a list of fewer than 100 past customers, on track for 100+ reviews in under 3 months; his new website (built by us)
 // brings in customers and we post on his social media. Google showed 5.0 stars and 31 reviews on 2026-11-30 (the 31st
-// predates the campaign). Screenshots: customer names and numbers blurred. Add nothing beyond this without the owner's OK.
+// predates the campaign). The review photo shows only a customer first name (owner OK, 2026-11-30); CRM screenshot names and numbers blurred. Add nothing beyond this without the owner's OK.
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, Camera, Globe, MessageSquareText, Send, Share2, Star, Users } from "lucide-react";
@@ -113,7 +113,7 @@ function CustomerDots() {
   );
 }
 
-/** Phone-style mockup of the request, using the real (blurred) photo. */
+/** Phone-style mockup of the request, using the real personalized photo. */
 function RequestMockup() {
   return (
     <div className="mx-auto w-full max-w-[22rem] rounded-[2.2rem] border border-line bg-bg p-3 shadow-[0_40px_90px_-45px_rgba(10,19,38,0.7)]">
@@ -125,8 +125,8 @@ function RequestMockup() {
         <div className="mt-3 overflow-hidden rounded-2xl rounded-br-sm bg-primary/15">
           <span className="relative block aspect-square">
             <PlainImage
-              src={`${IMG}/cooling-comfort-review-photo.webp`}
-              alt="Sylvester, the owner of Cooling Comfort, with his twins in a holiday photo captioned with the customer's first name (blurred)"
+              src={`${IMG}/cooling-comfort-review-photo-named.webp`}
+              alt="Sylvester, the owner of Cooling Comfort, with his twins in a holiday photo captioned 'Hey Chauncy!!' with the customer's first name"
               width={601}
               height={600}
               className="absolute inset-0 h-full w-full object-cover"
@@ -134,7 +134,7 @@ function RequestMockup() {
             />
           </span>
           <p className="px-3 py-2.5 text-[0.8rem] leading-snug text-ink">
-            Hey <span className="inline-block h-3 w-12 rounded bg-ink/30 align-middle blur-[2px]" aria-label="customer name, blurred" />, this is Sylvester with Cooling Comfort Inc. Would you mind taking a second to leave us a review? Here&apos;s the link:
+            Hey Chauncy, this is Sylvester with Cooling Comfort Inc. Would you mind taking a second to leave us a review? Here&apos;s the link:
             <span className="text-primary underline"> review link</span>
           </p>
         </div>
@@ -183,6 +183,9 @@ export default function Page() {
             </div>
             <div className="lg:col-span-5">
               <RequestMockup />
+              <p className="mx-auto mt-4 max-w-[22rem] text-center text-sm text-ink-soft">
+                A real request. Every photo and every text says &quot;Hey&quot; plus that customer&apos;s own first name.
+              </p>
             </div>
           </div>
         </div>
