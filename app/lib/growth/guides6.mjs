@@ -145,9 +145,9 @@ export const guides6 = [
   {
     slug: "crm-vs-field-service-software",
     path: "/guides/crm-vs-field-service-software",
-    title: "CRM vs Field Service Software: What's the Difference?",
-    description: "CRM or field service software? What each one does for a home-service business, where they overlap, and six questions that tell you which to buy first.",
-    h1: "CRM vs field service software: which do you need first?",
+    title: "Field Service Management Software vs CRM: Which First?",
+    description: "Field service management software or a CRM? What each does for a home-service business, where they overlap, and six questions that tell you which to buy first.",
+    h1: "Field service management software vs CRM: which do you need first?",
     lede: "A CRM looks after people. Field-service software looks after jobs. Vendors blur the line, so here's the difference in plain words and six questions to settle it.",
     eyebrow: "Choosing software", readMinutes: 3, article: { date: DATE },
     ctaTitle: "Tell us what's slipping. We'll say which one.",
@@ -177,7 +177,9 @@ export const guides6 = [
 <h2>Do you need both?</h2>
 <p>Often, after a while. The rule that keeps it sane: one system owns the schedule and the invoice, the other owns the conversation, and they share the customer. Check what syncs before you pay.</p>
 <h2>Examples</h2>
-<p>Field service: Jobber, Housecall Pro, Workiz, ServiceTitan. CRM and marketing: HighLevel-based systems such as ours. General sales CRMs such as HubSpot suit long commercial sales. More help: <a href="/guides/best-crm-for-home-service-business">how to choose a CRM</a>, <a href="/guides/gohighlevel-vs-jobber">GoHighLevel vs Jobber</a>.</p>`,
+<p>Field service: Jobber, Housecall Pro, Workiz, ServiceTitan. CRM and marketing: HighLevel-based systems such as ours. General sales CRMs such as HubSpot suit long commercial sales. More help: <a href="/guides/best-crm-for-home-service-business">how to choose a CRM</a>, <a href="/guides/gohighlevel-vs-jobber">GoHighLevel vs Jobber</a>, and <a href="/guides/best-crm-by-trade">the best CRM for your trade</a>.</p>
+<h2>Want both without running both?</h2>
+<p>Keep the job software you have. We set up a HighLevel (GoHighLevel) CRM around it with missed-call text-back, 24/7 AI answering, estimate follow-up, Google review requests and seasonal campaigns, and connect it to <a href="/integrations/jobber">Jobber</a>, <a href="/integrations/housecall-pro">Housecall Pro</a> or most other tools through Zapier or Make. It costs {{PRICE:crm}}. Call us or book a call and we'll tell you which half you need first.</p>`,
     faq: [
       ["Is field service software a CRM?", "It includes a customer list and history, so it covers part of a CRM. It usually does less to follow up leads and past customers."],
       ["Is Jobber a CRM or field service software?", "Field-service software with a client manager built in."],

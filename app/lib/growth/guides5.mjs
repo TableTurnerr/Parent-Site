@@ -116,7 +116,7 @@ export const guides5 = [
 <li>Then review requests. Three automations cover most of the benefit.</li>
 </ol>
 <h2>Have it built for you</h2>
-<p>We set up and run <a href="/services/crm-automation">CRM and follow-up automation</a> for plumbers and connect it to the job software you use. It's part of our <a href="/marketing/plumbing">plumbing marketing plan</a>. For how it compares with Jobber and others, read <a href="/guides/best-crm-for-home-service-business">how to choose a home service CRM</a>.</p>`,
+<p>We set up and run <a href="/services/crm-automation">CRM and follow-up automation</a> for plumbers and connect it to the job software you use. It's part of our <a href="/marketing/plumbing">plumbing marketing plan</a>. For how it compares with Jobber and others, read <a href="/guides/best-crm-for-home-service-business">how to choose a home service CRM</a>, or see <a href="/guides/best-crm-by-trade">the best CRM for other trades</a>.</p>`,
     faq: [
       ["What CRM do most plumbers use?", "Small shops commonly use field-service software such as Jobber, Housecall Pro or Workiz, and larger ones often use ServiceTitan. Some add a marketing CRM for missed calls, follow-up and reviews."],
       ["Does a solo plumber need a CRM?", "Not a big one. A customer list, quick invoicing and missed-call text-back cover most of it. Add estimate follow-up when quotes start slipping."],
