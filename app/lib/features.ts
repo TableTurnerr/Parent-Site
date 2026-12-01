@@ -75,13 +75,14 @@ export const FEATURES: Record<string, ProductFeature> = {
   "ai-review-requests-and-replies": {
     slug: "ai-review-requests-and-replies",
     title: "AI requests & replies",
-    seoTitle: "AI Review Requests and Replies for Home Services",
+    h1: "AI review replies and review requests for home-service businesses",
+    seoTitle: "AI Review Replies & Requests for Contractors (2026)",
     metaDescription:
-      "Create personalized review requests and draft thoughtful customer review replies with AI assistance for your home-service business.",
+      "Should AI reply to your Google reviews? When AI replies work, when a person should answer, Google's reply rules, and how AI-written review requests get more reviews.",
     description:
       "Personal messages out. Thoughtful owner replies handled.",
     detail:
-      "Create a review experience that sounds like your business—without asking office staff to write every request or response from scratch.",
+      "Create a review experience that sounds like your business, without asking office staff to write every request or response from scratch.",
     benefits: [
       "Personalized requests",
       "Text and email delivery",
@@ -89,6 +90,92 @@ export const FEATURES: Record<string, ProductFeature> = {
       "Keep the owner voice",
     ],
     icon: Bot,
+    guide: {
+      eyebrow: "AI review replies",
+      heading: "Should AI reply to your Google reviews?",
+      answer: [
+        "Yes for most 4- and 5-star reviews, as long as each reply mentions the job, the town or the tech, and sounds like the owner. No for complaints: a 1- to 3-star review should get a reply a person has read and approved, because that reply is written for every future customer who reads it.",
+        "AI review replies are short responses to customer reviews, drafted by AI from the review text and your business's details. AI review requests are the texts and emails that ask a customer for a Google review after the job, written to sound personal instead of like a form letter.",
+      ],
+      sections: [
+        {
+          h: "What makes an AI review reply sound human",
+          steps: [
+            "Use the customer's first name, only if they used it on the review.",
+            "Mention one real detail from the review: the job, the tech's name, the town or the day.",
+            "Keep it to two or three sentences. Long replies read like ads.",
+            "Never paste the same reply twice. Customers and Google both see every reply side by side.",
+            "No keyword stuffing ('best plumber in Mesa, Mesa plumbing'). It reads as spam.",
+            "Sign off the way the owner would, with a first name or initials.",
+            "Never include anything private: no address, no invoice amount, no details the customer didn't share.",
+          ],
+        },
+        {
+          h: "When a person should write or approve the reply",
+          p: [
+            "Any review of 3 stars or lower, any review that names an employee in a bad light, anything about safety, damage, billing or a warranty claim, and any review you think might be fake. Those replies decide whether the next reader calls you. Thank them, take responsibility where it's fair, give a name and number to call, and take the details offline.",
+            "Some field service tools can now write and post AI replies automatically as reviews arrive, with no approval step. That saves time on 5-star reviews and can backfire on a complaint. If you turn on full auto-posting, limit it to 4 and 5 stars.",
+          ],
+        },
+        {
+          h: "Google's rules for replying to reviews",
+          p: [
+            "Your Google Business Profile must be verified before you can reply. Google checks each reply against its content policies, usually within about 10 minutes but sometimes up to 30 days, and asks you to edit a reply it won't approve. Replies show under the review as your business, not your personal name. The customer gets a notification when you reply, and can still change their review afterward.",
+            "That last part matters: a calm, helpful reply to an unhappy customer sometimes leads them to update their rating. An argumentative one rarely helps.",
+          ],
+        },
+        {
+          h: "AI review requests: the half that brings in new reviews",
+          p: [
+            "Replies protect your rating. Requests grow your review count, and review count and recency are what customers and the map results notice. A good AI-written request is short, uses the customer's name and the job, goes out by text the same day, and links straight to your Google review form. One polite reminder a few days later is plenty.",
+            "Ask every customer, not only the happy ones. Filtering who gets asked, often called review gating, breaks Google's rules. Offering a discount or gift for a review breaks them too.",
+          ],
+        },
+        {
+          h: "How TableTurnerr handles it",
+          p: [
+            "We set up personalized review requests by text and email after every job, and every request goes to your Google review page. No gating, no detours. Replies are AI-assisted and written to keep your voice, and we recommend an owner reads any reply to a complaint before it goes out.",
+            "We connect to Jobber as an official integration, to Housecall Pro on its plan that allows integrations, and to ServiceTitan, Workiz, QuickBooks and others through Zapier or Make, so a finished job can trigger the request. Real results: Presidential Roofing in Utah went from 27 to 43 Google reviews in 20 days, and Cooling Comfort, an HVAC company in Inglewood, CA, got 30 Google reviews in 25 days from a list of fewer than 100 past customers.",
+          ],
+        },
+      ],
+      table: {
+        caption: "Three ways to reply to Google reviews",
+        head: ["", "Owner writes every reply", "Fully automatic AI", "AI drafts, rules decide, a person checks complaints"],
+        rows: [
+          ["Time per week", "Grows with every review", "None", "A few minutes, on the bad ones"],
+          ["Sounds like you", "Yes, if you have the time", "Depends on the setup; can repeat itself", "Yes, with your details and sign-off"],
+          ["Risk on a complaint", "Low if you stay calm", "High: a cheerful reply to an angry review", "Low: a person approves it"],
+          ["Reply speed", "Often days, sometimes never", "Minutes", "Minutes for good reviews, same day for complaints"],
+          ["Best for", "A few reviews a month", "Not recommended for 1 to 3 stars", "Most home-service businesses"],
+        ],
+      },
+      links: [
+        { href: "/guides/how-to-respond-to-negative-google-reviews", label: "How to respond to negative Google reviews" },
+        { href: "/tools/review-response-templates", label: "Free review response templates" },
+        { href: "/tools/review-request-templates", label: "Free review request templates" },
+        { href: "/guides/is-review-gating-allowed", label: "Is review gating allowed?" },
+        { href: "/guides/home-services-review-management", label: "Review management for home services" },
+      ],
+    },
+    faqs: [
+      {
+        q: "Is it OK to use AI to reply to Google reviews?",
+        a: "Yes, if the reply is accurate and personal. Google checks every reply against its content policies before it appears, whoever wrote it. Use AI for 4- and 5-star reviews, make each reply mention a real detail, and have a person approve replies to complaints.",
+      },
+      {
+        q: "Should I reply to every Google review?",
+        a: "Yes, good and bad. Replies show future customers that someone reads and cares, the reviewer is notified, and an unhappy customer can update their review after reading a fair reply.",
+      },
+      {
+        q: "Can AI reply to negative reviews?",
+        a: "It can draft one, but a person should read and approve it before it's posted. Negative-review replies are read by every future customer who sees the review, and a cheerful automated reply to an angry customer makes things worse.",
+      },
+      {
+        q: "Do I need a verified Google Business Profile to reply to reviews?",
+        a: "Yes. Google only lets verified businesses reply. If your profile is stuck unverified, sort that out first; it also affects whether you show up in the map results at all.",
+      },
+    ],
   },
   "review-widgets-and-social-posts": {
     slug: "review-widgets-and-social-posts",

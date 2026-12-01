@@ -617,6 +617,24 @@
 .growth-prose .job-flow-note-all { margin: 0.9rem 0 0; color: var(--color-muted); font-size: 0.85rem; line-height: 1.5; }
 @media (min-width: 900px) { .growth-prose ol.job-flow-steps { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
 
+/* Website scorecard on /guides/contractor-website-assessment: five equal bars and three score bands. */
+.growth-prose .site-score { padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .site-score-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose ul.site-score-rows { display: grid; gap: 0.45rem; margin: 0; padding: 0; list-style: none; }
+.growth-prose ul.site-score-rows li { display: grid; grid-template-columns: minmax(8rem, 11rem) 1fr 1.5rem; align-items: center; gap: 0.6rem; margin: 0; }
+.growth-prose .site-score-label { color: var(--color-ink); font-size: 0.9rem; font-weight: 600; }
+.growth-prose .site-score-bar { display: block; height: 0.7rem; border-radius: 999px; background: linear-gradient(90deg, var(--color-primary) var(--w, 100%), var(--color-line) 0); }
+.growth-prose .site-score-pts { color: var(--color-primary); font-weight: 800; text-align: right; }
+.growth-prose ol.site-score-bands { display: grid; gap: 0.5rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.growth-prose ol.site-score-bands li { margin: 0; padding: 0.55rem 0.75rem; border-radius: 0.7rem; font-size: 0.9rem; color: var(--color-ink); }
+.growth-prose ol.site-score-bands strong { margin-right: 0.35rem; }
+.growth-prose .site-score-bands .is-good { background: var(--tt-good-soft); }
+.growth-prose .site-score-bands .is-warn { background: color-mix(in oklab, var(--color-star) 22%, var(--color-surface)); }
+.growth-prose .site-score-bands .is-bad { background: var(--tt-bad-soft); }
+@media (min-width: 700px) { .growth-prose ol.site-score-bands { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.growth-prose blockquote.msg-template { margin: 0.8rem 0; padding: 0.9rem 1.1rem; border-left: 4px solid var(--color-primary); border-radius: 0 0.7rem 0.7rem 0; background: var(--color-surface); color: var(--color-ink); font-style: normal; }
+.growth-prose blockquote.msg-template p { margin: 0; }
+
 /* Example audit report screenshots on /free-google-maps-audit */
 .audit-shot a { display: block; background: var(--color-surface-2); border-bottom: 1px solid var(--color-line); }
 .audit-shot img { display: block; width: 100%; height: auto; max-height: 34rem; object-fit: cover; object-position: top; }
