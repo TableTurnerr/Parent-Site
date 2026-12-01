@@ -349,7 +349,7 @@ type TradeContent = Pick<Industry, "seoTitle" | "metaDescription" | "faqs" | "sh
 
 const TRADE_CONTENT: Record<string, TradeContent> = {
   plumbing: {
-    seoTitle: "Plumber Review Management Software & Platform",
+    seoTitle: "Plumber Review Management Software: More Google Reviews",
     metaDescription: "Plumber review management platform: a Google review request after every job, follow-ups and replies. Connects to Jobber, Housecall Pro, ServiceTitan and Workiz.",
     shortAnswer: "Plumber review management means every finished job gets a review request by text and email, one follow-up, and a reply to every review. TableTurnerr connects to Jobber (official integration), to Housecall Pro on its plan that allows integrations, and to ServiceTitan, Workiz and others through Zapier or Make, then runs it for you.",
     sections: [
@@ -388,7 +388,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
 <li><strong>Complaint about the work:</strong> apologize for the trouble, say you want to make it right and give a direct number. Then call.</li>
 <li><strong>Never</strong> post private details such as their address, what you found in the home or what they paid.</li>
 </ul>
-<p>In our Reviews package, replies are drafted with AI in your voice, so no review sits unanswered.</p>`,
+<p>In our Reviews package, replies are drafted with AI in your voice, so no review sits unanswered. When AI should reply and when a person should: <a href="/features/ai-review-requests-and-replies">AI review replies for home services</a>.</p>`,
       },
       {
         h: "What to look for in plumber review software",
@@ -401,7 +401,8 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
 <li>Someone replies to reviews, not just collects them.</li>
 <li>Month to month, so you can leave if it doesn't work.</li>
 </ul>
-<p>${GUIDES_LINE}</p>`,
+<p>${GUIDES_LINE}</p>
+<p>Looking for reviews of plumbing <em>job</em> software (Jobber, Housecall Pro, ServiceTitan) rather than Google review tools? Read our <a href="/guides/plumbing-software-reviews">plumbing software reviews</a>. For the full step-by-step plan, see <a href="/guides/plumbing-review-management">plumbing review management</a>.</p>`,
       },
     ],
     faqs: [
