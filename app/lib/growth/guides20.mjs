@@ -49,7 +49,7 @@ export const guides20 = [
 <tr><td>5</td><td>Wrong primary category</td><td>Profile shows a broad category like "Contractor"</td><td>Pick the category that matches your main money job</td></tr>
 <tr><td>6</td><td>Profile suspended, unverified or edited</td><td>Profile missing from Maps, or a "suspended" notice</td><td>Fix the cause before you request reinstatement</td></tr>
 <tr><td>7</td><td>Wrong or mismatched info</td><td>Old phone number, hours or name on some listings</td><td>Make your name, phone and hours match everywhere</td></tr>
-<tr><td>8</td><td>Competitors started paying for the top spots</td><td>"Sponsored" and "Google Guaranteed" boxes above the map</td><td>Decide if Local Services Ads pay for your trade</td></tr>
+<tr><td>8</td><td>Competitors started paying for the top spots</td><td>"Sponsored" and "Google Verified" boxes above the map</td><td>Decide if Local Services Ads pay for your trade</td></tr>
 <tr><td>9</td><td>Website loses the call</td><td>Visitors land but don't call; number hard to tap on phones</td><td>Click-to-call button and phone number at the top</td></tr>
 <tr><td>10</td><td>Season or weather</td><td>The same dip happened this time last year</td><td>Past-customer campaigns and maintenance plans</td></tr>
 </tbody>
@@ -80,7 +80,7 @@ export const guides20 = [
 <li><strong>You can't see calls from Google the old way.</strong> Google retired the call history feature in Business Profiles on July 31, 2024 (${G_CALLS()}). Calls still come through, but if you were counting calls there, your "calls from Google" number may look like it fell when it didn't. Use a tracking number or your phone system's log instead. See <a href="/guides/how-to-track-lead-sources">how to track where your leads come from</a>.</li>
 <li><strong>The call button isn't always there.</strong> In October 2025, local SEO experts reported Google testing local results without the call button (${SER_CALL()}). When that happens, people tap through to your profile or website first. Make sure both make calling one tap away.</li>
 </ul>
-<p>Paid placements matter too. If competitors started running Local Services Ads, they now sit above the map with a "Google Guaranteed" or "Google Screened" badge. Whether that's worth it for you depends on your trade and cost per lead: compare the options in <a href="/guides/local-services-ads-vs-google-ads">Local Services Ads vs Google Ads</a>.</p>
+<p>Paid placements matter too. If competitors started running Local Services Ads, they now sit above the map with a "Google Verified" badge (it replaced the old Google Guaranteed and Google Screened badges). Whether that's worth it for you depends on your trade and cost per lead: compare the options in <a href="/guides/local-services-ads-vs-google-ads">Local Services Ads vs Google Ads</a>.</p>
 
 <h2>Does your website lose the call?</h2>
 <p>Many people visit your website before they call. If the phone number is buried, not tappable on a phone, or the page takes forever to load, they back out and call the next result. Put a click-to-call button at the top of every page, show the towns you serve, and add real reviews near the button. Read <a href="/guides/why-your-website-isnt-getting-leads">why your website isn't getting leads</a>.</p>

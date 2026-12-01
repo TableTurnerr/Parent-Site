@@ -50,7 +50,7 @@ export const services = [
       ['AI visibility check', 'We ask ChatGPT, Claude, Gemini, Grok, Meta AI and Perplexity who they recommend for your trade and town, and show you who gets named instead of you.'],
       ['Answer-first pages', 'Service and FAQ pages that answer the exact questions homeowners ask, in plain sentences an assistant can quote: what you do, where, how fast and what it costs.'],
       ['Consistent business facts everywhere', 'Your name, phone, services, hours and service area made identical on your site, Google, Bing Places, Apple Business Connect, Yelp, Facebook and the directories AI assistants read.'],
-      ['Reviews that say something', 'Review requests after every job, so you get recent, detailed reviews on Google and the other sites assistants check.'],
+      ['Reviews that say something', 'A Google review request after every job, so you keep getting recent, detailed Google reviews that assistants read and quote.'],
       ['Schema and crawler access', 'LocalBusiness, Service and FAQ markup, a clean sitemap and llms.txt, and making sure AI search crawlers (OAI-SearchBot, PerplexityBot, Claude-SearchBot, Bingbot) are not blocked.'],
       ['Mentions on other sites', 'Getting you listed and mentioned where assistants look for "best of" answers: local directories, trade associations, supplier and manufacturer dealer pages, and local news.'],
     ],
