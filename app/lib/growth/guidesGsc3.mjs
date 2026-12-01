@@ -38,7 +38,6 @@ const G_SUSP = (t = "Google's help page on suspended profiles") => A("https://su
 const G_APPEALS = (t = "Business Profile appeals tool") => A("https://support.google.com/business/?p=manage_appeals", t);
 const G_LOCAL_APPEALS = (t = "additional review request") => A("https://support.google.com/business/contact/local_appeals", t);
 const G_CONFLICT = (t = "Google's business owner conflict form") => A("https://support.google.com/business/contact/business_owner_conflict", t);
-const G_HELP = (t = "Business Profile support") => A("https://support.google.com/business/gethelp", t);
 const G_RESTRICTIONS = (t = "Google's page on profile restrictions") => A("https://support.google.com/business/answer/14114287", t);
 const G_SCORES = (t = "Google's help page on review scores") => A("https://support.google.com/business/answer/4801187", t);
 const G_GET_REVIEWS = (t = "Google's page on getting reviews") => A("https://support.google.com/business/answer/3474122", t);
