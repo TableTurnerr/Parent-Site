@@ -114,6 +114,10 @@ export default function Page() {
             months of trying alone, it took one conversation and a few days. With the profile verified, the owner controls
             what Google shows: the services, the service area, photos, hours and replies to reviews.
           </p>
+          <p>
+            <strong>What happened next:</strong> with the profile verified, we asked his past customers for reviews.{" "}
+            <Link href="/results/cooling-comfort-google-reviews">He got 30 Google reviews in 25 days</Link>.
+          </p>
 
           <h2>Stuck on verification yourself?</h2>
           <p>
@@ -136,7 +140,7 @@ export default function Page() {
       <NextSteps
         items={[
           ["/services/google-business-profile", "Google Business Profile management", "We set it up, keep it accurate and post to it every month."],
-          ["/results/presidential-roofing", "Presidential Roofing", "How a Utah roofer went from 27 to 43 Google reviews in 20 days."],
+          ["/results/cooling-comfort-google-reviews", "Cooling Comfort: 30 reviews in 25 days", "What we did once the profile was verified."],
           ["/marketing/hvac", "HVAC marketing plan", "How homeowners search for HVAC companies, and what we'd do first."],
         ]}
       />
