@@ -69,11 +69,11 @@ export const guides4 = [
   {
     slug: "ask-past-customers-for-google-reviews",
     path: "/guides/ask-past-customers-for-google-reviews",
-    title: "How to Ask Past Customers for Google Reviews (With Texts)",
-    description: "A 7-day plan to get Google reviews from past customers: who to text, the exact messages, how to handle replies, and the texting and Google rules to follow.",
-    h1: "How to ask past customers for Google reviews",
-    lede: "You have a list of people who already paid you, liked the work and were never asked. Text 15 of them this week. Here's the plan, message by message.",
-    eyebrow: "Past-customer reviews", readMinutes: 5, article: { date: DATE },
+    title: "How to Ask Past Customers for Google Reviews (Templates)",
+    description: "Copy-ready Google review request templates for texting and emailing past customers, plus a 7-day plan, how to handle replies and the rules to follow.",
+    h1: "How to ask past customers for Google reviews (with text and email templates)",
+    lede: "To ask past customers for a Google review, text each one a short, personal message with their name, the job you did and your direct review link, about 15 a day, then send one reminder three days later. Below are copy-ready text and email templates and a 7-day plan, message by message.",
+    eyebrow: "Past-customer reviews", readMinutes: 7, article: { date: DATE, updated: "2026-11-30" },
     ctaTitle: "Want us to run this campaign for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> export your customers from the last 12 to 24 months, text them in small batches of about 15 a day with your direct review link, use their name and the job you did, send one reminder after three days, and reply to everyone.</p></div>
@@ -115,6 +115,25 @@ export const guides4 = [
 </ul>
 <h2>Step 5: the reminder</h2>
 <blockquote class="callout"><p>Hi Mark, Luis again. No pressure at all. If you get a minute, here's that review link: [link]. Either way, thanks for hiring us.</p></blockquote>
+<h2>Google review request templates you can copy</h2>
+<p>Swap in the customer's first name, your name, the job and your direct review link. Keep it to one link and no offer of any kind.</p>
+<h3>Text: past customer from a few months ago</h3>
+<blockquote class="callout"><p>Hi [Name], it's [Your name] from [Company]. We [job] at your place in [month]. Hope it's still working great. Would you mind leaving us an honest Google review? It really helps a small business: [link]. Reply STOP to opt out.</p></blockquote>
+<h3>Text: job finished today</h3>
+<blockquote class="callout"><p>Hi [Name], thanks for having us out today, it's [Your name] from [Company]. If you have a minute, an honest Google review helps other people in [town] find us: [link]</p></blockquote>
+<h3>Text: a job that had a problem you fixed</h3>
+<blockquote class="callout"><p>Hi [Name], it's [Your name] from [Company]. Thanks for your patience while we sorted out the [issue]. If you're happy with how it turned out, we'd be grateful for an honest Google review: [link]</p></blockquote>
+<p>Send this one to the customer too. Asking everyone the same way, including people who had a bumpy job, keeps you on the right side of <a href="/guides/is-review-gating-allowed">Google's rule against review gating</a>.</p>
+<h3>Email: Google review request</h3>
+<blockquote class="callout"><p><strong>Subject:</strong> Quick favor from [Company]?<br>Hi [Name],<br>Thanks again for choosing us for your [job] in [month]. We're a small local company and most of our new customers find us on Google. If you have a minute, would you leave an honest review about your experience? Here's the direct link: [link]<br>Thank you,<br>[Your name], [Company], [phone]</p></blockquote>
+<p>Email works best for customers without a mobile number on file, or anyone you're not sure you have permission to text. More versions by trade are in our free <a href="/tools/review-request-templates">review request templates</a> and <a href="/tools/contractor-text-templates">contractor text templates</a>. To make the link, use the <a href="/tools/google-review-link-generator">Google review link generator</a>.</p>
+<h2>What not to put in a review request</h2>
+<ul>
+<li><strong>Any reward.</strong> No discount, raffle or gift card, even "for an honest review". See <a href="/guides/can-you-incentivize-google-reviews">can you incentivize Google reviews</a>.</li>
+<li><strong>"Leave us 5 stars."</strong> Ask for an honest review, not a rating.</li>
+<li><strong>A "were you happy?" question first.</strong> Sending only the yes-answers to Google is review gating.</li>
+<li><strong>Words for them to use</strong>, such as a tech's name or a phrase to include.</li>
+</ul>
 <h2>The 7-day plan</h2>
 <ol>
 <li><strong>Day 1:</strong> export the list, copy your review link, write your message.</li>
@@ -139,20 +158,32 @@ export const guides4 = [
       ["Is it legal to text past customers for reviews?", "It depends on consent and your state. Text people who gave you their number while doing business with you, identify yourself, skip promotions and honor opt-outs. Ask your texting provider or a lawyer if you're unsure."],
       ["Should I text or email past customers?", "Text usually gets a faster response from home-service customers. Use email for anyone without a mobile number or whose permission to be texted is unclear."],
       ["How many reviews can I expect?", "From about 15 recent past customers, we've found around 5 to 7 reviews is possible when the work was good. Older lists and generic messages bring in fewer."],
+      ["What is a good Google review request text template?", "Hi [Name], it's [Your name] from [Company]. We [job] at your place in [month]. Would you mind leaving an honest Google review? It really helps a small business: [link]. Reply STOP to opt out. Keep it personal, name the job, and include one direct link."],
+      ["What should a Google review request email say?", "Use a short subject like Quick favor from [Company]?, thank them for the specific job, say that most new customers find you on Google, and give one direct review link. Sign it with a real name and phone number."],
+      ["Can I ask for a review if I don't have a customer's mobile number?", "Yes. Email them the same request with your direct review link, or print the link as a QR code on the next invoice or a review card."],
     ],
   },
 
   {
     slug: "google-reviews-not-showing-up",
     path: "/guides/google-reviews-not-showing-up",
-    title: "Google Reviews Not Showing Up? 11 Reasons and How to Fix It",
-    description: "Why a Google review isn't showing up, or why your review count dropped: the checks, filters and policy removals Google lists, how to tell which one hit you, and what to do.",
-    h1: "Google reviews not showing up? 11 reasons, and what to do about each",
-    lede: "Most missing Google reviews are either still being checked, which Google says can take a few days, or were removed for breaking its review policy, which Google says it won't undo. Below is how to tell which one you're dealing with, and what you can actually fix.",
-    eyebrow: "Missing reviews", readMinutes: 7, article: { date: DATE, updated: "2026-11-29" },
+    title: "Google Reviews Not Showing Up on Your Business? 11 Fixes",
+    description: "Business owner whose Google reviews aren't showing up? The 11 reasons Google hides or removes reviews on your profile, how to tell which, and what to fix.",
+    h1: "Google reviews not showing up on your business profile? 11 reasons and fixes for owners",
+    lede: "If customers say they left your business a Google review but it isn't showing up, it's usually still being checked (Google says that can take a few days) or Google removed it for breaking its review policy, which it says it won't undo. This guide is for business owners: how to tell which one hit your profile, and what you can actually fix.",
+    eyebrow: "Missing reviews", readMinutes: 9, article: { date: DATE, updated: "2026-11-30" },
     ctaTitle: "Want us to look at your profile?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> wait a few days first. If the review still isn't there, check that the customer reviewed the right profile, then look at how you ask for reviews: rewards, asking only happy customers, staff quotas and sudden bursts of reviews are the usual reasons Google removes them. If you think a genuine review was removed by mistake, contact Google Business Profile support. Removed-for-policy reviews don't come back, so the real fix is a steady, rule-following way to ask.</p></div>
+<p><strong>Not the business owner?</strong> If you're a customer and the review you wrote isn't showing, read <a href="/guides/why-is-my-google-review-not-showing">why is my Google review not showing</a>. If you just can't see a business's reviews on your phone or computer, see <a href="/guides/cant-see-google-reviews">can't see Google reviews</a>. The rest of this page is for owners whose own profile is missing reviews.</p>
+<h2>Why are my Google reviews not showing up? The quick answer</h2>
+<p>When reviews for your business aren't showing on Google, it's almost always one of three things:</p>
+<ul>
+<li><strong>Still being checked.</strong> Google screens every review before it goes live, and says this might take a few days. New reviews from a busy week can trickle in.</li>
+<li><strong>Removed or filtered.</strong> Google's policy checks or spam filter took it down. Rewards, reviews from staff or family, asking only happy customers and sudden bursts of reviews are the usual triggers.</li>
+<li><strong>Not on your profile at all.</strong> The customer reviewed a duplicate listing, an old address or a similarly named company, or Google has switched reviews off for your profile or category for now.</li>
+</ul>
+<p>The table below helps you work out which one you're dealing with.</p>
 <h2>First: which problem do you have?</h2>
 <p>"Not showing up" means different things. Find your situation, then jump to the reasons that fit.</p>
 <table>
@@ -161,9 +192,10 @@ export const guides4 = [
 <tr><td>Your review count dropped overnight</td><td>Google removed reviews for a policy reason or as suspected spam</td><td>Reasons 7 to 11</td></tr>
 <tr><td>A batch of new reviews never appeared</td><td>Too many requests sent at once, or the requests broke a rule</td><td>Reasons 9 and 10</td></tr>
 <tr><td>No reviews show on your profile at all</td><td>Reviews switched off for now, a merge, or a recent reinstatement</td><td>Reasons 2, 4 and 5</td></tr>
+<tr><td>Reviews show in the app but your stars or count don't show in Search</td><td>A display or caching difference between Maps and Search</td><td><a href="/guides/google-review-stars-not-showing">Google review stars not showing</a></td></tr>
 <tr><td>A bad review you think is fake is still there</td><td>It doesn't break policy in Google's eyes, or your report is still pending</td><td><a href="#what-about-fake-or-unfair-bad-reviews">Fake or unfair reviews</a></td></tr>
 </table>
-<h2>Why a Google review hasn't appeared yet</h2>
+<h2>Why a customer's Google review isn't showing up on your profile yet</h2>
 <p>Google's help page <a href="https://support.google.com/business/answer/10313341" rel="noopener">About missing or delayed reviews</a> lists these reasons. None of them means you did something wrong.</p>
 <ol>
 <li><strong>It's still being checked.</strong> Google checks every review against its policy before it shows. Google says this might take a few days.</li>
@@ -182,6 +214,14 @@ export const guides4 = [
 <li><strong>Too many reviews arrived too fast.</strong> Google's policy lists unusual volumes or patterns of reviews as manipulation. Texting your whole customer list on one afternoon can look like that to a filter, even if every review is real.</li>
 <li><strong>The spam filter made a mistake.</strong> <a href="https://support.google.com/business/answer/4596773" rel="noopener">Google says</a> its automated spam detection may occasionally remove real reviews. This is the one case where contacting support can help.</li>
 </ol>
+<h2>Are your reviews missing for everyone, or only for you?</h2>
+<p>Before you contact anyone, check what other people see. Open your profile in a private browser window, signed out, and on a phone that isn't yours. Then compare:</p>
+<ul>
+<li><strong>Missing for you, visible to others:</strong> usually a signed-in or cached view. Check again tomorrow.</li>
+<li><strong>Visible to the customer who wrote it, missing for everyone else:</strong> it's still being checked or it was filtered. Give it three to five days.</li>
+<li><strong>Missing for everyone, including the reviewer:</strong> it was removed, or it was posted on another listing.</li>
+<li><strong>Lots of businesses reporting missing reviews on the same day:</strong> it's on Google's side. Look in the <a href="https://support.google.com/business/community" rel="noopener">Google Business Profile Help Community</a> for other owners reporting the same thing, and wait rather than asking customers to post again.</li>
+</ul>
 <h2>What to do, step by step</h2>
 <ol>
 <li><strong>Wait three to five days.</strong> Don't ask the customer to post again and again. Repeat posts from one account can look like spam.</li>
@@ -212,6 +252,8 @@ export const guides4 = [
       ["Why can't I see any reviews on my Google Business Profile?", "Google says it may temporarily turn off reviews for some profiles or business categories, and reviews can take a few days to show after a profile merge or reinstatement. If none of those apply, contact Business Profile support."],
       ["Can sending too many review requests at once get reviews removed?", "It can. Google's policy lists unusual volumes or patterns of reviews as manipulation. Sending requests as jobs finish, a few a day, is safer than texting your whole list in one afternoon."],
       ["Does Google remove reviews if I offer a discount?", "Yes. Google doesn't allow payments, discounts or free services in exchange for a review, and removes reviews posted because of one."],
+      ["Why are my Google reviews not showing up for my customers?", "Check your profile signed out, in a private window, on another phone. If the reviews are missing for everyone, they were removed or posted on another listing. If only some people can't see them, it's usually a display or caching difference that clears on its own."],
+      ["I left a review for a business and it isn't showing. Is this page for me?", "This page is for business owners. If you're the customer who wrote the review, our guide on why your Google review is not showing covers the reviewer's side: your account, policy filters and how to check your own contributions."],
     ],
   },
 

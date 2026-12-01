@@ -24,6 +24,15 @@ import { guides19 } from "./guides19.mjs";
 import { guides20 } from "./guides20.mjs";
 import { guides21 } from "./guides21.mjs";
 import { guidesCrm } from "./guidesCrm.mjs";
+import { guidesGsc9 } from "./guidesGsc9.mjs";
+import { guidesGsc8 } from "./guidesGsc8.mjs";
+import { guidesGsc7 } from "./guidesGsc7.mjs";
+import { guidesGsc6 } from "./guidesGsc6.mjs";
+import { guidesGsc5 } from "./guidesGsc5.mjs";
+import { guidesGsc4 } from "./guidesGsc4.mjs";
+import { guidesGsc3 } from "./guidesGsc3.mjs";
+import { guidesGsc2 } from "./guidesGsc2.mjs";
+import { guidesGsc1 } from "./guidesGsc1.mjs";
 import { guidesAi, AI_TRADE_GUIDES } from "./guidesAi.mjs";
 import { guides14 } from "./guides14.mjs";
 import { guides15 } from "./guides15.mjs";
@@ -108,7 +117,7 @@ export const services: Service[] = withPrices(toGuides([...servicesRaw, ...servi
 const AI_GUIDE_TOPICS: Record<string, string[]> = Object.fromEntries(
   (guidesAi as { slug: string }[]).map((g) => [g.slug, g.slug.startsWith("best-") ? ["calls", "trades"] : ["calls"]]),
 );
-export const guides: Guide[] = (withPrices(toGuides([...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi])) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
+export const guides: Guide[] = (withPrices(toGuides([...guidesGsc1, ...guidesGsc2, ...guidesGsc3, ...guidesGsc4, ...guidesGsc5, ...guidesGsc6, ...guidesGsc7, ...guidesGsc8, ...guidesGsc9, ...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi])) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
   ...g,
   topics: (guideTopics as Record<string, string[]>)[g.slug] ?? AI_GUIDE_TOPICS[g.slug] ?? ["trades"],
 })) as Guide[];

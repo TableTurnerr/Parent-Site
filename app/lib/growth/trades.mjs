@@ -247,7 +247,7 @@ export const trades = [
 <h2>Emergency vs. planned plumbing work</h2>
 <p>Emergency searches favor whoever is closest, open and well reviewed. Planned work (water heater replacement, repipes, remodel plumbing) favors whoever explains it best. Your profile handles the first and your website handles the second. We build both.</p>
 <h2>Local Services Ads</h2>
-<p>Google\'s Local Services Ads ("Google Guaranteed") show above the map pack on many plumbing searches. A 2026 ${WEBFX} study found them on about half of searches that include a city name. Reviews feed into how those ads rank too, so a strong review flow helps both your organic and paid presence.</p>`,
+<p>Google\'s Local Services Ads (the "Google Verified" ads) show above the map pack on many plumbing searches. A 2026 ${WEBFX} study found them on about half of searches that include a city name. Reviews feed into how those ads rank too, so a strong review flow helps both your organic and paid presence.</p>`,
     ctaTitle: 'See how many plumbing searches you\'re missing',
     faq: [
       ['Should we show 24/7 availability?', 'Only if you really offer it. Showing it and not answering hurts reviews fast. If you do offer it, we make it obvious on your profile and site.'],

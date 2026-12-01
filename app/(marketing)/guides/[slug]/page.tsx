@@ -5,6 +5,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { toolsForPage } from "@/app/lib/growth/tools";
 import JsonLd from "@/app/components/site/JsonLd";
+import OfferCard from "@/app/components/growth/OfferCard";
 import TopicScene from "@/app/components/visuals/TopicScene";
 import GuideRoadmap from "@/app/components/visuals/GuideRoadmap";
 import { DemoCallCard, DemoCallFloat } from "@/app/components/visuals/DemoCall";
@@ -88,6 +89,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <section className="pb-16">
           <div className="container-tt max-w-3xl">
             {toc.length >= 4 && <GuideRoadmap toc={toc} minutes={g.readMinutes} />}
+            {!isAiAnsweringGuide(g.slug) && <OfferCard path={g.path} />}
             <Html html={html} />
             <p className="mt-10 text-sm text-muted">
               Part of our guides on <Link href={`/guides#${slugify(primary.name)}`} className="font-semibold text-primary">{softLower(primary.name)}</Link>. Want it done for you? See <Link href={primary.pillar} className="font-semibold text-primary">{pillarLabel}</Link>.
