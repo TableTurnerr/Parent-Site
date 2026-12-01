@@ -12,8 +12,9 @@ import TopicScene from "@/app/components/visuals/TopicScene";
 import StepPath from "@/app/components/visuals/StepPath";
 import IconCardGrid from "@/app/components/visuals/IconCardGrid";
 import ProofStats from "@/app/components/visuals/ProofStats";
+import { AuditPreview, MapPackShare, RankLevers } from "@/app/components/visuals/RankVisuals";
 import {
-  AuditBand, FaqSection, Glance, GrowthHero, GuideCards, Html, SectionHead, TradeChips, faqSchemaItems,
+  FaqSection, Glance, GrowthHero, GuideCards, Html, SectionHead, TradeChips, faqSchemaItems,
 } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
 import { AUDIT_PATH, FSM, combosForTrade, getTrade, guidesForTrade, plain, servicesForTrade, trades, withToc } from "@/app/lib/growth";
@@ -96,6 +97,13 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </section>
 
       <section className="section">
+        <div className="container-tt"><MapPackShare query={t.searches[0]} /></div>
+      </section>
+      <section className="section bg-surface">
+        <div className="container-tt"><RankLevers trade={t.plural} /></div>
+      </section>
+
+      <section className="section">
         <div className="container-tt">
           <SectionHead title={`Our plan for ${t.plural}`} intro={t.planIntro} />
           <StepPath items={t.plan} label={`Our plan for ${t.plural}, step by step`} />
@@ -121,7 +129,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </section>
 
       <BookCallBand title={`Want to talk through the plan for your ${softLower(t.name)} business? Book 15 minutes`} />
-      <AuditBand title={t.ctaTitle} />
+      <section className="section bg-surface"><div className="container-tt"><AuditPreview trade={softLower(t.name)} query={t.searches[0]} /></div></section>
       <FaqSection faq={t.faq} />
       <CallNowBand />
 
