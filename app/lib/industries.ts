@@ -487,9 +487,9 @@ ${table([ROW.servicetitan, ROW.hcp, ROW.jobber, ROW.workiz, other("FieldEdge, Su
   },
 
   electrical: {
-    seoTitle: "Electrician Review Management Software & Platform",
-    metaDescription: "Electrician review management platform for local electrical businesses: a Google review request after every job, follow-ups and replies, run for you.",
-    shortAnswer: "Electrician review software sends every customer a review request after the job, follows up once and helps you reply. TableTurnerr connects to Jobber (official integration), to Housecall Pro on its plan that allows integrations, and to ServiceTitan, Workiz and others through Zapier or Make, and runs it for you.",
+    seoTitle: "Electrician Review Management: Software & Done-for-You",
+    metaDescription: "Electrician review management: a Google review request after every job, one follow-up, and a reply to every review. Done for you, month to month.",
+    shortAnswer: "Electrician review management means four jobs: ask every customer for a Google review after the work, follow up once, reply to every review, and catch unhappy customers fast. Review software does the asking; someone still has to reply and watch. TableTurnerr connects to Jobber (official integration), to Housecall Pro on its plan that allows integrations, and to ServiceTitan, Workiz and others through Zapier or Make, and runs it for you.",
     sections: [
       {
         h: "When to ask electrical customers for a review",
@@ -522,6 +522,30 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
 <p>Our Reviews package drafts replies with AI in your voice, so every review gets answered.</p>`,
       },
       {
+        h: "Do it yourself, use software, or have it done for you?",
+        html: `<p>There are three ways an electrical contractor can handle reviews. The right one depends on how many jobs you close and who has time to reply.</p>
+<table>
+<tr><th></th><th>Do it yourself</th><th>Review software</th><th>Done for you</th></tr>
+<tr><td>Who asks for the review</td><td>You or the tech, when they remember</td><td>Automatic text when the job is closed</td><td>Automatic text when the job is closed</td></tr>
+<tr><td>Follow-up</td><td>Rarely happens</td><td>Automatic, one reminder</td><td>Automatic, one reminder</td></tr>
+<tr><td>Replies to reviews</td><td>You, at night</td><td>You, sometimes with suggested text</td><td>Drafted for you in your voice</td></tr>
+<tr><td>Bad reviews</td><td>Often found days later</td><td>Depends on the tool</td><td>Reply drafted for you, so you can focus on calling the customer</td></tr>
+<tr><td>Setup with ServiceTitan, Jobber, Housecall Pro</td><td>None</td><td>You connect it</td><td>Set up for you</td></tr>
+<tr><td>Good fit</td><td>A handful of jobs a month</td><td>An office manager who owns it</td><td>Busy shops with nobody to own it</td></tr>
+</table>
+<p>Our Reviews package is the done-for-you column. It costs ${PRICE_TEXT.reviews}, month to month. See all packages on the <a href="/pricing">pricing page</a>.</p>`,
+      },
+      {
+        h: "A weekly review routine for an electrical shop",
+        html: `<ol>
+<li><strong>Every day:</strong> requests go out automatically for every closed job. Big jobs wait for inspection.</li>
+<li><strong>Within a day of any new review:</strong> reply. Thank happy customers by name and job. Take complaints offline with a direct number.</li>
+<li><strong>Every week:</strong> check how many jobs closed versus how many requests went out. If the numbers don't match, a trigger in your job software isn't firing.</li>
+<li><strong>Every month:</strong> compare your review count and rating with the top 3 electricians in your <a href="/services/google-business-profile">Google Maps</a> results. Our <a href="/tools/google-review-calculator">Google review calculator</a> shows how many 5-star reviews it takes to move your rating.</li>
+</ol>
+<p>Google encourages businesses to reply to reviews (<a href="https://support.google.com/business/answer/3474122" rel="noopener">Google's help page on reading and replying to reviews</a>). Want to know where you stand today? Get a <a href="/free-google-maps-audit">free Google Maps audit</a>.</p>`,
+      },
+      {
         h: "What to look for in electrician review software",
         html: `<ul>
 <li>Triggers from your job software when the job is closed.</li>
@@ -539,6 +563,8 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
       { q: "When should an electrician ask for a review after a panel upgrade?", a: "After power is restored and the work passes inspection, or once the invoice is paid. For service calls, ask the same day." },
       { q: "Does it work with ServiceTitan, Housecall Pro, Jobber and Workiz?", a: "Yes. Jobber is an official integration and Housecall Pro connects on its plan that allows integrations. ServiceTitan and Workiz connect through Zapier." },
       { q: "Can the review request name the electrician?", a: "Yes, when your job software shares who did the job. Customers often mention the tech by name, which makes reviews more believable to the next homeowner." },
+      { q: "What is electrician review management?", a: "It's the routine of asking every customer for a Google review after the job, following up once, replying to every review and catching unhappy customers quickly. Software can send the requests; replies and follow-through still need an owner, a manager or a done-for-you service." },
+      { q: "How fast should an electrician reply to a bad review?", a: "Within a day if you can. Reply briefly and calmly in public, then call the customer. Never discuss code issues or what's in their walls in the reply." },
       gatingFaq("electrical"),
       costFaq("electrician"),
     ],
