@@ -617,3 +617,204 @@
 @media (scripting: none) { .tt-reveal { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .tt-reveal { opacity: 1; transform: none; transition: none; } }
 @media (prefers-reduced-motion: reduce) { .tt-nfc-float, .tt-nfc-sheen { animation: none; } }
+
+/* ---------------------------------------------------------------- Reusable visuals (app/components/visuals)
+   Scenes, step paths, icon cards and proof tiles. Theme tokens only, so light and dark both work; every animation
+   is switched off for prefers-reduced-motion, leaving the finished state on screen. */
+:root { --tt-bad: #be123c; --tt-bad-soft: #ffe4e6; --tt-good: #14733a; --tt-good-soft: #dcfce7; }
+.dark { --tt-bad: #fda4af; --tt-bad-soft: #3b1621; --tt-good: #4ade80; --tt-good-soft: #12301f; }
+.tt-bad-soft { background: var(--tt-bad-soft); color: var(--tt-bad); }
+.tt-good-soft { background: var(--tt-good-soft); color: var(--tt-good); }
+.tt-band { background: linear-gradient(90deg, var(--color-primary), color-mix(in oklab, var(--color-primary) 55%, #10b981)); }
+.tt-bad-band { background: linear-gradient(90deg, var(--tt-bad), color-mix(in oklab, var(--tt-bad) 50%, var(--color-star))); }
+.tt-step-line-v { background: linear-gradient(180deg, var(--color-primary), color-mix(in oklab, var(--color-primary) 15%, transparent)); }
+.tt-step-line-h { background: linear-gradient(90deg, var(--color-primary), color-mix(in oklab, var(--color-primary) 15%, transparent)); }
+.tt-park { fill: color-mix(in oklab, #10b981 22%, var(--color-surface)); }
+
+@keyframes tt-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.tt-rise { animation: tt-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+/* show each child in turn (search queries in the scene header) */
+@keyframes tt-cycle-3 { 0% { opacity: 0; transform: translateY(6px); } 4%, 30% { opacity: 1; transform: none; } 34%, 100% { opacity: 0; transform: translateY(-6px); } }
+@keyframes tt-cycle-2 { 0% { opacity: 0; transform: translateY(6px); } 6%, 46% { opacity: 1; transform: none; } 52%, 100% { opacity: 0; transform: translateY(-6px); } }
+.tt-cycle { display: grid; }
+.tt-cycle > * { grid-area: 1 / 1; opacity: 0; animation: tt-cycle-3 10.5s infinite; }
+.tt-cycle > *:nth-child(2) { animation-delay: 3.5s; }
+.tt-cycle > *:nth-child(3) { animation-delay: 7s; }
+.tt-cycle-2 > * { animation-name: tt-cycle-2; animation-duration: 7s; }
+
+@keyframes tt-pin { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+.tt-pin { animation: tt-pin 2.4s ease-in-out infinite; }
+@keyframes tt-ping { 0% { transform: scale(0.6); opacity: 0.45; } 100% { transform: scale(2.1); opacity: 0; } }
+.tt-ping { transform-box: fill-box; transform-origin: center; animation: tt-ping 2.4s ease-out infinite; }
+
+@keyframes tt-star-in { 0%, 8% { opacity: 0.2; transform: scale(0.6); } 16%, 100% { opacity: 1; transform: none; } }
+.tt-stars > * { animation: tt-star-in 5s ease-out infinite both; }
+.tt-stars > *:nth-child(2) { animation-delay: 0.12s; }
+.tt-stars > *:nth-child(3) { animation-delay: 0.24s; }
+.tt-stars > *:nth-child(4) { animation-delay: 0.36s; }
+.tt-stars > *:nth-child(5) { animation-delay: 0.48s; }
+
+@keyframes tt-typing { 0%, 60%, 100% { opacity: 0.3; transform: none; } 30% { opacity: 1; transform: translateY(-3px); } }
+.tt-typing i { display: block; width: 6px; height: 6px; border-radius: 999px; background: var(--color-muted); animation: tt-typing 1.2s infinite; }
+.tt-typing i:nth-child(2) { animation-delay: 0.15s; }
+.tt-typing i:nth-child(3) { animation-delay: 0.3s; }
+
+/* voice level bars on the AI voice call scene */
+@keyframes tt-wave { 0%, 100% { height: 25%; } 50% { height: 100%; } }
+.tt-wave i { display: block; width: 3px; height: 40%; border-radius: 2px; background: var(--color-primary); animation: tt-wave 1s ease-in-out infinite; }
+.tt-wave i:nth-child(2) { animation-delay: 0.15s; }
+.tt-wave i:nth-child(3) { animation-delay: 0.3s; }
+.tt-wave i:nth-child(4) { animation-delay: 0.45s; }
+.tt-wave i:nth-child(5) { animation-delay: 0.6s; }
+.tt-wave-light i { width: 4px; background: rgba(255, 255, 255, 0.75); }
+.tt-wave-light i:nth-child(6) { animation-delay: 0.1s; }
+.tt-wave-light i:nth-child(7) { animation-delay: 0.35s; }
+.tt-wave-light i:nth-child(8) { animation-delay: 0.05s; }
+.tt-wave-light i:nth-child(9) { animation-delay: 0.5s; }
+.tt-wave-light i:nth-child(10) { animation-delay: 0.25s; }
+.tt-wave-light i:nth-child(11) { animation-delay: 0.4s; }
+.tt-wave-light i:nth-child(12) { animation-delay: 0.2s; }
+
+/* AI demo line (DemoCall.tsx): ringing phone, wiggling handset, live dot, glowing number, bobbing float */
+@keyframes tt-ring { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(1.9); opacity: 0; } }
+.tt-ring { animation: tt-ring 1.6s ease-out infinite; }
+@keyframes tt-wiggle { 0%, 55%, 100% { transform: rotate(0); } 60%, 70%, 80%, 90% { transform: rotate(-14deg); } 65%, 75%, 85%, 95% { transform: rotate(14deg); } }
+.tt-wiggle { animation: tt-wiggle 2.2s ease-in-out infinite; }
+@keyframes tt-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+.tt-blink { animation: tt-blink 1.4s ease-in-out infinite; }
+@keyframes tt-glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.0), 0 14px 30px -12px rgba(0, 0, 0, 0.5); } 50% { box-shadow: 0 0 0 6px rgba(74, 222, 128, 0.28), 0 14px 30px -12px rgba(0, 0, 0, 0.5); } }
+.tt-glow { animation: tt-glow 2.2s ease-in-out infinite; }
+@keyframes tt-float-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+.tt-float-bob { animation: tt-float-bob 3.2s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .tt-wave i, .tt-ring, .tt-wiggle, .tt-blink, .tt-glow, .tt-float-bob { animation: none; }
+  .tt-ring { opacity: 0; }
+}
+
+/* the lead card in the pipeline scene: New lead -> Quoted -> Won, then starts again */
+@keyframes tt-advance {
+  0%, 18% { transform: translateX(0); opacity: 1; }
+  30%, 50% { transform: translateX(100%); }
+  62%, 90% { transform: translateX(200%); opacity: 1; }
+  96% { transform: translateX(200%); opacity: 0; }
+  100% { transform: translateX(0); opacity: 0; }
+}
+.tt-advance { animation: tt-advance 7s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+
+@keyframes tt-check { from { transform: scale(0.4); opacity: 0; } to { transform: none; opacity: 1; } }
+.tt-check { animation: tt-check 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+@keyframes tt-fill { from { width: 8%; } to { width: 100%; } }
+.tt-fill { animation: tt-fill 2.6s 0.3s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes tt-grow { from { transform: scaleY(0.62); } to { transform: none; } }
+.tt-grow { transform-origin: bottom; animation: tt-grow 1.6s 0.2s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tt-rise, .tt-pin, .tt-ping, .tt-stars > *, .tt-typing i, .tt-advance, .tt-check, .tt-fill, .tt-grow { animation: none; }
+  .tt-advance { transform: translateX(200%); }
+  .tt-cycle > * { animation: none; }
+  .tt-cycle > *:first-child { opacity: 1; }
+}
+
+/* ── Long-form prose upgrades (every .growth-prose page: guides, services, trades, results) ── */
+/* a short brand bar above every section heading gives long pages a visual rhythm */
+.growth-prose h2::before {
+  content: "";
+  display: block;
+  width: 2.75rem;
+  height: 4px;
+  margin-bottom: 0.8rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--color-primary), color-mix(in oklab, var(--color-primary) 55%, #10b981));
+}
+/* "1. Step name" headings get a number badge (span added by decorateProse()) */
+.growth-prose h2:has(.h2-num)::before { display: none; }
+.growth-prose h2 .h2-num {
+  display: inline-grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  margin-right: 0.6rem;
+  border-radius: 0.7rem;
+  background: var(--color-primary);
+  color: var(--color-primary-ink);
+  font-size: 1.05rem;
+  vertical-align: 0.15em;
+}
+/* the "Short version" summary that opens most guides */
+.growth-prose > .callout:first-child {
+  position: relative;
+  padding: 1.25rem 1.4rem 1.25rem 3.9rem;
+  border-left-width: 1px;
+  background:
+    radial-gradient(120% 140% at 0% 0%, color-mix(in oklab, var(--color-primary) 16%, transparent), transparent 60%),
+    var(--color-primary-soft);
+  box-shadow: 0 18px 40px -30px rgba(54, 64, 143, 0.55);
+}
+.growth-prose > .callout:first-child::before {
+  content: "";
+  position: absolute;
+  left: 1.2rem;
+  top: 1.25rem;
+  width: 1.85rem;
+  height: 1.85rem;
+  border-radius: 0.6rem;
+  background-color: var(--color-primary);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13 2 3 14h9l-1 8 10-12h-9l1-8z'/%3E%3C/svg%3E");
+  background-size: 1rem;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.dark .growth-prose > .callout:first-child::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2311162b' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13 2 3 14h9l-1 8 10-12h-9l1-8z'/%3E%3C/svg%3E");
+}
+@media (max-width: 480px) {
+  .growth-prose > .callout:first-child { padding: 3.6rem 1.15rem 1.15rem; }
+  .growth-prose > .callout:first-child::before { left: 1.15rem; top: 1.15rem; }
+}
+/* numbered lists become step graphics: number badges joined by a line */
+.growth-prose > ol { list-style: none; padding-left: 0; counter-reset: tt-step; }
+.growth-prose > ol > li { position: relative; padding-left: 2.85rem; counter-increment: tt-step; }
+.growth-prose > ol > li + li { margin-top: 0.85em; }
+.growth-prose > ol > li::before {
+  content: counter(tt-step);
+  position: absolute;
+  left: 0;
+  top: 0.05em;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 999px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  font-weight: 700;
+  box-shadow: 0 0 0 3px var(--color-bg);
+}
+.growth-prose > ol > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: calc(0.95rem - 1px);
+  top: 2em;
+  bottom: -0.85em;
+  width: 2px;
+  background: color-mix(in oklab, var(--color-primary) 22%, var(--color-line));
+}
+.bg-surface .growth-prose > ol > li::before { box-shadow: 0 0 0 3px var(--color-surface); }
+/* tables: framed, rounded, striped, first column emphasised. decorateProse() wraps each table in .table-scroll,
+   which scrolls sideways inside its frame on phones instead of widening the page. */
+.growth-prose .table-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--color-line);
+  border-radius: 0.9rem;
+  background: var(--color-bg);
+  box-shadow: 0 1px 3px rgba(10, 19, 38, 0.04);
+}
+.growth-prose .table-scroll table { display: table; width: 100%; border-collapse: separate; border-spacing: 0; }
+.growth-prose .table-scroll th, .growth-prose .table-scroll td { min-width: 8.5rem; }
+.growth-prose thead th { background: color-mix(in oklab, var(--color-primary) 9%, var(--color-surface)); }
+.growth-prose tbody tr:nth-child(even) td { background: color-mix(in oklab, var(--color-surface) 55%, transparent); }
+.growth-prose tbody td:first-child { color: var(--color-ink); font-weight: 600; }
+.growth-prose tr:last-child td { border-bottom: 0; }

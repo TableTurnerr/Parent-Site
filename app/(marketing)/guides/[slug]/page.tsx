@@ -6,11 +6,21 @@ import { notFound } from "next/navigation";
 import { toolsForPage } from "@/app/lib/growth/tools";
 import JsonLd from "@/app/components/site/JsonLd";
 import OfferCard from "@/app/components/growth/OfferCard";
+import TopicScene from "@/app/components/visuals/TopicScene";
+import GuideRoadmap from "@/app/components/visuals/GuideRoadmap";
+import { DemoCallCard, DemoCallFloat } from "@/app/components/visuals/DemoCall";
+import { DEMO_PHONE_DISPLAY, DEMO_PHONE_E164 } from "@/app/lib/pricing";
+import type { TopicKey } from "@/app/components/visuals/icons";
 import { AuditBand, Crumbs, FaqSection, ToolCallout, GuideCards, Html, InlineHtml, SectionHead, TradeChips, faqSchemaItems } from "@/app/components/growth/Growth";
 import { generateArticleSchema, generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
 import { getGuide, guides, plain, relatedGuides, services, slugify, topics, withToc } from "@/app/lib/growth";
 
 const base = "https://www.tableturnerr.com";
+// Guides about AI answering get the live demo line (the lead magnet) as the hero visual plus the floating call button.
+// Other guides that mention the demo line in their text get the floating button only.
+const AI_ANSWERING_EXTRA = new Set(["speed-to-lead-home-services"]);
+const isAiAnsweringGuide = (slug: string) => /ai-receptionist|answering-service/.test(slug) || AI_ANSWERING_EXTRA.has(slug);
+const mentionsDemoLine = (html: string) => html.includes(DEMO_PHONE_E164) || html.includes(DEMO_PHONE_DISPLAY);
 const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 
 // Only the slugs built at deploy time exist; anything else is a real 404, not a soft 404.
@@ -59,27 +69,27 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <article>
         <section className="hero-wash relative overflow-hidden pt-36 md:pt-44">
           <div aria-hidden className="hero-grid pointer-events-none absolute inset-0" />
-          <div className="container-tt relative max-w-3xl pb-8">
+          <div className="container-tt relative pb-10">
             <Crumbs items={[["/", "Home"], ["/guides", "Guides"], [g.path, crumbLabel]]} />
-            <Link href={`/guides#${slugify(primary.name)}`} className="eyebrow">{g.eyebrow ?? primary.name}</Link>
-            <InlineHtml as="h1" html={g.h1} className="display mt-6 text-ink" />
-            <InlineHtml as="p" html={g.lede} className="lead mt-6" />
-            <p className="mt-6 text-sm text-muted">
-              By the <Link href="/about" className="font-semibold text-primary">TableTurnerr team</Link> · <time dateTime={updated}>Updated {fmt(updated)}</time> · {g.readMinutes} min read
-            </p>
+            <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
+              <div className="max-w-3xl lg:col-span-7">
+                <Link href={`/guides#${slugify(primary.name)}`} className="eyebrow">{g.eyebrow ?? primary.name}</Link>
+                <InlineHtml as="h1" html={g.h1} className="display mt-6 text-ink" />
+                <InlineHtml as="p" html={g.lede} className="lead mt-6" />
+                <p className="mt-6 text-sm text-muted">
+                  By the <Link href="/about" className="font-semibold text-primary">TableTurnerr team</Link> · <time dateTime={updated}>Updated {fmt(updated)}</time> · {g.readMinutes} min read
+                </p>
+              </div>
+              <div className="min-w-0 lg:col-span-5">
+                {isAiAnsweringGuide(g.slug) ? <DemoCallCard /> : <TopicScene topic={g.topics[0] as TopicKey} title={crumbLabel} />}
+              </div>
+            </div>
           </div>
         </section>
         <section className="pb-16">
           <div className="container-tt max-w-3xl">
-            {toc.length >= 4 && (
-              <nav aria-label="On this page" className="card mb-10 p-6">
-                <p className="font-bold text-ink">On this page</p>
-                <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-sm">
-                  {toc.map(([id, t]) => <li key={id}><a href={`#${id}`} className="text-primary hover:underline" dangerouslySetInnerHTML={{ __html: t }} /></li>)}
-                </ol>
-              </nav>
-            )}
-            <OfferCard path={g.path} />
+            {toc.length >= 4 && <GuideRoadmap toc={toc} minutes={g.readMinutes} />}
+            {!isAiAnsweringGuide(g.slug) && <OfferCard path={g.path} />}
             <Html html={html} />
             <p className="mt-10 text-sm text-muted">
               Part of our guides on <Link href={`/guides#${slugify(primary.name)}`} className="font-semibold text-primary">{softLower(primary.name)}</Link>. Want it done for you? See <Link href={primary.pillar} className="font-semibold text-primary">{pillarLabel}</Link>.
@@ -87,6 +97,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </div>
         </section>
       </article>
+      {(isAiAnsweringGuide(g.slug) || mentionsDemoLine(g.content)) && <DemoCallFloat />}
       <ToolCallout items={toolsForPage(g.path)} />
       <BookCallBand title={g.ctaTitle} />
       <FaqSection faq={g.faq} heading="Quick answers" />
