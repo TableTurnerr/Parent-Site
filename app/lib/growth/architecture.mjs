@@ -145,6 +145,7 @@ export const guideTopics = {
   'ai-website-builder-vs-freelancer-vs-agency': ['seo'],
   'website-maintenance-cost': ['seo'],
   'why-your-website-isnt-getting-leads': ['seo', 'crm'],
+  'contractor-website-assessment': ['seo', 'crm'],
   'handyman-website-cost': ['seo', 'trades'],
   'plumber-website-cost': ['seo', 'trades'],
   'hvac-website-cost': ['seo', 'trades'],
