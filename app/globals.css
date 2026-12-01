@@ -832,3 +832,17 @@
 .growth-prose tbody tr:nth-child(even) td { background: color-mix(in oklab, var(--color-surface) 55%, transparent); }
 .growth-prose tbody td:first-child { color: var(--color-ink); font-weight: 600; }
 .growth-prose tr:last-child td { border-bottom: 0; }
+
+/* ── Explainers: steps light up in turn (Explainers.tsx), horizontal bars grow (RankVisuals.tsx) ── */
+@keyframes tt-seq-4 { 0%, 25%, 100% { border-color: var(--color-line); transform: none; box-shadow: none; } 3%, 22% { border-color: var(--color-primary); transform: translateY(-4px); box-shadow: 0 18px 40px -24px color-mix(in oklab, var(--color-primary) 70%, transparent); } }
+@keyframes tt-seq-5 { 0%, 20%, 100% { border-color: var(--color-line); transform: none; box-shadow: none; } 2.5%, 17.5% { border-color: var(--color-primary); transform: translateY(-4px); box-shadow: 0 18px 40px -24px color-mix(in oklab, var(--color-primary) 70%, transparent); } }
+@keyframes tt-seq-6 { 0%, 16.6%, 100% { border-color: var(--color-line); transform: none; box-shadow: none; } 2%, 14.6% { border-color: var(--color-primary); transform: translateY(-4px); box-shadow: 0 18px 40px -24px color-mix(in oklab, var(--color-primary) 70%, transparent); } }
+.tt-seq-4 > li { animation: tt-seq-4 6.4s ease-in-out infinite both; }
+.tt-seq-5 > li { animation: tt-seq-5 8s ease-in-out infinite both; }
+.tt-seq-6 > li { animation: tt-seq-6 9.6s ease-in-out infinite both; }
+.tt-seq > li > div:first-of-type span:first-child { transition: transform 0.3s; }
+@keyframes tt-grow-x { from { transform: scaleX(0.15); } to { transform: none; } }
+.tt-grow-x { transform-origin: left; animation: tt-grow-x 1.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@media (prefers-reduced-motion: reduce) {
+  .tt-seq > li, .tt-grow-x { animation: none; }
+}

@@ -9,7 +9,7 @@ import { ArrowRight, Nfc } from "lucide-react";
 import { toolsForPage } from "@/app/lib/growth/tools";
 import JsonLd from "@/app/components/site/JsonLd";
 import {
-  AuditBand, FaqSection, ToolCallout, Glance, GrowthHero, GuideCards, Html, SectionHead, TradeChips, faqSchemaItems,
+  FaqSection, ToolCallout, Glance, GrowthHero, GuideCards, Html, SectionHead, TradeChips, faqSchemaItems,
 } from "@/app/components/growth/Growth";
 import { ON_CRM_PRICE, SERVICE_PRICE } from "@/app/lib/pricing";
 import AiAnsweringDemo from "@/app/components/growth/AiAnsweringDemo";
@@ -22,6 +22,8 @@ import StepPath from "@/app/components/visuals/StepPath";
 import IconCardGrid from "@/app/components/visuals/IconCardGrid";
 import ProofStats from "@/app/components/visuals/ProofStats";
 import AnswerOptions from "@/app/components/visuals/AnswerOptions";
+import { ServiceExplainer } from "@/app/components/visuals/Explainers";
+import { AuditPreview, MapPackShare, RankLevers } from "@/app/components/visuals/RankVisuals";
 import { DemoCallCard, DemoCallFloat } from "@/app/components/visuals/DemoCall";
 import type { TopicKey } from "@/app/components/visuals/icons";
 import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
@@ -39,6 +41,9 @@ const SCENE_QUERIES: Record<string, string[]> = {
   "hiring-pages": ["hvac technician jobs near me", "plumber jobs hiring now"],
   "social-media-posting": ["landscaper near me", "lawn care near me"],
 };
+
+// Services about showing up higher on Google get the map-pack stat and the three ranking levers.
+const RANK_SERVICES = new Set(["google-business-profile", "local-seo", "ai-search-optimization", "contractor-websites"]);
 
 // Only the slugs built at deploy time exist; anything else is a real 404, not a soft 404.
 export const dynamicParams = false;
@@ -145,6 +150,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       )}
       <ClientLogoStrip />
       {s.slug !== "review-generation" && <ProofStats />}
+      {s.slug !== "missed-call-text-back" && <ServiceExplainer service={s.slug} className="pt-4 md:pt-6" />}
       <section className="section pt-4 md:pt-6">
         <div className="container-tt">
           <SectionHead title="What's included" intro={s.includedIntro} />
@@ -157,12 +163,18 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <StepPath items={s.steps} label={`How ${plain(s.short)} works, step by step`} />
         </div>
       </section>
+      {RANK_SERVICES.has(s.slug) && (
+        <>
+          <section className="section"><div className="container-tt"><MapPackShare query={SCENE_QUERIES[s.slug]?.[0] ?? "contractor near me"} /></div></section>
+          <section className="section bg-surface"><div className="container-tt"><RankLevers /></div></section>
+        </>
+      )}
       <section className="section">
         <div className="container-tt max-w-3xl"><Html html={withToc(s.deepDive).html} /></div>
       </section>
       <BookCallBand />
       <ToolCallout items={toolsForPage(s.path)} />
-      <AuditBand />
+      <section className="section bg-surface"><div className="container-tt"><AuditPreview query={SCENE_QUERIES[s.slug]?.[0]} /></div></section>
       <FaqSection faq={s.faq} />
       <CallNowBand />
       {topicGuides.length > 0 && (

@@ -9,8 +9,11 @@ import TopicScene from "@/app/components/visuals/TopicScene";
 import IconCardGrid from "@/app/components/visuals/IconCardGrid";
 import { DemoCallCard, DemoCallFloat } from "@/app/components/visuals/DemoCall";
 import type { TopicKey } from "@/app/components/visuals/icons";
+import AnswerOptions from "@/app/components/visuals/AnswerOptions";
+import { ServiceExplainer } from "@/app/components/visuals/Explainers";
+import { AuditPreview, MapPackShare } from "@/app/components/visuals/RankVisuals";
 import {
-  AuditBand, FaqSection, Glance, GrowthHero, GuideCards, Html, NextSteps, SectionHead, faqSchemaItems,
+  FaqSection, Glance, GrowthHero, GuideCards, Html, NextSteps, SectionHead, faqSchemaItems,
   TradeProof,
 } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
@@ -105,6 +108,12 @@ export default async function Page({ params }: Params) {
         </div>
       </section>
 
+      <ServiceExplainer service={s.slug} trade={t.slug} className="pt-0 md:pt-0" />
+      {(s.slug === "ai-answering-service" || s.slug === "missed-call-text-back") && <AnswerOptions current={s.slug === "ai-answering-service" ? "voice" : "text"} />}
+      {(s.slug === "google-business-profile" || s.slug === "review-generation") && (
+        <section className="section"><div className="container-tt"><MapPackShare query={t.searches[0]} /></div></section>
+      )}
+
       <section className="section bg-surface">
         <div className="container-tt">
           <SectionHead title={`What we do for ${t.plural}`} intro={`${s.short}, set up and run for you, written around how people search for ${softLower(t.name)} work.`} />
@@ -113,7 +122,7 @@ export default async function Page({ params }: Params) {
       </section>
 
       <div className="pt-16 md:pt-20"><TradeProof trade={t.slug} tradeName={softLower(t.name)} /></div>
-      <AuditBand title={`See how your ${softLower(t.name)} business shows up on Google Maps`} />
+      <section className="section bg-surface"><div className="container-tt"><AuditPreview trade={softLower(t.name)} query={t.searches[0]} /></div></section>
       <FaqSection faq={c.faq} />
 
       <section className="section">
