@@ -9,7 +9,7 @@ import { ArrowRight, Nfc } from "lucide-react";
 import { toolsForPage } from "@/app/lib/growth/tools";
 import JsonLd from "@/app/components/site/JsonLd";
 import {
-  AuditBand, CardGrid, FaqSection, ToolCallout, Glance, GrowthHero, GuideCards, Html, SectionHead, TradeChips, faqSchemaItems,
+  AuditBand, FaqSection, ToolCallout, Glance, GrowthHero, GuideCards, Html, SectionHead, TradeChips, faqSchemaItems,
 } from "@/app/components/growth/Growth";
 import { ON_CRM_PRICE, SERVICE_PRICE } from "@/app/lib/pricing";
 import AiAnsweringDemo from "@/app/components/growth/AiAnsweringDemo";
@@ -17,12 +17,28 @@ import MissedCallTextBack from "@/app/components/growth/MissedCallTextBack";
 import NfcCard from "@/app/components/growth/NfcCard";
 import ReviewGrowthChart from "@/app/components/growth/ReviewGrowthChart";
 import MapPackClimb from "@/app/components/site/MapPackClimb";
+import TopicScene from "@/app/components/visuals/TopicScene";
+import StepPath from "@/app/components/visuals/StepPath";
+import IconCardGrid from "@/app/components/visuals/IconCardGrid";
+import ProofStats from "@/app/components/visuals/ProofStats";
+import AnswerOptions from "@/app/components/visuals/AnswerOptions";
+import { DemoCallCard, DemoCallFloat } from "@/app/components/visuals/DemoCall";
+import type { TopicKey } from "@/app/components/visuals/icons";
 import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
 import { FSM, combosForService, getService, guidesInTopic, plain, serviceTopics, services, topics, withToc } from "@/app/lib/growth";
 
 
 // Price line per service comes from app/lib/pricing.ts (one source for every page).
 const base = "https://www.tableturnerr.com";
+
+// Example searches shown in the hero illustration of the search-style services (illustrative, not tracked keywords).
+const SCENE_QUERIES: Record<string, string[]> = {
+  "local-seo": ["roofer near me", "emergency plumber", "ac repair near me"],
+  "ai-search-optimization": ["best hvac company near me", "who fixes roof leaks near me?"],
+  "contractor-websites": ["fence company near me", "deck builder near me"],
+  "hiring-pages": ["hvac technician jobs near me", "plumber jobs hiring now"],
+  "social-media-posting": ["landscaper near me", "lawn care near me"],
+};
 
 // Only the slugs built at deploy time exist; anything else is a real 404, not a soft 404.
 export const dynamicParams = false;
@@ -46,7 +62,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const s = getService((await params).slug);
   if (!s) notFound();
   const topic = serviceTopics[s.slug];
-  const topicGuides = topic ? guidesInTopic(topic).slice(0, 8) : [];
+  // The AI answering page leads with the "test it free" guide (the demo line is its lead magnet).
+  const pinned = s.slug === "ai-answering-service" ? ["how-to-test-an-ai-answering-service-free"] : [];
+  const inTopic = topic ? guidesInTopic(topic) : [];
+  const topicGuides = [...inTopic.filter((g) => pinned.includes(g.slug)), ...inTopic.filter((g) => !pinned.includes(g.slug))].slice(0, 8);
   const byTrade = combosForService(s.slug);
 
   return (
@@ -63,7 +82,11 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         ]}
       />
       <GrowthHero crumbs={[["/", "Home"], ["/services", "Services"], [s.path, s.short]]} eyebrow={s.eyebrow} h1={s.h1} lede={s.lede}
-        aside={s.slug === "google-business-profile" ? <MapPackClimb query="contractor near me" /> : undefined}
+        aside={s.slug === "google-business-profile"
+          ? <MapPackClimb query="contractor near me" />
+          : s.slug === "ai-answering-service"
+          ? <DemoCallCard />
+          : <TopicScene topic={(serviceTopics[s.slug] ?? "seo") as TopicKey} title={plain(s.h1)} query={SCENE_QUERIES[s.slug]} />}
       />
       <Glance
         rows={[
@@ -76,6 +99,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           ["Terms", "Done for you, month to month."],
         ]}
       />
+      {s.slug === "ai-answering-service" && <DemoCallFloat />}
+      {(s.slug === "ai-answering-service" || s.slug === "missed-call-text-back") && (
+        <AnswerOptions current={s.slug === "ai-answering-service" ? "voice" : "text"} />
+      )}
       {s.slug === "review-generation" && (
         <section className="section" id="proof">
           <div className="container-tt">
@@ -117,16 +144,17 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         </section>
       )}
       <ClientLogoStrip />
-      <section className="section">
+      {s.slug !== "review-generation" && <ProofStats />}
+      <section className="section pt-4 md:pt-6">
         <div className="container-tt">
           <SectionHead title="What's included" intro={s.includedIntro} />
-          <CardGrid items={s.included} />
+          <IconCardGrid items={s.included} />
         </div>
       </section>
       <section className="section bg-surface">
         <div className="container-tt">
           <SectionHead title="How it works" />
-          <CardGrid items={s.steps} numbered />
+          <StepPath items={s.steps} label={`How ${plain(s.short)} works, step by step`} />
         </div>
       </section>
       <section className="section">
