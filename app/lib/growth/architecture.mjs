@@ -2,7 +2,7 @@
 // Every guide belongs to at least one topic. Each topic has a pillar (a service page) that the guides link up to,
 // and the pillar links back down to its guides. Trade pages link to the guides most useful to that trade.
 
-export const SITE_UPDATED = '2026-11-30';
+export const SITE_UPDATED = '2026-12-01';
 
 export const topics = {
   maps: { name: 'Google Maps & Business Profile', pillar: '/services/google-business-profile',
@@ -223,6 +223,7 @@ export const guideTopics = {
   'servicetitan-reviews': ['crm'],
   'workiz-reviews': ['crm'],
   'fieldedge-reviews': ['crm'],
+  'fieldpulse-reviews': ['crm', 'trades'],
   'service-fusion-reviews': ['crm'],
   'gohighlevel-reviews-for-contractors': ['crm'],
   'fieldtask-vs-jobber': ['crm', 'booking'],
@@ -273,10 +274,10 @@ export const tradeGuides = {
   'fence-companies': ['best-crm-for-fence-companies', 'fence-company-software-reviews', 'fence-company-marketing-guide', 'how-to-rank-higher-on-google-maps', 'how-many-google-reviews-to-rank'],
   hvac: ['best-crm-for-hvac', 'duct-cleaning-software-reviews', 'servicetitan-alternatives-for-small-hvac', 'servicetitan-reviews', 'hvac-software-reviews', 'hvac-marketing-company', 'answering-service-for-contractors', 'hvac-review-management', 'how-to-get-more-hvac-customers', 'why-isnt-my-phone-ringing', 'how-to-verify-google-business-profile', 'hvac-slow-season-marketing', 'hvac-csr-phone-script', 'how-to-sell-maintenance-plans', 'ask-past-customers-for-google-reviews', 'ai-receptionist-cost', 'hvac-website-cost', 'hvac-answering-service-cost'],
   plumbing: ['how-to-get-more-plumbing-customers', 'septic-service-software-reviews', 'plumbing-software-reviews', 'plumbing-marketing-company', 'why-angi-thumbtack-leads-only-want-cheap-prices', 'best-plumbing-websites', 'google-business-profile-suspended-plumber', 'plumbing-review-management', 'why-isnt-my-phone-ringing', 'flat-rate-vs-hourly-pricing', 'best-crm-for-plumbers', 'ask-past-customers-for-google-reviews', 'ai-receptionist-cost', 'plumber-website-cost', 'plumbing-answering-service-cost'],
-  'garage-door-repair': ['best-crm-for-garage-door-companies', 'garage-door-software-reviews', 'garage-door-reputation-management', 'local-services-ads-vs-google-ads', 'google-business-profile-suspended', 'how-to-rank-higher-on-google-maps', 'best-ai-receptionist-for-contractors', 'garage-door-website-cost', 'garage-door-answering-service-cost'],
+  'garage-door-repair': ['best-crm-for-garage-door-companies', 'garage-door-software-reviews', 'fieldpulse-reviews', 'garage-door-reputation-management', 'local-services-ads-vs-google-ads', 'google-business-profile-suspended', 'how-to-rank-higher-on-google-maps', 'best-ai-receptionist-for-contractors', 'garage-door-website-cost', 'garage-door-answering-service-cost'],
   roofing: ['best-crm-for-roofers', 'gutter-company-software-reviews', 'roofing-software-reviews', 'roofing-marketing-company', 'google-business-profile-for-siding-and-gutter-companies', 'answering-service-for-contractors', 'roofing-review-management', 'how-to-get-more-roofing-customers', 'why-isnt-my-phone-ringing', 'ask-past-customers-for-google-reviews', 'how-to-follow-up-on-an-estimate', 'contractor-website-cost', 'roofing-website-cost', 'roofing-answering-service-cost'],
   'pest-control': ['best-crm-for-pest-control', 'pest-control-software-reviews', 'pest-control-online-booking', 'pest-control-review-management', 'local-services-ads-vs-google-ads', 'how-many-google-reviews-to-rank', 'workiz-google-reviews', 'answering-service-cost', 'pest-control-website-cost', 'pest-control-answering-service-cost'],
-  electricians: ['best-crm-for-electricians', 'electrical-contractor-software-reviews', 'electrician-marketing-company', 'google-business-profile-suspended-electrician', 'electrician-review-management', 'why-isnt-my-phone-ringing', 'local-services-ads-vs-google-ads', 'how-many-google-reviews-to-rank', 'ai-receptionist-cost', 'electrician-website-cost', 'electrician-answering-service-cost'],
+  electricians: ['best-crm-for-electricians', 'electrical-contractor-software-reviews', 'fieldpulse-reviews', 'electrician-marketing-company', 'google-business-profile-suspended-electrician', 'electrician-review-management', 'why-isnt-my-phone-ringing', 'local-services-ads-vs-google-ads', 'how-many-google-reviews-to-rank', 'ai-receptionist-cost', 'electrician-website-cost', 'electrician-answering-service-cost'],
   'deck-builders': ['best-crm-for-deck-builders', 'deck-builder-software-reviews', 'deck-builder-seo', 'fence-company-marketing-guide', 'contractor-seo-cost', 'how-to-rank-higher-on-google-maps'],
   landscaping: ['best-crm-for-landscapers', 'snow-removal-software-reviews', 'irrigation-company-software-reviews', 'lawn-care-software-reviews', 'landscaping-software-reviews', 'landscaping-reputation-management', 'how-to-rank-higher-on-google-maps', 'landscaping-website-cost', 'landscaping-answering-service-cost', 'ask-past-customers-for-google-reviews'],
   painting: ['best-crm-for-painters', 'painting-contractor-software-reviews', 'house-painting-leads', 'painting-contractor-seo', 'painting-company-reputation-management', 'how-to-rank-higher-on-google-maps', 'painting-contractor-website-cost', 'ask-past-customers-for-google-reviews'],

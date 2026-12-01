@@ -603,6 +603,20 @@
 .growth-prose .cost-bar-value { color: var(--color-ink); font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
 .growth-prose .cost-bars-note { margin: 0.9rem 0 0; color: var(--color-muted); font-size: 0.85rem; line-height: 1.5; }
 
+/* Job-stage strip (e.g. /guides/fieldpulse-reviews): solid = what job software runs, dashed = where new jobs come from.
+   Stacks on phones, one row of seven on wide screens. Theme tokens only. */
+.growth-prose .job-flow { padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .job-flow-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose ol.job-flow-steps { display: grid; gap: 0.5rem; margin: 0; padding: 0; list-style: none; counter-reset: jobstep; }
+.growth-prose ol.job-flow-steps li { margin: 0; padding: 0.6rem 0.75rem; border-radius: 0.7rem; counter-increment: jobstep; }
+.growth-prose ol.job-flow-steps li::before { content: counter(jobstep); display: inline-block; margin-right: 0.4rem; color: var(--color-primary); font-weight: 800; }
+.growth-prose .job-flow-steps .is-core { border: 2px solid var(--color-primary); background: var(--color-primary-soft); }
+.growth-prose .job-flow-steps .is-gap { border: 2px dashed color-mix(in oklab, var(--color-primary) 45%, var(--color-line)); background: var(--color-bg, transparent); }
+.growth-prose .job-flow-step { color: var(--color-ink); font-weight: 700; font-size: 0.95rem; }
+.growth-prose .job-flow-note { display: block; margin-top: 0.2rem; color: var(--color-muted); font-size: 0.8rem; line-height: 1.35; }
+.growth-prose .job-flow-note-all { margin: 0.9rem 0 0; color: var(--color-muted); font-size: 0.85rem; line-height: 1.5; }
+@media (min-width: 900px) { .growth-prose ol.job-flow-steps { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+
 /* Example audit report screenshots on /free-google-maps-audit */
 .audit-shot a { display: block; background: var(--color-surface-2); border-bottom: 1px solid var(--color-line); }
 .audit-shot img { display: block; width: 100%; height: auto; max-height: 34rem; object-fit: cover; object-position: top; }
