@@ -44,6 +44,7 @@ import { guidesGsc3 } from "./guidesGsc3.mjs";
 import { guidesGsc2 } from "./guidesGsc2.mjs";
 import { guidesGsc1 } from "./guidesGsc1.mjs";
 import { guidesAi, AI_TRADE_GUIDES } from "./guidesAi.mjs";
+import { batchCombos, batchGuides, batchGuideMeta } from "./batch/index.mjs";
 import { guides14 } from "./guides14.mjs";
 import { guides15 } from "./guides15.mjs";
 import { guides12 } from "./guides12.mjs";
@@ -123,13 +124,14 @@ export const serviceTopics = serviceTopicsRaw as Record<string, string>;
 
 export const trades: Trade[] = withPrices(toGuides([...trades1, ...trades2])) as Trade[];
 export const services: Service[] = withPrices(toGuides([...servicesRaw, ...services2, ...services3])) as Service[];
+const BATCH_META = batchGuideMeta as Record<string, { topics: string[]; trade?: string }>;
 // AI answering guides (guidesAi.mjs) carry their own topics and trade-page placement, so architecture.mjs stays untouched.
 const AI_GUIDE_TOPICS: Record<string, string[]> = Object.fromEntries(
   (guidesAi as { slug: string }[]).map((g) => [g.slug, g.slug.startsWith("best-") ? ["calls", "trades"] : ["calls"]]),
 );
-export const guides: Guide[] = (withPrices(toGuides([...guidesSw1, ...guidesSw2, ...guidesSw3, ...guidesSw4, ...guidesSw5, ...guidesSw6, ...guidesSw7, ...guidesSw8, ...guidesSw9, ...guidesSw10, ...guidesGsc1, ...guidesGsc2, ...guidesGsc3, ...guidesGsc4, ...guidesGsc5, ...guidesGsc6, ...guidesGsc7, ...guidesGsc8, ...guidesGsc9, ...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi])) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
+export const guides: Guide[] = (withPrices(toGuides([...guidesSw1, ...guidesSw2, ...guidesSw3, ...guidesSw4, ...guidesSw5, ...guidesSw6, ...guidesSw7, ...guidesSw8, ...guidesSw9, ...guidesSw10, ...guidesGsc1, ...guidesGsc2, ...guidesGsc3, ...guidesGsc4, ...guidesGsc5, ...guidesGsc6, ...guidesGsc7, ...guidesGsc8, ...guidesGsc9, ...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi, ...batchGuides])) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
   ...g,
-  topics: (guideTopics as Record<string, string[]>)[g.slug] ?? AI_GUIDE_TOPICS[g.slug] ?? ["trades"],
+  topics: (guideTopics as Record<string, string[]>)[g.slug] ?? AI_GUIDE_TOPICS[g.slug] ?? BATCH_META[g.slug]?.topics ?? ["trades"],
 })) as Guide[];
 export const results: Result[] = toGuides(resultsRaw) as Result[];
 
@@ -141,11 +143,21 @@ export const getResult = (slug: string) => results.find((r) => r.slug === slug);
 export const guidesInTopic = (topic: string, except?: string) =>
   guides.filter((g) => g.topics.includes(topic) && g.slug !== except);
 
+/** The trade a batch guide was written for (e.g. the "rank higher on Google Maps for roofers" guide), if any. */
+export function tradeForGuide(guideSlug: string): Trade | undefined {
+  const t = BATCH_META[guideSlug]?.trade;
+  return t ? trades.find((x) => x.slug === t) : undefined;
+}
+
 export function guidesForTrade(slug: string): Guide[] {
   const base = (tradeGuidesRaw as Record<string, string[]>)[slug] ?? (defaultTradeGuidesRaw as string[]);
   // Put the trade's "best AI answering service" guide just before its answering-service cost guide (or at the end).
   const ai = (AI_TRADE_GUIDES as Record<string, string>)[slug];
   const list = [...base];
+  // Batch guides written for this trade (ranking, reviews) go right after the first featured guide.
+  const extra = Object.entries(BATCH_META).filter(([g, m]) => m.trade === slug && !list.includes(g)).map(([g]) => g)
+    .sort((a, b) => Number(b.startsWith("how-to-rank")) - Number(a.startsWith("how-to-rank")));
+  list.splice(Math.min(1, list.length), 0, ...extra);
   if (ai && !list.includes(ai)) {
     const at = list.findIndex((s) => s.endsWith("-answering-service-cost"));
     list.splice(at === -1 ? list.length : at, 0, ai);
@@ -202,7 +214,7 @@ export interface Combo {
   trade: string; service: string; path: string; title: string; description: string; h1: string; lede: string;
   why: string; tactics: Pair[]; faq: Pair[];
 }
-export const combos = withPrices([...combos1, ...combos2, ...combos3]) as Combo[];
+export const combos = withPrices([...combos1, ...combos2, ...combos3, ...batchCombos]) as Combo[];
 export const getCombo = (trade: string, service: string) => combos.find((c) => c.trade === trade && c.service === service);
 export const combosForTrade = (trade: string) => combos.filter((c) => c.trade === trade);
 export const combosForService = (service: string) => combos.filter((c) => c.service === service);

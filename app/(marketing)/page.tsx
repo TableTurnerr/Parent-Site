@@ -21,6 +21,7 @@ import { HomeDoneForYou } from "@/app/components/growth/HomeSections";
 import AiAnsweringDemo from "@/app/components/growth/AiAnsweringDemo";
 import HowItWorksFlow, { type FlowStep } from "@/app/components/growth/HowItWorksFlow";
 import { growthSite } from "@/app/lib/growth";
+import { AuditPreview, MapPackShare, RankLevers } from "@/app/components/visuals/RankVisuals";
 
 export const metadata: Metadata = {
   // Absolute title so the root "%s | TableTurnerr" template doesn't double-brand
@@ -492,9 +493,12 @@ export default function HomePage() {
       <TrustMarquee />
       {/* Problem, then the full done-for-you program + free audit, then proof, then the software story. */}
       <Problem />
+      <section className="section"><div className="container-tt"><MapPackShare query="roofer near me" /></div></section>
+      <section className="section bg-surface"><div className="container-tt"><RankLevers /></div></section>
       <HomeDoneForYou />
       <HomeResult />
       <BookCallBand />
+      <section className="section"><div className="container-tt"><AuditPreview /></div></section>
       <Features />
       <How />
       <Industries />
