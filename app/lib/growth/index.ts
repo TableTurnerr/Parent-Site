@@ -24,6 +24,7 @@ import { guides19 } from "./guides19.mjs";
 import { guides20 } from "./guides20.mjs";
 import { guides21 } from "./guides21.mjs";
 import { guidesCrm } from "./guidesCrm.mjs";
+import { guidesAi, AI_TRADE_GUIDES } from "./guidesAi.mjs";
 import { guides14 } from "./guides14.mjs";
 import { guides15 } from "./guides15.mjs";
 import { guides12 } from "./guides12.mjs";
@@ -103,9 +104,13 @@ export const serviceTopics = serviceTopicsRaw as Record<string, string>;
 
 export const trades: Trade[] = withPrices(toGuides([...trades1, ...trades2])) as Trade[];
 export const services: Service[] = withPrices(toGuides([...servicesRaw, ...services2, ...services3])) as Service[];
-export const guides: Guide[] = (withPrices(toGuides([...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3])) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
+// AI answering guides (guidesAi.mjs) carry their own topics and trade-page placement, so architecture.mjs stays untouched.
+const AI_GUIDE_TOPICS: Record<string, string[]> = Object.fromEntries(
+  (guidesAi as { slug: string }[]).map((g) => [g.slug, g.slug.startsWith("best-") ? ["calls", "trades"] : ["calls"]]),
+);
+export const guides: Guide[] = (withPrices(toGuides([...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi])) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
   ...g,
-  topics: (guideTopics as Record<string, string[]>)[g.slug] ?? ["trades"],
+  topics: (guideTopics as Record<string, string[]>)[g.slug] ?? AI_GUIDE_TOPICS[g.slug] ?? ["trades"],
 })) as Guide[];
 export const results: Result[] = toGuides(resultsRaw) as Result[];
 
@@ -118,7 +123,14 @@ export const guidesInTopic = (topic: string, except?: string) =>
   guides.filter((g) => g.topics.includes(topic) && g.slug !== except);
 
 export function guidesForTrade(slug: string): Guide[] {
-  const list = (tradeGuidesRaw as Record<string, string[]>)[slug] ?? (defaultTradeGuidesRaw as string[]);
+  const base = (tradeGuidesRaw as Record<string, string[]>)[slug] ?? (defaultTradeGuidesRaw as string[]);
+  // Put the trade's "best AI answering service" guide just before its answering-service cost guide (or at the end).
+  const ai = (AI_TRADE_GUIDES as Record<string, string>)[slug];
+  const list = [...base];
+  if (ai && !list.includes(ai)) {
+    const at = list.findIndex((s) => s.endsWith("-answering-service-cost"));
+    list.splice(at === -1 ? list.length : at, 0, ai);
+  }
   return list.map(getGuide).filter((g): g is Guide => Boolean(g));
 }
 
