@@ -96,7 +96,7 @@ export const services = [
     steps: [
       ['Audit', 'We compare your profile to the top 3 in your area and find the gaps.'],
       ['Fix', 'Categories, services, description, photos and service areas updated in the first two weeks.'],
-      ['Maintain', 'Ongoing photos, posts and review replies, with monthly ranking checks across your area.'],
+      ['Maintain', 'Ongoing photos, posts and review replies, so the profile stays active and up to date.'],
     ],
     deepDive: `
 <h2>Why the map pack matters so much</h2>
@@ -124,7 +124,7 @@ export const services = [
       ['Connected to your software', 'Requests trigger when a job is marked complete in Jobber, Housecall Pro, ServiceTitan, Workiz, or our CRM.'],
       ['Past-customer campaign', 'A one-time, polite request to customers from the last couple of years. Often the fastest way to close a review gap.'],
       ['Messages that sound like you', 'Short, personal texts written in your voice, with one gentle reminder for people who don\'t respond.'],
-      ['Every platform that matters', 'Google first, plus Facebook, Yelp or Angi where they matter for your trade.'],
+      ['Straight to Google', 'Every request goes to your Google review page, the reviews that help you show up on the map. No gating, no detours.'],
       ['Replies handled', 'Thoughtful owner-style replies to every review, positive or negative.'],
       ['Policy-safe', 'Everyone gets asked, not just happy customers, and no incentives. That keeps your profile safe.'],
     ],
