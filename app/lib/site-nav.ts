@@ -82,6 +82,7 @@ export const TRADE_LINKS: NavItem[] = [
 export const RESOURCE_LINKS: NavItem[] = [
   { label: "Guides", href: "/guides", desc: "Reviews, CRM, Google Maps and follow-up, explained" },
   { label: "Free tools", href: "/tools", desc: "Calculators, templates and a review QR maker" },
+  { label: "Best CRM by trade", href: "/guides/best-crm-by-trade", desc: "Which CRM fits your trade, and why" },
   { label: "Glossary", href: "/glossary", desc: "Marketing and software words in plain English" },
   { label: "Client results", href: "/results", desc: "Real numbers from real clients" },
   { label: "Podcast", href: "https://www.youtube.com/@TableTurnerr", desc: "Owners on how they grew, on YouTube" },
