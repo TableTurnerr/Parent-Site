@@ -50,7 +50,7 @@ export const services = [
       ['AI visibility check', 'We ask ChatGPT, Claude, Gemini, Grok, Meta AI and Perplexity who they recommend for your trade and town, and show you who gets named instead of you.'],
       ['Answer-first pages', 'Service and FAQ pages that answer the exact questions homeowners ask, in plain sentences an assistant can quote: what you do, where, how fast and what it costs.'],
       ['Consistent business facts everywhere', 'Your name, phone, services, hours and service area made identical on your site, Google, Bing Places, Apple Business Connect, Yelp, Facebook and the directories AI assistants read.'],
-      ['Reviews that say something', 'Review requests after every job, so you get recent, detailed reviews on Google and the other sites assistants check.'],
+      ['Reviews that say something', 'A Google review request after every job, so you keep getting recent, detailed Google reviews that assistants read and quote.'],
       ['Schema and crawler access', 'LocalBusiness, Service and FAQ markup, a clean sitemap and llms.txt, and making sure AI search crawlers (OAI-SearchBot, PerplexityBot, Claude-SearchBot, Bingbot) are not blocked.'],
       ['Mentions on other sites', 'Getting you listed and mentioned where assistants look for "best of" answers: local directories, trade associations, supplier and manufacturer dealer pages, and local news.'],
     ],
@@ -96,7 +96,7 @@ export const services = [
     steps: [
       ['Audit', 'We compare your profile to the top 3 in your area and find the gaps.'],
       ['Fix', 'Categories, services, description, photos and service areas updated in the first two weeks.'],
-      ['Maintain', 'Ongoing photos, posts and review replies, with monthly ranking checks across your area.'],
+      ['Maintain', 'Ongoing photos, posts and review replies, so the profile stays active and up to date.'],
     ],
     deepDive: `
 <h2>Why the map pack matters so much</h2>
@@ -124,7 +124,7 @@ export const services = [
       ['Connected to your software', 'Requests trigger when a job is marked complete in Jobber, Housecall Pro, ServiceTitan, Workiz, or our CRM.'],
       ['Past-customer campaign', 'A one-time, polite request to customers from the last couple of years. Often the fastest way to close a review gap.'],
       ['Messages that sound like you', 'Short, personal texts written in your voice, with one gentle reminder for people who don\'t respond.'],
-      ['Every platform that matters', 'Google first, plus Facebook, Yelp or Angi where they matter for your trade.'],
+      ['Straight to Google', 'Every request goes to your Google review page, the reviews that help you show up on the map. No gating, no detours.'],
       ['Replies handled', 'Thoughtful owner-style replies to every review, positive or negative.'],
       ['Policy-safe', 'Everyone gets asked, not just happy customers, and no incentives. That keeps your profile safe.'],
     ],
@@ -173,7 +173,9 @@ export const services = [
 <h2>Your domain, your asset</h2>
 <p>We build your site on your own domain, so every link and ranking you earn belongs to your business. If you ever leave us, the site and domain stay yours.</p>
 <h2>Redesigning an existing site?</h2>
-<p>Redesigns can lose rankings if old URLs aren\'t redirected properly. We map every existing page to its new home before launch so you keep what you\'ve earned.</p>`,
+<p>Redesigns can lose rankings if old URLs aren\'t redirected properly. We map every existing page to its new home before launch so you keep what you\'ve earned.</p>
+<h2>Not sure your site needs work?</h2>
+<p>Score it yourself first with our <a href="/guides/contractor-website-assessment">25-point contractor website assessment</a>. It takes about 30 minutes on your phone and shows which fixes matter most.</p>`,
     faq: [
       ['Do I own the website?', 'Yes. It\'s on your domain, and you own the content.'],
       ['How long does a build take?', 'Usually a few weeks, depending on how many services and areas you cover and how quickly we get photos.'],

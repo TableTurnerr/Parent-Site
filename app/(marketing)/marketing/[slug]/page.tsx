@@ -8,8 +8,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import JsonLd from "@/app/components/site/JsonLd";
+import TopicScene from "@/app/components/visuals/TopicScene";
+import StepPath from "@/app/components/visuals/StepPath";
+import IconCardGrid from "@/app/components/visuals/IconCardGrid";
+import ProofStats from "@/app/components/visuals/ProofStats";
+import { AuditPreview, MapPackShare, RankLevers } from "@/app/components/visuals/RankVisuals";
 import {
-  AuditBand, CardGrid, FaqSection, Glance, GrowthHero, GuideCards, Html, SectionHead, TradeChips, faqSchemaItems,
+  FaqSection, Glance, GrowthHero, GuideCards, Html, SectionHead, TradeChips, faqSchemaItems,
 } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
 import { AUDIT_PATH, FSM, combosForTrade, getTrade, guidesForTrade, plain, servicesForTrade, trades, withToc } from "@/app/lib/growth";
@@ -54,7 +59,9 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         ]}
       />
 
-      <GrowthHero crumbs={[["/", "Home"], ["/marketing", "Marketing by trade"], [t.path, t.name]]} eyebrow={`${t.name} marketing`} h1={t.h1} lede={t.lede} />
+      <GrowthHero crumbs={[["/", "Home"], ["/marketing", "Marketing by trade"], [t.path, t.name]]} eyebrow={`${t.name} marketing`} h1={t.h1} lede={t.lede}
+        aside={<TopicScene topic="maps" title={`${t.name} marketing`} query={t.searches.slice(0, 3)} />}
+      />
 
       <Glance
         rows={[
@@ -69,12 +76,13 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         ]}
       />
       <ClientLogoStrip />
+      <ProofStats />
       <TradeProof trade={t.slug} tradeName={softLower(t.name)} />
 
       <section className="section">
         <div className="container-tt">
           <SectionHead title={plain(t.problemHeading)} intro={t.problemIntro} />
-          <CardGrid items={t.problems} />
+          <IconCardGrid items={t.problems} tone="problem" />
         </div>
       </section>
 
@@ -89,9 +97,16 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </section>
 
       <section className="section">
+        <div className="container-tt"><MapPackShare query={t.searches[0]} /></div>
+      </section>
+      <section className="section bg-surface">
+        <div className="container-tt"><RankLevers trade={t.plural} /></div>
+      </section>
+
+      <section className="section">
         <div className="container-tt">
           <SectionHead title={`Our plan for ${t.plural}`} intro={t.planIntro} />
-          <CardGrid items={t.plan} numbered cols={2} />
+          <StepPath items={t.plan} label={`Our plan for ${t.plural}, step by step`} />
           {combosForTrade(t.slug).length > 0 && (
             <>
               <h3 className="mt-12 text-lg font-bold text-ink">{t.name} marketing, service by service</h3>
@@ -114,7 +129,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </section>
 
       <BookCallBand title={`Want to talk through the plan for your ${softLower(t.name)} business? Book 15 minutes`} />
-      <AuditBand title={t.ctaTitle} />
+      <section className="section bg-surface"><div className="container-tt"><AuditPreview trade={softLower(t.name)} query={t.searches[0]} /></div></section>
       <FaqSection faq={t.faq} />
       <CallNowBand />
 

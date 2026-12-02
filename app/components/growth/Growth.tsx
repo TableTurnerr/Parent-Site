@@ -5,13 +5,22 @@ import Accordion from "@/app/components/site/Accordion";
 import JsonLd from "@/app/components/site/JsonLd";
 import VideoPlayer from "@/app/components/growth/VideoPlayer";
 import { vslSchema } from "@/app/lib/growth/video";
+import { topicIcon } from "@/app/components/visuals/icons";
 import type { Client } from "@/app/lib/growth/clients";
 import type { Tool } from "@/app/lib/growth/tools";
 import { AUDIT_PATH, growthSite, plain, topics, trades, type Guide, type Link3, type Pair } from "@/app/lib/growth";
 
+/** Visual touches for content-file HTML: "1. Step" headings get a number badge, and tables get a scrolling frame. */
+export function decorateProse(html: string): string {
+  return html
+    .replace(/<h2([^>]*)>\s*(\d{1,2})\.\s+/g, '<h2$1><span class="h2-num">$2</span>')
+    .replace(/<table/g, '<div class="table-scroll"><table')
+    .replace(/<\/table>/g, "</table></div>");
+}
+
 /** Trusted, first-party HTML from app/lib/growth content files. */
 export function Html({ html, className = "" }: { html: string; className?: string }) {
-  return <div className={`growth-prose ${className}`} dangerouslySetInnerHTML={{ __html: html }} />;
+  return <div className={`growth-prose ${className}`} dangerouslySetInnerHTML={{ __html: decorateProse(html) }} />;
 }
 
 /** Inline HTML (headings/ledes in the content files contain entities and the odd tag). */
@@ -123,14 +132,26 @@ export function SectionHead({ eyebrow, title, intro }: { eyebrow?: string; title
 export function GuideCards({ list }: { list: Guide[] }) {
   return (
     <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-      {list.map((g) => (
-        <Link key={g.slug} href={g.path} className="card card-hover group flex h-full flex-col p-6">
-          <span className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">{topics[g.topics[0]]?.name}</span>
-          <InlineHtml as="p" html={g.h1} className="mt-2 text-lg font-bold text-ink" />
-          <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-soft">{g.description}</p>
-          <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">Read the guide <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
-        </Link>
-      ))}
+      {list.map((g) => {
+        const Icon = topicIcon(g.topics[0]);
+        return (
+          <Link key={g.slug} href={g.path} className="card card-hover group relative flex h-full flex-col overflow-hidden p-6">
+            <span aria-hidden className="tt-band absolute inset-x-0 top-0 h-1 origin-left scale-x-[0.18] transition-transform duration-300 group-hover:scale-x-100" />
+            <span className="flex items-center gap-2.5">
+              <span aria-hidden className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-primary-soft text-primary transition-colors group-hover:bg-primary group-hover:text-primary-ink">
+                <Icon className="h-4 w-4" />
+              </span>
+              <span className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">{topics[g.topics[0]]?.name}</span>
+            </span>
+            <InlineHtml as="p" html={g.h1} className="mt-3 text-lg font-bold text-ink" />
+            <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-soft">{g.description}</p>
+            <span className="mt-5 flex items-center justify-between gap-3 text-sm font-semibold text-primary">
+              <span className="inline-flex items-center gap-1">Read the guide <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
+              <span className="text-xs font-medium text-muted">{g.readMinutes} min</span>
+            </span>
+          </Link>
+        );
+      })}
     </div>
   );
 }

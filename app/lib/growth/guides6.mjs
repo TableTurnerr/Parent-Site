@@ -5,6 +5,9 @@ const DATE = "2026-11-25";
 const HL = (id, text) => `<a href="https://help.gohighlevel.com/support/solutions/articles/${id}" rel="noopener">${text}</a>`;
 const GOOGLE_REVIEWS = `<a href="https://support.google.com/contributionpolicy/answer/7400114" rel="noopener">Google's review policy</a>`;
 const FTC = `<a href="https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers" rel="noopener">the FTC's questions and answers</a>`;
+// Added 2026-11-30 (Search Console + AI-citation refresh): vendor booking/payment facts read that day on Jobber, Housecall Pro,
+// ServiceTitan, Stripe and Square help/pricing pages; short-code wording from Twilio's blog.
+const A_TWILIO_BLOG = `<a href="https://www.twilio.com/blog/which-is-best-for-my-us-messaging-strategy" rel="noopener">Twilio's guide to US number types</a>`;
 
 export const guides6 = [
   {
@@ -145,9 +148,9 @@ export const guides6 = [
   {
     slug: "crm-vs-field-service-software",
     path: "/guides/crm-vs-field-service-software",
-    title: "CRM vs Field Service Software: What's the Difference?",
-    description: "CRM or field service software? What each one does for a home-service business, where they overlap, and six questions that tell you which to buy first.",
-    h1: "CRM vs field service software: which do you need first?",
+    title: "Field Service Management Software vs CRM: Which First?",
+    description: "Field service management software or a CRM? What each does for a home-service business, where they overlap, and six questions that tell you which to buy first.",
+    h1: "Field service management software vs CRM: which do you need first?",
     lede: "A CRM looks after people. Field-service software looks after jobs. Vendors blur the line, so here's the difference in plain words and six questions to settle it.",
     eyebrow: "Choosing software", readMinutes: 3, article: { date: DATE },
     ctaTitle: "Tell us what's slipping. We'll say which one.",
@@ -177,7 +180,9 @@ export const guides6 = [
 <h2>Do you need both?</h2>
 <p>Often, after a while. The rule that keeps it sane: one system owns the schedule and the invoice, the other owns the conversation, and they share the customer. Check what syncs before you pay.</p>
 <h2>Examples</h2>
-<p>Field service: Jobber, Housecall Pro, Workiz, ServiceTitan. CRM and marketing: HighLevel-based systems such as ours. General sales CRMs such as HubSpot suit long commercial sales. More help: <a href="/guides/best-crm-for-home-service-business">how to choose a CRM</a>, <a href="/guides/gohighlevel-vs-jobber">GoHighLevel vs Jobber</a>.</p>`,
+<p>Field service: Jobber, Housecall Pro, Workiz, ServiceTitan. CRM and marketing: HighLevel-based systems such as ours. General sales CRMs such as HubSpot suit long commercial sales. More help: <a href="/guides/best-crm-for-home-service-business">how to choose a CRM</a>, <a href="/guides/gohighlevel-vs-jobber">GoHighLevel vs Jobber</a>, and <a href="/guides/best-crm-by-trade">the best CRM for your trade</a>.</p>
+<h2>Want both without running both?</h2>
+<p>Keep the job software you have. We set up a HighLevel (GoHighLevel) CRM around it with missed-call text-back, 24/7 AI answering, estimate follow-up, Google review requests and seasonal campaigns, and connect it to <a href="/integrations/jobber">Jobber</a>, <a href="/integrations/housecall-pro">Housecall Pro</a> or most other tools through Zapier or Make. It costs {{PRICE:crm}}. Call us or book a call and we'll tell you which half you need first.</p>`,
     faq: [
       ["Is field service software a CRM?", "It includes a customer list and history, so it covers part of a CRM. It usually does less to follow up leads and past customers."],
       ["Is Jobber a CRM or field service software?", "Field-service software with a client manager built in."],
@@ -272,11 +277,11 @@ export const guides6 = [
   {
     slug: "book-online-button-on-google",
     path: "/guides/book-online-button-on-google",
-    title: "How to Get the Book Online Button on Google (2026)",
-    description: "How to add a booking link or Book online button to your Google Business Profile, why the button may not show, and what to use if you're a contractor.",
-    h1: "How to get the Book online button on Google",
-    lede: "Google has two kinds of booking link, and only one is the big button. Here's how to add each to your Business Profile, and what to do if yours doesn't show.",
-    eyebrow: "Google Business Profile", readMinutes: 2, article: { date: DATE },
+    title: "Book Online Button on Google: Jobber, Housecall Pro + More",
+    description: "How to get the Book Online button on your Google profile: setup through Jobber, Housecall Pro or ServiceTitan, your own link, and why it may not show.",
+    h1: "How to get the Book Online button on Google (with Jobber, Housecall Pro or your own link)",
+    lede: "To get the Book Online button on Google, connect your Business Profile to a booking provider Google works with, such as Jobber or Housecall Pro, or add your own booking link under Bookings on the profile. The provider route gives you the button; your own link shows as a plain link. Here's how to set up each, and what to do if yours doesn't show.",
+    eyebrow: "Google Business Profile", readMinutes: 5, article: { date: DATE, updated: "2026-11-30" },
     ctaTitle: "We'll set up the page and the link.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> in your Google Business Profile, open Bookings. Choose a supported provider to be eligible for the button, or add your own link to show a plain booking link. Google says provider bookings can take up to a week to appear.</p></div>
@@ -294,9 +299,31 @@ export const guides6 = [
 <li>Save, and test it on a phone.</li>
 </ol>
 <p>It shows as a link, not the blue button. For most contractors it does the job. Steps: <a href="https://support.google.com/business/answer/6218037" rel="noopener">manage your local business links</a>.</p>
+<h2>Book Online button with Jobber</h2>
+<p>Per <a href="https://help.getjobber.com/en/articles/jobber-and-google-business-profiles/" rel="noopener">Jobber's help article on Google Business Profiles</a> (read November 30, 2026), Book Online is available on all Jobber plans:</p>
+<ol>
+<li>In Jobber, go to Marketing, then More, then Google Profile, and connect the Google account that manages your profile.</li>
+<li>In Company Settings, make sure your address, phone number and website match your Google Business Profile exactly. Pick the address from the suggestions so it matches Google Maps.</li>
+<li>Turn on "Help clients find my business."</li>
+<li>Jobber links your default request form. To use a booking form instead, open that form's settings and choose it for Google Business Profile.</li>
+</ol>
+<p>Jobber says the button usually shows within 72 hours, and bookings land on your Jobber schedule.</p>
+<h2>Book Online button with Housecall Pro</h2>
+<p>Per <a href="https://help.housecallpro.com/en/articles/8234776-reserve-with-google-integration" rel="noopener">Housecall Pro's Reserve with Google article</a> (read November 30, 2026), the integration is free:</p>
+<ol>
+<li>Make sure your Google Business Profile is verified and active.</li>
+<li>In Housecall Pro, open the Google settings under Online Booking and enable Reserve with Google, then sign in with the Google account tied to your profile.</li>
+<li>Match your business name, phone and address in Housecall Pro to your Google listing.</li>
+<li>Remove any "preferred links" on your profile. Housecall Pro says they block the button, and that it should appear within 24 hours after you fix them.</li>
+</ol>
+<p>Housecall Pro also says service-area businesses without a listed address won't connect automatically, and its support team can match the account by hand.</p>
+<h2>ServiceTitan and other software</h2>
+<p>ServiceTitan's help center has its own <a href="https://help.servicetitan.com/docs/set-up-the-reserve-with-google-integration-1" rel="noopener">Reserve with Google setup article</a>. For Workiz or anything else, check the software's help center for "Reserve with Google" or "Google booking." If it isn't there, use your own link (Option 2). If you'd rather not deal with any of this, our <a href="/services/online-booking">online booking setup</a> builds the booking page and adds the link to your profile.</p>
 <h2>If it doesn't show</h2>
 <ul>
 <li>The profile isn't verified, or a recent change is under review.</li>
+<li>Your name, phone or address in the booking software doesn't exactly match the Google profile.</li>
+<li>A preferred or custom link on the profile is taking the button's place.</li>
 <li>Your category doesn't support bookings.</li>
 <li>A provider you used before still holds the link. Ask them to remove it.</li>
 <li>It has been less than a week.</li>
@@ -308,16 +335,19 @@ export const guides6 = [
       ["Is the Google booking button free?", "Google doesn't charge for the link. Your booking provider may charge for its software."],
       ["Why did my booking button disappear?", "Common reasons are a change at the provider, a profile under review or a category change. Check Bookings on the profile, then ask the provider."],
       ["Can contractors use Google booking?", "Yes, with a link on the profile. Local Services Ads also has its own booking option in some categories."],
+      ["How do I add a Book Online button to Google with Jobber?", "Connect your Google account in Jobber under Marketing, Google Profile, make your address, phone and website match Google exactly, and turn on Help clients find my business. Jobber says the button usually shows within 72 hours."],
+      ["How do I get the Google booking button with Housecall Pro?", "Enable Reserve with Google in Housecall Pro's online booking settings and sign in with the Google account tied to your profile. Match your name, phone and address, and remove any preferred links. Housecall Pro says the button should appear within 24 hours."],
+      ["Why doesn't the Book Online button show on my Google profile?", "The usual causes are an unverified profile, business details that don't match your booking software, a preferred link blocking it, or a category Google doesn't support for bookings. Give it the time your provider quotes before changing anything else."],
     ],
   },
   {
     slug: "text-to-pay-for-contractors",
     path: "/guides/text-to-pay-for-contractors",
-    title: "Text-to-Pay for Contractors: How It Works and What It Costs",
-    description: "Text-to-pay explained for home-service businesses: how customers pay from a text, what you need, fees, tap to pay, pay-later options and mistakes to avoid.",
-    h1: "Text-to-pay for contractors: how it works",
-    lede: "Text-to-pay sends the invoice as a text with a link. The customer taps, pays by card or bank, and you both get a receipt. Here's what you need and what to watch.",
-    eyebrow: "Getting paid", readMinutes: 3, article: { date: DATE },
+    title: "Text-to-Pay and Tap to Pay for Contractors: Fees and Setup",
+    description: "Text-to-pay invoicing and tap to pay for contractors: how customers pay from a text or a tap, the fees Stripe and Square list, and mistakes that cost money.",
+    h1: "Text-to-pay and tap to pay for contractors: how they work and what they cost",
+    lede: "Text-to-pay sends the invoice as a text with a secure link: the customer taps, pays by card or bank, and you both get a receipt. Expect a card fee of roughly 2.9% to 3.3% plus 30 cents per online payment on Stripe or Square's standard pricing (checked November 30, 2026), and much less for bank payments. Here's what you need, what it costs and how tap to pay fits in.",
+    eyebrow: "Getting paid", readMinutes: 5, article: { date: DATE, updated: "2026-11-30" },
     ctaTitle: "We'll set up invoices customers pay by text.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> you need a payment account (such as Stripe or Square), software that texts the invoice, and a registered business number. Expect a card fee on each payment. Bank payments usually cost less on big invoices.</p></div>
@@ -338,8 +368,17 @@ export const guides6 = [
 <tr><td>Pay later (Affirm, Klarna, Afterpay)</td><td>Mid-size one-time jobs</td><td>The provider decides who's approved, and your fee is higher</td></tr>
 <tr><td>Your own payment schedule</td><td>Projects</td><td>You carry the risk</td></tr>
 </table>
-<h2>What it costs</h2>
-<p>Three parts: the software, the texts, and the payment company's fee. Fees differ by method and change, so read the current page of the company you use and price a typical invoice. Passing card fees on to customers is restricted by card rules and some state laws.</p>
+<h2>What are text-to-pay fees?</h2>
+<p>Three parts: the software, the texts, and the payment company's fee. The payment fee is the big one. Here's what the two best-known payment companies list on their own pricing pages, checked November 30, 2026:</p>
+<table>
+<tr><th>Payment type</th><th><a href="https://stripe.com/pricing" rel="noopener">Stripe</a></th><th><a href="https://squareup.com/us/en/pricing" rel="noopener">Square</a></th></tr>
+<tr><td>Online card payment (what a text-to-pay link uses)</td><td>2.9% + 30¢</td><td>3.3% + 30¢ on Square Free, 2.9% + 30¢ on Square Plus</td></tr>
+<tr><td>In person (tap, dip or swipe)</td><td>2.7% + 5¢ with Stripe Terminal; Tap to Pay adds 10¢ per authorization</td><td>2.6% + 15¢ on Square Free, 2.5% + 15¢ on Square Plus</td></tr>
+<tr><td>Bank payment (ACH)</td><td>0.8%, capped at $5</td><td>Not shown on the page we read</td></tr>
+</table>
+<p>On a $500 repair, that's about $14.80 on Stripe's online card rate, $16.80 on Square Free's online rate, and $4 by bank payment on Stripe. On a $12,000 roof, a bank payment on Stripe still costs $5, against about $348 by card. That's why big invoices are worth sending with a bank option. Your job software may charge its own rates instead, so check its pricing page. Passing card fees on to customers is restricted by card rules and some state laws.</p>
+<h2>How does tap to pay work for contractors?</h2>
+<p>Tap to pay turns your phone into a card reader. The customer taps their card or phone wallet on the back of your phone, and the payment goes through your payment account. No separate reader to carry. You need a supported phone, a payment account that offers it and the app switched on. Use it when the customer is standing in the driveway, and text-to-pay when they're at work or the invoice comes later. Most crews end up using both.</p>
 <h2>Make it look safe</h2>
 <ul>
 <li>Text from the number the customer already knows.</li>
@@ -355,6 +394,9 @@ export const guides6 = [
       ["Is text-to-pay safe?", "The payment happens on the payment company's page, so you don't handle the card number. Send from a known number and name the job so customers trust it."],
       ["What do I need to start?", "A payment account, software that sends invoice links by text, and a business number registered for texting."],
       ["Can I let customers pay in installments?", "You can offer your own schedule, which means you carry the risk, or a pay-later provider that approves the customer and pays you."],
+      ["How much does text-to-pay cost per payment?", "On standard pricing checked November 30, 2026, Stripe lists 2.9% plus 30 cents for online card payments and Square lists 3.3% plus 30 cents on its free plan. Stripe lists bank payments at 0.8%, capped at $5. Your software and texting costs come on top."],
+      ["Do I need a card reader to take payments on site?", "Not always. Tap to pay lets a supported phone accept contactless cards and phone wallets through your payment account. Stripe lists 10 cents extra per Tap to Pay authorization on top of its in-person rate."],
+      ["Is text-to-pay cheaper than taking a card on site?", "Usually not. Online card rates are a little higher than in-person rates at both Stripe and Square. Text-to-pay wins on speed: you get paid before you leave, or the same day, instead of chasing a check."],
     ],
   },
   {
@@ -414,11 +456,11 @@ export const guides6 = [
   {
     slug: "a2p-10dlc-for-contractors",
     path: "/guides/a2p-10dlc-for-contractors",
-    title: "A2P 10DLC for Contractors: Do You Need to Register?",
-    description: "A2P 10DLC explained for home-service businesses: who has to register to text customers, what you need with or without an EIN, why it's rejected, and opt-outs.",
-    h1: "A2P 10DLC for contractors, in plain English",
-    lede: "If you text customers from software, US carriers want your business registered. It's a form, a small fee and a wait. Here's what you need and why applications get sent back.",
-    eyebrow: "Texting rules", readMinutes: 3, article: { date: DATE },
+    title: "A2P 10DLC for Contractors, Roofers, HVAC and Handymen",
+    description: "10DLC for roofers, HVAC, handyman and construction companies: who has to register to text customers, what you need, short code vs 10DLC, and rejections.",
+    h1: "A2P 10DLC for contractors, roofers, HVAC and handyman businesses, in plain English",
+    lede: "Yes, a roofer, HVAC company, handyman or construction company that texts customers from software on a local number needs A2P 10DLC registration, the same as any other US business. It's a form, a small fee and a wait. Here's what you need, which campaign type fits a home-service business, and why applications get sent back.",
+    eyebrow: "Texting rules", readMinutes: 5, article: { date: DATE, updated: "2026-11-30" },
     ctaTitle: "We handle texting registration for clients.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> texting customers from a normal 10-digit number through software needs A2P 10DLC registration. With an EIN you register as a business. Without one, there's a sole-proprietor route with lower limits. Your website needs a privacy policy and a form with clear consent wording. This is general information, not legal advice.</p></div>
@@ -430,6 +472,18 @@ export const guides6 = [
 <tr><td>From a toll-free number</td><td>A separate toll-free verification</td></tr>
 </table>
 <p>Your software may be doing it for you. Ask whose name the registration is in. It should be yours.</p>
+<h2>10DLC for roofers, HVAC, handyman and construction companies</h2>
+<p>The rules don't change by trade. What changes is what you text and whether it counts as marketing. Describe your real use honestly in the application, and keep the sample messages true to it.</p>
+<table>
+<tr><th>Trade</th><th>Typical texts</th><th>Watch out for</th></tr>
+<tr><td>Roofers</td><td>Inspection times, "crew arrives at 7am", insurance paperwork reminders, review requests</td><td>Storm-season blasts to bought lists. That's marketing without consent, and carriers filter it.</td></tr>
+<tr><td>HVAC</td><td>Tech on the way, maintenance reminders, missed-call text-back, estimate follow-ups</td><td>Tune-up promotions need marketing consent, kept separate from appointment texts.</td></tr>
+<tr><td>Handyman</td><td>Quotes, scheduling, photos of the finished job, invoices</td><td>Texting from a personal phone and then switching to software without registering the number.</td></tr>
+<tr><td>Construction and remodeling</td><td>Project updates, change orders, payment reminders, subcontractor scheduling</td><td>Texts to subs and suppliers count too if they go out through software.</td></tr>
+</table>
+<p>Most home-service companies send a mix of service texts and the occasional promotion. If you'll do both, say so in the application, and only send promotions to people who agreed to them. Ready-to-use wording is in our <a href="/tools/missed-call-text-templates">missed-call text templates</a>, and the review-request side is covered in <a href="/guides/ask-past-customers-for-google-reviews">how to ask past customers for reviews</a>.</p>
+<h2>Short code or 10DLC for a contractor?</h2>
+<p>A short code is a 5- or 6-digit number like the ones banks and pharmacies text from. ${A_TWILIO_BLOG} calls short codes "an exclusive and expensive option" best suited to urgent, high-volume notifications, and notes they don't have voice. For a contractor, that settles it: customers want to text and call the same local number they see on your truck and your Google profile. Use a registered 10DLC number, which can also take calls. Toll-free numbers are the other option, with their own verification.</p>
 <h2>EIN or no EIN?</h2>
 <p>If you have an EIN, use it. Twilio's documentation says <a href="https://www.twilio.com/docs/messaging/compliance/a2p-10dlc/direct-sole-proprietor-registration-overview" rel="noopener">a business with an EIN can't use the sole-proprietor route</a>, and that route allows one number per campaign.</p>
 <h2>What to have ready</h2>
@@ -458,16 +512,19 @@ export const guides6 = [
       ["Do I need A2P for a toll-free number?", "No. Toll-free numbers use a separate verification process."],
       ["Can I register without an EIN?", "Yes, as a sole proprietor, with lower limits. If you have an EIN you have to use the standard route."],
       ["How long does A2P registration take?", "From a few days to a few weeks, depending on reviews. Errors send it back to the start of the line."],
+      ["Do roofers and HVAC companies need 10DLC?", "Yes, if they text customers from a CRM, job software or phone system on a local 10-digit number. The rules are the same for every trade. Describe what you really send, such as appointment updates, estimates and review requests."],
+      ["Should a contractor use a short code instead of 10DLC?", "Almost never. Short codes are expensive, built for high-volume alerts and can't take calls. A registered local 10DLC number lets customers text and call the number they already know."],
+      ["Does a handyman texting from a personal phone need 10DLC?", "Texting one customer at a time from your own phone isn't A2P. Once you send through software, such as a CRM, invoicing app or missed-call text-back, the number needs to be registered."],
     ],
   },
   {
     slug: "is-review-gating-allowed",
     path: "/guides/is-review-gating-allowed",
     title: "Is Review Gating Allowed? What Google and the FTC Say",
-    description: "Review gating means asking only happy customers for public reviews. What Google's policy and the FTC rule say, what counts as gating, and what to do instead.",
+    description: "No: Google doesn't allow review gating, asking only happy customers for reviews. What the FTC rule says, what counts as gating, and templates to use instead.",
     h1: "Is review gating allowed? What Google and the FTC say",
-    lede: "\"How did we do? Great: leave a Google review. Not great: tell us privately.\" That's review gating. Google doesn't allow it, and the FTC may see it as deceptive. Here's the detail.",
-    eyebrow: "Review rules", readMinutes: 3, article: { date: DATE },
+    lede: "No. Review gating, sending only happy customers to Google and steering unhappy ones to private feedback, breaks Google's review policy, and the FTC says it may violate the FTC Act. \"How did we do? Great: leave a Google review. Not great: tell us privately\" is the classic example. Here's what counts, what doesn't, and wording you can use instead.",
+    eyebrow: "Review rules", readMinutes: 5, article: { date: DATE, updated: "2026-11-30" },
     ctaTitle: "We ask every customer, the same way.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> no, not on Google. ${GOOGLE_REVIEWS} prohibits selectively asking for positive reviews and discouraging negative ones. The FTC's 2024 rule doesn't name gating, but hiding or suppressing bad reviews can still break the law. Ask everyone and give everyone the same link.</p></div>
@@ -494,6 +551,12 @@ export const guides6 = [
 <li><strong>Reply to bad reviews well.</strong> Copy a <a href="/tools/review-response-templates">review response</a>.</li>
 <li><strong>Keep it steady.</strong> New reviews every month put one bad one in context.</li>
 </ol>
+<h2>A review request that isn't gating: wording to copy</h2>
+<p>The fix is simple: everyone gets the same message and the same Google link. You can still invite people to tell you about a problem, as long as that invitation goes to everyone and sits next to the review link, not in place of it.</p>
+<blockquote class="callout"><p>Hi [Name], it's [Your name] from [Company]. Thanks for having us out today. If you have a minute, we'd love an honest Google review: [link]. And if anything isn't right, just reply here and we'll fix it.</p></blockquote>
+<p>More versions are in our <a href="/tools/review-request-templates">review request templates</a> and <a href="/guides/ask-past-customers-for-google-reviews">how to ask past customers for Google reviews</a>.</p>
+<h2>What about incentives and staff contests?</h2>
+<p>They're a separate rule but break the same policy. A discount, raffle or gift card for a review isn't allowed, even if you offer it to everyone and even for an "honest" review. Details in <a href="/guides/can-you-incentivize-google-reviews">can you incentivize Google reviews</a>.</p>
 <h2>Check your software</h2>
 <p>Search its settings for "sentiment", "feedback first", "threshold" or "filter". If a low score hides the Google link, turn that off. Ours doesn't have it: <a href="/services/review-generation">how we ask for reviews</a>.</p>`,
     faq: [
@@ -501,6 +564,8 @@ export const guides6 = [
       ["Can you offer a discount for a Google review?", "No. Google doesn't allow any incentive for reviews, whether good or bad."],
       ["Can I ask unhappy customers to contact me first?", "You can invite everyone to contact you, as long as everyone also gets the same review link. You can't send only unhappy people elsewhere."],
       ["Can I run a staff contest for reviews?", "Be careful. Google's policy doesn't allow staff quotas or asking for reviews that mention particular people. Reward good work, not review counts."],
+      ["Is a 'how did we do?' survey before the review link allowed?", "Only if everyone gets the Google link no matter how they answer. If a low score hides the link or sends people to a private form instead, that's review gating."],
+      ["What happens if Google catches review gating?", "Google's policy says content that breaks it can be removed, and profiles can be restricted. You lose the reviews you gated for, and you risk more than that."],
     ],
   },
   {

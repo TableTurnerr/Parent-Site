@@ -183,9 +183,9 @@ export const ALT_META: Record<string, { metaTitle: string; metaDescription: stri
     metaDescription: "Thryv alternatives for home-service businesses: prices, renewal terms and what each includes, plus how to move your number, site and reviews.",
   },
   "gatherup-alternative": {
-    metaTitle: "13 GatherUp Alternatives for Home Services (2026)",
+    metaTitle: "13 GatherUp Alternatives (2026): Prices From $59/mo",
     metaDescription:
-      "13 GatherUp alternatives for contractors, from Jobber and Housecall Pro's built-in tools to NiceJob, Birdeye and done-for-you. Prices checked Nov 2026.",
+      "Comparing GatherUp alternatives? 13 review tools for contractors, published prices side by side: Jobber's built-in tools, NiceJob, Birdeye, done-for-you.",
   },
   "nicejob-alternative": {
     metaTitle: "13 NiceJob Alternatives for Home Services (2026)",
@@ -198,9 +198,9 @@ export const ALT_META: Record<string, { metaTitle: string; metaDescription: stri
       "13 Birdeye alternatives for home-service shops: flat-priced and done-for-you options, built-in job-software tools and DIY apps. Prices checked Nov 2026.",
   },
   "podium-alternative": {
-    metaTitle: "13 Podium Alternatives for Home Services (2026)",
+    metaTitle: "13 Podium Alternatives (2026): Prices From $59/mo",
     metaDescription:
-      "13 Podium alternatives for contractors, from built-in Jobber and Housecall Pro review tools to NiceJob, GatherUp and done-for-you. Checked Nov 2026.",
+      "Comparing Podium alternatives? 13 review tools for contractors with published prices side by side, from Jobber's built-in tools to NiceJob and done-for-you.",
   },
   "pulsem-alternative": {
     metaTitle: "13 PulseM Alternatives for Home Services (2026)",

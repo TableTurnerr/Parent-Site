@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import {
   MessageSquareText, Repeat2, Bot,
   Wrench, Home, Droplets, Zap, Check, ArrowRight, Plug,
-  BadgeCheck, EyeOff,
+  BadgeCheck, EyeOff, SearchX, PhoneMissed, CalendarX,
 } from "lucide-react";
 import PlainImage from "@/app/components/site/PlainImage";
 import Reveal from "@/app/components/site/Reveal";
@@ -15,11 +15,13 @@ import Accordion from "@/app/components/site/Accordion";
 import JsonLd from "@/app/components/site/JsonLd";
 import { generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
 import ProductBento from "@/app/components/site/ProductBento";
-import { CustomPricingBar, PlanCards, PricingNote } from "@/app/components/growth/PricingTiers";
+import { CustomPricingBar, PricingNote } from "@/app/components/growth/PricingTiers";
+import PricingExplorer from "@/app/components/growth/PricingExplorer";
 import { HomeDoneForYou } from "@/app/components/growth/HomeSections";
 import AiAnsweringDemo from "@/app/components/growth/AiAnsweringDemo";
 import HowItWorksFlow, { type FlowStep } from "@/app/components/growth/HowItWorksFlow";
 import { growthSite } from "@/app/lib/growth";
+import { AuditPreview, MapPackShare, RankLevers } from "@/app/components/visuals/RankVisuals";
 
 export const metadata: Metadata = {
   // Absolute title so the root "%s | TableTurnerr" template doesn't double-brand
@@ -118,9 +120,9 @@ function Stats() {
 
 /* ── Problem ────────────────────────────────────────────── */
 const PROBLEMS = [
-  { t: "Homeowners can't find you", b: "A thin Google profile, a website that doesn't rank and too few recent reviews, so the louder competitor gets the call." },
-  { t: "Leads slip through the cracks", b: "Calls go to voicemail while you're on a job, estimates never get a follow-up, and nobody tracks where leads went." },
-  { t: "Past customers forget you", b: "No tune-up reminders, no seasonal offers, no reason to call you back, so repeat work goes to whoever reached them first." },
+  { icon: SearchX, t: "Homeowners can't find you", b: "A thin Google profile, a website that doesn't rank and too few recent reviews, so the louder competitor gets the call." },
+  { icon: PhoneMissed, t: "Leads slip through the cracks", b: "Calls go to voicemail while you're on a job, estimates never get a follow-up, and nobody tracks where leads went." },
+  { icon: CalendarX, t: "Past customers forget you", b: "No tune-up reminders, no seasonal offers, no reason to call you back, so repeat work goes to whoever reached them first." },
 ];
 function Problem() {
   return (
@@ -132,8 +134,10 @@ function Problem() {
         </div>
         <Reveal className="mt-12 grid gap-5 md:grid-cols-3">
           {PROBLEMS.map((p) => (
-            <div key={p.t} className="card p-7">
-              <h3 className="text-lg font-bold text-ink">{p.t}</h3>
+            <div key={p.t} className="card relative overflow-hidden p-7">
+              <span aria-hidden className="tt-bad-band absolute inset-x-0 top-0 h-1" />
+              <span aria-hidden className="tt-bad-soft grid h-11 w-11 place-items-center rounded-xl"><p.icon className="h-5 w-5" /></span>
+              <h3 className="mt-5 text-lg font-bold text-ink">{p.t}</h3>
               <p className="mt-2.5 text-sm leading-relaxed text-ink-soft">{p.b}</p>
             </div>
           ))}
@@ -312,7 +316,7 @@ function Pricing() {
           </p>
         </div>
         <Reveal className="mt-12">
-          <PlanCards />
+          <PricingExplorer />
         </Reveal>
         <PricingNote />
         <CustomPricingBar />
@@ -489,9 +493,12 @@ export default function HomePage() {
       <TrustMarquee />
       {/* Problem, then the full done-for-you program + free audit, then proof, then the software story. */}
       <Problem />
+      <section className="section"><div className="container-tt"><MapPackShare query="roofer near me" /></div></section>
+      <section className="section bg-surface"><div className="container-tt"><RankLevers /></div></section>
       <HomeDoneForYou />
       <HomeResult />
       <BookCallBand />
+      <section className="section"><div className="container-tt"><AuditPreview /></div></section>
       <Features />
       <How />
       <Industries />

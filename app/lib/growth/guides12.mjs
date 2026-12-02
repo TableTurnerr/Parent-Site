@@ -37,11 +37,11 @@ export const guides12 = [
   {
     slug: "how-much-does-a-website-cost",
     path: "/guides/how-much-does-a-website-cost",
-    title: "How Much Does a Website Cost in 2026? (Real Prices)",
-    description: "Real 2026 website prices: AI builders, freelancers, agencies and done-for-you monthly plans compared, plus the hidden costs and what a site is actually for.",
-    h1: "How much does a website cost in 2026?",
-    lede: "There are four common ways to get a business website, and the prices run from a few dollars a month to tens of thousands up front. Here are real numbers for each, checked in November 2026, and how to tell which one fits a local service business.",
-    eyebrow: "Website costs", readMinutes: 7, article: { date: DATE },
+    title: "How Much Does a Website Cost? 2026 Prices and Packages",
+    description: "How much does a website cost? Builders run $12 to $49 a month, freelancers a few hundred dollars, agencies $3,000+. Package prices and monthly costs compared.",
+    h1: "How much does a website cost in 2026? Prices per month and package prices",
+    lede: "A small-business website costs about $12 to $49 a month on an AI or DIY builder, a few hundred dollars one time from a marketplace freelancer, usually $3,000 and up from an agency, or about $99 to several hundred dollars a month for a done-for-you package with hosting and edits included. Those are real prices checked in November 2026. Here's what each route includes, what it costs per month after launch, and which one fits a local service business.",
+    eyebrow: "Website costs", readMinutes: 9, article: { date: DATE, updated: "2026-11-30" },
     ctaTitle: "Want a website that brings in customers?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> an AI or DIY builder plan costs about $12 to $50 a month. A basic freelancer site from a marketplace is usually a few hundred dollars one time, and an agency build is a few thousand dollars and up. Done-for-you monthly plans that include hosting and edits started around $99 a month in our checks. The cheapest site isn't the best deal if nobody finds it, so price the work that brings customers, not just the pages.</p></div>
@@ -69,6 +69,33 @@ export const guides12 = [
 <tr><td>Best for</td><td>Brand-new or tiny budget, and you have time</td><td>A simple brochure site, mostly referral work</td><td>Larger companies with a custom brief</td><td>Owners who want the site to bring work without doing it themselves</td></tr>
 </tbody>
 </table>
+<h2>How much does a website cost per month?</h2>
+<p>After launch, every website has a monthly cost, even the "one-time" ones. Here's what you keep paying on each route:</p>
+<table>
+<thead><tr><th>Route</th><th>Typical monthly cost</th><th>What it covers</th></tr></thead>
+<tbody>
+<tr><td>AI or DIY builder</td><td>About $12 to $49</td><td>The builder plan and hosting. Email at your domain and paid apps are extra.</td></tr>
+<tr><td>Freelancer-built site</td><td>Hosting, plus whatever each edit costs</td><td>Usually only hosting. Changes are billed one at a time.</td></tr>
+<tr><td>Agency-built site</td><td>A care plan, often around $100 a month or more</td><td>Hosting, updates and a set amount of edits, depending on the plan.</td></tr>
+<tr><td>Done-for-you monthly package</td><td>About $99 to several hundred dollars</td><td>Design, hosting and edits in one fee. Some include marketing work.</td></tr>
+</tbody>
+</table>
+<p>On top of any route: a domain (the .com wholesale price is $10.97 a year, per ${DNW()}) and email at your domain (${GWS()} Business Starter was $7 per user a month on an annual plan). The agency care-plan figure is an example used in our three-year math below, not a quote. More detail in <a href="/guides/website-maintenance-cost">how much website maintenance costs</a>.</p>
+<h2>Website package prices: what's usually included</h2>
+<p>Most website companies sell packages instead of pricing page by page. When you compare website package pricing, line up what's actually in each one:</p>
+<table>
+<thead><tr><th>In the package?</th><th>Why it matters for a service business</th></tr></thead>
+<tbody>
+<tr><td>Number of pages</td><td>You want one page per main service and main town, not a five-page brochure</td></tr>
+<tr><td>Hosting and security</td><td>Should be included in any monthly package</td></tr>
+<tr><td>Edits after launch</td><td>How many a month, and how fast they're done</td></tr>
+<tr><td>Copywriting</td><td>Who writes the service pages: you or them</td></tr>
+<tr><td>Local SEO setup</td><td>Titles, service-and-town pages and a link from your Google Business Profile</td></tr>
+<tr><td>Lead follow-up</td><td>Does a form lead get a text back in minutes, or just an email to you?</td></tr>
+<tr><td>Who owns the site and domain</td><td>What happens if you cancel</td></tr>
+</tbody>
+</table>
+<p>For contractor website packages by trade, see the <a href="/guides/contractor-website-cost">contractor website cost guide</a> and trade pages like <a href="/guides/handyman-website-cost">handyman website cost</a>. For examples of what a good trade site looks like, see <a href="/guides/best-plumbing-websites">the best plumbing websites</a>.</p>
 <h2>The costs nobody puts in the quote</h2>
 <ul>
 <li><strong>Domain.</strong> The registry's wholesale price for a .com rose to $10.97 a year on November 1, 2026, according to ${DNW()}, so no retailer can sell it for less over time. Builders often give a free first year, then renew at their own rate. ${SQSP()} says this on its own pricing page.</li>
@@ -115,6 +142,8 @@ export const guides12 = [
       ["What are the hidden costs of a website?", "Domain renewals, email at your domain, paid apps and plugins, edits after launch and renewal prices that are higher than the intro rate. A basic SSL certificate should be free."],
       ["Should I pay monthly or one time for a website?", "One time is cheaper if you'll maintain it yourself and don't need it to bring new customers. Monthly makes sense when someone else keeps it updated and adds pages that help you rank."],
       ["Do I own my website if I pay monthly?", "It depends on the company, so ask before you sign. At minimum you should own your domain. With us: if you cancel, you can buy your website for a one-time fee. Our CRM, backend and automations stay with us."],
+      ["How much does a website cost per month?", "About $12 to $49 a month on a builder plan, or about $99 to several hundred dollars a month for a done-for-you package with hosting and edits, based on prices checked in November 2026. Add a domain and email at your domain on any route."],
+      ["What should a website package include?", "Enough pages for each main service and town, hosting, edits after launch, someone to write the pages, basic local SEO, a way to follow up on form leads quickly, and clear terms on who owns the site and domain."],
     ],
   },
 
@@ -303,6 +332,7 @@ export const guides12 = [
     ctaTitle: "Want us to find the leak for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> most contractor sites that don't get calls fail in one of three places. They don't show up for "[service] near me," they're slow or hard to use on a phone, or form leads wait hours for a reply. Check each with free tools: an incognito Google search, PageSpeed Insights and Search Console. Then fix the biggest leak first.</p></div>
+<p>Want a score first? Our <a href="/guides/contractor-website-assessment">25-point contractor website assessment</a> grades your site in 30 minutes and ranks what to fix.</p>
 <h2>Problem 1: people can't find you</h2>
 <p><strong>How to check.</strong> Open an incognito window on your phone and search the way a customer would: "drain cleaning near me," "AC repair [your town]," "roof leak repair [your town]." Note whether your site or your Google Business Profile shows up, and where. Then open ${GSC()} (free). It shows which searches you appeared for, how often and how often people clicked.</p>
 <p><strong>Common causes:</strong></p>

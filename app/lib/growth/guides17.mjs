@@ -28,14 +28,16 @@ export const guides17 = [
   {
     slug: "how-to-verify-google-business-profile",
     path: "/guides/how-to-verify-google-business-profile",
-    title: "How to Verify Your Google Business Profile",
-    description: "Every Google Business Profile verification method, the one contractors usually get, step-by-step setup, how long review takes, and what to do when you're stuck.",
-    h1: "How to verify your Google Business Profile as a contractor",
-    lede: "Until your profile is verified, you can't fully edit it, reply to reviews or count on showing up for local searches. Here is every method Google uses, checked on Google's own help pages in November 2026, and how a contractor without a storefront gets through it.",
-    eyebrow: "Google Business Profile", readMinutes: 7, article: { date: DATE },
-    ctaTitle: "Stuck on verification? We'll walk through it with you, free.",
+    title: "How to Verify Your Google Business Profile: All 5 Methods",
+    description: "How to verify your business on Google (Google My Business): all 5 methods step by step, how long it takes, and free help to get verified in under 3 days.",
+    h1: "How to verify your Google Business Profile (Google My Business), step by step",
+    lede: "To verify your business on Google, sign in at business.google.com, choose Get verified and finish the method Google offers you: usually a short live video recorded in the Business Profile app, or a phone, text, email or postcard code. Google says reviews take up to 5 business days. Stuck? Get verified for free in under 3 days: call (332) 333-1008 and we'll walk you through it.",
+    eyebrow: "Google Business Profile", readMinutes: 8, article: { date: DATE, updated: "2026-11-30" },
+    ctaTitle: "Stuck on verification? Get verified free in under 3 days.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> sign in at business.google.com, add or claim your business, then use the verification method Google offers you. Google picks the method, and for most service-area contractors that means recording a short live video from your phone. Google says reviews take up to 5 business days. If nothing works, call us at ${PHONE} and we'll go through it with you on a free call.</p></div>
+<div class="callout"><p><strong>Get verified for free in under 3 days: call ${PHONE}.</strong> We walk you through your profile and the verification steps on one free call. That's how Cooling Comfort, an HVAC company in Inglewood, got verified 3 days after months of being stuck. Read ${CASE("the Cooling Comfort story")}.</p></div>
+<p>Google My Business is the old name for Google Business Profile, so "how to verify Google My Business" and "Google Business Profile verification" are the same job. Unverified, you can't fully edit the profile, reply to reviews or count on showing up for local searches. Below is every method Google uses, checked on Google's own help pages in November 2026, and how a contractor without a storefront gets through it.</p>
 <h2>Before you start: get these right first</h2>
 <p>Many failed verifications start with a profile that doesn't match the real business. Fix these before you press "Get verified," because changing them later can restart the process.</p>
 <ul>
@@ -46,7 +48,7 @@ export const guides17 = [
 <li><strong>Phone number:</strong> one that rings a person. Google warns that phone menu systems (IVR) can't receive the verification code.</li>
 <li><strong>A Google Account you will keep.</strong> Use an email the business owns, not an employee's or an agency's personal login.</li>
 </ul>
-<h2>The five verification methods</h2>
+<h2>Google Business Profile verification methods (all five)</h2>
 <p>Per ${G_VERIFY()} (checked November 2026), Google decides which methods you're offered and you can't change them. The choice depends on your business type, public information, region and business hours. Some businesses must complete more than one.</p>
 <table>
 <thead><tr><th>Method</th><th>How it works</th><th>What to know</th></tr></thead>
@@ -73,6 +75,15 @@ export const guides17 = [
 <li>Finish the steps, then stop editing. Don't change your name, address or category while you wait. For postcards, Google says those edits make the mailed code useless, and requesting a new code cancels the old one.</li>
 <li>Watch for the confirmation email. Once verified, finish the rest of the profile with our <a href="/guides/google-business-profile-optimization">optimization checklist</a>.</li>
 </ol>
+<h2>How to verify a Google Business account you already created</h2>
+<p>If you set up the profile months ago and never finished, you don't need to start over:</p>
+<ol>
+<li>Sign in with the Google Account that created the profile.</li>
+<li>Open business.google.com and choose the business. An unverified profile shows a "Get verified" or "Verify" prompt.</li>
+<li>Check the name, address, category and phone first (see the list above), then start verification.</li>
+<li>If you can't remember which account owns it, or a former employee or agency set it up, don't create a second profile. A duplicate makes verification harder. Read <a href="/guides/request-ownership-google-business-profile">how to request ownership of a Google Business Profile</a> instead.</li>
+</ol>
+<p>Some owners still search for "Google Places for Business," the even older name. It's all the same profile today: see <a href="/guides/google-places-for-business">what happened to Google Places for Business</a>.</p>
 <h2>How long verification takes</h2>
 <p>Google says verification reviews take up to 5 business days, and in rare cases longer. Postcards add mailing time: most arrive within 14 days. Separately, ${G_EDITS("ordinary edits")} usually clear in about 10 minutes but can take up to 30 days. If the "Get verified" button comes back after your review, Google couldn't verify you and you should try again or use another method. If you see "Review issues," your video wasn't accepted. Our <a href="/guides/google-business-profile-verification-problems">verification problems guide</a> covers each of these states and the fix.</p>
 <h2>If nothing works</h2>
@@ -95,7 +106,10 @@ export const guides17 = [
       ["How long does Google Business Profile verification take?", "Google says verification reviews take up to 5 business days, rarely longer. Postcards add mailing time, and most arrive within 14 days."],
       ["Can I verify a business that runs from my home?", "Yes. Use your home address, hide it from customers and set a service area. Google's video rules let home-based businesses show signs and landmarks in their immediate neighborhood."],
       ["Why can't I use a P.O. box or virtual office?", "Google's guidelines say P.O. boxes and remote mailboxes aren't acceptable addresses, and a rented address where you don't operate isn't eligible for a profile."],
-      ["Does TableTurnerr charge to help with verification?", "The consultation call is free. Call (332) 333-1008 and we'll go through the profile and the verification steps with you."],
+      ["Does TableTurnerr charge to help with verification?", "No. Get verified for free in under 3 days: call (332) 333-1008 and we'll go through the profile and the verification steps with you on a free call. Cooling Comfort was verified 3 days after that call, after months of being stuck."],
+      ["Is verifying Google My Business the same as verifying a Google Business Profile?", "Yes. Google My Business is the old name for Google Business Profile. The verification methods and steps are the same."],
+      ["Does Google charge to verify my business?", "No. Google doesn't charge for a Business Profile or for verification. Be wary of anyone who calls claiming to be Google and asks for payment to verify you."],
+      ["What are the Google My Business verification methods?", "Google lists video recording, a live video call, a phone or text code, email and a mailed postcard. Some businesses with a website verified in Search Console get instant verification, and brands with many locations can use bulk verification. Google decides which ones you're offered."],
     ],
   },
 
@@ -103,11 +117,11 @@ export const guides17 = [
   {
     slug: "google-business-profile-video-verification",
     path: "/guides/google-business-profile-video-verification",
-    title: "Google Business Profile Video Verification Guide",
-    description: "A shot-by-shot plan for a contractor's Google Business Profile verification video, from home or a truck, with a pre-recording checklist and why videos fail.",
-    h1: "Google Business Profile video verification: a contractor's shot list",
-    lede: "Video verification is the method Google recommends when you're eligible, and it's the one many contractors without a storefront end up using. It's short, but it's strict. Here's what Google asks for, checked on Google's help pages in November 2026, turned into a shot-by-shot plan for a home-based or truck-based business.",
-    eyebrow: "Google Business Profile", readMinutes: 6, article: { date: DATE },
+    title: "Google Business Profile Video Verification: What to Film",
+    description: "Google Business Profile video verification: what to film from home or a truck, Google's rules, why videos get rejected, and free help to get verified fast.",
+    h1: "Google Business Profile video verification: what to film, shot by shot",
+    lede: "For Google Business Profile video verification, record one live, unbroken video of at least 30 seconds in the Business Profile app that shows your location, your tools and proof you run the business, like unlocking your work van. Video is the method Google recommends when you're eligible, and many contractors without a storefront get it. Here's what Google asks for, checked on Google's help pages in November 2026, turned into a shot-by-shot plan.",
+    eyebrow: "Google Business Profile", readMinutes: 7, article: { date: DATE, updated: "2026-11-30" },
     ctaTitle: "Want a second set of eyes before you record? Call us.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> record one live, unbroken video of at least 30 seconds in the Business Profile app on your phone. It needs to show where you are, the tools you work with, and proof you run the business, such as unlocking your work van or a permit or invoice in your business name. Plan the route before you press record. Google says review takes up to 5 business days.</p></div>
@@ -171,9 +185,14 @@ export const guides17 = [
 </tbody>
 </table>
 <p>Other common trip-ups: a cut in the video, rushing past the sign, and a profile name with extra keywords that matches nothing on camera. If you keep failing, Google says to try another verification method before contacting support. Our <a href="/guides/google-business-profile-verification-problems">verification problems guide</a> covers the next steps.</p>
+<h2>What if you aren't offered video verification?</h2>
+<p>Per ${G_VERIFY()}, Google picks the methods you see and you can't change them. If video isn't on the list, use one of the options shown: a phone or text code, email, a live video call or a postcard. If no option appears at all, or every attempt fails, check the profile against the guidelines first (name, address and category), then contact ${G_HELP()}. Our <a href="/guides/how-to-verify-google-business-profile">how to verify guide</a> walks through each method.</p>
+<h2>Can someone else record the verification video for you?</h2>
+<p>The video has to be filmed live at your location and show access only someone in the business would have, like unlocking your van, gate or shop. So in practice it's you or someone on your team, on site, using the Business Profile app signed in to the account that manages the profile. A marketing company can't film it for you from its office, but it can plan the route with you before you press record. That's what we do on a free call.</p>
 <h2>After you upload</h2>
 <p>Google says review can take up to 5 business days. Don't edit your name, address or category while you wait. Once you're verified, you can delete the video under Business Profile settings, then Advanced settings, then Video uploads. Then use those same truck and tool shots as profile photos. Our <a href="/guides/google-business-profile-photos-and-posts">photos and posts guide</a> shows which ones help. For the full picture of every method, see <a href="/guides/how-to-verify-google-business-profile">how to verify your Google Business Profile</a>.</p>
 <h2>Want help before you hit record?</h2>
+<div class="callout"><p><strong>Get verified for free in under 3 days: call ${PHONE}.</strong> We plan your video with you on one free call.</p></div>
 <p>We helped Cooling Comfort Inc., an Inglewood HVAC company that had been stuck for months, get verified 3 days after a free call with us (${CASE("see the case study")}). Call ${PHONE} and we'll go through your profile and the plan for your video with you on a free call. Or start with a <a href="/free-google-maps-audit">free Google Maps audit</a>. If you'd like us to manage the profile from then on, see <a href="/services/google-business-profile">Google Business Profile management</a>.</p>`,
     faq: [
       ["How long should a Google Business Profile verification video be?", "Google's minimum is 30 seconds. Plan for one to two minutes so you can show the street sign, tools and proof of management without rushing."],
@@ -182,6 +201,8 @@ export const guides17 = [
       ["What if my truck has no logo on it?", "Show other proof. Google accepts business cards or branded apparel for equipment, and a business permit, invoice or utility bill in your business name as proof of management."],
       ["Will my home address be shown publicly?", "No, not if your profile hides the address. The video goes to Google's reviewers, and service-area businesses are told to hide their address from customers."],
       ["How long does video verification review take?", "Google says up to 5 business days. If it's rejected, tap Review issues and record a new video that adds what was missing."],
+      ["What if Google doesn't offer me video verification?", "Google decides which methods you see. Use one of the options shown, such as a phone or text code, email, a live video call or a postcard. If none work, check your profile against Google's guidelines and contact Business Profile support."],
+      ["Can my marketing company record the verification video for me?", "Not from their office. The video must be filmed live at your location and show access only someone in the business would have. They can plan the shots with you beforehand. We do that on a free call at (332) 333-1008."],
     ],
   },
 
@@ -260,11 +281,11 @@ export const guides17 = [
   {
     slug: "how-to-claim-google-business-profile",
     path: "/guides/how-to-claim-google-business-profile",
-    title: "How to Claim Your Google Business Profile",
-    description: "Claim an existing Google listing, get it back from an old agency, ex-employee or previous owner, request access, and clean up duplicates. Checked November 2026.",
+    title: "How to Claim Your Google Business Profile (Even If Taken)",
+    description: "How to claim your business on Google: claim an unclaimed listing, request access if someone else owns it, get it back from an old agency, and fix duplicates.",
     h1: "How to claim your Google Business Profile, even if someone else owns it",
-    lede: "Many contractors already have a Google listing they never made. It was auto-created, set up by an old marketing company, or verified by an employee who's long gone. Here's how to take control of it, using the process on Google's own help pages as of November 2026.",
-    eyebrow: "Google Business Profile", readMinutes: 6, article: { date: DATE },
+    lede: "To claim your Google Business Profile, find your business on Google Maps, select Claim this business and verify it. If Google says someone else may manage the profile, use Request access: the current owner gets 3 days to respond. Many contractors have a listing they never made, auto-created or set up by an old agency or employee, and this is how to take control of it, using Google's own help pages as of November 2026.",
+    eyebrow: "Google Business Profile", readMinutes: 7, article: { date: DATE, updated: "2026-11-30" },
     ctaTitle: "Can't get your listing back? We'll work through it with you.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> search for your business on Google Maps. If the listing is unclaimed, select "Claim this business" and verify. If someone else owns it, use Request access. Google gives the current owner 3 days to respond, and if they don't, you may be able to claim it yourself. Service-area businesses with no shop request the transfer through Google support. Don't create a second profile, because duplicates get hidden.</p></div>
@@ -300,6 +321,17 @@ export const guides17 = [
 <p>A few things make the request go smoother. Submit it from the Google Account the business will keep long term, not a personal one you might lose. Use the exact business name and phone number customers know. And keep the confirmation email, because that's where the View request link lives. You can check the status any time by signing in to your Business Profile or opening that email.</p>
 <h2>Service-area businesses: the support route</h2>
 <p>Google's request-ownership page says service-area businesses with no physical shop or office must contact ${G_HELP("Google support")} instead of using the request form. Enter "Transfer ownership of listing" as the issue and pick that option when you submit. Have proof ready that you run the business, such as a business license, invoices and the website in your name.</p>
+<h2>How long does it take to claim a Google Business Profile?</h2>
+<table>
+<thead><tr><th>Situation</th><th>Typical wait, per Google's pages</th></tr></thead>
+<tbody>
+<tr><td>Unclaimed listing</td><td>As long as verification takes. Google says verification reviews take up to 5 business days, and postcards add mailing time.</td></tr>
+<tr><td>Someone else owns it (request access)</td><td>Up to 3 days for the owner to respond, then verification if you end up claiming it.</td></tr>
+<tr><td>Friendly handover from a partner or agency</td><td>Being added as an owner is quick, but a new owner or manager has to wait 7 days before taking primary ownership.</td></tr>
+<tr><td>Service-area business going through support</td><td>Google doesn't give a timeframe. Keep the case ID and your proof of ownership handy.</td></tr>
+</tbody>
+</table>
+<p>Claiming and verifying are free: Google doesn't charge for a Business Profile. For a deeper walkthrough of the ownership form, the 3-day window and appeals, see <a href="/guides/request-ownership-google-business-profile">how to request ownership of a Google Business Profile</a>.</p>
 <h2>Old agency, ex-employee or previous owner</h2>
 <table>
 <thead><tr><th>Situation</th><th>Best route</th></tr></thead>
@@ -330,6 +362,8 @@ export const guides17 = [
       ["Why can't I use the request access form as a service-area business?", "Google's request-ownership page says service-area businesses without a physical shop or office must contact Google support and choose Transfer ownership of listing."],
       ["Should I just create a new profile instead?", "No. Google allows one profile per business, and a profile flagged as a duplicate won't appear in Search or Maps. Claim or request the existing one."],
       ["Should my marketing company be the owner of my profile?", "No. Keep the business as primary owner on an account the company controls and give agencies manager access. Managers can post and reply but can't remove owners."],
+      ["Is it free to claim a business on Google?", "Yes. Google doesn't charge to claim, verify or keep a Business Profile. Be careful with anyone who calls claiming to be Google and asks for money to claim or verify your listing."],
+      ["How long does it take to claim a Google Business Profile?", "An unclaimed listing takes as long as verification, which Google says is up to 5 business days for a review. If someone else owns it, add up to 3 days for them to respond to your access request."],
     ],
   },
 ];

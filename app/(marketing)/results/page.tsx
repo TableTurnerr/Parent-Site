@@ -42,6 +42,13 @@ export default function Page() {
                 <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">Read the case study <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
               </Link>
             ))}
+            <Link href="/results/cooling-comfort-google-reviews" className="card card-hover group flex flex-col p-7">
+              <span className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">HVAC · Inglewood, California</span>
+              <span className="mt-3 text-xl font-bold text-ink">Cooling Comfort Inc.</span>
+              <span className="mt-4 font-display text-4xl font-bold text-ink">30 reviews</span>
+              <span className="mt-1 flex-1 text-sm text-ink-soft">on Google in 25 days, at 5.0 stars, from fewer than 100 past customers</span>
+              <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">Read the case study <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
+            </Link>
             <Link href="/results/cooling-comfort" className="card card-hover group flex flex-col p-7">
               <span className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">HVAC · Inglewood, California</span>
               <span className="mt-3 flex flex-wrap items-center gap-2 text-xl font-bold text-ink">

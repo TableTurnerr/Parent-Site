@@ -5,13 +5,20 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/app/components/site/JsonLd";
 import ReviewGrowthChart from "@/app/components/growth/ReviewGrowthChart";
+import TopicScene from "@/app/components/visuals/TopicScene";
+import IconCardGrid from "@/app/components/visuals/IconCardGrid";
+import { DemoCallCard, DemoCallFloat } from "@/app/components/visuals/DemoCall";
+import type { TopicKey } from "@/app/components/visuals/icons";
+import AnswerOptions from "@/app/components/visuals/AnswerOptions";
+import { ServiceExplainer } from "@/app/components/visuals/Explainers";
+import { AuditPreview, MapPackShare } from "@/app/components/visuals/RankVisuals";
 import {
-  AuditBand, CardGrid, FaqSection, Glance, GrowthHero, GuideCards, Html, NextSteps, SectionHead, faqSchemaItems,
+  FaqSection, Glance, GrowthHero, GuideCards, Html, NextSteps, SectionHead, faqSchemaItems,
   TradeProof,
 } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
 import {
-  AUDIT_PATH, FSM, combos, combosForService, combosForTrade, getCombo, getService, getTrade, guidesForTrade, plain, type Link3,
+  AUDIT_PATH, FSM, combos, combosForService, combosForTrade, getCombo, getService, getTrade, guidesForTrade, plain, serviceTopics, type Link3,
 } from "@/app/lib/growth";
 
 // Trade + service pages, e.g. /marketing/hvac/google-business-profile. Content is hand-written per pair in combos.mjs;
@@ -72,8 +79,10 @@ export default async function Page({ params }: Params) {
         eyebrow={`${s.short} for ${t.plural}`}
         h1={c.h1}
         lede={c.lede}
+        aside={s.slug === "ai-answering-service" ? <DemoCallCard /> : <TopicScene topic={(serviceTopics[s.slug] ?? "seo") as TopicKey} title={`${s.short} for ${t.plural}`} query={t.searches.slice(0, 3)} />}
       />
 
+      {s.slug === "ai-answering-service" && <DemoCallFloat />}
       <Glance
         rows={[
           ["Who it's for", `US ${t.plural} who want more calls from Google.`],
@@ -99,15 +108,21 @@ export default async function Page({ params }: Params) {
         </div>
       </section>
 
+      <ServiceExplainer service={s.slug} trade={t.slug} className="pt-0 md:pt-0" />
+      {(s.slug === "ai-answering-service" || s.slug === "missed-call-text-back") && <AnswerOptions current={s.slug === "ai-answering-service" ? "voice" : "text"} />}
+      {(s.slug === "google-business-profile" || s.slug === "review-generation") && (
+        <section className="section"><div className="container-tt"><MapPackShare query={t.searches[0]} /></div></section>
+      )}
+
       <section className="section bg-surface">
         <div className="container-tt">
           <SectionHead title={`What we do for ${t.plural}`} intro={`${s.short}, set up and run for you, written around how people search for ${softLower(t.name)} work.`} />
-          <CardGrid items={c.tactics} numbered cols={2} />
+          <IconCardGrid items={c.tactics} cols={2} />
         </div>
       </section>
 
       <div className="pt-16 md:pt-20"><TradeProof trade={t.slug} tradeName={softLower(t.name)} /></div>
-      <AuditBand title={`See how your ${softLower(t.name)} business shows up on Google Maps`} />
+      <section className="section bg-surface"><div className="container-tt"><AuditPreview trade={softLower(t.name)} query={t.searches[0]} /></div></section>
       <FaqSection faq={c.faq} />
 
       <section className="section">

@@ -142,41 +142,93 @@ export const trades2 = [
   {
     slug: 'painting', name: 'Painters', plural: 'painting contractors',
     path: '/marketing/painting',
-    title: 'Marketing for Painting Contractors & SEO | TableTurnerr',
-    description: 'Marketing for house painters and painting contractors: rank for interior and exterior painting near you, win estimates with photo proof and reviews.',
-    h1: 'Marketing for painting contractors who want better jobs, not just more quotes',
-    lede: 'Homeowners hiring a painter worry about the same things: will they show up, protect my floors, and finish clean? Your Google profile and site should answer those questions before you ever give a quote.',
+    title: 'Painting Contractor Marketing: Leads & Estimates | TableTurnerr',
+    description: 'Painting contractor marketing, done for you: show up on Google Maps, get a review after every job, answer every lead fast and follow up on quotes.',
+    h1: 'Painting contractor marketing that wins better jobs, not just more quotes',
+    lede: 'The painting contractors who get the best leads usually aren\'t the ones buying the most leads. They show up on Google Maps for the jobs they want, have recent reviews that talk about prep and cleanup, answer fast, and follow up on every estimate. We set that up and run it for you, at a fixed monthly price, month to month.',
     problemHeading: 'Why painters struggle online',
     problemIntro: 'Painting has low barriers to entry and lots of price shoppers. The painters who grow sell reliability and craftsmanship, not the lowest number.',
     problems: [
       ['Competing on price', 'Without proof of quality, the homeowner picks the cheapest quote. Reviews that mention prep, cleanup and timeliness justify a higher price.'],
-      ['Interior and exterior are different seasons', 'Exterior work clusters in good weather; interior fills the rest. Marketing should shift with the season.'],
+      ['Shared leads, slow replies', 'Lead sites can send the same homeowner to several painters. The one who replies first usually gets the estimate, and you\'re on a ladder when the lead comes in.'],
+      ['Quotes go quiet', 'Homeowners collect two or three painting quotes and take their time. Without a follow-up, a good estimate just sits.'],
       ['Cabinet and specialty work gets lost', 'Cabinet refinishing, decks and commercial repaints are high-margin, but most painter sites bury them in a list.'],
     ],
-    searchIntro: 'Painting searches split by interior, exterior and specialty work, often with a cost question attached.',
+    searchIntro: 'Painting searches split by interior, exterior and specialty work, often with a cost question attached. Each of these is a page and a profile service you can rank for.',
     searches: ['house painters near me', 'interior painting contractor', 'exterior house painting', 'cabinet painting near me', 'kitchen cabinet refinishing', 'cost to paint house exterior', 'commercial painting contractor', 'deck staining service', 'drywall repair and painting', 'popcorn ceiling removal', 'painters for rental property', 'color consultation painter'],
-    planIntro: 'Sell the experience, rank by service, and time it to the season.',
+    planIntro: 'Everything below is done for you. You approve it, we run it.',
     plan: [
-      ['Proof of process', 'A site and profile that show how you work: prep, protection, daily cleanup, walkthrough. This is what homeowners worry about most.'],
-      ['Service pages that earn higher tickets', 'Interior, exterior, cabinets, decks and commercial each get a page with photos, process and price guidance.'],
-      ['Reviews that mention the details', 'Requests go out at the final walkthrough. Customers are prompted to mention cleanup and communication, the things future customers look for.'],
-      ['Seasonal shifts', 'Exterior pushes in spring, interior and cabinets in fall and winter, with posts and offers timed to match.'],
+      ['A Google profile built for painting jobs', 'Primary and secondary categories, every service you want (interior, exterior, cabinets, decks, commercial) with a short description, your real service area, and job photos tagged to each service.'],
+      ['Service pages that earn higher tickets', 'Interior, exterior, cabinets, decks and commercial each get a page with photos, your process and price guidance, so you rank for those searches and the quote feels fair.'],
+      ['A review after every job', 'Requests go out by text at the final walkthrough, to every customer. The request names the job, so reviews tend to mention the work, cleanup and communication future customers look for.'],
+      ['Fast replies and estimate follow-up', 'Missed calls get an instant text back, and estimates get a polite follow-up so quiet quotes turn into booked jobs.'],
     ],
     deepDive: `
+<h2>How painting contractors actually get leads</h2>
+<p>Painting leads come from five places: Google Maps (your Business Profile), your website, referrals and repeat customers, paid ads (Google Local Services Ads and Google Ads), and lead marketplaces like Angi, Thumbtack or Houzz. The first three are cheap per job but take setup. The last two are fast but you pay for every lead, won or lost.</p>
+<p>For most local home-service searches, the first thing a homeowner sees is the map pack. A 2026 ${WEBFX} study of 100 home-service keywords found a Local Pack on 98 of them. Google says local results depend mainly on relevance, distance and prominence (<a href="https://support.google.com/business/answer/7091" rel="noopener">Google's local ranking help page</a>). For a painter, relevance means the right categories and every service listed. Prominence means reviews, photos and mentions on other sites.</p>
+<h2>What painting leads cost, by channel</h2>
+<p>Lead prices change by city and season, so use these as a starting range, not a quote. These ranges come from <a href="https://www.housecallpro.com/resources/how-to-get-painting-leads/" rel="noopener">Housecall Pro's painting leads guide</a> (May 2026):</p>
+<table>
+<tr><th>Channel</th><th>Typical cost per lead</th><th>Shared or yours alone?</th><th>Best for</th></tr>
+<tr><td>Lead marketplaces (Angi, Thumbtack and similar)</td><td>$15 to $60</td><td>Often shared with other painters</td><td>Filling gaps when you\'re new or slow</td></tr>
+<tr><td>Google Local Services Ads</td><td>$20 to $80</td><td>Yours alone</td><td>Fast calls from people ready to hire</td></tr>
+<tr><td>Google Ads (pay per click)</td><td>$30 to $150</td><td>Yours alone</td><td>Big exterior and commercial jobs</td></tr>
+<tr><td>Google Business Profile and reviews</td><td>No cost per lead (your time, or a manager)</td><td>Yours alone</td><td>Steady local calls at the lowest cost per job</td></tr>
+<tr><td>Referrals and past customers</td><td>A thank-you or referral gift</td><td>Yours alone</td><td>The cheapest jobs you\'ll ever book</td></tr>
+</table>
+<h3>Cost per lead isn't the number that matters</h3>
+<p>What matters is cost per <strong>booked job</strong>. A cheap lead you share with four other painters can cost more per job than an expensive one you get alone. Here is a worked example. The lead prices sit inside the ranges above; the close rates are made-up examples, so plug in your own.</p>
+<div class="cost-bars" role="img" aria-label="Example cost per booked painting job: referral $50, Local Services Ads $150, shared marketplace leads $320, Google Ads $360">
+<p class="cost-bars-title">Example: cost per booked painting job</p>
+<div class="cost-bar"><span class="cost-bar-label">Referral</span><span class="cost-bar-track"><span class="cost-bar-fill is-ai" style="width:14%"></span></span><span class="cost-bar-value">$50</span></div>
+<div class="cost-bar"><span class="cost-bar-label">Google LSA</span><span class="cost-bar-track"><span class="cost-bar-fill" style="width:42%"></span></span><span class="cost-bar-value">$150</span></div>
+<div class="cost-bar"><span class="cost-bar-label">Shared leads</span><span class="cost-bar-track"><span class="cost-bar-fill" style="width:89%"></span></span><span class="cost-bar-value">$320</span></div>
+<div class="cost-bar"><span class="cost-bar-label">Google Ads</span><span class="cost-bar-track"><span class="cost-bar-fill" style="width:100%"></span></span><span class="cost-bar-value">$360</span></div>
+<p class="cost-bars-note">Example math: referral gift $50 per booked job; LSA $50 a lead, 1 in 3 booked; shared lead $40, 1 in 8 booked; Google Ads $90 a lead, 1 in 4 booked. Your numbers will differ. Track them by source for a month.</p>
+</div>
+<p>To find your own numbers, tag every lead with where it came from (most job software has a "lead source" field), then count booked jobs per source after 30 days. If you don\'t track it, you can\'t cut what isn\'t working.</p>
+<h2>Answer fast, then follow up on every estimate</h2>
+<p>Painting leads cool off quickly, and homeowners often contact more than one painter. Two habits win more of the jobs you already pay for:</p>
+<ol>
+  <li><strong>Reply within minutes.</strong> If you\'re on a ladder, a missed call should get an automatic text back ("Sorry we missed you, this is [name] from [company]. What can we help you paint?"). Our <a href="/services/missed-call-text-back">missed-call text-back</a> does this, and the <a href="/tools/missed-call-calculator">missed call calculator</a> shows what unanswered calls cost you.</li>
+  <li><strong>Follow up on every quote.</strong> A short check-in two days after the estimate, then a week later, brings back quotes that would have gone quiet. Our guide to <a href="/guides/how-to-follow-up-on-an-estimate">following up on an estimate</a> has the exact messages.</li>
+</ol>
 <h2>Show the job, not just the result</h2>
-<p>Before/after photos are good. Photos of floors covered, furniture wrapped and tape lines straight are often better, because they answer the fear behind the search: "Will this crew wreck my house?"</p>
-<h2>Cost pages bring in buyers</h2>
-<p>Many homeowners start with "how much does it cost to paint a house." An honest page with price ranges and what changes them (size, prep, paint grade, access) attracts those buyers and makes your quote feel fair.</p>
-<h2>Commercial and property managers</h2>
-<p>Repaints between tenants are steady, repeat work. If you want it, a page aimed at property managers, with turnaround times and invoicing, helps you get found.</p>`,
+<p>Before and after photos are good. Photos of floors covered, furniture wrapped and tape lines straight are often better, because they answer the fear behind the search: "Will this crew wreck my house?" Put them on your Google profile and on each service page. If you hold EPA lead-safe certification for pre-1978 homes, show it: owners of older homes look for it.</p>
+<h2>A painting marketing calendar</h2>
+<table>
+<tr><th>When</th><th>Push</th><th>Why</th></tr>
+<tr><td>Late winter</td><td>Exterior pages, profile photos, early-booking message to past exterior customers</td><td>Homeowners plan spring exterior jobs weeks ahead</td></tr>
+<tr><td>Spring and summer</td><td>Exterior, deck staining, fast replies to every lead</td><td>Peak demand. Speed decides who gets the estimate</td></tr>
+<tr><td>Fall</td><td>Interior and cabinet pages, reviews from the summer jobs</td><td>Interior work fills the calendar as weather turns</td></tr>
+<tr><td>Winter</td><td>Cabinets, commercial repaints, property managers, past-customer offers</td><td>Keeps crews busy in the slow months</td></tr>
+</table>
+<h2>How to choose a painting contractor marketing company</h2>
+<table>
+<tr><th>Ask them</th><th>A good answer</th><th>Our answer</th></tr>
+<tr><td>Who owns my Google Business Profile?</td><td>You do. They're added as a manager.</td><td>You own it, we manage it.</td></tr>
+<tr><td>Is there a contract?</td><td>Short or none, so they keep earning your business.</td><td>Month to month, no contract.</td></tr>
+<tr><td>What does it cost each month?</td><td>A fixed price you can see before you call.</td><td>Five packages from {{PRICE:from}}, listed on our <a href="/pricing">pricing page</a>.</td></tr>
+<tr><td>Are the leads shared with other painters?</td><td>No. Calls from your own profile and site are yours.</td><td>We grow your own Google profile and website, so those calls come to you alone.</td></tr>
+<tr><td>What happens to my website if I leave?</td><td>You can keep it or buy it out.</td><td>You can buy your website for a one-time fee. Ask us for the amount.</td></tr>
+<tr><td>How will I know it's working?</td><td>Calls, booked estimates and reviews, not only rankings.</td><td>You get a monthly report, and you can check your own Google profile numbers any time.</td></tr>
+</table>
+<h2>What we don\'t recommend</h2>
+<p>Building 30 city pages for towns you\'ve never painted in, or buying shared leads for small interior jobs. Both look busy and rarely pay back. Start with the towns you already drive to and the jobs you make the most money on, usually exteriors and cabinets.</p>
+<p>Want to see where you stand first? Get a <a href="/free-google-maps-audit">free Google Maps audit</a>. For the rest of the picture, read <a href="/guides/painting-contractor-website-cost">what a painting contractor website costs</a> and <a href="/guides/best-crm-for-painters">the best CRM for painters</a>.</p>`,
     ctaTitle: 'See how your painting company compares to the top 3 near you',
     faq: [
+      ['How do painting contractors get more leads?', 'Most steady painting leads come from Google Maps, a website with a page for each service, recent Google reviews, and referrals from past customers. Paid ads and lead sites add volume fast, but you pay for every lead, won or lost. Replying within minutes and following up on every estimate turns more of those leads into jobs.'],
+      ['How much do painting leads cost?', 'Housecall Pro\'s May 2026 guide puts most painting leads between $15 and $150, depending on the channel: about $15 to $60 for marketplace leads (often shared), $20 to $80 for Google Local Services Ads and $30 to $150 for Google Ads. Track cost per booked job, not just cost per lead.'],
+      ['How much does a painting contractor marketing company cost?', 'Prices vary a lot, so ask for a fixed monthly price and a written list of what\'s included before you sign. Ours are five packages from {{PRICE:from}}, month to month, listed on our pricing page. For anything different, call us for custom pricing.'],
+      ['Should painters buy leads from Angi or Thumbtack?', 'They can fill gaps when you\'re new or in a slow month. Long term, your own Google profile and reviews cost less per job, and those customers are yours, not the platform\'s.'],
       ['Should we publish prices?', 'Ranges and the factors that change them. Exact prices without seeing the job set the wrong expectation.'],
       ['How do we stop competing on price?', 'Show your process and let reviews talk about it. Buyers who care about quality will pay for it if they can see it.'],
       ['Is cabinet painting worth its own page?', 'Yes. It\'s a separate search with higher margins and fewer competitors.'],
       ['Can you help in the slow season?', 'Interior and cabinet campaigns, plus messages to past exterior customers, help fill winter.'],
     ],
-    related: [svc.web, svc.reviews, svc.seo],
+    related: [svc.web, svc.reviews, svc.calls],
   },
 
   // ------------------------------------------------------------------ PEST CONTROL
@@ -371,8 +423,8 @@ export const trades2 = [
     deepDive: `
 <h2>EV chargers, panels and generators are where the growth is</h2>
 <p>A lot of electrician websites still list "residential, commercial, industrial" and stop there. Homeowners search for the job: "EV charger installation", "panel upgrade", "standby generator". Each of those is a higher-ticket job, and each deserves its own page with the questions people ask: how long it takes, whether a permit is needed, what affects the price, and whether the panel can handle it. That page, linked from your Google profile, is what ranks.</p>
-<h2>Local Services Ads and the Google Guaranteed badge</h2>
-<p>Electricians are eligible for <a href="https://ads.google.com/local-services-ads/" rel="noopener">Local Services Ads</a>, which sit above the map pack and charge per lead. Google runs license and background checks before you can advertise, and your review count and rating affect where you show. Good reviews pay off twice. See our <a href="/blog/local-services-ads-vs-google-ads">comparison of LSA and Google Ads</a>.</p>
+<h2>Local Services Ads and the Google Verified badge</h2>
+<p>Electricians are eligible for <a href="https://ads.google.com/local-services-ads/" rel="noopener">Local Services Ads</a>, which sit above the map pack, carry a Google Verified badge and charge per lead. Google runs license and background checks before you can advertise, and your review count and rating affect where you show. Good reviews pay off twice. See our <a href="/blog/local-services-ads-vs-google-ads">comparison of LSA and Google Ads</a>.</p>
 <h2>Reviews: ask every customer, mention the work</h2>
 <p>The fastest wins usually come from asking every customer by text the same day, plus a one-time request to past customers. Our <a href="/blog/electrician-review-management">guide to review management for electricians</a> covers timing, wording, and how to reply when a review goes wrong.</p>`,
     ctaTitle: 'See who\'s getting the electrical calls in your area',

@@ -3,11 +3,12 @@ const DATE = '2026-11-16';
 const POLICY = '<a href="https://support.google.com/contributionpolicy/answer/7400114" rel="noopener">Google\'s prohibited and restricted content policy</a>';
 const GUIDELINES = '<a href="https://support.google.com/business/answer/3038177" rel="noopener">Google\'s guidelines for representing your business</a>';
 
-const fsmGuide = ({ slug, tool, title, description, extra }) => ({
+// h1, lede, updated, readMinutes and faqExtra are optional per-guide overrides (added 2026-11-30 for the ServiceTitan refresh).
+const fsmGuide = ({ slug, tool, title, description, extra, h1, lede, updated, readMinutes = 6, faqExtra = [] }) => ({
   slug, path: `/blog/${slug}`, title, description,
-  h1: `How to get more Google reviews with ${tool}`,
-  lede: `${tool} can send review requests, but most contractors using it still have fewer reviews than they should. Here\'s how to set it up properly and what to add when it isn\'t enough.`,
-  eyebrow: `${tool} reviews`, readMinutes: 6, article: { date: DATE },
+  h1: h1 ?? `How to get more Google reviews with ${tool}`,
+  lede: lede ?? `${tool} can send review requests, but most contractors using it still have fewer reviews than they should. Here\'s how to set it up properly and what to add when it isn\'t enough.`,
+  eyebrow: `${tool} reviews`, readMinutes, article: updated ? { date: DATE, updated } : { date: DATE },
   ctaTitle: `Want us to run reviews from ${tool} for you?`,
   content: `
 <div class="callout"><p><strong>Short version:</strong> turn on ${tool}\'s review requests if your plan has them, send them by text right after the job, include your direct Google review link, ask every customer, and run a one-time campaign to past customers.</p></div>
@@ -28,29 +29,49 @@ ${extra}
 <h2>Stay inside Google\'s rules</h2>
 <p>Under ${POLICY}, you can\'t selectively ask only happy customers (review gating) or offer discounts or gifts in exchange for reviews. Ask everyone, the same way.</p>
 <h2>When software isn\'t enough</h2>
-<p>The request is the easy part. Replying to every review, handling bad ones, running past-customer campaigns, keeping the Google profile active and tracking whether reviews actually move your Maps ranking take time most owners don\'t have. That\'s what our <a href="/services/review-generation">done-for-you review generation</a> covers, connected to ${tool}.</p>`,
+<p>The request is the easy part. Replying to every review, handling bad ones, running past-customer campaigns and keeping the Google profile active take time most owners don\'t have. That\'s what our <a href="/services/review-generation">done-for-you review generation</a> covers, connected to ${tool}.</p>`,
   faq: [
     [`Does ${tool} send Google review requests automatically?`, `On some plans. Features vary by plan and change, so check your settings or ask ${tool} support.`],
     ['Is it OK to only ask happy customers?', 'No. Selectively asking only satisfied customers is review gating, which breaks Google\'s policy. Ask everyone.'],
     ['Can I offer a discount for a review?', 'No. Incentives for reviews break Google\'s policy and can get reviews removed.'],
+    ...faqExtra,
   ],
 });
 
 export const guides2 = [
   fsmGuide({
-    slug: 'housecall-pro-google-reviews', tool: 'Housecall Pro',
+    slug: 'housecall-pro-google-reviews', tool: 'Housecall Pro', updated: '2026-11-30',
     title: 'How to Get More Google Reviews With Housecall Pro',
     description: 'Set up Housecall Pro review requests the right way: timing, direct Google links, past-customer campaigns, Google\'s rules, and what to add when it isn\'t enough.',
     extra: '<h2>Housecall Pro tips</h2><p>Make sure every customer record has a mobile number, since text requests only reach customers with one. If techs close jobs from the app, check that closing a job actually triggers the request; a job left open never sends it.</p>',
   }),
   fsmGuide({
     slug: 'servicetitan-review-requests', tool: 'ServiceTitan',
-    title: 'ServiceTitan Review Requests: Getting More Google Reviews',
-    description: 'How to get more Google reviews from ServiceTitan: review request setup, timing, tech-level tracking, past-customer campaigns and staying within Google\'s rules.',
-    extra: '<h2>ServiceTitan tips</h2><p>Reputation features in ServiceTitan may be part of an add-on rather than the core plan, so confirm what you have. Larger teams should track reviews by technician: which techs get mentioned, and which customers never get asked. That shows where the process breaks.</p>',
+    title: 'ServiceTitan Google Reviews: Review Requests + Integration',
+    description: 'ServiceTitan Google reviews: how review requests work in Marketing Pro Reputation, your integration options through Zapier or Make, timing and Google\'s rules.',
+    h1: 'ServiceTitan Google reviews: review requests and integration options',
+    lede: 'ServiceTitan sends Google review requests by text or email through Marketing Pro Reputation, which is part of its Marketing Pro package rather than the core plan. If you don\'t have it, you can connect ServiceTitan to a separate review tool through Zapier or Make so a request goes out when a job is completed. Here\'s how each option works and how to set it up properly.',
+    updated: '2026-11-30', readMinutes: 8,
+    extra: `<h2>Does ServiceTitan send Google review requests?</h2>
+<p>Yes, through <a href="https://help.servicetitan.com/docs/get-started-with-marketing-pro-reputation-management" rel="noopener">Marketing Pro Reputation</a>. ServiceTitan's help center (read November 30, 2026) describes it as a way to send, manage and track review requests by text or email, with automated requests sent to customers after a job. Setup pulls in your existing Google and Facebook reviews. ServiceTitan's FAQ says Marketing Pro is sold as one package, and you get it through your Customer Success Manager or Pro Account Manager.</p>
+<p>Two limits from the same help pages worth knowing: Google Business Profile messages can\'t be received directly in ServiceTitan, and review requests can\'t be blocked for specific business units or job types inside ServiceTitan.</p>
+<h2>ServiceTitan Google review integration options</h2>
+<table>
+<tr><th>Option</th><th>How it works</th><th>Good fit when</th></tr>
+<tr><td>Marketing Pro Reputation</td><td>Built into ServiceTitan once you add Marketing Pro. Requests by text or email after the job.</td><td>You already pay for Marketing Pro, or want everything inside ServiceTitan</td></tr>
+<tr><td>A separate review tool connected through Zapier or Make</td><td>A "job completed" event in ServiceTitan triggers a text from the review tool with your Google link</td><td>You don\'t want Marketing Pro, or want review replies and past-customer campaigns handled outside ServiceTitan</td></tr>
+<tr><td>Manual list exports</td><td>Export completed jobs and send requests in batches</td><td>Low volume, or a one-time past-customer push</td></tr>
+</table>
+<p>We connect to ServiceTitan through Zapier or Make, not an official integration. See <a href="/integrations/servicetitan">how we work with ServiceTitan</a>.</p>
+<h2>ServiceTitan tips</h2><p>Confirm which reputation features your plan includes. Larger teams should check which customers never get asked: jobs closed without a mobile number, or closed by the office days later, are where requests go missing. Send the request when the job is completed, not when the invoice is paid weeks later.</p>`,
+    faqExtra: [
+      ['Does ServiceTitan integrate with Google reviews?', 'Yes, through Marketing Pro Reputation, which sends review requests by text or email and pulls in your Google and Facebook reviews. It\'s part of ServiceTitan\'s Marketing Pro package. Without it, you can connect ServiceTitan to a separate review tool through Zapier or Make.'],
+      ['Is ServiceTitan Marketing Pro Reputation included in my plan?', 'ServiceTitan\'s FAQ says Marketing Pro is sold as one package. Ask your Customer Success Manager or Pro Account Manager whether you have it and what it costs.'],
+      ['Can I reply to Google reviews from ServiceTitan?', 'ServiceTitan\'s help center has articles on managing review responses in Marketing Pro Reputation. Wherever you reply, answer every review, good or bad, within a few days.'],
+    ],
   }),
   fsmGuide({
-    slug: 'workiz-google-reviews', tool: 'Workiz',
+    slug: 'workiz-google-reviews', tool: 'Workiz', updated: '2026-11-30',
     title: 'How to Get More Google Reviews With Workiz',
     description: 'Get more Google reviews from Workiz: request setup, timing, direct review links, past-customer campaigns, Google\'s rules and when to add done-for-you help.',
     extra: '<h2>Workiz tips</h2><p>Check that your job statuses are set up so the request fires when a job is truly done, not when it\'s scheduled. If you use Workiz for calls, look at missed calls too: a customer who couldn\'t reach you won\'t leave a good review.</p>',
@@ -136,16 +157,16 @@ export const guides2 = [
   {
     slug: 'local-services-ads-vs-google-ads',
     path: '/blog/local-services-ads-vs-google-ads',
-    title: 'Local Services Ads vs. Google Ads for Contractors',
-    description: 'Local Services Ads vs. Google Search Ads for home-service businesses: how each charges, where each shows, who each suits, and how both fit with the map pack.',
+    title: 'Local Services Ads vs Google Ads for Contractors (2026)',
+    description: 'Local Services Ads vs Google Ads for contractors: LSA charges per lead, Google Ads per click. Where each shows, who each suits, plus Thumbtack vs Yelp.',
     h1: 'Local Services Ads vs. Google Ads for contractors',
-    lede: 'Both put you above the free results, but they work very differently. Here\'s how to decide which one, if either, fits your business.',
-    eyebrow: 'Paid search', readMinutes: 7, article: { date: DATE },
+    lede: 'Local Services Ads charge you per lead and lean on your reviews and Google verification; Google Search Ads charge per click and give you more control but need more management. For most small contractors who answer the phone fast and have good reviews, LSA is the easier start. Here\'s how to decide which one, if either, fits your business, and how Thumbtack and Yelp compare.',
+    eyebrow: 'Paid search', readMinutes: 9, article: { date: DATE, updated: '2026-11-30' },
     ctaTitle: 'Want to know if paid ads make sense for you?',
     content: `
 <div class="callout"><p><strong>Short version:</strong> Local Services Ads charge per lead and lean heavily on your reviews and verification. Google Search Ads charge per click and give you more control but need more management. Neither replaces a strong Google Business Profile, because the free map pack shows on nearly every home-service search.</p></div>
 <h2>How Local Services Ads work</h2>
-<p>Local Services Ads (LSA) show at the very top of many home-service searches, often with a Google Guaranteed or Google Screened badge. You go through business verification and background checks, set your service area, job types and weekly budget, and pay when a customer contacts you through the ad, rather than per click. Google credits some leads it judges invalid by itself, within its <a href="https://support.google.com/localservices/answer/15100654" rel="noopener">lead credit rules</a>.</p>
+<p>Local Services Ads (LSA) show at the very top of many home-service searches, often with a Google Verified badge (Google's single badge since it retired Google Guaranteed and Google Screened; see our <a href="/blog/local-services-ads-for-contractors">Local Services Ads setup guide</a>). You go through business verification and background checks, set your service area, job types and weekly budget, and pay when a customer contacts you through the ad, rather than per click. Google credits some leads it judges invalid by itself, within its <a href="https://support.google.com/localservices/answer/15100654" rel="noopener">lead credit rules</a>.</p>
 <p>Your reviews and responsiveness strongly affect how often you show. Businesses with more reviews, a good rating and fast answers tend to do better.</p>
 <h2>How Google Search Ads work</h2>
 <p>Search Ads show below LSA and above the map pack. You choose keywords, write ads, send people to a page you control and pay each time someone clicks, whether or not they call. They give you more control over which jobs you target and where traffic lands, but they need careful management: negative keywords, call tracking and good landing pages.</p>
@@ -164,11 +185,25 @@ export const guides2 = [
 <li><strong>Search Ads</strong> suit businesses that want specific high-value jobs (a full roof, a new HVAC system), have a good landing page and someone to manage the account.</li>
 <li><strong>Neither</strong> may make sense yet if your Google profile is thin and reviews are few. Paid clicks to a weak profile convert poorly, and LSA rewards reviews anyway.</li>
 </ul>
+<h2>Can you run Local Services Ads and Google Ads at the same time?</h2>
+<p>Yes. They show in different places on the page and are set up separately. A common order for a small contractor: get the Google Business Profile and reviews in shape, start LSA because it charges per lead and needs less babysitting, then add Search Ads for the high-value jobs LSA doesn\'t cover well. For what LSA leads cost by trade, see <a href="/guides/google-local-services-ads-cost-per-lead">Local Services Ads cost per lead</a>, and for setup see <a href="/guides/local-services-ads-for-contractors">Local Services Ads for contractors</a>.</p>
+<h2>What about Thumbtack vs. Yelp for finding local contractors?</h2>
+<p>Owners often weigh these next to Google\'s ads. They work differently from each other:</p>
+<table>
+<tr><th></th><th>Thumbtack</th><th>Yelp</th></tr>
+<tr><td>How customers use it</td><td>They describe a project and get matched with pros who can quote</td><td>They browse business pages and read reviews, then contact the business</td></tr>
+<tr><td>How you pay</td><td>Free to join, then you pay per lead within a budget you set (see <a href="https://help.thumbtack.com/article/set-lead-prices" rel="noopener">Thumbtack\'s lead price help</a>)</td><td>The business page is free to claim; ads are an optional extra</td></tr>
+<tr><td>Who else gets the lead</td><td>The customer can contact several pros about the same project</td><td>The customer picks who to contact</td></tr>
+<tr><td>What helps you win</td><td>Fast replies, a strong profile, fair prices</td><td>Reviews and photos on your Yelp page</td></tr>
+</table>
+<p>Neither replaces Google, where most homeowners start. Our side-by-side comparisons go deeper: <a href="/guides/angi-vs-thumbtack-vs-local-services-ads">Angi vs. Thumbtack vs. Local Services Ads</a> and <a href="/guides/angi-vs-thumbtack-vs-homeadvisor">Angi vs. Thumbtack vs. HomeAdvisor</a>.</p>
 <h2>Where the free map pack fits</h2>
 <p>Ads stop when the budget stops. The map pack keeps working. Most contractors get the best return by fixing their profile and review flow first, then adding paid ads to fill gaps. See <a href="/blog/how-to-rank-higher-on-google-maps">how to rank higher on Google Maps</a>.</p>`,
     faq: [
       ['Do reviews affect Local Services Ads?', 'Yes. Reviews and rating are among the strongest factors in how often LSA shows you.'],
       ['Can I run LSA and Search Ads together?', 'Yes. Many contractors do, and they show in different places on the page.'],
+      ['Are Local Services Ads cheaper than Google Ads for contractors?', 'It depends on your trade and town. LSA charges per lead and Google Ads per click, so compare the cost per booked job, not the cost per lead or click. LSA usually needs less management time, which is a real cost too.'],
+      ['Is Thumbtack or Yelp better for finding local contractor work?', 'Thumbtack sends you project requests and charges per lead; Yelp is a review site where customers browse and contact you, with optional ads. Thumbtack suits pros who reply fast and quote often. Yelp depends on having good reviews there. Google still drives most local searches.'],
       ['Does TableTurnerr manage ads?', 'Yes, on our Partner package: Google Ads and Local Services Ads management, with ad spend billed separately. Every other package works on the free side of Google: your profile, reviews, website and calls, which also improve LSA results.'],
     ],
   },
@@ -274,7 +309,7 @@ export const guides2 = [
     description: 'How electricians get more Google reviews: when to ask for each job type, texts you can copy, how to reply to bad reviews, and software vs. done for you.',
     h1: 'Electrician review management: how to get more Google reviews',
     lede: 'To get more Google reviews as an electrician, text every customer your direct Google review link the day the job is done (after the inspection for permitted work), send one reminder, ask past customers once, and reply to every review. Homeowners can\'t inspect your wiring, so they read your reviews instead. Here\'s the full system, with texts you can copy.',
-    eyebrow: 'Electrician reviews', readMinutes: 9, article: { date: DATE, updated: '2026-11-28' },
+    eyebrow: 'Electrician reviews', readMinutes: 9, article: { date: DATE, updated: '2026-12-01' },
     ctaTitle: 'Want us to run your reviews for you?',
     content: `
 <div class="callout"><p><strong>Short version:</strong> text every customer a direct Google review link the day the job is done, mention the tech and the work, send one reminder, ask past customers once, and reply to every review within a few days. Never ask only the happy ones, and never offer anything in return.</p></div>
@@ -327,6 +362,8 @@ export const guides2 = [
 <p>Under ${POLICY}, you can\'t selectively ask only satisfied customers (review gating), offer discounts or gifts for reviews, or post reviews for yourself. Breaking these rules can get reviews removed or your profile restricted.</p>
 <h2>Review software or done for you?</h2>
 <p>If your field-service tool already sends requests and your reviews are growing, you may not need anything else. Standalone platforms such as Podium, Birdeye, NiceJob or GatherUp add messaging and dashboards, but someone still has to run them. See our <a href="/blog/best-review-software-for-contractors">honest comparison of review software</a>. If the problem is time, our <a href="/services/review-generation">done-for-you review generation</a> runs requests, past-customer campaigns and replies for you, connected to the software you already use.</p>
+<h2>How to monitor your Google reviews as an electrician</h2>
+<p>Monitoring just means hearing about every new review the day it lands. Turn on customer review emails in your Google Business Profile notification settings and add a second person, so a bad review doesn't wait until you're back from a job. Once a week, open the profile itself: alerts can miss edited reviews, reviews Google removed and new Q&amp;A. If a review you were told about never appears, see <a href="/guides/google-reviews-not-showing-up">why Google reviews don't show up</a>. Comparing electrician review software? Our <a href="/industries/electrical">electrician review management software</a> page shows what to look for, and <a href="/guides/electrical-contractor-software-reviews">electrical contractor software reviews</a> covers the job software side.</p>
 <h2>A 15-minute weekly routine</h2>
 <ol>
 <li>Check that every job closed this week got a review request.</li>
@@ -341,6 +378,7 @@ export const guides2 = [
       ['How many Google reviews does an electrician need?', 'Enough to match or beat the top three electricians in your area, plus a steady flow of new ones. Recent reviews count, not just the total.'],
       ['How do I get my Google review link?', 'Open your Google Business Profile from Google Search or Maps, choose "Ask for reviews" and copy the link. Use that link in every text and on your review cards.'],
       ['Should I ask for reviews on Yelp or Facebook too?', 'Google matters most for local calls, because that\'s where homeowners find and compare electricians on the map. We send every review request to Google for that reason.'],
+      ['How do I keep track of new Google reviews?', 'Turn on customer review emails in your Google Business Profile notification settings, add a second person\'s email, and check the profile itself once a week. Reply to every new review within a day or two.'],
       ['Can I offer a discount for a review?', 'No. Incentives for reviews break Google\'s policy and can get reviews removed.'],
       ['Is it OK to ask only customers I know are happy?', 'No. That\'s review gating, which Google prohibits. Ask everyone the same way.'],
     ],

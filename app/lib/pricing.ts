@@ -1,9 +1,9 @@
 // Single source of truth for pricing, shared by the homepage pricing section, the /pricing page, the pricing
 // calculator, service pages, /pricing.md and llms-full.txt. Plain data (no server imports) so client components can use it.
 //
-// Packages only (owner, 2026-11-26): five fixed packages, each includes everything in the one before it. Nothing is
-// sold piece by piece and there's no pick-and-choose; anyone who needs something different calls or books a call for a
-// custom price. Content files use {{PRICE:<key>}} tokens (see PRICE_TEXT below), so a price change here updates every page.
+// Five packages, each includes everything in the one before it. Since 2026-11-30 (owner) the price builder on /pricing
+// and the homepage (app/components/growth/PricingExplorer.tsx) prices partial picks in steps between packages, never
+// above the package that covers them; anyone who needs something else calls or books a call for a custom price. Content files use {{PRICE:<key>}} tokens (see PRICE_TEXT below), so a price change here updates every page.
 
 export const AI_MINUTE_RATE = 0.4;
 export const DEMO_PHONE_E164 = "+12702079006";
@@ -172,7 +172,7 @@ export const PRICING_FAQS = [
   },
   {
     q: "Can I pick and choose services?",
-    a: `No, to keep pricing simple every package is fixed. If none of them fits, call us or book a call and we'll give you a custom price for your business.`,
+    a: `Yes. Every plan starts with Google reviews at ${usd(PLANS[0].price)} a month. Switch on what else you need in the price builder on our pricing page and the price climbs in steps, but it never goes above the full package that covers everything you picked. We confirm your price on a quick call.`,
   },
   {
     q: "Can I get an exact price for my business?",
