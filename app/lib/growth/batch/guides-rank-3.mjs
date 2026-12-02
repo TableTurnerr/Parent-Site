@@ -100,7 +100,7 @@ ${AUDIT({
 <li><strong>Day 1:</strong> Set "Tree service" as your primary category, list every service, tighten the service area and add insurance and emergency wording to your description.</li>
 <li><strong>Days 2 to 3:</strong> Check your name and phone number on your website, Facebook, Yelp and directories. Fix old numbers.</li>
 <li><strong>Week 1:</strong> Reply to every review you haven't answered. Then send a review request to customers from the last season who were happy with the job.</li>
-<li><strong>Every job from now on:</strong> Ask for the review the same day, after cleanup, with a prompt to mention the job and the town.</li>
+<li><strong>Every job from now on:</strong> Ask for the review the same day, after cleanup, the same way every time, and leave the words to the customer.</li>
 <li><strong>Every week:</strong> Post at least five real photos and one update to your profile.</li>
 <li><strong>Weeks 2 to 3:</strong> Build or improve your emergency and storm page and your stump grinding page, then one town page for your best area.</li>
 <li><strong>Week 3:</strong> Decide how calls get answered when the crew is up a tree or a storm hits.</li>
@@ -153,7 +153,7 @@ ${AUDIT({
 <h3>2. A service area built around your best jobs</h3>
 <p>List the towns where your best projects come from and where you are willing to run a crew for months. Showroom with staffed hours? Show the address. Working from home? Hide it and use a service area. See our guide to the <a href="/guides/google-business-profile-service-area">service area setting</a>.</p>
 <h3>3. Detailed reviews from every handover, and from past clients</h3>
-<p>You might finish 20 to 50 big projects a year, so every one counts. Ask at the final walkthrough, when the homeowner is standing in the finished kitchen. Prompt them to mention the room, the town and the part they cared about: staying on schedule, how the crew kept the house livable, how the budget held. Never write it for them and never offer anything for it.</p>
+<p>You might finish 20 to 50 big projects a year, so every one counts. Ask at the final walkthrough, when the homeowner is standing in the finished kitchen. Ask the same way you ask everyone: a short "would you share how it went on Google?" with your review link. Don't tell them what to mention or write it for them; Google's review rules don't allow steering what customers say, and never offer anything for it. Homeowners who just lived through a remodel tend to bring up the room, the schedule and how the crew treated the house on their own.</p>
 <p>Your past clients are a list you already own. A remodeler with ten years of jobs has hundreds of happy homeowners who were never asked. The approach works even with a short list: Cooling Comfort, an HVAC company, got <a href="/results/cooling-comfort-google-reviews">30 Google reviews in 25 days from a list of under 100 past customers</a>. Reply to every review, mentioning the project naturally. See <a href="/marketing/remodeling/review-generation">review generation for remodelers</a>, our <a href="/guides/how-to-get-more-google-reviews-for-remodelers">guide to getting more Google reviews as a remodeler</a>, and <a href="/blog/how-many-google-reviews-to-rank">how many reviews it takes to rank</a>.</p>
 <h3>4. Photos and posts that show the whole project</h3>
 <p>Finished photos alone look like a catalog. Post the story: the dated kitchen before, demo, framing and plumbing rough-in, tile going up, then the finished room from the same angle. One project per post, with the project type and town in the text. Every week or two is plenty. Get the homeowner's permission and never show a house number. Our <a href="/guides/google-business-profile-photos-and-posts">photos and posts guide</a> has more ideas.</p>
@@ -226,7 +226,7 @@ ${AUDIT({
     article: { date: DATE },
     ctaTitle: "See where your pressure washing business ranks",
     content: `
-<div class="callout"><p><strong>Short version:</strong> Use "Pressure washing service" as your primary category and list every surface you clean as its own service. Post before/after photos every week in season. Ask for a Google review the same day, while the driveway still looks new, and ask the customer to name the surface and the town. Give each surface a page on your website. Answer calls even when you are on a ladder. No one can guarantee a position, so <a href="/free-google-maps-audit">start with a free audit</a> to see where you show up.</p></div>
+<div class="callout"><p><strong>Short version:</strong> Use "Pressure washing service" as your primary category and list every surface you clean as its own service. Post before/after photos every week in season. Ask for a Google review the same day, while the driveway still looks new, in your own words, without telling them what to write. Give each surface a page on your website. Answer calls even when you are on a ladder. No one can guarantee a position, so <a href="/free-google-maps-audit">start with a free audit</a> to see where you show up.</p></div>
 
 <h2>Why the map matters for pressure washing</h2>
 <p>Pressure washing is easy to start, so most towns have plenty of operators and the map is crowded. To a homeowner searching "pressure washing near me" or "house washing" plus their town, every listing looks the same: a truck, a logo, a phone number. They pick from the first few, and they pick the one with the most convincing photos and reviews.</p>
@@ -290,7 +290,7 @@ ${AUDIT({
 <li><strong>Day 1:</strong> Set "Pressure washing service" as your primary category, list every surface as a service and explain soft wash in your description.</li>
 <li><strong>Days 2 to 3:</strong> Check your name and phone on your website, Facebook, Nextdoor and directories. Remove any keywords from your Google name.</li>
 <li><strong>Week 1:</strong> Reply to every review. Ask last season's happy customers to leave or update a review.</li>
-<li><strong>Every job from now on:</strong> Ask for the review the same day, with a prompt to name the surface and the town, and to add a photo.</li>
+<li><strong>Every job from now on:</strong> Ask for the review the same day, the same way every time, and say a photo is welcome. Leave the words to the customer.</li>
 <li><strong>Every week:</strong> Post before/after photos and one update.</li>
 <li><strong>Weeks 2 to 4:</strong> Build pages for house washing and your best-paying surface, then one town page.</li>
 <li><strong>Week 3:</strong> Set up text-back or answering for the calls you miss on the ladder.</li>
@@ -345,7 +345,7 @@ ${AUDIT({
 <h3>2. A service area around the neighborhoods that book</h3>
 <p>Holiday lighting sells street by street. One lit house on a cul-de-sac brings three neighbors. List the towns and areas where your customers cluster and where you can run efficient install routes. Read our <a href="/guides/google-business-profile-service-area">service area guide</a>.</p>
 <h3>3. Reviews at install and takedown</h3>
-<p>Your reviews come in a few busy weeks, so build the asking into the job. Ask after the first night the lights are on, when the customer has seen them lit, and again at takedown for anyone who didn't leave one. Prompt them to mention what you installed and the town: "roofline and the two maples out front in Lakewood". Never write it for them and never offer a discount for it. Reply to every review.</p>
+<p>Your reviews come in a few busy weeks, so build the asking into the job. Ask after the first night the lights are on, when the customer has seen them lit, and again at takedown for anyone who didn't leave one. Ask everyone the same simple way and leave the words to them: don't suggest what to mention, never write it for them and never offer a discount for it. Customers who just saw their house lit up usually describe it on their own. Reply to every review.</p>
 <p>Those December and January reviews are what customers and Google see next September. See <a href="/marketing/holiday-lighting/review-generation">review generation for holiday lighting</a>, our <a href="/guides/how-to-get-more-google-reviews-for-holiday-lighting">guide to more Google reviews for holiday lighting</a>, and <a href="/blog/how-many-google-reviews-to-rank">how many reviews it takes to rank</a>.</p>
 <h3>4. Night photos in season, and posts all year</h3>
 <p>Nothing sells lights like lights. Shoot at dusk: a wide shot of the whole house from the street, a close-up of clean, straight rooflines, wrapped trees, a lit storefront. Show your clips too, because homeowners worry about damage to shingles and gutters. Get permission and avoid showing house numbers.</p>
