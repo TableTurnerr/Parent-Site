@@ -167,11 +167,11 @@ export const guides4 = [
   {
     slug: "google-reviews-not-showing-up",
     path: "/guides/google-reviews-not-showing-up",
-    title: "Google Reviews Not Showing Up on Your Business? 11 Fixes",
-    description: "Business owner whose Google reviews aren't showing up? The 11 reasons Google hides or removes reviews on your profile, how to tell which, and what to fix.",
+    title: "Why Aren't My Google Reviews Showing Up? 11 Owner Fixes",
+    description: "Why aren't your Google reviews showing up? The 11 reasons Google holds, hides or removes reviews on a business profile, a 60-second check, and what to fix.",
     h1: "Google reviews not showing up on your business profile? 11 reasons and fixes for owners",
     lede: "If customers say they left your business a Google review but it isn't showing up, it's usually still being checked (Google says that can take a few days) or Google removed it for breaking its review policy, which it says it won't undo. This guide is for business owners: how to tell which one hit your profile, and what you can actually fix.",
-    eyebrow: "Missing reviews", readMinutes: 9, article: { date: DATE, updated: "2026-11-30" },
+    eyebrow: "Missing reviews", readMinutes: 10, article: { date: DATE, updated: "2026-12-02" },
     ctaTitle: "Want us to look at your profile?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> wait a few days first. If the review still isn't there, check that the customer reviewed the right profile, then look at how you ask for reviews: rewards, asking only happy customers, staff quotas and sudden bursts of reviews are the usual reasons Google removes them. If you think a genuine review was removed by mistake, contact Google Business Profile support. Removed-for-policy reviews don't come back, so the real fix is a steady, rule-following way to ask.</p></div>
@@ -184,6 +184,15 @@ export const guides4 = [
 <li><strong>Not on your profile at all.</strong> The customer reviewed a duplicate listing, an old address or a similarly named company, or Google has switched reviews off for your profile or category for now.</li>
 </ul>
 <p>The table below helps you work out which one you're dealing with.</p>
+<div class="review-check" role="img" aria-label="A 60-second check for a missing Google review. Question 1: is it less than 5 days old? If yes, it is probably still being checked, so wait. Question 2: can the customer see it in their own Google Maps contributions? If yes but nobody else can, it is held or filtered. Question 3: does their screenshot show your business name? If not, it went to another profile, so send your review link. Otherwise it was removed: check how you ask, and contact support only if you think a real review was removed by mistake.">
+<p class="review-check-title">The 60-second check for a missing review</p>
+<ol class="review-check-steps">
+<li><span class="review-check-q">Is it less than 5 days old?</span><span class="review-check-a is-wait">Yes: still being checked. Wait.</span></li>
+<li><span class="review-check-q">Can the customer see it in their own Google Maps contributions?</span><span class="review-check-a is-wait">Yes, but nobody else can: held or filtered. Give it a few more days.</span></li>
+<li><span class="review-check-q">Does their screenshot show your exact business name?</span><span class="review-check-a is-fix">No: it went to another profile. Send your review link.</span></li>
+<li><span class="review-check-q">None of the above?</span><span class="review-check-a is-stop">It was removed. Check how you ask (reasons 7 to 11). Contact support only if a real review was removed by mistake.</span></li>
+</ol>
+</div>
 <h2>First: which problem do you have?</h2>
 <p>"Not showing up" means different things. Find your situation, then jump to the reasons that fit.</p>
 <table>
