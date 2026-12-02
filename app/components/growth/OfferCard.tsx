@@ -3,13 +3,13 @@
 // as a card near the top of the article. Review pages render the free audit until the page loads, then switch to the
 // first-10-reviews offer while it runs (that offer never appears in server-rendered HTML).
 import Link from "next/link";
-import { ArrowRight, BadgeCheck, Bot, MapPin, Phone, Star } from "lucide-react";
+import { ArrowRight, BadgeCheck, Bot, MapPin, MessageSquareText, Phone, Star } from "lucide-react";
 import { capture } from "@/app/lib/analytics/client";
 import { ANALYTICS_EVENTS } from "@/app/lib/analytics/events";
 import { OPEN_REVIEW_OFFER_EVENT, offerFor, type OfferKind } from "@/app/lib/lead-offers";
 import { useReviewOfferAvailable } from "@/app/components/growth/useReviewOffer";
 
-const ICONS: Record<OfferKind, typeof Phone> = { verify: BadgeCheck, answering: Bot, reviews: Star, audit: MapPin, general: Phone };
+const ICONS: Record<OfferKind, typeof Phone> = { verify: BadgeCheck, answering: Bot, reviews: Star, followup: MessageSquareText, audit: MapPin, general: Phone };
 
 export default function OfferCard({ path }: { path: string }) {
   const offer = offerFor(path, useReviewOfferAvailable());

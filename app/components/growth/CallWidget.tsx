@@ -19,7 +19,7 @@ const SEEN_KEY = "tt-call-widget-seen";
 const AUTO_OPEN_MS = 25000;
 const AUTO_OPEN_TOPIC_MS = 15000;
 
-const ICONS: Record<OfferKind, typeof Phone> = { verify: BadgeCheck, answering: Bot, reviews: Star, audit: MapPin, general: Phone };
+const ICONS: Record<OfferKind, typeof Phone> = { verify: BadgeCheck, answering: Bot, reviews: Star, followup: MessageSquareText, audit: MapPin, general: Phone };
 
 export default function CallWidget() {
   const pathname = usePathname() ?? "/";

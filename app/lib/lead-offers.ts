@@ -10,7 +10,7 @@ import { DEMO_PHONE_DISPLAY, DEMO_PHONE_E164 } from "@/app/lib/pricing";
 export const MAIN_PHONE_E164 = "+13323331008";
 export const MAIN_PHONE_DISPLAY = "(332) 333-1008";
 
-export type OfferKind = "verify" | "answering" | "reviews" | "audit" | "general";
+export type OfferKind = "verify" | "answering" | "reviews" | "followup" | "audit" | "general";
 
 export interface LeadOffer {
   kind: OfferKind;
@@ -67,6 +67,18 @@ const OFFERS: Record<OfferKind, LeadOffer> = {
     secondary: { label: `Or call ${MAIN_PHONE_DISPLAY}`, href: tel(MAIN_PHONE_E164) },
     proof: { text: "Cooling Comfort: 30 Google reviews in 25 days.", href: "/results/cooling-comfort-google-reviews" },
   },
+  followup: {
+    kind: "followup",
+    pill: "Free estimate follow-up texts",
+    mobile: "Free follow-up texts",
+    title: "Close more of the estimates you already sent",
+    lines: [
+      "Get 7 ready-to-send follow-up texts and 2 voicemails with your business name filled in. Free, no signup.",
+      "Want them sent for you, automatically, until the customer replies? Call us.",
+    ],
+    primary: { label: "Get the free texts", href: "/tools/estimate-follow-up-texts" },
+    secondary: { label: `Call ${MAIN_PHONE_DISPLAY}`, href: tel(MAIN_PHONE_E164) },
+  },
   audit: {
     kind: "audit",
     pill: "Free Google Maps audit",
@@ -98,7 +110,11 @@ const RULES: [OfferKind, RegExp][] = [
   // Google Business Profile: verification, claiming, ownership, suspensions, the old "Google Places" name.
   ["verify", /^\/(guides\/[^/]*(google-business-profile|verify|verification|claim|google-places|request-ownership|google-my-business)[^/]*|services\/google-business-profile|marketing\/[^/]+\/google-business-profile|results\/cooling-comfort|tools\/google-business-description-generator)$/],
   // Calls: AI answering, answering services, missed calls, phone handling.
-  ["answering", /^\/(guides\/[^/]*(answering-service|ai-receptionist|missed-call|speed-to-lead|phone-script|phone-ringing)[^/]*|services\/(ai-answering-service|missed-call-text-back)|marketing\/[^/]+\/(ai-answering-service|missed-call-text-back)|tools\/(missed-call-calculator|phone-scripts|missed-call-text-templates|lead-response-calculator))$/],
+  ["answering", /^\/(guides\/[^/]*(answering-service|ai-receptionist|missed-call|speed-to-lead|phone-script|phone-ringing|storm|after-hours|busy-season|emergency-calls|hail)[^/]*|services\/(ai-answering-service|missed-call-text-back)|marketing\/[^/]+\/(ai-answering-service|missed-call-text-back)|tools\/(missed-call-calculator|phone-scripts|missed-call-text-templates|lead-response-calculator))$/],
+  // Estimates that never closed: follow-up texts, reviving old quotes, close rates.
+  ["followup", /^\/(guides\/[^/]*(follow-up|estimate|unsold|close-rate|closing-rate|revive)[^/]*|tools\/(estimate-follow-up-texts|unsold-estimate-calculator|estimate-template)|services\/(crm-automation|email-sms-campaigns))$/],
+  // People comparing CRMs and job software are shopping; the free audit fits better than a generic call.
+  ["audit", /^\/guides\/[^/]*(best-crm|crm-for|crm-software)[^/]*$/],
   // Job-software reviews and alternatives ("plumbing software reviews", "jobber reviews"): these readers are shopping for
   // software, not for Google reviews, so they get the free audit. Must sit above the reviews rule.
   ["audit", /^\/guides\/[^/]*(software-reviews|(jobber|housecall-pro|servicetitan|workiz|fieldedge|fieldpulse|kickserv|service-fusion|gohighlevel)-reviews|fieldtask|field-service-software|leave-jobber|alternatives)[^/]*$/],
