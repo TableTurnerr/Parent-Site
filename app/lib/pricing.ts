@@ -65,7 +65,7 @@ export const PLANS: Plan[] = [
   {
     id: "growth",
     name: "Growth",
-    price: 597,
+    price: 497,
     aiMinutes: 150,
     popular: true,
     forWho: "Every call answered and every estimate followed up.",
@@ -119,16 +119,16 @@ export const yearlyPrice = (p: Plan) => p.price * 10;
 
 /** "$3,000" */
 export const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
-/** Monthly price of a package as text: priceOf("growth") -> "$597". */
+/** Monthly price of a package as text: priceOf("growth") -> "$497". */
 export const priceOf = (id: Plan["id"]) => usd(planById(id).price);
 /** The top (all-inclusive) package. */
 export const TOP_PLAN = PLANS[PLANS.length - 1];
-/** "Reviews $97, Starter $297, Growth $597, Complete $797 and Elite $3,000" */
+/** "Reviews $97, Starter $297, Growth $497, Complete $797 and Elite $3,000" */
 export const PLANS_LIST = PLANS.map((p) => `${p.name} ${usd(p.price)}`).join(", ").replace(/, ([^,]+)$/, " and $1");
 /** "$97–$3,000/mo" */
 export const PRICE_RANGE = `${usd(PLANS[0].price)}–${usd(TOP_PLAN.price)}/mo`;
 const pkg = (id: Plan["id"]) => `our ${usd(planById(id).price)}/mo ${planById(id).name} package`;
-/** "$597 a month as part of our Growth package", for prose that reads "It costs ...". */
+/** "$497 a month as part of our Growth package", for prose that reads "It costs ...". */
 const costs = (id: Plan["id"]) => `${usd(planById(id).price)} a month as part of our ${planById(id).name} package`;
 const CUSTOM = "Need something different? Call us for custom pricing";
 
@@ -155,10 +155,10 @@ export const PRICE_TEXT: Record<string, string> = {
   list: PLANS_LIST,
   range: PRICE_RANGE,
   minute: "$0.40",
-  // Growth package total at a given number of AI minutes, e.g. {{PRICE:aiAt300}} -> "$657".
+  // Growth package total at a given number of AI minutes, e.g. {{PRICE:aiAt300}} -> "$557".
   ...Object.fromEntries([100, 200, 300, 600, 1000].map((m) => [`aiAt${m}`, usd(Math.round(planById("growth").price + Math.max(0, m - planById("growth").aiMinutes) * AI_MINUTE_RATE))])),
   plans: `five packages from ${usd(PLANS[0].price)} to ${usd(PLANS[PLANS.length - 1].price)} a month, month to month`,
-  // Short package names for mid-sentence use: {{PRICE:pkgGrowth}} -> "our $597/mo Growth package"; {{PRICE:from}} -> "$97 a month".
+  // Short package names for mid-sentence use: {{PRICE:pkgGrowth}} -> "our $497/mo Growth package"; {{PRICE:from}} -> "$97 a month".
   ...Object.fromEntries(PLANS.map((p) => [`pkg${p.id[0].toUpperCase()}${p.id.slice(1)}`, pkg(p.id)])),
   // {{PRICE:planStarter}} -> "$297/mo (Starter package)", for tables and "Ours: ..." lines.
   ...Object.fromEntries(PLANS.map((p) => [`plan${p.id[0].toUpperCase()}${p.id.slice(1)}`, `${usd(p.price)}/mo (${p.name} package)`])),
