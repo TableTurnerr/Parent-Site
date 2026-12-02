@@ -157,7 +157,7 @@ export const guidesSw1 = [
 <li><strong>Answer the call you missed at 6 p.m. in July.</strong> A homeowner with no AC doesn't leave a voicemail; they call the next company on the list.</li>
 <li><strong>Win the Google Maps fight.</strong> Your Google Business Profile, your review count and your service-area pages decide who gets the call.</li>
 <li><strong>Chase the quote.</strong> A $12,000 system replacement quote needs three or four follow-ups over two weeks, which most shops never send.</li>
-<li><strong>Fill the shoulder seasons.</strong> Tune-up reminders and win-back campaigns to every past customer, sent before the slow months hit.</li>
+<li><strong>Fill the shoulder seasons.</strong> Tune-up reminders and win-back campaigns to every past customer, sent before the slow months hit. See <a href="/guides/hvac-service-reminder-software">HVAC service reminder software</a> for the timing and texts.</li>
 </ul>
 <p>Reviews are the fastest of these to fix. Cooling Comfort, an HVAC company in Inglewood, got ${A("/results/cooling-comfort-google-reviews", "30 Google reviews in 25 days")} from a list of fewer than 100 past customers. More on that in our ${A("/guides/hvac-review-management", "HVAC review management guide")}.</p>
 
