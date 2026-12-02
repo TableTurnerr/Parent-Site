@@ -65,10 +65,10 @@ export const guidesSw1 = [
   {
     slug: "hvac-software-reviews",
     path: "/guides/hvac-software-reviews",
-    title: "HVAC Software Reviews: ServiceTitan, Jobber, HCP (2026)",
+    title: "HVAC Software Reviews (2026): Honest Pros, Cons & Prices",
     description: "Honest HVAC software reviews: ServiceTitan, Housecall Pro, Jobber, FieldEdge, Service Fusion and Workiz. What owners like, common complaints, who each fits.",
     h1: "HVAC software reviews: what owners like, what they complain about, and who each tool fits",
-    lede: "The short answer from HVAC software reviews: ServiceTitan suits bigger shops with an office team, Housecall Pro and Jobber suit small to mid-size shops, and FieldEdge, Service Fusion and Workiz each fit a specific kind of shop in between. All of them run the jobs you already have. None of them, on its own, is built to bring in new customers, and that's where a CRM comes in.",
+    lede: "HVAC software reviews, boiled down: ServiceTitan fits bigger shops with an office team, Housecall Pro and Jobber fit most 2 to 10 tech shops, and FieldEdge, Service Fusion and Workiz each suit a specific kind of shop in between. If you run 1 to 3 trucks, you may not need any of them yet. All six run the jobs you already have; none of them, on its own, is built to bring in new customers. Below: what owners praise, what they complain about, and how each one prices.",
     eyebrow: "HVAC software", readMinutes: 11, article: { date: DATE },
     ctaTitle: "Not sure which HVAC software fits your shop?",
     content: `
