@@ -17,7 +17,8 @@ import {
   FaqSection, Glance, GrowthHero, GuideCards, Html, SectionHead, TradeChips, faqSchemaItems,
 } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
-import { AUDIT_PATH, FSM, combosForTrade, getTrade, guidesForTrade, plain, servicesForTrade, trades, withToc } from "@/app/lib/growth";
+import { AUDIT_PATH, FSM, combosForTrade, getTrade, guidesForTrade, nicheHub, plain, servicesForTrade, trades, withToc } from "@/app/lib/growth";
+import NicheHub from "@/app/components/growth/NicheHub";
 
 const base = "https://www.tableturnerr.com";
 
@@ -44,6 +45,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const t = getTrade((await params).slug);
   if (!t) notFound();
   const deep = withToc(t.deepDive);
+  // Trades with a niche build-out show every page grouped by problem instead of the flat service and guide lists.
+  const hub = nicheHub(t.slug);
 
   return (
     <>
@@ -107,7 +110,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         <div className="container-tt">
           <SectionHead title={`Our plan for ${t.plural}`} intro={t.planIntro} />
           <StepPath items={t.plan} label={`Our plan for ${t.plural}, step by step`} />
-          {combosForTrade(t.slug).length > 0 && (
+          {!hub && combosForTrade(t.slug).length > 0 && (
             <>
               <h3 className="mt-12 text-lg font-bold text-ink">{t.name} marketing, service by service</h3>
               <div className="mt-5 grid gap-4 md:grid-cols-3">
@@ -124,6 +127,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         </div>
       </section>
 
+      {hub && <NicheHub hub={hub} />}
+
       <section className="section bg-surface">
         <div className="container-tt max-w-3xl"><Html html={deep.html} /></div>
       </section>
@@ -133,12 +138,14 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <FaqSection faq={t.faq} />
       <CallNowBand />
 
-      <section className="section">
-        <div className="container-tt">
-          <SectionHead title={`Guides for ${t.plural}`} />
-          <GuideCards list={guidesForTrade(t.slug)} />
-        </div>
-      </section>
+      {!hub && (
+        <section className="section">
+          <div className="container-tt">
+            <SectionHead title={`Guides for ${t.plural}`} />
+            <GuideCards list={guidesForTrade(t.slug)} />
+          </div>
+        </section>
+      )}
 
       <section className="section bg-surface">
         <div className="container-tt">

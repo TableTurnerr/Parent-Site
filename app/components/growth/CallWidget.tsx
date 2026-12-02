@@ -8,7 +8,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { ArrowRight, BadgeCheck, Bot, MapPin, MessageSquareText, Phone, Star, X } from "lucide-react";
+import { ArrowRight, BadgeCheck, Bot, CalendarCheck, MapPin, MessageSquareText, Phone, Star, X } from "lucide-react";
 import { capture } from "@/app/lib/analytics/client";
 import { ANALYTICS_EVENTS } from "@/app/lib/analytics/events";
 import { OPEN_REVIEW_OFFER_EVENT, offerFor, type OfferKind } from "@/app/lib/lead-offers";
@@ -19,7 +19,7 @@ const SEEN_KEY = "tt-call-widget-seen";
 const AUTO_OPEN_MS = 25000;
 const AUTO_OPEN_TOPIC_MS = 15000;
 
-const ICONS: Record<OfferKind, typeof Phone> = { verify: BadgeCheck, answering: Bot, reviews: Star, audit: MapPin, general: Phone };
+const ICONS: Record<OfferKind, typeof Phone> = { verify: BadgeCheck, answering: Bot, reviews: Star, consult: CalendarCheck, audit: MapPin, general: Phone };
 
 export default function CallWidget() {
   const pathname = usePathname() ?? "/";
@@ -64,7 +64,7 @@ export default function CallWidget() {
     </Link>
   ) : (
     <a href={offer.primary.href} onClick={() => clicked("primary")} className={primaryClass}>
-      <Phone className="h-4 w-4" aria-hidden /> {offer.primary.label}
+      {offer.primary.href.startsWith("http") ? <CalendarCheck className="h-4 w-4" aria-hidden /> : <Phone className="h-4 w-4" aria-hidden />} {offer.primary.label}
     </a>
   );
 

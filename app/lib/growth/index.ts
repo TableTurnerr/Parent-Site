@@ -45,6 +45,7 @@ import { guidesGsc2 } from "./guidesGsc2.mjs";
 import { guidesGsc1 } from "./guidesGsc1.mjs";
 import { guidesAi, AI_TRADE_GUIDES } from "./guidesAi.mjs";
 import { batchCombos, batchGuides, batchGuideMeta } from "./batch/index.mjs";
+import { nicheCombos, nicheGuides, nicheGuideMeta, nicheHubs } from "./niches/index.mjs";
 import { guides14 } from "./guides14.mjs";
 import { guides15 } from "./guides15.mjs";
 import { guides12 } from "./guides12.mjs";
@@ -125,13 +126,16 @@ export const serviceTopics = serviceTopicsRaw as Record<string, string>;
 export const trades: Trade[] = withPrices(toGuides([...trades1, ...trades2])) as Trade[];
 export const services: Service[] = withPrices(toGuides([...servicesRaw, ...services2, ...services3])) as Service[];
 const BATCH_META = batchGuideMeta as Record<string, { topics: string[]; trade?: string }>;
+// Niche build-out guides (niches/<trade>/) carry their own topics and trade. Kept apart from BATCH_META so the trade
+// page shows them in its problem-first hub instead of one long guide list.
+const NICHE_META = nicheGuideMeta as Record<string, { topics: string[]; trade: string }>;
 // AI answering guides (guidesAi.mjs) carry their own topics and trade-page placement, so architecture.mjs stays untouched.
 const AI_GUIDE_TOPICS: Record<string, string[]> = Object.fromEntries(
   (guidesAi as { slug: string }[]).map((g) => [g.slug, g.slug.startsWith("best-") ? ["calls", "trades"] : ["calls"]]),
 );
-export const guides: Guide[] = (withPrices(toGuides([...guidesSw1, ...guidesSw2, ...guidesSw3, ...guidesSw4, ...guidesSw5, ...guidesSw6, ...guidesSw7, ...guidesSw8, ...guidesSw9, ...guidesSw10, ...guidesGsc1, ...guidesGsc2, ...guidesGsc3, ...guidesGsc4, ...guidesGsc5, ...guidesGsc6, ...guidesGsc7, ...guidesGsc8, ...guidesGsc9, ...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi, ...batchGuides])) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
+export const guides: Guide[] = (withPrices(toGuides([...guidesSw1, ...guidesSw2, ...guidesSw3, ...guidesSw4, ...guidesSw5, ...guidesSw6, ...guidesSw7, ...guidesSw8, ...guidesSw9, ...guidesSw10, ...guidesGsc1, ...guidesGsc2, ...guidesGsc3, ...guidesGsc4, ...guidesGsc5, ...guidesGsc6, ...guidesGsc7, ...guidesGsc8, ...guidesGsc9, ...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi, ...batchGuides, ...nicheGuides])) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
   ...g,
-  topics: (guideTopics as Record<string, string[]>)[g.slug] ?? AI_GUIDE_TOPICS[g.slug] ?? BATCH_META[g.slug]?.topics ?? ["trades"],
+  topics: (guideTopics as Record<string, string[]>)[g.slug] ?? AI_GUIDE_TOPICS[g.slug] ?? BATCH_META[g.slug]?.topics ?? NICHE_META[g.slug]?.topics ?? ["trades"],
 })) as Guide[];
 export const results: Result[] = toGuides(resultsRaw) as Result[];
 
@@ -145,7 +149,7 @@ export const guidesInTopic = (topic: string, except?: string) =>
 
 /** The trade a batch guide was written for (e.g. the "rank higher on Google Maps for roofers" guide), if any. */
 export function tradeForGuide(guideSlug: string): Trade | undefined {
-  const t = BATCH_META[guideSlug]?.trade;
+  const t = BATCH_META[guideSlug]?.trade ?? NICHE_META[guideSlug]?.trade;
   return t ? trades.find((x) => x.slug === t) : undefined;
 }
 
@@ -214,7 +218,46 @@ export interface Combo {
   trade: string; service: string; path: string; title: string; description: string; h1: string; lede: string;
   why: string; tactics: Pair[]; faq: Pair[];
 }
-export const combos = withPrices([...combos1, ...combos2, ...combos3, ...batchCombos]) as Combo[];
+export const combos = withPrices([...combos1, ...combos2, ...combos3, ...batchCombos, ...nicheCombos]) as Combo[];
 export const getCombo = (trade: string, service: string) => combos.find((c) => c.trade === trade && c.service === service);
 export const combosForTrade = (trade: string) => combos.filter((c) => c.trade === trade);
 export const combosForService = (service: string) => combos.filter((c) => c.service === service);
+
+/** Problem-first hub for a niche build-out (niches/<trade>/hub.mjs), with every path resolved to its page. Paths that
+ *  don't exist yet are dropped, so a hub can list planned pages. Returns undefined for trades without a niche build-out. */
+export interface HubLink { path: string; title: string; blurb: string }
+export interface HubCluster { id: string; problem: string; pain: string; fix: HubLink[]; read: HubLink[]; proof?: HubLink }
+export interface NicheHub { trade: string; heading: string; intro: string; clusters: HubCluster[] }
+interface RawHub { trade: string; heading: string; intro: string; clusters: { id: string; problem: string; pain: string; fix: string[]; read: string[]; proof?: string }[] }
+
+function hubLink(path: string): HubLink | undefined {
+  const combo = combos.find((c) => c.path === path);
+  if (combo) return { path, title: combo.title, blurb: plain(combo.lede) };
+  const svc = services.find((s) => s.path === path);
+  if (svc) return { path, title: svc.short, blurb: svc.description };
+  const g = guides.find((x) => x.path === path);
+  if (g) return { path, title: plain(g.h1), blurb: g.description };
+  const r = results.find((x) => x.path === path);
+  if (r) return { path, title: `${r.client}: ${r.reviewsBefore} to ${r.reviewsAfter} Google reviews in ${r.days} days`, blurb: `${r.trade}, ${r.location}` };
+  return undefined;
+}
+
+export function nicheHub(trade: string): NicheHub | undefined {
+  const raw = (nicheHubs as Record<string, RawHub>)[trade];
+  if (!raw) return undefined;
+  const resolve = (list: string[]) => list.map(hubLink).filter((x): x is HubLink => Boolean(x));
+  return {
+    ...raw,
+    clusters: raw.clusters
+      .map((c) => ({ ...c, fix: resolve(c.fix), read: resolve(c.read), proof: c.proof ? hubLink(c.proof) : undefined }))
+      .filter((c) => c.fix.length + c.read.length > 0),
+  };
+}
+
+/** Every page of a niche build-out, for its sitemap: the trade hub plus each cluster's pages, deduplicated. */
+export function nichePaths(trade: string): string[] {
+  const hub = nicheHub(trade);
+  if (!hub) return [];
+  const t = getTrade(trade);
+  return [...new Set([...(t ? [t.path] : []), ...hub.clusters.flatMap((c) => [...c.fix, ...c.read, ...(c.proof ? [c.proof] : [])].map((l) => l.path))])];
+}

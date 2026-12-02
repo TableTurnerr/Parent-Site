@@ -1,6 +1,7 @@
 // Trade + service pages: /marketing/<trade>/<service>. One page per real search intent ("Google Business Profile for
 // HVAC companies", "roofing website design"), each written for that trade, not find-and-replace.
-// Local SEO is deliberately left out: the trade pages (/marketing/<trade>) already target "<trade> SEO", and a
+// Local SEO is deliberately left out (except trades with a niche build-out, app/lib/growth/niches/, whose trade page
+// targets "<trade> marketing agency" and whose /marketing/<trade>/local-seo page targets "<trade> SEO"): the trade pages (/marketing/<trade>) already target "<trade> SEO", and a
 // second page for the same phrase would compete with them.
 //
 // Rules: no invented stats or clients. GBP category names are Google's own, checked in November 2026 against the

@@ -184,7 +184,7 @@ export const trades = [
   {
     slug: 'roofing', name: 'Roofing', plural: 'roofing contractors',
     path: '/marketing/roofing',
-    title: 'Roofing Marketing & Local SEO | TableTurnerr',
+    title: 'Marketing Agency for Roofers: More Roofing Jobs | TableTurnerr',
     description: 'Roofing marketing that builds trust before the inspection: rank for repair and replacement in your towns, earn detailed reviews, beat storm chasers.',
     h1: 'Roofing marketing that makes you the trusted local choice',
     lede: 'Homeowners have heard the storm-chaser stories. Before they let anyone on the roof, they check how long you\'ve been around, who you\'ve worked for nearby, and what those people said. We make that proof easy to find.',

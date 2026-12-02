@@ -170,14 +170,14 @@ export const guidesGsc9 = [
   {
     slug: "roofing-marketing-company",
     path: "/guides/roofing-marketing-company",
-    title: "Roofing Marketing Company: How to Choose an Agency (2026)",
-    description: "How to choose a roofing marketing company: storm seasons, insurance work, door-knocking vs inbound, 2026 agency prices, contract red flags and what to ask.",
-    h1: "How to choose a roofing marketing company",
+    title: "Roofing Marketing Company: Picking the Best Agency (2026)",
+    description: "How to pick the best roofing marketing agency: five agency types compared, 2026 prices, storm plans, contract terms, red flags and questions to ask.",
+    h1: "How to choose the best roofing marketing company or agency",
     lede: "A good roofing marketing company brings you inspections that turn into signed roofs, not just form fills, and judges itself by cost per signed job over months, not weeks. Published 2026 roofing SEO prices mostly run $1,500 to $4,000 a month, more in big metros, with ad spend on top. Before you sign, make sure your Google profile, ad accounts and phone numbers stay yours, and that nothing in its storm marketing breaks insurance or door-to-door sales rules.",
-    eyebrow: "Roofing marketing", readMinutes: 10, article: { date: DATE },
+    eyebrow: "Roofing marketing", readMinutes: 13, article: { date: DATE, updated: "2026-12-01" },
     ctaTitle: "Want a straight answer on what your roofing marketing needs?",
     content: `
-<div class="callout"><p><strong>Short version:</strong> choose a roofing marketing company that understands which kind of roofer you are (retail replacement, storm and insurance work, repairs, commercial), measures inspections, signed contracts and cost per signed roof, has a plan for the weeks after a hailstorm, including how calls get answered, and keeps your Google Business Profile, ad accounts and tracking numbers in your name. Walk away from any agency that promises "free roofs", offers to work a deductible into the bid, or guarantees rankings.</p></div>
+<div class="callout"><p><strong>Short version:</strong> choose a roofing marketing company that understands which kind of roofer you are (retail replacement, storm and insurance work, repairs, commercial), measures inspections, signed contracts and cost per signed roof, has a plan for the weeks after a hailstorm, including how calls get answered, and keeps your Google Business Profile, ad accounts and tracking numbers in your name. Walk away from any agency that promises "free roofs", offers to work a deductible into the bid, or guarantees rankings.</p><p>There is no single best marketing agency for roofers. The best one for you is the type that matches your stage: a roofing-only agency if you want a big ad program run for you, a done-for-you system if your problem is answering, follow-up and reviews, and lead sellers only as a measured top-up.</p></div>
 
 <p>Roofing is the trade where a bad agency costs the most and a good one pays back fastest. One signed replacement can cover months of fees, so roofing agencies charge more than most. But roofing also has long sales cycles, insurance delays and storm spikes that make it easy for an agency to look busy while bringing you tire-kickers. Here's how to tell them apart.</p>
 
@@ -194,6 +194,22 @@ export const guidesGsc9 = [
 </table>
 <p>Then it should cover the work that wins roofing jobs on Google. The searches for "Google management for roofers" and "Google management for roofing companies" are owners asking exactly this: who sets up the profile, adds project photos by town, lists every service (replacement, repair, metal, flat roofs, gutters, inspections), keeps the service area honest and asks for a review after every final walkthrough. A roofer with 40 recent, specific reviews looks safer than an out-of-town crew with five. See <a href="/marketing/roofing/google-business-profile">Google Business Profile management for roofers</a> and our <a href="/guides/roofing-review-management">roofing review management guide</a>.</p>
 <p>Our own roofing plan (searches, pages, storm content) is on <a href="/marketing/roofing">roofing marketing</a>. This page is about choosing any agency.</p>
+
+<h2>Roofing marketing agency types compared: which is best for you?</h2>
+<p>When owners search for the "best roofing marketing agency", they usually get a list of names. A list doesn't help much, because five very different kinds of company all call themselves a roofing marketing agency. Pick the type first, then compare names inside it.</p>
+<table>
+<thead><tr><th>Type</th><th>What you usually get</th><th>Who it fits</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td>Roofing-only agency</td><td>Google Ads, Local Services Ads, SEO and websites built only for roofers, often with storm playbooks and roofing CRM know-how</td><td>Roofers with a real monthly ad budget who want a big paid program run by people who know insurance and retail roofing</td><td>The same templates sold to several roofers in your metro, long minimum terms, high retainers before ad spend</td></tr>
+<tr><td>General local SEO shop</td><td>Google profile, citations, service pages, sometimes ads, for many kinds of local business</td><td>Retail and repair roofers on a smaller budget who mainly need the map and a decent site</td><td>Pages that don't understand roof types or storm seasons, reports full of rankings instead of signed jobs</td></tr>
+<tr><td>Lead generation company</td><td>Leads sold per lead or per appointment, often shared with other roofers</td><td>Roofers with spare sales capacity who answer in minutes and want volume now</td><td>Shared leads sold as exclusive, no history you keep when you stop paying. See <a href="/guides/roofing-lead-generation-companies">roofing lead generation companies</a></td></tr>
+<tr><td>Done-for-you system (what we are)</td><td>Google profile, reviews, missed-call text-back, AI answering, CRM follow-up and campaigns set up and run for you; ads only on a top package</td><td>Roofers who get calls but lose them to voicemail, slow follow-up and thin reviews</td><td>It won't replace your production software, and it's not a large ad-buying team. Check what's included at each package</td></tr>
+<tr><td>In-house marketer</td><td>One person on your payroll who runs posts, reviews, the site and maybe ads, with tools you pay for</td><td>Larger roofers with steady volume who want someone in the office every day</td><td>One person rarely covers ads, SEO, design and tracking well; you pay salary, tools and ad spend</td></tr>
+</tbody>
+</table>
+<p>Many roofers end up with a mix: a done-for-you system for the Google profile, reviews and answering, plus a specialist or in-house person for ads once the basics convert. Whatever you pick, the order matters: fix answering and follow-up before you pay for more traffic, or you buy leads you can't catch. Budget math by stage is in <a href="/guides/roofing-marketing-budget">how much a roofing company should spend on marketing</a>, and channel-by-channel ad guides are in <a href="/guides/google-ads-for-roofers">Google Ads for roofers</a>, <a href="/guides/google-local-services-ads-for-roofers">Local Services Ads for roofers</a> and <a href="/guides/facebook-ads-for-roofers">Facebook ads for roofers</a>.</p>
+<h3>Roofing-only or generalist?</h3>
+<p>A roofing-only agency knows the vocabulary (retail vs insurance, tear-off vs overlay, adjuster meetings) and has seen storm seasons before. That's worth paying for when you run serious ad budgets. The risk is exclusivity: ask whether it works with other roofers in your towns, and get the answer in writing. A generalist can do fine work on your Google profile and site if you hand it the roofing knowledge, and it's usually cheaper. Judge both on the same thing: cost per signed roof over a rolling 90 days.</p>
 
 <h2>Door-knocking vs inbound: where an agency fits</h2>
 <p>Many storm roofers built their business on canvassing, and it still works after a hail event. An agency doesn't replace a canvassing team; it makes what the team does stick. When a homeowner gets a knock, they look you up before they sign. If they find a thin Google profile with no reviews, the door-knock was wasted. A good roofing marketing company makes sure that search finds a verified profile, local project photos and reviews from their street.</p>
@@ -232,7 +248,7 @@ export const guidesGsc9 = [
 </table>
 
 <h2>What about an answering service for roofers?</h2>
-<p>After a storm, roofing calls can jump from a few a day to dozens, while your crew is on roofs and your estimator is driving. Many of those callers try the next roofer if nobody answers. Before you pay an agency for more traffic, ask how calls will be answered, especially in the week after hail. Options range from text-back on missed calls to an AI receptionist that takes the address, roof problem and insurance status. Compare them in <a href="/guides/answering-service-for-contractors">answering services for contractors</a> and <a href="/guides/roofing-answering-service-cost">roofing answering service cost</a>.</p>
+<p>After a storm, roofing calls can jump from a few a day to dozens, while your crew is on roofs and your estimator is driving. Many of those callers try the next roofer if nobody answers. Before you pay an agency for more traffic, ask how calls will be answered, especially in the week after hail. Options range from text-back on missed calls to an AI receptionist that takes the address, roof problem and insurance status. Compare them in <a href="/guides/answering-service-for-contractors">answering services for contractors</a> and <a href="/guides/roofing-answering-service-cost">roofing answering service cost</a>. For the marketing side of storm weeks done ethically, see <a href="/guides/storm-damage-roofing-marketing">storm damage roofing marketing</a>.</p>
 
 <h2>Questions to ask on the sales call</h2>
 <ol>
@@ -244,7 +260,24 @@ export const guidesGsc9 = [
 <li>What's the setup fee, minimum term and notice period?</li>
 <li>Do you work with other roofers in my towns?</li>
 <li>How do you get reviews on jobs that close weeks after the first visit?</li>
+<li>Will I see the exact amount Google charged, separate from your fee? (${G_TRANSPARENCY()} require agencies to disclose fees on top of ad costs and to give you your account IDs when you ask.)</li>
+<li>Can you show me a roofing client's report, with names hidden, that shows signed jobs and not just leads?</li>
 </ol>
+
+<h2>Contract terms to get in writing</h2>
+<p>Plenty of bad agency experiences turn out to be contract problems, not marketing problems. Before you sign, get these in writing:</p>
+<table>
+<thead><tr><th>Term</th><th>What good looks like</th><th>What to push back on</th></tr></thead>
+<tbody>
+<tr><td>Length and notice</td><td>Month to month, or a short first term with 30 days' notice after</td><td>12 months or more with auto-renewal and a 60 to 90 day notice window</td></tr>
+<tr><td>Setup fee</td><td>A clear list of what the fee builds and when it's done</td><td>A big fee with no list, or a fee that buys pages you can't keep</td></tr>
+<tr><td>Ad spend</td><td>Paid to Google or Meta from your own card, or shown at the exact amount charged</td><td>Spend bundled into one number with the fee, so you can't see the markup</td></tr>
+<tr><td>Accounts</td><td>Google Business Profile, Google Ads, Meta ad account, domain and call tracking numbers owned by you, with the agency as a manager</td><td>Accounts created under the agency's login "for convenience"</td></tr>
+<tr><td>Exclusivity</td><td>A written promise not to run the same services for a competing roofer in your core towns, if that matters to you</td><td>A verbal promise only</td></tr>
+<tr><td>Leaving</td><td>Exports of your contacts, reports and creative, and a clear handover of anything you paid to build</td><td>Website, phone numbers or reviews held back until you pay a release fee you didn't know about</td></tr>
+</tbody>
+</table>
+<p>If you're already in a contract like the bad column, our guide on <a href="/guides/how-to-leave-your-marketing-agency">how to leave your marketing agency</a> walks through getting your accounts back.</p>
 
 <h2>How to judge a roofing agency's results</h2>
 <p>Roofing has a long gap between the first call and the money. Look at a rolling 90 days, not one month, and track:</p>
@@ -272,6 +305,8 @@ export const guidesGsc9 = [
       ["Is door-knocking or inbound marketing better for roofers?", "They work together. Canvassing finds homeowners after a storm; your Google profile and reviews are what they check before signing. Inbound calls from Google and referrals are slower to build but come to you alone."],
       ["Do roofers need an answering service?", "Many do, especially after storms, when calls spike while crews are on roofs. Missed-call text-back or an AI receptionist that takes the address, problem and insurance status keeps those callers from trying the next roofer."],
       ["How long before roofing marketing shows results?", "Answering calls and reviews show results within weeks. Rankings and pages take longer, and roofing's long sales cycle means you should judge an agency on a rolling 90 days of inspections and signed jobs, not one month."],
+      ["What is the best marketing agency for roofers?", "It depends on your stage. A roofing-only agency suits roofers running big ad budgets; a general local SEO shop suits smaller retail and repair roofers; a done-for-you system suits roofers losing calls, follow-up and reviews. Compare every option on cost per signed roof over 90 days, contract terms and who owns the accounts."],
+      ["Should I hire a roofing-only marketing agency?", "If you run a large paid program and want people who already know insurance and retail roofing, it can be worth the higher price. Ask in writing whether it works with competing roofers in your towns, and make sure your ad accounts and Google profile stay in your name."],
     ],
   },
 
