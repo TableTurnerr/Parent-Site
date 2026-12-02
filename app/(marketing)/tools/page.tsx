@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { pageTitle } from "@/app/lib/metadata";
 import Link from "next/link";
-import { AlarmClock, ArrowRight, CalendarSync, Calculator, Clock, DollarSign, FileText, MapPin, MessageSquareText, MessagesSquare, PenLine, PhoneMissed, Phone, QrCode, Reply, Smartphone, Receipt, Star, Target } from "lucide-react";
+import { AlarmClock, ArrowRight, BellRing, TrendingUp, CalendarSync, Calculator, Clock, DollarSign, FileText, MapPin, MessageSquareText, MessagesSquare, PenLine, PhoneMissed, Phone, QrCode, Reply, Smartphone, Receipt, Star, Target } from "lucide-react";
 import JsonLd from "@/app/components/site/JsonLd";
 import { AuditBand, GrowthHero, NextSteps } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema } from "@/app/lib/schema";
@@ -35,11 +35,13 @@ const ICONS: Record<ToolSlug, typeof Star> = {
   "google-business-description-generator": PenLine,
   "missed-call-text-templates": Smartphone,
   "review-response-templates": Reply,
+  "estimate-follow-up-texts": BellRing,
+  "unsold-estimate-calculator": TrendingUp,
 };
 
 const GROUPS: [string, ToolSlug[]][] = [
   ["Price the work", ["job-price-calculator", "hourly-rate-calculator", "maintenance-plan-calculator"]],
-  ["Estimates and invoices", ["estimate-template", "invoice-template"]],
+  ["Estimates and invoices", ["estimate-template", "invoice-template", "estimate-follow-up-texts", "unsold-estimate-calculator"]],
   ["Reviews and your Google profile", ["google-review-link-generator", "google-review-calculator", "review-request-templates", "review-response-templates", "google-business-description-generator"]],
   ["Calls and messages", ["missed-call-calculator", "missed-call-text-templates", "contractor-text-templates", "phone-scripts", "lead-response-calculator"]],
   ["Marketing spend", ["cost-per-lead-calculator", "marketing-roi-calculator"]],

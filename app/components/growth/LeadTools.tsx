@@ -2,6 +2,7 @@
 // More free tools (/tools): lead source comparison, reply speed, Google description builder, and the missed-call and
 // review-reply templates. Everything runs in the browser; nothing is sent anywhere.
 import { useState } from "react";
+import { useApplyPreset, useTradePreset } from "@/app/lib/trade-presets";
 import { Check, TriangleAlert } from "lucide-react";
 import { CopyButton, Input, Shell, Stat, TemplateList, clamp, num, usd, type TemplateGroup } from "@/app/components/growth/Calculators";
 
@@ -17,6 +18,8 @@ export function CostPerLeadCalculator() {
   const [rows, setRows] = useState<Source[]>(SOURCES);
   const [ticket, setTicket] = useState(900);
   const [margin, setMargin] = useState(40);
+  const trade = useTradePreset();
+  useApplyPreset(trade, (p) => setTicket(p.ticket));
   const profitJob = clamp(ticket, 0, 1e8) * (clamp(margin, 0, 100) / 100);
   const set = (i: number, patch: Partial<Source>) => setRows((r) => r.map((x, j) => (j === i ? { ...x, ...patch } : x)));
   const calc = rows.map((r) => {
