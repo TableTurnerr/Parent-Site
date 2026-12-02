@@ -22,6 +22,7 @@ import AiAnsweringDemo from "@/app/components/growth/AiAnsweringDemo";
 import HowItWorksFlow, { type FlowStep } from "@/app/components/growth/HowItWorksFlow";
 import { growthSite } from "@/app/lib/growth";
 import { AuditPreview, MapPackShare, RankLevers } from "@/app/components/visuals/RankVisuals";
+import { PLANS_LIST, TOP_PLAN, priceOf } from "@/app/lib/pricing";
 
 export const metadata: Metadata = {
   // Absolute title so the root "%s | TableTurnerr" template doesn't double-brand
@@ -312,7 +313,7 @@ function Pricing() {
           <span className="eyebrow">Pricing</span>
           <h2 className="display-2 mt-5 text-ink">Five simple packages.</h2>
           <p className="lead mt-4">
-            Each one includes everything in the one before it, from $97/mo. No contracts.
+            Each one includes everything in the one before it, from {priceOf("reviews")}/mo. No contracts.
           </p>
         </div>
         <Reveal className="mt-12">
@@ -337,7 +338,7 @@ const FAQS = [
   { q: "How fast will I see new reviews?", a: "Usually as soon as the past-customer campaign goes out. For example, Presidential Roofing in Utah went from 27 to 43 Google reviews in 20 days, and new jobs keep the reviews coming after that." },
   { q: "Which platforms do you collect reviews on?", a: "Google. It's where most people look before they call a local company, and it's what moves you up the map pack, so every request we send goes to your Google review page. We don't run review requests for Facebook, Yelp or Angi." },
   { q: "Does it work with my software?", a: "Yes. Jobber has an official integration, Housecall Pro connects on its plan that allows integrations, and any other software (ServiceTitan, Workiz, QuickBooks and more) connects through Zapier or Make. No software? We import your customer list." },
-  { q: "How much does it cost?", a: "Five packages, each with everything in the one before it: Reviews $97, Starter $297, Growth $597 (adds 24/7 AI answering, 150 min), Complete $797 and Partner $1,797 a month. Need something different? Call us for custom pricing. No contracts, and 2 months free if you pay yearly. Book a call or call us for an exact price." },
+  { q: "How much does it cost?", a: `Five packages, each with everything in the one before it: ${PLANS_LIST} a month. Growth adds 24/7 AI answering (150 min), and ${TOP_PLAN.name} is our all-inclusive in-house marketing department. Need something different? Call us for custom pricing. No contracts, and 2 months free if you pay yearly. Book a call or call us for an exact price.` },
   { q: "Do I need a contract?", a: "No. Move up or down whenever you need: drop a plan in the slow season and step back up when it gets busy. No penalties." },
   { q: "Can my techs ask for reviews in person?", a: "Yes. Every package includes custom NFC review cards: a tech taps the card on the customer's phone and your Google review page opens, so the ask can happen before they leave the job." },
 ];

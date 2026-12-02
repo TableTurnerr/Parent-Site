@@ -110,7 +110,7 @@ export const services2 = [
       ['How many plans should I offer?', 'Start with one. Two or three levels help later, once you know what people ask for.'],
       ['Can members cancel online?', 'We build a simple way to cancel. Some states require it, and people sign up more easily when leaving is easy.'],
       ['Can I move my existing members over?', 'Yes. We import the list. Each member re-enters their payment details on the new page, because card numbers can\'t be copied across.'],
-      ['What does it cost?', 'The sign-up page, billing and reminders run on the CRM, included from our Growth package. The Partner package adds designing and selling the plan with you: the offer, a script for your techs and a campaign to past customers. We confirm setup and any processing fees in writing first.'],
+      ['What does it cost?', 'The sign-up page, billing and reminders run on the CRM, included from our Growth package. {{PRICE:top}}, our all-inclusive package, adds designing and selling the plan with you: the offer, a script for your techs and a campaign to past customers. We confirm setup and any processing fees in writing first.'],
     ],
   },
   {

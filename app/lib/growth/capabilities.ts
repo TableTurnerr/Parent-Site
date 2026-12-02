@@ -1,3 +1,4 @@
+import { TOP_PLAN, priceOf } from "@/app/lib/pricing";
 // Everything we can set up for a client (/services/everything-we-set-up). Checked against HighLevel's help center on
 // 2026-11-24/25. Leave out betas (Field Services, loyalty, RCS). [name, what it does, example, "good to know", link]
 export type Capability = [name: string, what: string, example: string, note: string, href?: string];
@@ -90,5 +91,5 @@ export const NOT_FOR: [string, string][] = [
   ["Dispatch boards and route planning", "Keep Jobber, Housecall Pro, ServiceTitan or Workiz for running jobs. We add leads, follow-up, reviews and campaigns around them. Dispatch inside our CRM needs FieldTask, a separate add-on."],
   ["Job costing, payroll and truck stock", "That's field-service or accounting software."],
   ["Bookkeeping", "QuickBooks, or whatever your accountant uses."],
-  ["Paid ads", "Google Ads and Local Services Ads management on the Partner package, with ad spend billed separately. Everything else here works without an ad budget."],
+  ["Paid ads", `Google, Local Services and Meta Ads management on ${TOP_PLAN.name} (${priceOf("partner")}/mo), our all-inclusive package, with ad spend billed separately. Everything else here works without an ad budget.`],
 ];
