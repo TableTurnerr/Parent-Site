@@ -71,7 +71,6 @@ const ZM_NUMBERS = (t = "ZenMaid") => A("https://www.zenmaid.com/magazine/market
 const LOCALIQ = (t = "LocaliQ's home-services search benchmarks") => A("https://localiq.com/blog/home-services-search-advertising-benchmarks/", t);
 
 // Google Local Services (read 2026-12-01/02)
-const LSA_CATS = (t = "Google's Local Services category list") => A("https://support.google.com/localservices/answer/6224841?hl=en", t);
 const LSA_LEADS = (t = "Google's page on how Local Services leads are charged") => A("https://support.google.com/localservices/answer/7195435?hl=en", t);
 const LSA_SCREEN = (t = "Google's screening and verification requirements") => A("https://support.google.com/localservices/answer/12174778?hl=en", t);
 const LSA_RANKING = (t = "Google's ad ranking page") => A("https://support.google.com/localservices/answer/7527305?hl=en", t);
