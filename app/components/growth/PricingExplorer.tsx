@@ -4,8 +4,8 @@
 //
 // The maths: price = the Reviews package price + the add-on value of every need switched on, capped at the price of the
 // smallest package that covers all of them. So "website" takes $97 to $197, adding "Google Business Profile" reaches
-// $297 (the full Starter price), reviews + "every call answered" is $497 (Growth not fully bought yet), and once enough
-// is on it locks to the package price ($597 for Growth). Adding a need never lowers the price.
+// $297 (the full Starter price), "every call answered" alone is $297 (owner, 2026-12-02), and once enough
+// is on it locks to the package price ($497 for Growth: calls + website + profile). Adding a need never lowers the price.
 // The top tier is all-inclusive: switching it on includes every other row automatically (they lock as "Included") and
 // the price is the top package's price. Package prices come from app/lib/pricing.ts; the add-on values below only
 // decide the steps between them.
@@ -25,7 +25,7 @@ const BASE = { icon: Star, t: "More Google reviews", b: "Plus missed-call text-b
 const NEEDS: Need[] = [
   { id: "website", plan: "starter", add: 100, icon: Globe2, t: "A website", b: "Built to bring calls" },
   { id: "gbp", plan: "starter", add: 100, icon: MapPin, t: "Google Business Profile handled", b: "Posts and updates done for you" },
-  { id: "calls", plan: "growth", add: 400, icon: PhoneCall, t: "Every call answered, 24/7", b: "AI answering, plus estimate follow-ups" },
+  { id: "calls", plan: "growth", add: 200, icon: PhoneCall, t: "Every call answered, 24/7", b: "AI answering, plus estimate follow-ups" },
   { id: "towns", plan: "complete", add: 300, icon: Target, t: "Show up in more towns", b: "New town pages, plus ChatGPT and Google AI" },
 ];
 
