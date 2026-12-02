@@ -447,7 +447,7 @@ export const guides5 = [
 <tr><td>Google Ads</td><td>Shown next to other ads</td><td>Your page and phones are ready</td></tr>
 <tr><td>Shared lead sites</td><td>Often several plumbers</td><td>To fill an empty week</td></tr>
 </table>
-<p>We manage Google Ads and Local Services Ads only on our Partner package. If you're weighing them up, read <a href="/guides/local-services-ads-vs-google-ads">Local Services Ads vs Google Ads</a>.</p>
+<p>We manage Google Ads and Local Services Ads only on {{PRICE:topFull}}. If you're weighing them up, read <a href="/guides/local-services-ads-vs-google-ads">Local Services Ads vs Google Ads</a>.</p>
 <h2>Track one number</h2>
 <p>Ask every caller how they found you and write it down. After 60 days you'll know which of these to do more of. Here's <a href="/guides/how-to-keep-track-of-customers">a simple way to track it</a>.</p>
 <h2>Want help?</h2>

@@ -3,7 +3,13 @@
 //
 // Five packages, each includes everything in the one before it. Since 2026-11-30 (owner) the price builder on /pricing
 // and the homepage (app/components/growth/PricingExplorer.tsx) prices partial picks in steps between packages, never
-// above the package that covers them; anyone who needs something else calls or books a call for a custom price. Content files use {{PRICE:<key>}} tokens (see PRICE_TEXT below), so a price change here updates every page.
+// above the package that covers them; anyone who needs something else calls or books a call for a custom price.
+// Content files use {{PRICE:<key>}} tokens (see PRICE_TEXT below) and pages use the helpers below (usd, priceOf,
+// PLANS_LIST, PRICE_RANGE), so a price change here updates every page. Never type a package price anywhere else.
+//
+// Top tier (owner, 2026-12-01): the old $1,797 "Partner" package was replaced by "Elite", a $3,000/mo all-inclusive
+// in-house marketing department for businesses doing $500K+ a year. It keeps the internal id "partner" so existing
+// {{PRICE:pkgPartner}} / {{PRICE:planPartner}} tokens keep working.
 
 export const AI_MINUTE_RATE = 0.4;
 export const DEMO_PHONE_E164 = "+12702079006";
@@ -21,6 +27,12 @@ export interface Plan {
   forWho: string;
   /** What this package adds on top of the one before it. */
   adds: string[];
+  /** Top tier only: headline, who it's for, and the three growth levers it's built around. */
+  title?: string;
+  bestFor?: string;
+  levers?: { t: string; d: string }[];
+  /** Includes everything in every other package. */
+  allInclusive?: boolean;
 }
 
 export const PLANS: Plan[] = [
@@ -78,17 +90,26 @@ export const PLANS: Plan[] = [
   },
   {
     id: "partner",
-    name: "Partner",
-    price: 1797,
+    name: "Elite",
+    price: 3000,
     aiMinutes: 400,
-    forWho: "A marketing team that grows profit, not just leads.",
+    title: "Your In-House Marketing Department",
+    forWho: "We become your marketing team and strategist: ads, SEO and AI search, all aimed at more customers, more repeat jobs and bigger tickets.",
+    bestFor: "Best fit for businesses doing $500K+ a year",
+    allInclusive: true,
     adds: [
-      "Google Ads and Local Services Ads management (ad spend billed separately)",
-      "A marketing strategy for your business, reviewed every month",
-      "Bigger average jobs: upsells, bundles, good/better/best quotes",
-      "Designing and selling maintenance plans, memberships and referral programs with you",
-      "8 pages a month and 400 AI answering minutes",
-      "A monthly strategy call with the founders",
+      "Everything we offer, all included: website, CRM, AI answering and every feature from the other packages, set up as you need it",
+      "Full-service paid ads: Google Ads, Local Services Ads and Meta (Facebook and Instagram) Ads, ad spend billed separately",
+      "Aggressive SEO and AEO, so you show up in more towns, more searches and in ChatGPT and Google AI answers",
+      "Weekly audits of your ads, rankings, calls, reviews and follow-ups",
+      "3 strategy calls a month with the founders",
+      "Custom marketing strategy, growth roadmap and seasonal campaigns",
+      "400 AI answering minutes a month",
+    ],
+    levers: [
+      { t: "More new customers", d: "Ads, SEO, AI search and your Google profile working together to bring in new calls." },
+      { t: "More repeat customers", d: "Follow-ups, reminders, memberships and seasonal campaigns that bring past customers back." },
+      { t: "Bigger tickets", d: "Upsells, bundles, offers and good/better/best quotes that raise what each job is worth." },
     ],
   },
 ];
@@ -96,7 +117,16 @@ export const PLANS: Plan[] = [
 export const planById = (id: Plan["id"]) => PLANS.find((p) => p.id === id)!;
 export const yearlyPrice = (p: Plan) => p.price * 10;
 
-const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
+/** "$3,000" */
+export const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
+/** Monthly price of a package as text: priceOf("growth") -> "$597". */
+export const priceOf = (id: Plan["id"]) => usd(planById(id).price);
+/** The top (all-inclusive) package. */
+export const TOP_PLAN = PLANS[PLANS.length - 1];
+/** "Reviews $97, Starter $297, Growth $597, Complete $797 and Elite $3,000" */
+export const PLANS_LIST = PLANS.map((p) => `${p.name} ${usd(p.price)}`).join(", ").replace(/, ([^,]+)$/, " and $1");
+/** "$97–$3,000/mo" */
+export const PRICE_RANGE = `${usd(PLANS[0].price)}–${usd(TOP_PLAN.price)}/mo`;
 const pkg = (id: Plan["id"]) => `our ${usd(planById(id).price)}/mo ${planById(id).name} package`;
 /** "$597 a month as part of our Growth package", for prose that reads "It costs ...". */
 const costs = (id: Plan["id"]) => `${usd(planById(id).price)} a month as part of our ${planById(id).name} package`;
@@ -118,7 +148,12 @@ export const PRICE_TEXT: Record<string, string> = {
   crm: `${costs("growth")}, with follow-ups, seasonal campaigns and 24/7 AI answering included`,
   seo: `${costs("complete")}: 4 new service-and-town pages a month plus AI search work`,
   aeo: `${costs("complete")}, together with local SEO pages`,
-  ads: `managed in ${pkg("partner")}, with ad spend billed separately`,
+  ads: `managed in ${pkg("partner")}, our all-inclusive in-house marketing department, with ad spend billed separately`,
+  // {{PRICE:top}} -> "Elite"; {{PRICE:topFull}} -> "our $3,000/mo Elite package, our all-inclusive in-house marketing department"
+  top: TOP_PLAN.name,
+  topFull: `${pkg("partner")}, our all-inclusive in-house marketing department`,
+  list: PLANS_LIST,
+  range: PRICE_RANGE,
   minute: "$0.40",
   // Growth package total at a given number of AI minutes, e.g. {{PRICE:aiAt300}} -> "$657".
   ...Object.fromEntries([100, 200, 300, 600, 1000].map((m) => [`aiAt${m}`, usd(Math.round(planById("growth").price + Math.max(0, m - planById("growth").aiMinutes) * AI_MINUTE_RATE))])),
@@ -168,7 +203,7 @@ export const PRICING_FAQS = [
   },
   {
     q: "How much does the AI answering service cost?",
-    a: `It's included in the Growth (${usd(planById("growth").price)}) and Complete (${usd(planById("complete").price)}) packages with 150 minutes a month, and in Partner (${usd(planById("partner").price)}) with 400 minutes. Extra minutes are $0.40. Need AI answering on its own? Call us for custom pricing. Hear it on our demo line, ${DEMO_PHONE_DISPLAY}.`,
+    a: `It's included in the Growth (${usd(planById("growth").price)}) and Complete (${usd(planById("complete").price)}) packages with 150 minutes a month, and in ${TOP_PLAN.name} (${usd(TOP_PLAN.price)}) with 400 minutes. Extra minutes are $0.40. Need AI answering on its own? Call us for custom pricing. Hear it on our demo line, ${DEMO_PHONE_DISPLAY}.`,
   },
   {
     q: "Can I pick and choose services?",
@@ -196,7 +231,11 @@ export const PRICING_FAQS = [
   },
   {
     q: "Do you run ads?",
-    a: `Yes, on the Partner package: Google Ads and Local Services Ads management, with ad spend billed separately. Every other package works without an ad budget.`,
+    a: `Yes, on ${TOP_PLAN.name} (${usd(TOP_PLAN.price)} a month), our all-inclusive in-house marketing department: Google Ads, Local Services Ads and Meta Ads, with ad spend billed separately. Every other package works without an ad budget.`,
+  },
+  {
+    q: `What is the ${TOP_PLAN.name} package?`,
+    a: `${TOP_PLAN.name} (${usd(TOP_PLAN.price)} a month) makes us your in-house marketing department. It includes everything we offer (website, CRM, AI answering and every other package's features), plus Google, Local Services and Meta Ads, aggressive SEO and AI search work, weekly audits, 3 strategy calls a month and a custom growth roadmap. It's built around three levers: more new customers, more repeat customers and bigger tickets. It's the best fit for businesses doing $500K or more a year.`,
   },
   {
     q: "Does it work with my job software?",

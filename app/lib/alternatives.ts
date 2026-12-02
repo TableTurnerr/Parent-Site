@@ -11,7 +11,7 @@
 // listed in `sources` with the date checked. TableTurnerr prices come from PRICE_TEXT (app/lib/pricing.ts), never typed.
 // Never state what happens to a client's website/domain when they leave TableTurnerr (not confirmed by the owner).
 
-import { PRICE_TEXT } from "./pricing";
+import { PRICE_TEXT, TOP_PLAN } from "./pricing";
 
 export type Cell = boolean | "partial" | string;
 
@@ -332,7 +332,7 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     fairTake:
       "Scorpion has worked with home-service companies for years, alongside legal, healthcare and franchise brands, and it has a big in-house team for websites, SEO, ads and reporting. For an established, multi-truck or multi-location company with a real marketing budget and someone to manage the relationship, that depth can be worth a 12-month term. Its Trustpilot reviews (3.9 out of 5 from 36 reviews, checked November 2026) include owners who credit it with strong growth and responsive account managers.",
     ourAngle:
-      `TableTurnerr is built for the owner-operator. You see the price before you call: ${PRICE_TEXT.plans}. The work is done for you: review requests after every job, your website and Google Business Profile, AI answering, follow-ups, and AI search optimization in Complete (${PRICE_TEXT.aeo}). Google Ads and LSA management is in Partner, ${PRICE_TEXT.ads}.`,
+      `TableTurnerr is built for the owner-operator. You see the price before you call: ${PRICE_TEXT.plans}. The work is done for you: review requests after every job, your website and Google Business Profile, AI answering, follow-ups, and AI search optimization in Complete (${PRICE_TEXT.aeo}). Google Ads and LSA management is ${PRICE_TEXT.ads}.`,
     termsNote:
       "Scorpion doesn't publish prices, and its FAQ says it usually requires a 12-month contract for its marketing technology and services like SEO, and that you own your website after the length of your contract (checked November 2026). TableTurnerr is five fixed packages, month to month, no contract. If you cancel, you can buy your website from us for a one-time fee; our CRM, backend and automations stay with us. Whoever you hire, ask who owns the domain, website and ad accounts, and get the answer in writing.",
     compare: [
@@ -340,7 +340,7 @@ export const ALTERNATIVES: Record<string, Alternative> = {
       { f: "Month to month, no annual contract", us: true, them: "12 mo. typical" },
       { f: "Focused only on home-service trades", us: true, them: "partial" },
       { f: "Website, Google profile and reviews in one plan", us: true, them: true },
-      { f: "Google Ads & LSA management", us: "Partner pkg", them: true },
+      { f: "Google Ads & LSA management", us: `${TOP_PLAN.name} pkg`, them: true },
       { f: "AI search (ChatGPT, AI Mode) optimization", us: "Complete pkg", them: "Ask" },
       { f: "Large in-house team for multi-location brands", us: false, them: true },
     ],

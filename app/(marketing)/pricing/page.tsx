@@ -6,10 +6,12 @@ import { ArrowRight, BadgeCheck, Nfc, Star } from "lucide-react";
 import { ClientLogoStrip } from "@/app/components/growth/Proof";
 import NfcCard from "@/app/components/growth/NfcCard";
 import Accordion from "@/app/components/site/Accordion";
+import ReviewGrowthChart from "@/app/components/growth/ReviewGrowthChart";
+import { VerifyTimelineVisual } from "@/app/components/growth/ResultVisuals";
 import JsonLd from "@/app/components/site/JsonLd";
 import CrossLinks from "@/app/components/site/CrossLinks";
 import { generateFAQSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
-import { PLANS, PRICING_FAQS, PRICING_TERMS, DEMO_PHONE_DISPLAY } from "@/app/lib/pricing";
+import { PLANS, PRICING_FAQS, PRICING_TERMS, DEMO_PHONE_DISPLAY, priceOf } from "@/app/lib/pricing";
 
 // Prices as structured data, so search and AI tools can read each package price.
 const OFFERS = {
@@ -29,9 +31,9 @@ import PricingExplorer from "@/app/components/growth/PricingExplorer";
 import { AUDIT_PATH, getResult, growthSite } from "@/app/lib/growth";
 
 export const metadata: Metadata = {
-  title: pageTitle("Pricing: 5 Simple Packages from $97/mo"),
+  title: pageTitle(`Pricing: 5 Simple Packages from ${priceOf("reviews")}/mo`),
   description:
-    "Five simple packages for home-service businesses, from $97/mo for reviews to $1,797/mo with ads and strategy. AI answering included from $597/mo. Need something different? Call us for custom pricing. No contracts.",
+    `Five simple packages for home-service businesses, from ${priceOf("reviews")}/mo for reviews to ${priceOf("partner")}/mo for an all-inclusive in-house marketing department. AI answering included from ${priceOf("growth")}/mo. Need something different? Call us for custom pricing. No contracts.`,
   alternates: { canonical: "https://www.tableturnerr.com/pricing" },
 };
 
@@ -59,7 +61,7 @@ export default function PricingPage() {
             <span className="eyebrow">Pricing</span>
             <h1 className="display mt-6 text-ink">Five simple packages.</h1>
             <p className="lead mt-6">
-              Each package includes everything in the one before it, from $97 to $1,797 a month. No contracts. Need something
+              Each package includes everything in the one before it, from {priceOf("reviews")} to {priceOf("partner")} a month. No contracts. Need something
               different? Call us for custom pricing.
             </p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
@@ -110,6 +112,7 @@ export default function PricingPage() {
                 <span className="mt-3 text-xl font-bold text-ink">{pr.client}</span>
                 <span className="mt-4 font-display text-4xl font-bold text-ink">{pr.reviewsBefore} → {pr.reviewsAfter}</span>
                 <span className="mt-1 flex-1 text-sm text-ink-soft">Google reviews in {pr.days} days (+{pr.pct}%)</span>
+                <ReviewGrowthChart id="pricing-pr-chart" compact className="mt-5 max-w-xs" />
                 <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">Read the case study <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
               </Link>
             )}
@@ -120,6 +123,7 @@ export default function PricingPage() {
               <span className="mt-3 text-xl font-bold text-ink">Cooling Comfort Inc.</span>
               <span className="mt-4 font-display text-4xl font-bold text-ink">3 days</span>
               <span className="mt-1 flex-1 text-sm text-ink-soft">to a verified Google profile after one free call, after months stuck</span>
+              <VerifyTimelineVisual id="pricing-cc-verify" compact className="mt-5 max-w-xs" />
               <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">Read the case study <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
             </Link>
           </div>

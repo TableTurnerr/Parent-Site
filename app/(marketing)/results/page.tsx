@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck } from "lucide-react";
 import ReviewGrowthChart from "@/app/components/growth/ReviewGrowthChart";
+import { CustomersVisual, ReviewDotsVisual, VerifyTimelineVisual } from "@/app/components/growth/ResultVisuals";
 import JsonLd from "@/app/components/site/JsonLd";
 import { AuditBand, GrowthHero, NextSteps, SectionHead } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema } from "@/app/lib/schema";
@@ -37,7 +38,7 @@ export default function Page() {
                 <span className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">{r.trade} · {r.location}</span>
                 <span className="mt-3 text-xl font-bold text-ink">{r.client}</span>
                 <span className="mt-4 font-display text-4xl font-bold text-ink">{r.reviewsBefore} → {r.reviewsAfter}</span>
-                <span className="mt-1 text-sm text-ink-soft">Google reviews in {r.days} days (+{r.pct}%)</span>
+                <span className="mt-1 flex-1 text-sm text-ink-soft">Google reviews in {r.days} days (+{r.pct}%)</span>
                 {r.slug === "presidential-roofing" && <ReviewGrowthChart id="results-card-chart" compact className="mt-5 max-w-xs" />}
                 <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">Read the case study <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
               </Link>
@@ -47,6 +48,7 @@ export default function Page() {
               <span className="mt-3 text-xl font-bold text-ink">Cooling Comfort Inc.</span>
               <span className="mt-4 font-display text-4xl font-bold text-ink">30 reviews</span>
               <span className="mt-1 flex-1 text-sm text-ink-soft">on Google in 25 days, at 5.0 stars, from fewer than 100 past customers</span>
+              <ReviewDotsVisual id="results-card-review-dots" compact className="mt-5 max-w-xs" />
               <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">Read the case study <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
             </Link>
             <Link href="/results/cooling-comfort" className="card card-hover group flex flex-col p-7">
@@ -59,6 +61,7 @@ export default function Page() {
               </span>
               <span className="mt-4 font-display text-4xl font-bold text-ink">3 days</span>
               <span className="mt-1 flex-1 text-sm text-ink-soft">to a verified Google profile, after months stuck</span>
+              <VerifyTimelineVisual id="results-card-verify" compact className="mt-5 max-w-xs" />
               <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">Read the case study <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
             </Link>
             <Link href="/results/seasons-taiwanese-eatery" className="card card-hover group flex flex-col p-7">
@@ -66,6 +69,7 @@ export default function Page() {
               <span className="mt-3 text-xl font-bold text-ink">Seasons Taiwanese Eatery</span>
               <span className="mt-4 font-display text-4xl font-bold text-ink">500+</span>
               <span className="mt-1 flex-1 text-sm text-ink-soft">customers brought in (2025), with video</span>
+              <CustomersVisual id="results-card-customers" compact className="mt-5 max-w-xs" />
               <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">Read the case study <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
             </Link>
           </div>

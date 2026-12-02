@@ -6,6 +6,7 @@ import Link from "next/link";
 import { Check } from "lucide-react";
 import JsonLd from "@/app/components/site/JsonLd";
 import NfcCard from "@/app/components/growth/NfcCard";
+import { VerifyTimelineVisual } from "@/app/components/growth/ResultVisuals";
 import { CallNowBand } from "@/app/components/growth/ContactCtas";
 import { AuditBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
 import { generateArticleSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
@@ -71,6 +72,7 @@ export default function Page() {
               </div>
             ))}
           </div>
+          <VerifyTimelineVisual id="cc-verify-timeline" className="card mt-4 max-w-md p-5 sm:mt-6 sm:p-6" />
           </div>
           <figure className="mx-auto w-full max-w-xs lg:col-span-4 lg:max-w-none">
             <NfcCard card="cooling-comfort" />
