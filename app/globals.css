@@ -648,6 +648,45 @@
 .growth-prose .plan-ladder-note { margin: 0.9rem 0 0; color: var(--color-muted); font-size: 0.85rem; line-height: 1.5; }
 @media (min-width: 700px) { .growth-prose ul.plan-ladder-rows li { grid-template-columns: minmax(11rem, 16rem) 1fr 4.5rem; grid-template-areas: "label bar value"; } }
 
+/* Reminder year on /guides/hvac-service-reminder-software: 12 months (send / cooling / heating) and the touch sequence. */
+.growth-prose .remind-year { padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .remind-year-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose ol.remind-year-months { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.3rem; margin: 0; padding: 0; list-style: none; }
+.growth-prose ol.remind-year-months li { margin: 0; padding: 0.45rem 0; border-radius: 0.5rem; border: 1px solid var(--color-line); color: var(--color-muted); font-size: 0.8rem; font-weight: 700; text-align: center; }
+.growth-prose .remind-year .is-send { border: 2px dashed var(--color-primary); color: var(--color-primary); }
+.growth-prose .remind-year .is-cool { border-color: transparent; background: color-mix(in oklab, #0ea5e9 28%, var(--color-surface)); color: var(--color-ink); }
+.growth-prose .remind-year .is-heat { border-color: transparent; background: color-mix(in oklab, #f97316 30%, var(--color-surface)); color: var(--color-ink); }
+.growth-prose ul.remind-year-key { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; margin: 0.8rem 0 0; padding: 0; list-style: none; }
+.growth-prose ul.remind-year-key li { margin: 0; color: var(--color-muted); font-size: 0.82rem; }
+.growth-prose .remind-year-dot { display: inline-block; width: 0.8rem; height: 0.8rem; margin-right: 0.35rem; border-radius: 0.25rem; vertical-align: -0.1rem; }
+.growth-prose ol.remind-year-touches { display: grid; gap: 0.4rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.growth-prose ol.remind-year-touches li { margin: 0; padding: 0.5rem 0.7rem; border-left: 3px solid var(--color-primary); border-radius: 0 0.5rem 0.5rem 0; background: var(--color-primary-soft); color: var(--color-ink); font-size: 0.85rem; }
+.growth-prose ol.remind-year-touches strong { display: block; color: var(--color-primary); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.growth-prose .remind-year-note { margin: 0.9rem 0 0; color: var(--color-muted); font-size: 0.85rem; line-height: 1.5; }
+@media (min-width: 700px) { .growth-prose ol.remind-year-months { grid-template-columns: repeat(12, minmax(0, 1fr)); } .growth-prose ol.remind-year-touches { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+
+/* Plan x routes price grid on /guides/gorilladesk-reviews: cell shade grows with the monthly price (--h). */
+.growth-prose .route-grid { padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .route-grid-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .route-grid-table { display: grid; grid-template-columns: 4.2rem repeat(3, minmax(0, 1fr)); gap: 0.35rem; }
+.growth-prose .route-grid-head { color: var(--color-muted); font-size: 0.78rem; font-weight: 700; text-align: center; }
+.growth-prose .route-grid-plan { align-self: center; color: var(--color-ink); font-size: 0.9rem; font-weight: 700; }
+.growth-prose .route-grid-cell { padding: 0.7rem 0.3rem; border-radius: 0.55rem; background: color-mix(in oklab, var(--color-primary) var(--h, 50%), var(--color-surface)); color: var(--color-ink); font-weight: 800; text-align: center; font-variant-numeric: tabular-nums; }
+.growth-prose .route-grid-cell.is-dark { color: #fff; }
+/* Missing-review check on /guides/google-reviews-not-showing-up: four questions, each with its outcome. */
+.growth-prose .review-check { padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .review-check-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose ol.review-check-steps { display: grid; gap: 0.5rem; margin: 0; padding: 0; list-style: none; counter-reset: rcheck; }
+.growth-prose ol.review-check-steps li { display: grid; gap: 0.35rem; margin: 0; padding: 0.6rem 0.75rem 0.6rem 2.4rem; position: relative; border: 1px solid var(--color-line); border-radius: 0.7rem; counter-increment: rcheck; }
+.growth-prose ol.review-check-steps li::before { content: counter(rcheck); position: absolute; left: 0.7rem; top: 0.6rem; width: 1.3rem; height: 1.3rem; border-radius: 999px; background: var(--color-primary); color: #fff; font-size: 0.75rem; font-weight: 800; line-height: 1.3rem; text-align: center; }
+.growth-prose .review-check-q { color: var(--color-ink); font-weight: 700; font-size: 0.92rem; }
+.growth-prose .review-check-a { justify-self: start; padding: 0.25rem 0.55rem; border-radius: 0.45rem; font-size: 0.84rem; color: var(--color-ink); }
+.growth-prose .review-check-a.is-wait { background: color-mix(in oklab, var(--color-star) 22%, var(--color-surface)); }
+.growth-prose .review-check-a.is-fix { background: var(--tt-good-soft); }
+.growth-prose .review-check-a.is-stop { background: var(--tt-bad-soft); }
+@media (min-width: 760px) { .growth-prose ol.review-check-steps li { grid-template-columns: 1fr 1fr; align-items: center; } }
+.growth-prose .route-grid-note { margin: 0.9rem 0 0; color: var(--color-muted); font-size: 0.85rem; line-height: 1.5; }
+
 /* Example audit report screenshots on /free-google-maps-audit */
 .audit-shot a { display: block; background: var(--color-surface-2); border-bottom: 1px solid var(--color-line); }
 .audit-shot img { display: block; width: 100%; height: auto; max-height: 34rem; object-fit: cover; object-position: top; }

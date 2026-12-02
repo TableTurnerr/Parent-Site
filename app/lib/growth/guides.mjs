@@ -63,7 +63,7 @@ export const guides = [
 <h2>Free (or nearly free)</h2>
 <ol>
 <li><strong>Fill out your Google Business Profile completely.</strong> Pick "Handyman" as your primary category if it fits, add every task as a service, and upload photos from real jobs. Not sure which jobs to list? See <a href="/blog/handyman-seo-keywords">the best keywords for a handyman business</a>.</li>
-<li><strong>Ask every customer for a Google review.</strong> By text, the same day. Ask them to mention the job ("mounted the TV," "fixed the fence gate").</li>
+<li><strong>Ask every customer for a Google review.</strong> By text, the same day, with your direct review link. Leave the words to them: Google's rules don't allow steering what customers write, and most will name the job on their own ("mounted the TV," "fixed the fence gate").</li>
 <li><strong>Reply to every review.</strong> It shows future customers that you care, and takes two minutes.</li>
 <li><strong>Post job photos weekly.</strong> Before/after shots of small jobs are great proof.</li>
 <li><strong>Text past customers twice a year.</strong> "Spring check: anything on your list?" Handyman customers always have a list.</li>
@@ -168,7 +168,7 @@ export const guides = [
 <h2>Make your Google profile a photo gallery</h2>
 <p>Fences are visual. Upload photos from every job: before, after, close-ups of gates and posts. Add each material as a service on your profile. Keep posting through the season.</p>
 <h2>Reviews that sell the next fence</h2>
-<p>Ask every customer for a review after the final walkthrough, by text. Encourage them to mention the material and their neighborhood. A review like "our new cedar fence in Hazel Dell looks amazing and they cleaned up everything" helps you rank and convinces neighbors.</p>
+<p>Ask every customer for a review after the final walkthrough, by text. Ask the same way every time and let them use their own words; Google's review rules don't allow steering what customers write. Happy fence customers often name the material and their neighborhood on their own, and a review like that helps you rank and convinces neighbors.</p>
 <h2>Ads in peak season</h2>
 <p>Fence tickets can support paid leads. If you run ads or Local Services Ads, run them when demand is highest, and make sure your reviews and pages are strong first so the clicks convert.</p>
 <h2>A simple fence marketing calendar</h2>

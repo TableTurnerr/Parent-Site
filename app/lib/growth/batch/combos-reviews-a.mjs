@@ -18,7 +18,7 @@ export const combos = [
 </ol>
 <p>Everyone gets asked, not just the customers you think are happy, and nobody is offered a discount or gift card. That is how Google wants it, and it keeps your profile safe. We handle the 10DLC registration US business texting needs.</p>
 <p>The best fence reviews mention the material and the town: "cedar privacy fence in Battle Ground" or "vinyl pool fence, passed inspection first try." That detail helps the next homeowner picture the job, and gives Google more context about what you install and where, which can help you show up on Maps for those searches. The request gently asks what you built for them. We never write the review for them.</p>
-<p>Have a few hundred past customers from previous seasons? A <a href="/features/review-reactivation">one-time past-customer campaign</a> before spring is often the fastest way to close the gap. It is how Cooling Comfort got <a href="/results/cooling-comfort-google-reviews">30 Google reviews in 25 days</a> from a list of under 100. New clients also get free custom NFC review cards for the crew to hand over at the gate, and your first 10 Google reviews are free for a limited time.</p>`,
+<p>Have a few hundred past customers from previous seasons? A <a href="/features/review-reactivation">one-time past-customer campaign</a> before spring is often the fastest way to close the gap. It is how Cooling Comfort got <a href="/results/cooling-comfort-google-reviews">30 Google reviews in 25 days</a> from a list of under 100. New clients also get free custom NFC review cards for the crew to hand over at the gate.</p>`,
     tactics: [
       ['Ask when the gate latches', 'The request goes out when the job is closed out: fence finished, gates hung and working, debris hauled away. Not while the yard is still torn up.'],
       ['One reminder, then quiet', 'Customers who miss the first text get one friendly reminder. Nobody gets chased.'],
@@ -32,7 +32,7 @@ export const combos = [
       ['How fast will we see new reviews?', 'It depends on how many fences you finish and how many past customers you have. One of our roofing clients, Presidential Roofing, went from <a href="/results/presidential-roofing">27 to 43 Google reviews in 20 days</a>.'],
       ['Do you work with our fence software?', 'Jobber is an official integration and Housecall Pro connects on its plan that allows integrations. Other software connects through Zapier or Make, and if you don\'t use any, we import your customer list.'],
       ['Will this help us show up on Google Maps?', 'Recent, detailed reviews are one of the things that help a fence company stand out on Maps, along with a well-run profile. We can manage that too: see <a href="/marketing/fence-companies/google-business-profile">Google Business Profile for fence companies</a>. More on the review side in <a href="/guides/how-to-get-more-google-reviews-for-fence-companies">how to get more Google reviews for fence companies</a>.'],
-      ['What does it cost?', 'It costs {{PRICE:reviews}}, month to month. Your first 10 Google reviews are free for a limited time. Details on the <a href="/services/review-generation">review generation service page</a>.'],
+      ['What does it cost?', 'It costs {{PRICE:reviews}}, month to month. Details on the <a href="/services/review-generation">review generation service page</a>.'],
     ],
   },
 
@@ -54,7 +54,7 @@ export const combos = [
 </ol>
 <p>Every customer gets asked, happy or not, and nobody is offered anything in return. No review gating, no incentives. We handle the 10DLC registration needed to text customers in the US.</p>
 <p>The reviews that sell the next job mention the work and the town: "removed a dead pine leaning over our garage in Bend" or "storm cleanup the morning after." That gives homeowners proof you handle their kind of job, and gives Google more context about what you do and where, which can help on Maps for tree removal and storm searches.</p>
-<p>Tree companies usually have years of one-time customers who never reviewed. A <a href="/features/review-reactivation">past-customer campaign</a> turns that list into reviews, the way Cooling Comfort got <a href="/results/cooling-comfort-google-reviews">30 Google reviews in 25 days</a>. New clients get free custom NFC review cards for the crew lead, and your first 10 Google reviews are free for a limited time. For timing by job type and the storm calendar, read our <a href="/guides/tree-service-review-management">tree service review management guide</a>.</p>`,
+<p>Tree companies usually have years of one-time customers who never reviewed. A <a href="/features/review-reactivation">past-customer campaign</a> turns that list into reviews, the way Cooling Comfort got <a href="/results/cooling-comfort-google-reviews">30 Google reviews in 25 days</a>. New clients get free custom NFC review cards for the crew lead. For timing by job type and the storm calendar, read our <a href="/guides/tree-service-review-management">tree service review management guide</a>.</p>`,
     tactics: [
       ['Ask after cleanup, not the last cut', 'The request goes out once the job is closed out: tree down, stump ground if included, debris gone, yard raked.'],
       ['Card at the walk-around', 'Free custom NFC review cards for new clients. The crew lead taps it on the homeowner\'s phone while they look at the clean yard together.'],
@@ -90,7 +90,7 @@ export const combos = [
 </ol>
 <p>Every client gets asked, and nobody is offered anything for a review. No review gating, no incentives. We handle the 10DLC registration US business texting requires.</p>
 <p>The reviews that win remodels mention the project type and the town: "full kitchen remodel in our 1970s ranch in Boise" or "walk-in shower conversion for my mother." That helps homeowners find projects like theirs, and gives Google more context about the work you do and where, which can help you show up on Maps for kitchen and bath searches.</p>
-<p>Your past clients are your strongest proof, and most were never asked. A <a href="/features/review-reactivation">past-client campaign</a> asks them once, politely. Presidential Roofing went from <a href="/results/presidential-roofing">27 to 43 Google reviews in 20 days</a>. New clients get free custom NFC review cards to leave at the walkthrough, and your first 10 Google reviews are free for a limited time.</p>`,
+<p>Your past clients are your strongest proof, and most were never asked. A <a href="/features/review-reactivation">past-client campaign</a> asks them once, politely. Presidential Roofing went from <a href="/results/presidential-roofing">27 to 43 Google reviews in 20 days</a>. New clients get free custom NFC review cards to leave at the walkthrough.</p>`,
     tactics: [
       ['Final walkthrough request', 'Sent once the punch list is closed and the final payment is settled, so the ask lands on a finished room, not an open issue.'],
       ['Phase sign-offs on long jobs', 'For additions and whole-home renovations, one request after a phase that is truly finished, like a completed kitchen before work moves to the baths. Not every week.'],
