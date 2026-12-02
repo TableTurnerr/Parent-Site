@@ -391,7 +391,7 @@ export const guides19 = [
       ["Is it worth paying a marketing company for a small contracting business?", "It's worth it when you aren't doing the basics consistently, when you miss calls on jobs, or when you run Google Ads without experience. If you serve one small town and keep up the weekly list, you may not need one."],
       ["Can I set up Local Services Ads myself?", "Yes. Check that your trade is eligible, then sign up through Google. You'll need your license or business registration, and you pay per lead rather than per click."],
       ["Can I offer a discount for Google reviews?", "No. Google's policy prohibits offering free or discounted items in exchange for reviews. Ask every customer the same way instead."],
-      ["What does TableTurnerr charge to do this for me?", "We sell five packages from the Reviews package up to Partner, month to month with no contract. Every price is on our pricing page."],
+      ["What does TableTurnerr charge to do this for me?", "We sell {{PRICE:plans}}, from the Reviews package up to {{PRICE:top}}, with no contract. Every price is on our pricing page."],
     ],
   },
 ];

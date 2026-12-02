@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Check } from "lucide-react";
 import JsonLd from "@/app/components/site/JsonLd";
 import ShortPlayer from "@/app/components/growth/ShortPlayer";
+import { CustomersVisual } from "@/app/components/growth/ResultVisuals";
 import { CallNowBand } from "@/app/components/growth/ContactCtas";
 import { AuditBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
 import { generateArticleSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
@@ -51,6 +52,8 @@ export default function Page() {
         <div aria-hidden className="hero-grid pointer-events-none absolute inset-0" />
         <div className="container-tt relative pb-14 md:pb-20">
           <Crumbs items={[["/", "Home"], ["/results", "Results"], [path, "Seasons Taiwanese Eatery"]]} />
+          <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
+          <div className="lg:col-span-8">
           <div className="max-w-3xl">
             <span className="eyebrow">Case study · Restaurant</span>
             <h1 className="display mt-6 text-ink">{h1}</h1>
@@ -66,6 +69,9 @@ export default function Page() {
                 <p className="mt-1 text-xs text-ink-soft sm:text-sm">{l}</p>
               </div>
             ))}
+          </div>
+          </div>
+          <CustomersVisual id="seasons-customers" className="card mx-auto w-full max-w-sm p-5 sm:p-6 lg:col-span-4 lg:max-w-none" />
           </div>
         </div>
       </section>

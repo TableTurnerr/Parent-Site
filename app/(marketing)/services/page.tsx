@@ -14,6 +14,7 @@ import {
 } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
 import { AUDIT_PATH, FSM, clientStatesText, getGuide, services, type Guide, type Pair } from "@/app/lib/growth";
+import { PLANS_LIST } from "@/app/lib/pricing";
 
 const base = "https://www.tableturnerr.com";
 const description =
@@ -37,7 +38,7 @@ const faq: Pair[] = [
   ["Do I have to learn any software?", "No. We run everything on our own software."],
   ["Does it work with my job software?", `Yes. Review requests connect to ${FSM}, or we can work from a customer list if you don't use one.`],
   ["Do you require a contract?", "No. Month to month."],
-  ["How much does it cost?", "Five packages, each with everything in the one before it: Reviews $97, Starter $297, Growth $597, Complete $797 and Partner $1,797 a month, no contracts. Need something different? Call us for custom pricing. Some add-ons, such as payments or hiring pages, depend on your setup, so we confirm what's included in writing before you start."],
+  ["How much does it cost?", `Five packages, each with everything in the one before it: ${PLANS_LIST} a month, no contracts. Need something different? Call us for custom pricing. Some add-ons, such as payments or hiring pages, depend on your setup, so we confirm what's included in writing before you start.`],
 ];
 
 // One icon per service card (lucide). Unknown slugs fall back to a generic check-list icon.
@@ -163,7 +164,7 @@ export default function Page() {
       <NextSteps
         items={[
           ["/marketing", "Marketing plans by trade", "How homeowners search for your trade, and what we'd do first."],
-          ["/pricing", "Pricing", "Five packages: Reviews $97, Starter $297, Growth $597, Complete $797 and Partner $1,797 a month, no contracts. Custom pricing on a call."],
+          ["/pricing", "Pricing", `Five packages: ${PLANS_LIST} a month, no contracts. Custom pricing on a call.`],
           ["/about", "How we work", "A small, owner-run team with clear rules: no fake reviews, no review gating."],
         ]}
       />

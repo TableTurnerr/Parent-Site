@@ -41,7 +41,7 @@ export const trades = [
     plan: [
       ['Build out your Google Business Profile service by service', 'We add every task you actually want (with short descriptions), choose the right primary and secondary categories, and upload real job photos tagged to those tasks. ' + 'Primary category is rated the single most important map-pack factor in ' + WHITESPARK + '.'],
       ['Task pages that rank', 'A page for each high-value task in your area: drywall, doors, fixtures, mounting, carpentry. Each one says what you do, what it usually costs, how fast you can come, and shows photos.'],
-      ['A review after every visit', 'When a job is marked done in your FSM or our CRM, the customer gets a short text asking for a Google review. We prompt them to mention the task so reviews carry keywords naturally.'],
+      ['A review after every visit', 'When a job is marked done in your FSM or our CRM, the customer gets a short text asking for a Google review. Customers write in their own words, and many name the job they had done, which carries the keywords naturally.'],
       ['Turn one job into the next', 'Handyman customers come back. We set up a simple follow-up so past customers hear from you a few times a year, which is where the cheap repeat work comes from.'],
     ],
     deepDive: `
@@ -119,7 +119,7 @@ export const trades = [
     plan: [
       ['Material and job-type pages', 'Separate pages for wood, vinyl, chain link, aluminum, pool fencing, gates and repairs, each with photos of your work, typical price ranges per foot, and what affects cost in your area.'],
       ['A photo machine on your Google profile', 'Before/after photos from every install, uploaded with the job location and material. Fresh photos are one of the easiest signals to keep active.'],
-      ['Reviews that mention the material and neighborhood', 'Review requests go out when the job closes, with a gentle prompt to mention what you installed. "Our new cedar privacy fence in Hazel Dell looks great" is the review that sells the next one.'],
+      ['A review request after every job', 'Review requests go out when the job closes, the same way to every customer. Fence customers often name the material and their neighborhood on their own, and that kind of review is what sells the next fence.'],
       ['Pre-season push', 'We line up profile posts, page refreshes and a past-customer referral ask before your busy season, so rankings are strong when demand arrives.'],
     ],
     deepDive: `
@@ -200,7 +200,7 @@ export const trades = [
     planIntro: 'A plan focused on proof, so homeowners trust you before you arrive.',
     plan: [
       ['Project proof by neighborhood', 'Photo galleries and short project write-ups tagged by town and roof type, on both your site and Google profile.'],
-      ['Detailed reviews', 'Requests go out after the final walkthrough, prompting homeowners to mention the roof type, cleanup and crew. Specific reviews build more trust than "great job."'],
+      ['Reviews after every roof', 'Requests go out after the final walkthrough, the same way to every homeowner, with the words left to them. Homeowners who just watched a tear-off often describe the cleanup and the crew on their own, and those reviews build more trust than "great job."'],
       ['Replacement and material pages', 'Pages for shingle, metal and flat roofs that explain lifespan, cost factors and warranty options in plain language.'],
       ['Storm-response readiness', 'A ready-to-publish storm damage page and profile post for your area, so you show up fast after a weather event.'],
     ],
@@ -280,7 +280,7 @@ export const trades = [
       ['Show credentials up front', 'Insurance, certifications (like ISA certified arborists, if you have them) and safety practices shown clearly on your profile and site.'],
       ['Video and photo proof', 'Short clips and photos of difficult removals and clean cleanups. They build trust and keep your profile active.'],
       ['Emergency and storm pages', 'Pages and profile posts ready to go for storm events, so you rank when demand spikes.'],
-      ['Reviews that mention cleanup and care', 'Requests prompt customers to describe the job and how you left their yard, which is what future customers look for.'],
+      ['Reviews after every job', 'Every customer gets the same short request, in their own words. Many describe the job and how you left their yard, which is what future customers look for.'],
     ],
     deepDive: `
 <h2>Pricing pages for tree work</h2>

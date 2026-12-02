@@ -432,7 +432,7 @@ export const guides6 = [
 <ul>
 <li>Sign-up page with card or bank payment.</li>
 <li>Automatic charge, and a message when a payment fails.</li>
-<li>Visits booked ahead, with reminders.</li>
+<li>Visits booked ahead, with reminders (timing and texts in our guide to <a href="/guides/hvac-service-reminder-software">service reminder software</a>).</li>
 <li>A yearly summary: what we checked and what we found.</li>
 </ul>
 <h2>6. Watch three numbers</h2>
@@ -624,7 +624,7 @@ export const guides6 = [
     eyebrow: "Paid leads", readMinutes: 3, article: { date: DATE },
     ctaTitle: "Want leads nobody else is sold?",
     content: `
-<div class="callout"><p><strong>Short version:</strong> compare them on cost per job won, in your trade and town, over at least 20 leads each. Any of them can work if you answer first. None of them build anything you keep. We don't sell leads. We do manage Google Ads and Local Services Ads on our Partner package, so weigh our view with that in mind.</p></div>
+<div class="callout"><p><strong>Short version:</strong> compare them on cost per job won, in your trade and town, over at least 20 leads each. Any of them can work if you answer first. None of them build anything you keep. We don't sell leads. We do manage Google Ads and Local Services Ads on {{PRICE:topFull}}, so weigh our view with that in mind.</p></div>
 <h2>How each one charges</h2>
 <table>
 <tr><th></th><th>Google Local Services Ads</th><th>Thumbtack</th><th>Angi Leads</th></tr>
