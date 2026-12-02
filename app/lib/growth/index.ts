@@ -24,6 +24,25 @@ import { guides19 } from "./guides19.mjs";
 import { guides20 } from "./guides20.mjs";
 import { guides21 } from "./guides21.mjs";
 import { guidesCrm } from "./guidesCrm.mjs";
+import { guidesTr19 } from "./guidesTr19.mjs";
+import { guidesTr18 } from "./guidesTr18.mjs";
+import { guidesTr17 } from "./guidesTr17.mjs";
+import { guidesTr16 } from "./guidesTr16.mjs";
+import { guidesTr15 } from "./guidesTr15.mjs";
+import { guidesTr14 } from "./guidesTr14.mjs";
+import { guidesTr13 } from "./guidesTr13.mjs";
+import { guidesTr12 } from "./guidesTr12.mjs";
+import { guidesTr11 } from "./guidesTr11.mjs";
+import { guidesTr10 } from "./guidesTr10.mjs";
+import { guidesTr9 } from "./guidesTr9.mjs";
+import { guidesTr8 } from "./guidesTr8.mjs";
+import { guidesTr7 } from "./guidesTr7.mjs";
+import { guidesTr6 } from "./guidesTr6.mjs";
+import { guidesTr5 } from "./guidesTr5.mjs";
+import { guidesTr4 } from "./guidesTr4.mjs";
+import { guidesTr3 } from "./guidesTr3.mjs";
+import { guidesTr2 } from "./guidesTr2.mjs";
+import { guidesTr1 } from "./guidesTr1.mjs";
 import { guidesSw9 } from "./guidesSw9.mjs";
 import { guidesSw10 } from "./guidesSw10.mjs";
 import { guidesSw11 } from "./guidesSw11.mjs";
@@ -131,7 +150,7 @@ const BATCH_META = batchGuideMeta as Record<string, { topics: string[]; trade?: 
 const AI_GUIDE_TOPICS: Record<string, string[]> = Object.fromEntries(
   (guidesAi as { slug: string }[]).map((g) => [g.slug, g.slug.startsWith("best-") ? ["calls", "trades"] : ["calls"]]),
 );
-export const guides: Guide[] = (withPrices(toGuides([...guidesSw1, ...guidesSw2, ...guidesSw3, ...guidesSw4, ...guidesSw5, ...guidesSw6, ...guidesSw7, ...guidesSw8, ...guidesSw9, ...guidesSw10, ...guidesSw11, ...guidesWeb1, ...guidesGsc1, ...guidesGsc2, ...guidesGsc3, ...guidesGsc4, ...guidesGsc5, ...guidesGsc6, ...guidesGsc7, ...guidesGsc8, ...guidesGsc9, ...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi, ...batchGuides])) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
+export const guides: Guide[] = (withPrices(toGuides([...guidesTr1, ...guidesTr2, ...guidesTr3, ...guidesTr4, ...guidesTr5, ...guidesTr6, ...guidesTr7, ...guidesTr8, ...guidesTr9, ...guidesTr10, ...guidesTr11, ...guidesTr12, ...guidesTr13, ...guidesTr14, ...guidesTr15, ...guidesTr16, ...guidesTr17, ...guidesTr18, ...guidesTr19, ...guidesSw1, ...guidesSw2, ...guidesSw3, ...guidesSw4, ...guidesSw5, ...guidesSw6, ...guidesSw7, ...guidesSw8, ...guidesSw9, ...guidesSw10, ...guidesSw11, ...guidesWeb1, ...guidesGsc1, ...guidesGsc2, ...guidesGsc3, ...guidesGsc4, ...guidesGsc5, ...guidesGsc6, ...guidesGsc7, ...guidesGsc8, ...guidesGsc9, ...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi, ...batchGuides])) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
   ...g,
   topics: (guideTopics as Record<string, string[]>)[g.slug] ?? AI_GUIDE_TOPICS[g.slug] ?? BATCH_META[g.slug]?.topics ?? ["trades"],
 })) as Guide[];
