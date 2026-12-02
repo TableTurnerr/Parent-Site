@@ -2,6 +2,7 @@
 // Free tools on /tools/<slug>: three calculators and the review-request templates. All math runs in the browser;
 // nothing is sent anywhere. Each result ends with the free audit, which is the real next step.
 import { useState, type ReactNode } from "react";
+import { useApplyPreset, useTradePreset } from "@/app/lib/trade-presets";
 import Link from "next/link";
 import { ArrowRight, Check, Copy } from "lucide-react";
 import { PRICE_RANGE } from "@/app/lib/pricing";
@@ -128,16 +129,30 @@ export function MissedCallCalculator() {
   const [noCallback, setNoCallback] = useState(60);
   const [close, setClose] = useState(40);
   const [ticket, setTicket] = useState(450);
+  const trade = useTradePreset();
+  useApplyPreset(trade, (p) => {
+    setCalls(p.calls);
+    setClose(p.close);
+    setTicket(p.ticket);
+  });
 
   const missedMo = clamp(calls, 0, 1e5) * 4.33 * (clamp(missed, 0, 100) / 100);
   const lostLeads = missedMo * (clamp(newShare, 0, 100) / 100) * (clamp(noCallback, 0, 100) / 100);
   const lostJobs = lostLeads * (clamp(close, 0, 100) / 100);
   const lostMo = lostJobs * clamp(ticket, 0, 1e7);
+  // In the trade's busy spell, calls multiply and more of them go unanswered: a week's loss at the peak volume.
+  const peak = trade?.preset.peak;
+  const peakWeek = peak ? (lostMo / 4.33) * peak.times : 0;
 
   return (
     <Shell
       inputs={
         <>
+          {trade && (
+            <p className="rounded-xl bg-primary-soft/60 px-4 py-3 text-sm text-ink">
+              Example numbers for {trade.preset.label}. Type your own over them.
+            </p>
+          )}
           <div className="grid gap-5 sm:grid-cols-2">
             <Input id="mc-calls" label="Calls per week" value={calls} onChange={setCalls} />
             <Input id="mc-missed" label="Calls you miss" value={missed} onChange={setMissed} max={100} suffix="%" hint="Check your phone log." />
@@ -158,9 +173,10 @@ export function MissedCallCalculator() {
           <Stat big value={usd(lostMo * 12)} label="lost each year" />
           <Stat value={num(missedMo)} label="missed calls a month" />
           <Stat value={lostJobs.toFixed(1)} label="jobs lost a month" />
+          {peak && <Stat value={usd(peakWeek)} label={`lost in one ${peak.name} (calls ×${peak.times})`} />}
         </>
       }
-      summary={`About ${num(lostLeads)} new customers a month call, get voicemail and move on. A text back within seconds of a missed call keeps most of them talking to you instead of the next company on Google. These numbers leave out repeat work and referrals, so the real cost is higher.`}
+      summary={`About ${num(lostLeads)} new customers a month call, get voicemail and move on.${peak ? ` In a ${peak.name}, when calls jump about ${peak.times} times, one week can cost ${usd(peakWeek)}, and that's when callers wait the least.` : ""} A text back within seconds of a missed call keeps most of them talking to you instead of the next company on Google. These numbers leave out repeat work and referrals, so the real cost is higher.`}
     />
   );
 }

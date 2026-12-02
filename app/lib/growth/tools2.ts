@@ -380,4 +380,60 @@ export const tools2: Tool[] = [
       ["/services/review-generation", "Review generation", "We ask every customer and reply to every review."],
     ],
   },
+  {
+    slug: "estimate-follow-up-texts",
+    path: "/tools/estimate-follow-up-texts",
+    name: "Estimate follow-up texts",
+    title: "Estimate Follow-Up Texts: Free 7-Text Sequence for Contractors",
+    description:
+      "Free estimate follow-up text pack for contractors: 7 texts and 2 voicemails over two weeks, filled in with your business name. Copy, paste, send.",
+    h1: "Estimate follow-up texts",
+    lede:
+      "Type your business name and the job, and get a ready-to-send follow-up sequence: seven texts and two voicemails, from the same day to three months later. Polite, short, and easy to answer with a yes or a no.",
+    card: "A 7-text follow-up sequence with your business name filled in.",
+    heading: "How to use the sequence",
+    method: [
+      ["Start the same day", "The first text goes out within an hour of the estimate, while you're still the company they just talked to."],
+      ["Make it easy to answer", "Every text ends with a question they can answer in a word. \"Still thinking, or went another way?\" gets more replies than \"Just checking in.\""],
+      ["Stop when they ask", "Only text people who gave you their number for this job, and stop as soon as they say so. Business texting also needs A2P 10DLC registration in the US."],
+    ],
+    faq: [
+      ["How many times should you follow up on an estimate?", "More than most contractors do. Many stop after one call. A short sequence over two weeks, then one check-in a couple of months later, catches people who were busy rather than uninterested."],
+      ["Should I follow up by text or by phone?", "Both. Texts are easy to answer between other things; a call or voicemail adds a human voice. The sequence mixes the two."],
+      ["Isn't this pushy?", "Not if every message is short, useful and easy to say no to. The day-14 text says you'll stop, and then you do."],
+      ["Can this run automatically?", "Yes. A CRM can send the sequence when an estimate goes out and stop it when the customer replies or books. That's what we set up for clients."],
+    ],
+    next: [
+      ["/guides/how-to-follow-up-on-an-estimate", "How to follow up on an estimate", "The full guide, with timing and what to say."],
+      ["/tools/unsold-estimate-calculator", "Unsold estimate calculator", "What a better close rate is worth to you."],
+      ["/services/crm-automation", "CRM and automations", "Follow-ups that send themselves."],
+    ],
+  },
+  {
+    slug: "unsold-estimate-calculator",
+    path: "/tools/unsold-estimate-calculator",
+    name: "Unsold estimate calculator",
+    title: "Unsold Estimate Calculator: What Follow-Up Is Worth to You",
+    description:
+      "Free calculator for contractors: what a few points of close rate and reviving old, unsold estimates are worth each month and year. Use your own numbers.",
+    h1: "Unsold estimate calculator",
+    lede:
+      "Every estimate you sent cost you a visit, a measure and an evening of paperwork. Put in your own numbers to see what closing a few more of them, and waking up the old ones, is worth.",
+    card: "What a better close rate and reviving old estimates is worth.",
+    method: [
+      ["More jobs from follow-up", "Estimates a month times the difference between today's close rate and the close rate with steady follow-up."],
+      ["Money from follow-up", "Those extra jobs times your average job value, per month and per year."],
+      ["Old estimates revived", "Old unsold estimates times the share you could win back with a short campaign, times your average job value. It's one-time money, so it's shown separately."],
+    ],
+    faq: [
+      ["What is a good close rate on estimates?", "It depends on the trade and the lead source. Referrals close far better than shared leads. Track your own rate by source for a few months; that's the number to improve."],
+      ["How do I revive old estimates?", "Text the customer, mention the job by name, and ask a question that's easy to answer: is it still on your list? Offer to update the price or options. Only contact people who gave you their number."],
+      ["Why does follow-up raise close rates?", "Homeowners get busy, compare quotes and forget. The company that answers questions and checks in politely is often the one that's still in their head when they decide."],
+    ],
+    next: [
+      ["/tools/estimate-follow-up-texts", "Estimate follow-up texts", "The texts to send, ready to copy."],
+      ["/guides/how-to-follow-up-on-an-estimate", "How to follow up on an estimate", "Timing and what to say."],
+      ["/services/email-sms-campaigns", "Email and text campaigns", "Past-customer and old-estimate campaigns, done for you."],
+    ],
+  },
 ];

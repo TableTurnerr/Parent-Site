@@ -11,6 +11,7 @@ import {
 import {
   CostPerLeadCalculator, GbpDescriptionBuilder, LeadResponseCalculator, MissedCallTemplates, ReviewReplyTemplates,
 } from "@/app/components/growth/LeadTools";
+import { EstimateFollowUpTexts, UnsoldEstimateCalculator } from "@/app/components/growth/BlueprintTools";
 import { generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
 import { getTool, tools, type ToolSlug } from "@/app/lib/growth/tools";
 
@@ -34,11 +35,13 @@ const COMPONENTS: Record<ToolSlug, () => React.JSX.Element> = {
   "google-business-description-generator": GbpDescriptionBuilder,
   "missed-call-text-templates": MissedCallTemplates,
   "review-response-templates": ReviewReplyTemplates,
+  "estimate-follow-up-texts": EstimateFollowUpTexts,
+  "unsold-estimate-calculator": UnsoldEstimateCalculator,
 };
 
 /** Copy-and-paste pages are plain pages, not web apps. */
 const TEMPLATE_PAGES: ToolSlug[] = ["review-request-templates", "contractor-text-templates", "phone-scripts", "missed-call-text-templates", "review-response-templates"];
-const MAKER_PAGES: ToolSlug[] = ["estimate-template", "invoice-template", "google-review-link-generator", "google-business-description-generator"];
+const MAKER_PAGES: ToolSlug[] = ["estimate-template", "invoice-template", "google-review-link-generator", "google-business-description-generator", "estimate-follow-up-texts"];
 
 export function generateStaticParams() {
   return tools.map((t) => ({ slug: t.slug }));

@@ -67,6 +67,7 @@ import { guidesGsc2 } from "./guidesGsc2.mjs";
 import { guidesGsc1 } from "./guidesGsc1.mjs";
 import { guidesAi, AI_TRADE_GUIDES } from "./guidesAi.mjs";
 import { batchCombos, batchGuides, batchGuideMeta } from "./batch/index.mjs";
+import { blueprintGuides, blueprintMeta } from "./blueprint/index.mjs";
 import { guides14 } from "./guides14.mjs";
 import { guides15 } from "./guides15.mjs";
 import { guides12 } from "./guides12.mjs";
@@ -147,13 +148,14 @@ export const serviceTopics = serviceTopicsRaw as Record<string, string>;
 export const trades: Trade[] = withPrices(toGuides([...trades1, ...trades2])) as Trade[];
 export const services: Service[] = withPrices(toGuides([...servicesRaw, ...services2, ...services3])) as Service[];
 const BATCH_META = batchGuideMeta as Record<string, { topics: string[]; trade?: string }>;
+const BLUEPRINT_META = blueprintMeta as Record<string, { topics: string[]; trade: string }>;
 // AI answering guides (guidesAi.mjs) carry their own topics and trade-page placement, so architecture.mjs stays untouched.
 const AI_GUIDE_TOPICS: Record<string, string[]> = Object.fromEntries(
   (guidesAi as { slug: string }[]).map((g) => [g.slug, g.slug.startsWith("best-") ? ["calls", "trades"] : ["calls"]]),
 );
-export const guides: Guide[] = (withPrices(toGuides([...guidesTr1, ...guidesTr2, ...guidesTr3, ...guidesTr4, ...guidesTr5, ...guidesTr6, ...guidesTr7, ...guidesTr8, ...guidesTr9, ...guidesTr10, ...guidesTr11, ...guidesTr12, ...guidesTr13, ...guidesTr14, ...guidesTr15, ...guidesTr16, ...guidesTr17, ...guidesTr18, ...guidesTr19, ...guidesSw1, ...guidesSw2, ...guidesSw3, ...guidesSw4, ...guidesSw5, ...guidesSw6, ...guidesSw7, ...guidesSw8, ...guidesSw9, ...guidesSw10, ...guidesSw11, ...guidesSw12, ...guidesWeb1, ...guidesGsc1, ...guidesGsc2, ...guidesGsc3, ...guidesGsc4, ...guidesGsc5, ...guidesGsc6, ...guidesGsc7, ...guidesGsc8, ...guidesGsc9, ...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi, ...batchGuides])) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
+export const guides: Guide[] = (withPrices(toGuides([...guidesTr1, ...guidesTr2, ...guidesTr3, ...guidesTr4, ...guidesTr5, ...guidesTr6, ...guidesTr7, ...guidesTr8, ...guidesTr9, ...guidesTr10, ...guidesTr11, ...guidesTr12, ...guidesTr13, ...guidesTr14, ...guidesTr15, ...guidesTr16, ...guidesTr17, ...guidesTr18, ...guidesTr19, ...guidesSw1, ...guidesSw2, ...guidesSw3, ...guidesSw4, ...guidesSw5, ...guidesSw6, ...guidesSw7, ...guidesSw8, ...guidesSw9, ...guidesSw10, ...guidesSw11, ...guidesSw12, ...guidesWeb1, ...guidesGsc1, ...guidesGsc2, ...guidesGsc3, ...guidesGsc4, ...guidesGsc5, ...guidesGsc6, ...guidesGsc7, ...guidesGsc8, ...guidesGsc9, ...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi, ...batchGuides, ...blueprintGuides])) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
   ...g,
-  topics: (guideTopics as Record<string, string[]>)[g.slug] ?? AI_GUIDE_TOPICS[g.slug] ?? BATCH_META[g.slug]?.topics ?? ["trades"],
+  topics: (guideTopics as Record<string, string[]>)[g.slug] ?? AI_GUIDE_TOPICS[g.slug] ?? BATCH_META[g.slug]?.topics ?? BLUEPRINT_META[g.slug]?.topics ?? ["trades"],
 })) as Guide[];
 export const results: Result[] = toGuides(resultsRaw) as Result[];
 
@@ -167,7 +169,7 @@ export const guidesInTopic = (topic: string, except?: string) =>
 
 /** The trade a batch guide was written for (e.g. the "rank higher on Google Maps for roofers" guide), if any. */
 export function tradeForGuide(guideSlug: string): Trade | undefined {
-  const t = BATCH_META[guideSlug]?.trade;
+  const t = BATCH_META[guideSlug]?.trade ?? BLUEPRINT_META[guideSlug]?.trade;
   return t ? trades.find((x) => x.slug === t) : undefined;
 }
 
@@ -180,6 +182,10 @@ export function guidesForTrade(slug: string): Guide[] {
   const extra = Object.entries(BATCH_META).filter(([g, m]) => m.trade === slug && !list.includes(g)).map(([g]) => g)
     .sort((a, b) => Number(b.startsWith("how-to-rank")) - Number(a.startsWith("how-to-rank")));
   list.splice(Math.min(1, list.length), 0, ...extra);
+  // Blueprint guides (missed calls, follow-up, leads, slow season...) for this trade go before the answering-cost guide.
+  const bp = Object.entries(BLUEPRINT_META).filter(([g, m]) => m.trade === slug && !list.includes(g)).map(([g]) => g);
+  const cost = list.findIndex((s) => s.endsWith("-answering-service-cost"));
+  list.splice(cost === -1 ? list.length : cost, 0, ...bp);
   if (ai && !list.includes(ai)) {
     const at = list.findIndex((s) => s.endsWith("-answering-service-cost"));
     list.splice(at === -1 ? list.length : at, 0, ai);

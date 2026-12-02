@@ -9,7 +9,8 @@ export type ToolSlug =
   | "google-review-calculator" | "missed-call-calculator" | "marketing-roi-calculator" | "review-request-templates"
   | "job-price-calculator" | "hourly-rate-calculator" | "maintenance-plan-calculator" | "cost-per-lead-calculator"
   | "estimate-template" | "invoice-template" | "contractor-text-templates" | "phone-scripts" | "google-review-link-generator"
-  | "lead-response-calculator" | "google-business-description-generator" | "missed-call-text-templates" | "review-response-templates";
+  | "lead-response-calculator" | "google-business-description-generator" | "missed-call-text-templates" | "review-response-templates"
+  | "estimate-follow-up-texts" | "unsold-estimate-calculator";
 
 export interface Tool {
   slug: ToolSlug;
@@ -191,7 +192,7 @@ const RELATED: Record<string, ToolSlug[]> = {
   "/guides/how-to-get-more-google-reviews": ["google-review-calculator", "review-request-templates"],
   "/guides/ask-past-customers-for-google-reviews": ["review-request-templates", "google-review-calculator"],
   "/guides/google-review-qr-code-and-nfc-cards": ["google-review-link-generator", "review-request-templates"],
-  "/guides/how-to-follow-up-on-an-estimate": ["estimate-template", "contractor-text-templates"],
+  "/guides/how-to-follow-up-on-an-estimate": ["estimate-follow-up-texts", "unsold-estimate-calculator"],
   "/guides/ai-receptionist-for-contractors": ["missed-call-calculator", "phone-scripts"],
   "/guides/best-crm-for-plumbers": ["missed-call-calculator"],
   "/guides/how-to-get-more-plumbing-customers": ["google-review-calculator", "missed-call-calculator"],
@@ -206,4 +207,17 @@ const RELATED: Record<string, ToolSlug[]> = {
   "/guides/how-to-get-recommended-by-chatgpt": ["review-request-templates"],
 };
 
-export const toolsForPage = (path: string): Tool[] => (RELATED[path] ?? []).map((s) => getTool(s)).filter((t): t is Tool => Boolean(t));
+/** Fallback for pages not listed above (e.g. the per-trade guide families): match on words in the path. First match wins. */
+const PATTERNS: [RegExp, ToolSlug[]][] = [
+  [/estimate|follow-up|unsold|close-rate|closing/, ["estimate-follow-up-texts", "unsold-estimate-calculator"]],
+  [/storm|after-hours|missed-call|answering|receptionist|busy-season|emergency/, ["missed-call-calculator", "missed-call-text-templates"]],
+  [/review/, ["google-review-calculator", "review-request-templates"]],
+  [/local-services-ads|lsa|cost-per-lead|lead|angi|homeadvisor|thumbtack/, ["cost-per-lead-calculator", "lead-response-calculator"]],
+  [/google-business|gbp|google-maps|map-pack|verified/, ["google-business-description-generator", "google-review-link-generator"]],
+  [/crm|software|app/, ["lead-response-calculator", "estimate-follow-up-texts"]],
+];
+
+export const toolsForPage = (path: string): Tool[] => {
+  const slugs = RELATED[path] ?? (path.startsWith("/guides/") ? PATTERNS.find(([re]) => re.test(path))?.[1] : undefined) ?? [];
+  return slugs.map((s) => getTool(s)).filter((t): t is Tool => Boolean(t));
+};
