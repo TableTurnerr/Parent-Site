@@ -309,7 +309,7 @@ export const guides2 = [
     description: 'How electricians get more Google reviews: when to ask for each job type, texts you can copy, how to reply to bad reviews, and software vs. done for you.',
     h1: 'Electrician review management: how to get more Google reviews',
     lede: 'To get more Google reviews as an electrician, text every customer your direct Google review link the day the job is done (after the inspection for permitted work), send one reminder, ask past customers once, and reply to every review. Homeowners can\'t inspect your wiring, so they read your reviews instead. Here\'s the full system, with texts you can copy.',
-    eyebrow: 'Electrician reviews', readMinutes: 9, article: { date: DATE, updated: '2026-11-28' },
+    eyebrow: 'Electrician reviews', readMinutes: 9, article: { date: DATE, updated: '2026-12-01' },
     ctaTitle: 'Want us to run your reviews for you?',
     content: `
 <div class="callout"><p><strong>Short version:</strong> text every customer a direct Google review link the day the job is done, mention the tech and the work, send one reminder, ask past customers once, and reply to every review within a few days. Never ask only the happy ones, and never offer anything in return.</p></div>
@@ -362,6 +362,8 @@ export const guides2 = [
 <p>Under ${POLICY}, you can\'t selectively ask only satisfied customers (review gating), offer discounts or gifts for reviews, or post reviews for yourself. Breaking these rules can get reviews removed or your profile restricted.</p>
 <h2>Review software or done for you?</h2>
 <p>If your field-service tool already sends requests and your reviews are growing, you may not need anything else. Standalone platforms such as Podium, Birdeye, NiceJob or GatherUp add messaging and dashboards, but someone still has to run them. See our <a href="/blog/best-review-software-for-contractors">honest comparison of review software</a>. If the problem is time, our <a href="/services/review-generation">done-for-you review generation</a> runs requests, past-customer campaigns and replies for you, connected to the software you already use.</p>
+<h2>How to monitor your Google reviews as an electrician</h2>
+<p>Monitoring just means hearing about every new review the day it lands. Turn on customer review emails in your Google Business Profile notification settings and add a second person, so a bad review doesn't wait until you're back from a job. Once a week, open the profile itself: alerts can miss edited reviews, reviews Google removed and new Q&amp;A. If a review you were told about never appears, see <a href="/guides/google-reviews-not-showing-up">why Google reviews don't show up</a>. Comparing electrician review software? Our <a href="/industries/electrical">electrician review management software</a> page shows what to look for, and <a href="/guides/electrical-contractor-software-reviews">electrical contractor software reviews</a> covers the job software side.</p>
 <h2>A 15-minute weekly routine</h2>
 <ol>
 <li>Check that every job closed this week got a review request.</li>
@@ -376,6 +378,7 @@ export const guides2 = [
       ['How many Google reviews does an electrician need?', 'Enough to match or beat the top three electricians in your area, plus a steady flow of new ones. Recent reviews count, not just the total.'],
       ['How do I get my Google review link?', 'Open your Google Business Profile from Google Search or Maps, choose "Ask for reviews" and copy the link. Use that link in every text and on your review cards.'],
       ['Should I ask for reviews on Yelp or Facebook too?', 'Google matters most for local calls, because that\'s where homeowners find and compare electricians on the map. We send every review request to Google for that reason.'],
+      ['How do I keep track of new Google reviews?', 'Turn on customer review emails in your Google Business Profile notification settings, add a second person\'s email, and check the profile itself once a week. Reply to every new review within a day or two.'],
       ['Can I offer a discount for a review?', 'No. Incentives for reviews break Google\'s policy and can get reviews removed.'],
       ['Is it OK to ask only customers I know are happy?', 'No. That\'s review gating, which Google prohibits. Ask everyone the same way.'],
     ],

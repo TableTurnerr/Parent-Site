@@ -635,6 +635,19 @@
 .growth-prose blockquote.msg-template { margin: 0.8rem 0; padding: 0.9rem 1.1rem; border-left: 4px solid var(--color-primary); border-radius: 0 0.7rem 0.7rem 0; background: var(--color-surface); color: var(--color-ink); font-style: normal; }
 .growth-prose blockquote.msg-template p { margin: 0; }
 
+/* Cost-per-person bars on /guides/kickserv-reviews: solid rows = plan full, dashed rows = real-life cases. */
+.growth-prose .plan-ladder { padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .plan-ladder-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose ul.plan-ladder-rows { display: grid; gap: 0.55rem; margin: 0; padding: 0; list-style: none; }
+.growth-prose ul.plan-ladder-rows li { display: grid; grid-template-columns: 1fr 4.5rem; grid-template-areas: "label value" "bar bar"; align-items: center; gap: 0.25rem 0.6rem; margin: 0; padding: 0.45rem 0.6rem; border-radius: 0.6rem; border: 1px solid transparent; }
+.growth-prose ul.plan-ladder-rows li.is-extra { border: 1px dashed color-mix(in oklab, var(--color-primary) 45%, var(--color-line)); }
+.growth-prose .plan-ladder-label { grid-area: label; color: var(--color-ink); font-size: 0.9rem; font-weight: 600; }
+.growth-prose .plan-ladder-bar { grid-area: bar; display: block; height: 0.75rem; border-radius: 999px; background: linear-gradient(90deg, var(--color-primary) var(--w, 100%), var(--color-primary-soft) 0); }
+.growth-prose .is-extra .plan-ladder-bar { background: linear-gradient(90deg, color-mix(in oklab, var(--color-primary) 55%, var(--color-star)) var(--w, 100%), var(--color-primary-soft) 0); }
+.growth-prose .plan-ladder-value { grid-area: value; color: var(--color-ink); font-weight: 800; text-align: right; font-variant-numeric: tabular-nums; }
+.growth-prose .plan-ladder-note { margin: 0.9rem 0 0; color: var(--color-muted); font-size: 0.85rem; line-height: 1.5; }
+@media (min-width: 700px) { .growth-prose ul.plan-ladder-rows li { grid-template-columns: minmax(11rem, 16rem) 1fr 4.5rem; grid-template-areas: "label bar value"; } }
+
 /* Example audit report screenshots on /free-google-maps-audit */
 .audit-shot a { display: block; background: var(--color-surface-2); border-bottom: 1px solid var(--color-line); }
 .audit-shot img { display: block; width: 100%; height: auto; max-height: 34rem; object-fit: cover; object-position: top; }

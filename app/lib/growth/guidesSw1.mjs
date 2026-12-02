@@ -475,6 +475,9 @@ export const guidesSw1 = [
 </tbody>
 </table>
 
+<h2>Is Kickserv good for a handyman business?</h2>
+<p>Kickserv is one of the cheaper ways to get scheduling, invoices, reminders and QuickBooks Online sync for a small crew: its pricing page lists Start at $60 a month for up to 5 users, with a 30-day free trial (December 2026). There's no built-in CRM, and review features sit on the $199 Scale plan. Full breakdown in our ${A("/guides/kickserv-reviews", "Kickserv review")}.</p>
+
 <h2>What do handymen say about Joist?</h2>
 <p>Joist is built around one thing contractors do every day: estimates and invoices from the phone. ${JOIST()} lists Handyman among its industries and shows four paid tiers in December 2026 (Basics, Pro, Elite and a newer Run plan for growing workloads) at low monthly prices, plus an AI receptionist add-on. One thing to know: the page says Joist's free plan is no longer available; there's a 14-day free trial instead. It's a good fit if you mainly need professional-looking quotes and invoices and do your own scheduling. If you're about to hire and dispatch a crew, check whether the Run plan covers what you need or whether you'd move to a bigger tool.</p>
 

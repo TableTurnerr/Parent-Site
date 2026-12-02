@@ -225,6 +225,7 @@ export const guideTopics = {
   'workiz-reviews': ['crm'],
   'fieldedge-reviews': ['crm'],
   'fieldpulse-reviews': ['crm', 'trades'],
+  'kickserv-reviews': ['crm', 'trades'],
   'service-fusion-reviews': ['crm'],
   'gohighlevel-reviews-for-contractors': ['crm'],
   'fieldtask-vs-jobber': ['crm', 'booking'],
@@ -271,7 +272,7 @@ export const serviceTopics = {
 
 // trade slug -> guide slugs to feature on that trade page (most relevant first)
 export const tradeGuides = {
-  handyman: ['best-crm-for-handyman', 'property-maintenance-software-reviews', 'handyman-software-reviews', 'why-angi-thumbtack-leads-only-want-cheap-prices', 'charge-out-rate', 'answering-service-for-contractors', 'google-maps-marketing-for-handyman', 'handyman-marketing-company', 'handyman-marketing-ideas', 'handyman-seo-keywords', 'how-to-keep-track-of-customers', 'how-to-rank-higher-on-google-maps', 'missed-call-text-back-cost', 'handyman-website-cost', 'handyman-answering-service-cost'],
+  handyman: ['best-crm-for-handyman', 'kickserv-reviews', 'property-maintenance-software-reviews', 'handyman-software-reviews', 'why-angi-thumbtack-leads-only-want-cheap-prices', 'charge-out-rate', 'answering-service-for-contractors', 'google-maps-marketing-for-handyman', 'handyman-marketing-company', 'handyman-marketing-ideas', 'handyman-seo-keywords', 'how-to-keep-track-of-customers', 'how-to-rank-higher-on-google-maps', 'missed-call-text-back-cost', 'handyman-website-cost', 'handyman-answering-service-cost'],
   'fence-companies': ['best-crm-for-fence-companies', 'fence-company-software-reviews', 'fence-company-marketing-guide', 'how-to-rank-higher-on-google-maps', 'how-many-google-reviews-to-rank'],
   hvac: ['best-crm-for-hvac', 'duct-cleaning-software-reviews', 'servicetitan-alternatives-for-small-hvac', 'servicetitan-reviews', 'hvac-software-reviews', 'hvac-marketing-company', 'answering-service-for-contractors', 'hvac-review-management', 'how-to-get-more-hvac-customers', 'why-isnt-my-phone-ringing', 'how-to-verify-google-business-profile', 'hvac-slow-season-marketing', 'hvac-csr-phone-script', 'how-to-sell-maintenance-plans', 'ask-past-customers-for-google-reviews', 'ai-receptionist-cost', 'hvac-website-cost', 'hvac-answering-service-cost'],
   plumbing: ['how-to-get-more-plumbing-customers', 'septic-service-software-reviews', 'plumbing-software-reviews', 'plumbing-marketing-company', 'why-angi-thumbtack-leads-only-want-cheap-prices', 'best-plumbing-websites', 'google-business-profile-suspended-plumber', 'plumbing-review-management', 'why-isnt-my-phone-ringing', 'flat-rate-vs-hourly-pricing', 'best-crm-for-plumbers', 'ask-past-customers-for-google-reviews', 'ai-receptionist-cost', 'plumber-website-cost', 'plumbing-answering-service-cost'],
@@ -282,7 +283,7 @@ export const tradeGuides = {
   'deck-builders': ['best-crm-for-deck-builders', 'deck-builder-software-reviews', 'deck-builder-seo', 'fence-company-marketing-guide', 'contractor-seo-cost', 'how-to-rank-higher-on-google-maps'],
   landscaping: ['best-crm-for-landscapers', 'snow-removal-software-reviews', 'irrigation-company-software-reviews', 'lawn-care-software-reviews', 'landscaping-software-reviews', 'landscaping-reputation-management', 'how-to-rank-higher-on-google-maps', 'landscaping-website-cost', 'landscaping-answering-service-cost', 'ask-past-customers-for-google-reviews'],
   painting: ['best-crm-for-painters', 'painting-contractor-software-reviews', 'house-painting-leads', 'painting-contractor-seo', 'painting-company-reputation-management', 'how-to-rank-higher-on-google-maps', 'painting-contractor-website-cost', 'ask-past-customers-for-google-reviews'],
-  'cleaning-services': ['best-crm-for-cleaning-business', 'carpet-cleaning-software-reviews', 'window-cleaning-software-reviews', 'cleaning-business-software-reviews', 'how-to-rank-higher-on-google-maps', 'cleaning-business-website-cost', 'cleaning-business-answering-service-cost', 'ask-past-customers-for-google-reviews'],
+  'cleaning-services': ['best-crm-for-cleaning-business', 'kickserv-reviews', 'carpet-cleaning-software-reviews', 'window-cleaning-software-reviews', 'cleaning-business-software-reviews', 'how-to-rank-higher-on-google-maps', 'cleaning-business-website-cost', 'cleaning-business-answering-service-cost', 'ask-past-customers-for-google-reviews'],
   'tree-service': ['best-crm-for-tree-service', 'tree-service-software-reviews', 'tree-service-seo', 'tree-service-review-management', 'how-to-rank-higher-on-google-maps', 'tree-service-website-cost', 'ask-past-customers-for-google-reviews'],
   remodeling: ['best-crm-for-remodelers', 'general-contractor-software-reviews', 'flooring-contractor-software-reviews', 'remodeling-software-reviews', 'gohighlevel-for-construction', 'remodeling-leads-cost', 'construction-company-seo-cost', 'how-to-rank-higher-on-google-maps', 'remodeling-contractor-website-cost', 'ask-past-customers-for-google-reviews'],
   'pressure-washing': ['best-crm-for-pressure-washing', 'pressure-washing-software-reviews', 'how-to-rank-higher-on-google-maps', 'ask-past-customers-for-google-reviews'],
