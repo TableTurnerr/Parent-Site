@@ -1,5 +1,5 @@
 import { SITE_CONFIG, SOCIAL_LINKS } from "./constants";
-import { PLANS } from "./pricing";
+import { PLANS, priceOf } from "./pricing";
 
 const ORG_ID = `${SITE_CONFIG.url}/#organization`;
 
@@ -40,10 +40,10 @@ export function generateOrganizationSchema() {
     logo: `${SITE_CONFIG.url}/logo.png`,
     image: `${SITE_CONFIG.url}/logo.png`,
     description:
-      "TableTurnerr is a done-for-you online marketing agency for US home-service businesses (HVAC, plumbing, roofing, electrical, landscaping, tree service and more) and local restaurants. We build SEO and AEO optimized websites, manage Google Business Profiles, generate Google reviews, and run CRM follow-ups, missed-call text-back and AI answering on our own software. Five fixed packages from $97 to $1,797 a month, month to month, with custom pricing on a call. Every engagement starts with a free Google Maps audit.",
+      `TableTurnerr is a done-for-you online marketing agency for US home-service businesses (HVAC, plumbing, roofing, electrical, landscaping, tree service and more) and local restaurants. We build SEO and AEO optimized websites, manage Google Business Profiles, generate Google reviews, and run CRM follow-ups, missed-call text-back and AI answering on our own software. Five packages from ${priceOf("reviews")} to ${priceOf("partner")} a month, month to month, with custom pricing on a call. Every engagement starts with a free Google Maps audit.`,
     email: SITE_CONFIG.email,
     telephone: SITE_CONFIG.phone,
-    priceRange: "$97-$1,797/mo",
+    priceRange: `${priceOf("reviews")}-${priceOf("partner")}/mo`,
     foundingDate: "2025-03",
     areaServed: { "@type": "Country", name: "United States" },
     slogan: "We get home-service businesses more calls from Google.",

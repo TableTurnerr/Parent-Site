@@ -204,7 +204,7 @@ export const guides2 = [
       ['Can I run LSA and Search Ads together?', 'Yes. Many contractors do, and they show in different places on the page.'],
       ['Are Local Services Ads cheaper than Google Ads for contractors?', 'It depends on your trade and town. LSA charges per lead and Google Ads per click, so compare the cost per booked job, not the cost per lead or click. LSA usually needs less management time, which is a real cost too.'],
       ['Is Thumbtack or Yelp better for finding local contractor work?', 'Thumbtack sends you project requests and charges per lead; Yelp is a review site where customers browse and contact you, with optional ads. Thumbtack suits pros who reply fast and quote often. Yelp depends on having good reviews there. Google still drives most local searches.'],
-      ['Does TableTurnerr manage ads?', 'Yes, on our Partner package: Google Ads and Local Services Ads management, with ad spend billed separately. Every other package works on the free side of Google: your profile, reviews, website and calls, which also improve LSA results.'],
+      ['Does TableTurnerr manage ads?', 'Yes, on {{PRICE:topFull}}: Google Ads, Local Services Ads and Meta Ads management, with ad spend billed separately. Every other package works on the free side of Google: your profile, reviews, website and calls, which also improve LSA results.'],
     ],
   },
 

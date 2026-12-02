@@ -4,6 +4,7 @@
 import { useState, type ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight, Check, Copy } from "lucide-react";
+import { PRICE_RANGE } from "@/app/lib/pricing";
 
 // Kept local: importing the growth index here would pull all the content data into the client bundle.
 const AUDIT_PATH = "/free-google-maps-audit";
@@ -182,7 +183,7 @@ export function RoiCalculator() {
     <Shell
       inputs={
         <>
-          <Input id="roi-cost" label="Monthly marketing cost" value={cost} onChange={setCost} step={50} prefix="$" hint="Our packages run $97–1,797/mo. Use any agency's quote." />
+          <Input id="roi-cost" label="Monthly marketing cost" value={cost} onChange={setCost} step={50} prefix="$" hint={`Our packages run ${PRICE_RANGE}. Use any agency's quote.`} />
           <div className="grid gap-5 sm:grid-cols-2">
             <Input id="roi-ticket" label="Average job value" value={ticket} onChange={setTicket} step={50} prefix="$" />
             <Input id="roi-margin" label="Gross margin per job" value={margin} onChange={setMargin} max={100} suffix="%" />
