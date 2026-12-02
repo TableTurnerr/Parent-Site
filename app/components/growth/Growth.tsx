@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { ArrowRight, Check, Star } from "lucide-react";
+import { ArrowRight, Check, Phone, Star } from "lucide-react";
 import Accordion from "@/app/components/site/Accordion";
 import JsonLd from "@/app/components/site/JsonLd";
 import VideoPlayer from "@/app/components/growth/VideoPlayer";
@@ -43,11 +43,14 @@ export function Crumbs({ items }: { items: Pair[] }) {
 
 export function AuditButtons({ light = false }: { light?: boolean }) {
   return (
-    <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+    <div className={`mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center ${light ? "sm:justify-center" : ""}`}>
       <Link href={AUDIT_PATH} className={`btn ${light ? "btn-light" : "btn-primary"}`}>
         Get your free Google Maps audit <ArrowRight className="h-4 w-4" />
       </Link>
       <a href={growthSite.bookingUrl} className={`btn ${light ? "btn-outline-light" : "btn-ghost"}`}>Book a 15-minute call</a>
+      <a href={`tel:${growthSite.phoneE164}`} className={`inline-flex items-center justify-center gap-2 px-2 py-3 font-semibold ${light ? "text-white hover:text-white/80" : "text-ink hover:text-primary"}`}>
+        <Phone className="h-4 w-4" aria-hidden /> Call {growthSite.phoneDisplay}
+      </a>
     </div>
   );
 }
