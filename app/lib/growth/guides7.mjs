@@ -225,7 +225,7 @@ export const guides7 = [
   {
     slug: "answering-service-cost",
     path: "/guides/answering-service-cost",
-    title: "Answering Service Cost in 2026: Per Month, Minute and Call",
+    title: "Answering Service Cost: How Much Per Minute, Call & Month",
     description: "Answering service cost in 2026: live plans run about $190 to $730 a month, or $1.40 to $5 a minute. Per-call rates, hidden fees, and what AI answering costs.",
     h1: "How much does an answering service cost? Prices per month, per minute and per call",
     lede: "An answering service costs most small businesses about $190 to $730 a month for 100 to 200 minutes of calls, or $1.40 to $5 a minute, based on PATLive, Ruby and Smith.ai's own pricing pages (checked November 30, 2026). Per-call services charge about $7 to $11.50 a call, and AI answering costs a fraction of that per minute. Below: real plans re-checked on November 30, 2026, what you'd pay at your call volume, what a storm week does to the bill, and when a person is worth it.",
