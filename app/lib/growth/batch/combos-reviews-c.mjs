@@ -30,7 +30,7 @@ export const combos = [
       [`Can I give a discount on the next clean for a review?`, `No. Google doesn't allow incentives for reviews, and that includes discounts and free add-ons. We ask every client the same way and let the work speak.`],
       [`What if a client complains about a missed spot in a review?`, `Reply calmly, thank them, and say you'll call to make it right. Sort out the re-clean by phone, not in the review thread. Our <a href="/tools/review-response-templates">review response templates</a> show the tone, and we write these replies for you.`],
       [`Do you send people to Facebook or Yelp too?`, `No. Every request goes to your Google review page. That's where people searching for house cleaning near them are reading, and it's what feeds your profile on the map.`],
-      [`What does it cost?`, `It costs {{PRICE:reviews}}, month to month. For a limited time, your first 10 Google reviews are free. See what's included on the <a href="/services/review-generation">review generation page</a>, or the full <a href="/marketing/cleaning-services">cleaning business marketing</a> plan.`],
+      [`What does it cost?`, `It costs {{PRICE:reviews}}, month to month. See what's included on the <a href="/services/review-generation">review generation page</a>, or the full <a href="/marketing/cleaning-services">cleaning business marketing</a> plan.`],
     ],
   },
   {
@@ -62,7 +62,7 @@ export const combos = [
       [`What if the final inspection hasn't happened yet?`, `That's fine either way. If you'd rather ask after the inspection passes, we set the request to go out when you close the job instead of at the walkthrough.`],
       [`Can we offer a discount on staining for a review?`, `No. Google doesn't allow incentives for reviews, including discounts on future work. Every customer gets the same request, and that keeps your profile safe.`],
       [`How do you handle a review that complains about the schedule?`, `We reply calmly and in your voice: thank them, own what ran late, and point to the finished result. Our <a href="/tools/review-response-templates">review response templates</a> show the tone.`],
-      [`What does it cost?`, `It costs {{PRICE:reviews}}, month to month. For a limited time, your first 10 Google reviews are free. See the <a href="/services/review-generation">review generation service</a> or the full <a href="/marketing/deck-builders">deck builder marketing</a> plan.`],
+      [`What does it cost?`, `It costs {{PRICE:reviews}}, month to month. See the <a href="/services/review-generation">review generation service</a> or the full <a href="/marketing/deck-builders">deck builder marketing</a> plan.`],
     ],
   },
   {
@@ -93,7 +93,7 @@ export const combos = [
       [`Should we ask builders and general contractors for reviews?`, `You can, but the reviews that win homeowner jobs come from homeowners. We can leave builder and GC jobs off the automatic list by job type. Every homeowner still gets asked, whatever you think they'll say.`],
       [`Can we give a discount on sealing for a review?`, `No. Google doesn't allow incentives for reviews, including discounts on future work. The same request goes to everyone.`],
       [`How do you reply when a homeowner posts about a crack?`, `Calmly and quickly: thank them, explain plainly what's normal and what isn't, and offer to come look. Our <a href="/tools/review-response-templates">review response templates</a> show the tone, and we write these replies for you.`],
-      [`What does it cost?`, `It costs {{PRICE:reviews}}, month to month. For a limited time, your first 10 Google reviews are free. See the <a href="/services/review-generation">review generation service</a> or the full <a href="/marketing/concrete-contractors">concrete contractor marketing</a> plan.`],
+      [`What does it cost?`, `It costs {{PRICE:reviews}}, month to month. See the <a href="/services/review-generation">review generation service</a> or the full <a href="/marketing/concrete-contractors">concrete contractor marketing</a> plan.`],
     ],
   },
 ].map((c) => ({ ...c, path: `/marketing/${c.trade}/${c.service}` }));

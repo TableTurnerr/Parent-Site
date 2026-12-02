@@ -432,7 +432,7 @@ export const guides6 = [
 <ul>
 <li>Sign-up page with card or bank payment.</li>
 <li>Automatic charge, and a message when a payment fails.</li>
-<li>Visits booked ahead, with reminders.</li>
+<li>Visits booked ahead, with reminders (timing and texts in our guide to <a href="/guides/hvac-service-reminder-software">service reminder software</a>).</li>
 <li>A yearly summary: what we checked and what we found.</li>
 </ul>
 <h2>6. Watch three numbers</h2>

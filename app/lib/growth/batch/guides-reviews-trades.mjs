@@ -83,7 +83,7 @@ ${t.week.map((s) => `<li>${s}</li>`).join("\n")}
 <h2>How we automate it for ${t.plural}</h2>
 <p>TableTurnerr is a small, owner-run marketing company for home-service businesses. Our ${A("/services/review-generation", "Google review generation service")} sends a review request by text ${t.auto}, runs a one-time past-customer campaign, sends one reminder and writes replies to your new reviews. Every request goes to your Google review page only, every customer is asked the same way, and nobody is offered anything for a review. New clients get free custom NFC review cards for the ${t.crew} to hand over. It connects to ${A("/integrations/jobber", "Jobber")} (official integration), ${A("/integrations/housecall-pro", "Housecall Pro")} on its plan that allows integrations, and other job software through Zapier or Make, or we import your customer list. We handle the texting registration.</p>
 <p>What it has done for other trades: ${A("/results/presidential-roofing", "Presidential Roofing")} in Utah went from 27 to 43 Google reviews in 20 days, and Cooling Comfort, an HVAC company in Inglewood, CA, got ${A("/results/cooling-comfort-google-reviews", "30 Google reviews in 25 days")} from a list of fewer than 100 past customers.</p>
-<p>It costs {{PRICE:reviews}}. For a limited time you can get your first 10 Google reviews free. See ${A(`/marketing/${t.trade}/review-generation`, `review generation for ${t.plural}`)} or everything we do for ${A(`/marketing/${t.trade}`, t.plural)}.</p>
+<p>It costs {{PRICE:reviews}}. See ${A(`/marketing/${t.trade}/review-generation`, `review generation for ${t.plural}`)} or everything we do for ${A(`/marketing/${t.trade}`, t.plural)}.</p>
 `,
   faq: t.faq,
 });

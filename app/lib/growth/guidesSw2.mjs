@@ -111,6 +111,7 @@ export const guidesSw2 = [
 </table>
 
 <h2>Is GorillaDesk good for a small pest control company?</h2>
+<p>Want every plan, the cost per extra route and the texting fees in one place? Read our full <a href="/guides/gorilladesk-reviews">GorillaDesk review</a>.</p>
 <p>For most small route businesses, it's the one to look at first. ${GORILLA()} prices by route, not by person: unlimited office and crew users are included, and a solo tech usually needs one route. In December 2026 it listed three plans (Basic, Pro and Growth) starting at $49, $99 and $149 a month for the first route, a 14-day trial with no card, and month-to-month terms.</p>
 <p>What matters for pest work: material tracking and chemical use records are on every plan, along with routing, invoices, work orders and automated texts and emails. Online booking, a customer portal, review requests, e-signatures, GPS tracking and QuickBooks Online sync start on Pro. Texting is extra: the page listed a $5-a-month SMS subscription plus prepaid message credits, so budget for that.</p>
 

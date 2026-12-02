@@ -107,7 +107,7 @@ export const guides2 = [
 <p>If your primary category is wrong or your services aren\'t listed, more reviews won\'t fix your ranking. See <a href="/blog/how-to-rank-higher-on-google-maps">how to rank higher on Google Maps</a> for the full list.</p>`,
     faq: [
       ['Is there a minimum number of reviews to show in the map pack?', 'No. Businesses with few reviews can show up, especially in less competitive areas. More reviews help you compete and convert.'],
-      ['Do review keywords help ranking?', 'Reviews that mention the service and town help homeowners, and may help Google understand what you do. Don\'t script customers; just ask them to mention the job.'],
+      ['Do review keywords help ranking?', 'Reviews that mention the service and town help homeowners, and may help Google understand what you do. Don\'t tell customers what to write: Google\'s rules don\'t allow asking for specific content. Mention the job in your own request ("thanks for having us fix the water heater") and many customers will describe it on their own.'],
       ['Should I reply to every review?', 'Yes. It shows you care, and homeowners read replies, especially to negative reviews.'],
     ],
   },
