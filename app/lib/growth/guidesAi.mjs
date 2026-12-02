@@ -9,7 +9,7 @@
 // official; Housecall Pro on its plan that allows integrations; others through Zapier or Make. No competitor prices
 // or feature claims here. TableTurnerr prices only via {{PRICE:<key>}}.
 // 2026-12-01: eight more trades (fence, tree, remodeling, pressure washing, holiday lighting, painting, decks, concrete).
-// These have no <trade>-answering-service-cost guide, so `cost` is optional and falls back to /guides/answering-service-cost.
+// All but holiday lighting now have a <trade>-answering-service-cost guide (guidesTr1-3); `cost` stays optional and falls back to /guides/answering-service-cost.
 const DATE = "2026-11-30";
 const PILLAR = "how-to-test-an-ai-answering-service-free";
 
@@ -345,7 +345,7 @@ const TRADES = [
     faqBest: "asking the questions that set a price, booking walkthroughs and one-time cleans, passing reschedules to you and answering from your facts.",
   },
   {
-    key: "fence-companies", trade: "fence-companies", combo: true, date: "2026-12-01",
+    key: "fence-companies", trade: "fence-companies", combo: true, cost: "fence-company-answering-service-cost", date: "2026-12-01",
     plural: "fence companies", single: "fence company", shop: "fence company",
     title: "Best AI Answering Service for Fence Companies (Test It Free)",
     description: "What the best AI answering service for a fence company does with storm damage, loose-pet calls and quote requests, plus a fence test-call script and demo line.",
@@ -373,7 +373,7 @@ const TRADES = [
     faqBest: "asking the questions that shape a fence quote, following your rule for storm damage and loose pets, never guessing on HOA rules or property lines, and booking estimates on the first call.",
   },
   {
-    key: "tree-service", trade: "tree-service", combo: true, date: "2026-12-01",
+    key: "tree-service", trade: "tree-service", combo: true, cost: "tree-service-answering-service-cost", date: "2026-12-01",
     plural: "tree service companies", single: "tree service company", shop: "tree service",
     title: "Best AI Answering Service for Tree Services (Test It Free)",
     description: "What the best AI answering service for a tree service does when a storm drops a tree on a house, with limbs on lines and removal quotes, plus a free demo line.",
@@ -401,7 +401,7 @@ const TRADES = [
     faqBest: "sorting storm emergencies by your rules, following your power-line script, taking the details that shape a removal quote and keeping up when a storm brings a flood of calls.",
   },
   {
-    key: "remodelers", trade: "remodeling", combo: true, date: "2026-12-01",
+    key: "remodelers", trade: "remodeling", combo: true, cost: "remodeling-contractor-answering-service-cost", date: "2026-12-01",
     plural: "remodelers", single: "remodeling company", shop: "remodeling business",
     title: "Best AI Answering Service for Remodelers (Test It Free)",
     description: "What the best AI answering service for remodelers does with kitchen and bath quote calls, ballpark price questions and returning leads, plus a free demo line.",
@@ -429,7 +429,7 @@ const TRADES = [
     faqBest: "asking the qualifying questions you choose, booking consultations, never quoting a project price you didn't approve, and passing every lead to you with notes for a long sales cycle.",
   },
   {
-    key: "pressure-washing", trade: "pressure-washing", combo: true, date: "2026-12-01",
+    key: "pressure-washing", trade: "pressure-washing", combo: true, cost: "pressure-washing-answering-service-cost", date: "2026-12-01",
     plural: "pressure washing companies", single: "pressure washing business", shop: "pressure washing business",
     title: "Best AI Answering Service for Pressure Washers (Free Test)",
     description: "What the best AI answering service for pressure washing does with house wash and driveway quotes (surfaces, square footage, stains), plus a free demo line.",
@@ -485,7 +485,7 @@ const TRADES = [
     faqBest: "booking install dates fast in a short season, following your availability rules as the calendar fills, handling service calls for dark sections and scheduling takedowns.",
   },
   {
-    key: "painters", trade: "painting", combo: true, date: "2026-12-01",
+    key: "painters", trade: "painting", combo: true, cost: "painting-contractor-answering-service-cost", date: "2026-12-01",
     plural: "painters", single: "painting company", shop: "painting business",
     title: "Best AI Answering Service for Painters (Test It Free)",
     description: "What the best AI answering service for painters does with interior and exterior estimate calls, color changes and cabinet questions, plus a free demo line.",
@@ -513,7 +513,7 @@ const TRADES = [
     faqBest: "asking the questions that shape a painting estimate, booking estimate visits, sharing only the prices you approve and passing changes from current jobs to you.",
   },
   {
-    key: "deck-builders", trade: "deck-builders", combo: true, date: "2026-12-01",
+    key: "deck-builders", trade: "deck-builders", combo: true, cost: "deck-builder-answering-service-cost", date: "2026-12-01",
     plural: "deck builders", single: "deck building company", shop: "deck building business",
     title: "Best AI Answering Service for Deck Builders (Test It Free)",
     description: "What the best AI answering service for deck builders does with quote calls (size, wood or composite, stairs), permit questions and repairs, plus a demo line.",
@@ -541,7 +541,7 @@ const TRADES = [
     faqBest: "asking the questions that shape a deck quote, booking consultations, never guessing about permits, giving honest answers about your build schedule and texting you a summary of every call.",
   },
   {
-    key: "concrete-contractors", trade: "concrete-contractors", combo: true, date: "2026-12-01",
+    key: "concrete-contractors", trade: "concrete-contractors", combo: true, cost: "concrete-contractor-answering-service-cost", date: "2026-12-01",
     plural: "concrete contractors", single: "concrete company", shop: "concrete business",
     title: "Best AI Answering Service for Concrete Contractors",
     description: "What the best AI answering service for concrete contractors does with driveway and patio quotes, tear-out, cracks and cure-time calls, plus a free demo line.",

@@ -38,7 +38,7 @@ const tools1: Tool[] = [
     name: "Google review calculator",
     title: "Google Review Calculator: How Many 5-Star Reviews You Need",
     description:
-      "Free Google review calculator: how many 5-star reviews you need to raise your star rating (say from 4.2 to 4.5), how many to pass the top competitor, and how long it takes.",
+      "Free Google review and star rating calculator: the 5-star reviews you need to go from 4.2 to 4.5, how many to pass the top competitor, and how long it takes.",
     h1: "Google review calculator: how many 5-star reviews you need",
     lede:
       "Example: with 50 reviews at 4.2 stars, you need 30 new 5-star reviews to reach 4.5. Put in your review count, your rating and what the top competitors near you have. You get the number of reviews you need to pass them, the 5-star reviews it takes to reach your target rating, and how many months that takes at your job volume.",
@@ -54,6 +54,7 @@ const tools1: Tool[] = [
       ["Can I get my Google rating back to 5.0?", "Not once you have a review below 5 stars. Every new 5-star review moves the average closer to 5.0, but it never quite gets there. Aim for a strong rating and a steady flow of recent reviews instead."],
       ["Do more reviews help me rank higher on Google Maps?", "Reviews are one of the main local ranking signals, along with relevance, distance and how complete your profile is. Count, rating, how recent the reviews are and whether you reply all play a part. More reviews also get you more calls from the people who do find you."],
       ["Can I buy reviews or only ask happy customers?", "No. Fake or paid reviews break Google's rules and can get reviews removed or your profile suspended. Asking only happy customers (review gating) is also against Google's policy. Ask every customer, the same way, and reply to every review."],
+      ["How many Google reviews does an electrician, plumber or HVAC company need?", "The same math works for every trade: count the reviews on the three businesses in the map pack for your main search (say \"electrician near me\" from your service area), then put the leader's number in the calculator. Trades with lots of small service calls, like plumbing and electrical, can close a gap faster than trades with a few big jobs a month, like roofing or remodeling, because they have more customers to ask."],
       ["How fast can I get more Google reviews?", "Most of the speed comes from asking every customer by text within an hour of finishing the job, plus a one-time campaign to past customers. One of our roofing clients went from 27 to 43 reviews in 20 days that way."],
     ],
     next: [
