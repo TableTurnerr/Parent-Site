@@ -340,7 +340,7 @@ export const trades = [
     plan: [
       ['Project case pages', 'Each major project becomes a short page: the problem, the design, the budget range, the timeline, photos, and the homeowner\'s review.'],
       ['Cost and planning guides', 'Honest budget guides for kitchens, baths and basements in your area. They rank, and they qualify buyers before the first call.'],
-      ['Review at handover', 'A request goes out at the final walkthrough, prompting the homeowner to mention the room, the design and the process.'],
+      ['Review at handover', 'A request goes out at the final walkthrough, while the finished room is fresh. Every homeowner gets the same short ask, and what they write is up to them.'],
       ['Profile built for each project type', 'Services and photos for kitchens, baths, basements and additions, so you show up for each.'],
     ],
     deepDive: `
