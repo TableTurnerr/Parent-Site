@@ -14,6 +14,7 @@ import { DemoCallCard, DemoCallFloat } from "@/app/components/visuals/DemoCall";
 import { DEMO_PHONE_DISPLAY, DEMO_PHONE_E164 } from "@/app/lib/pricing";
 import type { TopicKey } from "@/app/components/visuals/icons";
 import { AuditBand, Crumbs, FaqSection, ToolCallout, GuideCards, Html, InlineHtml, SectionHead, TradeChips, faqSchemaItems } from "@/app/components/growth/Growth";
+import { EndContactOptions, ServicePlug, TopContactOptions, plugFor, splitForPlug } from "@/app/components/growth/GuidePlugs";
 import { generateArticleSchema, generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
 import { getGuide, guides, plain, relatedGuides, services, slugify, topics, tradeForGuide, withToc } from "@/app/lib/growth";
 
@@ -56,6 +57,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const updated = g.article.updated ?? g.article.date;
   const pillarLabel = primary.pillar === "/marketing" ? "marketing plans by trade" : services.find((s) => s.path === primary.pillar)?.short ?? "our services";
   const related = relatedGuides(g);
+  const [firstHalf, secondHalf] = splitForPlug(html);
+  const plug = plugFor(g.slug, g.topics);
   const explainer = guideExplainerService(g.slug, g.topics);
   const trade = tradeForGuide(g.slug);
   const query = trade?.searches[0];
@@ -87,6 +90,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 <p className="mt-6 text-sm text-muted">
                   By the <Link href="/about" className="font-semibold text-primary">TableTurnerr team</Link> · <time dateTime={updated}>Updated {fmt(updated)}</time> · {g.readMinutes} min read
                 </p>
+                <TopContactOptions />
               </div>
               <div className="min-w-0 lg:col-span-5">
                 {isAiAnsweringGuide(g.slug) ? <DemoCallCard /> : <TopicScene topic={g.topics[0] as TopicKey} title={crumbLabel} />}
@@ -98,7 +102,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <div className="container-tt max-w-3xl">
             {toc.length >= 4 && <GuideRoadmap toc={toc} minutes={g.readMinutes} />}
             {!isAiAnsweringGuide(g.slug) && <OfferCard path={g.path} />}
-            <Html html={html} />
+            <Html html={firstHalf} />
+            <ServicePlug plug={plug} />
+            {secondHalf && <Html html={secondHalf} />}
+            <EndContactOptions />
             <p className="mt-10 text-sm text-muted">
               Part of our guides on <Link href={`/guides#${slugify(primary.name)}`} className="font-semibold text-primary">{softLower(primary.name)}</Link>. Want it done for you? See <Link href={primary.pillar} className="font-semibold text-primary">{pillarLabel}</Link>.
             </p>
