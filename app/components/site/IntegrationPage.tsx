@@ -141,6 +141,7 @@ export default function IntegrationPage({ integration }: { integration: Integrat
       {/* Cross-links */}
       <CrossLinks
         links={[
+          ...(integration.guides ?? []),
           ...Object.values(INTEGRATIONS)
             .filter((i) => i.slug !== integration.slug)
             .map((i) => ({
