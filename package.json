@@ -1,6 +1,6 @@
 {
   "name": "tableturnerr.com",
-  "version": "4.5.57",
+  "version": "4.5.58",
   "private": true,
   "scripts": {
     "dev": "next dev",
