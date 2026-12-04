@@ -279,7 +279,7 @@ export const guidesSw4 = [
 </ul>
 
 <h2>Where we fit</h2>
-<p>${WHO} If you run FieldEdge with a growing crew, keep it. We add a CRM behind it for missed calls, follow-up, Google reviews and seasonal tune-up campaigns, connected through Zapier or Make. If you're a small shop that doesn't need a big field service system, we can set you up on a HighLevel CRM and add FieldTask for the field side. ${WE_BUILD} The CRM costs {{PRICE:crm}}. For an HVAC example, Cooling Comfort in Inglewood got ${A("/results/cooling-comfort-google-reviews", "30 Google reviews in 25 days")}. See ${A("/pricing", "pricing")}.</p>
+<p>${WHO} If you run FieldEdge with a growing crew, keep it. We add a CRM behind it for missed calls, follow-up, Google reviews and seasonal tune-up campaigns. FieldEdge had no Zapier or Make app when we checked in December 2026, so ask us how we'd connect the two for your account. If you're a small shop that doesn't need a big field service system, we can set you up on a HighLevel CRM and add FieldTask for the field side. ${WE_BUILD} The CRM costs {{PRICE:crm}}. For an HVAC example, Cooling Comfort in Inglewood got ${A("/results/cooling-comfort-google-reviews", "30 Google reviews in 25 days")}. See ${A("/pricing", "pricing")}.</p>
 `,
     faq: [
       ["Is FieldEdge good software for HVAC?", "It's built for HVAC shops with a flat-rate pricebook, service agreements and QuickBooks, and its good reviews praise dispatching and the support reps. The common complaints are support that's hard to reach, glitches and annual contracts that auto-renew."],
@@ -302,7 +302,7 @@ export const guidesSw4 = [
     eyebrow: "Software reviews", readMinutes: 8, article: { date: DATE },
     ctaTitle: "Want leads and Google reviews running next to Service Fusion?",
     content: `
-<div class="callout"><p><strong>Short version:</strong> Service Fusion's draw is simple: every plan includes unlimited users, so the bill doesn't climb every time you hire a tech. In December 2026 its pricing page listed three plans at $259, $399 and $649 a month on monthly billing (less if paid yearly), with GPS, AI call handling and some documents as add-ons. Owners tend to like the value and scheduling, and complain about support and the mobile app. Good math for a bigger crew, heavy for a one-truck shop.</p></div>
+<div class="callout"><p><strong>Short version:</strong> Service Fusion's draw is simple: every plan includes unlimited users, so the bill doesn't climb every time you hire a tech. In December 2026 its pricing page listed three plans at $259, $399 and $649 a month on monthly billing (less if paid yearly), with GPS, a phone system and some documents as add-ons. Owners tend to like the value and scheduling, and complain about support and the mobile app. Good math for a bigger crew, heavy for a one-truck shop.</p></div>
 
 <p>Service Fusion reviews matter most to one kind of owner: the one who looked at per-user pricing on other job software, counted their techs and winced. Here's what reviewers say, what the plans include and when unlimited users actually saves money. We don't sell Service Fusion; we connect CRMs to shops that use it.</p>
 
@@ -319,7 +319,7 @@ export const guidesSw4 = [
 <tr><td>Pro</td><td>$649</td><td>$552</td><td>Unlimited</td><td>Adds open API, custom documents, e-sign, customer web portal, progress and recurring billing</td></tr>
 </tbody>
 </table>
-<p>GPS fleet tracking and ServiceCall.ai (AI call handling) were listed as add-ons on every plan, and the lower plans could add some Pro features, like e-sign, for an extra fee. The FAQ said all plans are offered month to month, and that yearly plans get a 15% discount and are charged as one payment at sign-up. Online booking wasn't mentioned on the pricing page, so ask about it if you need it.</p>
+<p>GPS fleet tracking and ServiceCall.ai (a phone system with call tracking, recording and transcripts) were listed as add-ons on every plan, and the lower plans could add some Pro features, like e-sign, for an extra fee. The FAQ said all plans are offered month to month, and that yearly plans get a 15% discount and are charged as one payment at sign-up. Online booking wasn't mentioned on the pricing page, so ask about it if you need it.</p>
 
 <h2>What do owners say about Service Fusion?</h2>
 <p>Trustpilot has very few Service Fusion reviews (more below), so read the newest ones on software review sites like ${SF_CAP()} and ${SF_GETAPP()} too. These are the themes that tend to come up when owners review it:</p>
@@ -360,7 +360,7 @@ export const guidesSw4 = [
 <tr><td>Housecall Pro Max</td><td>$399 ($329 with 8 users, plus 2 at $35)</td><td>Plan price plus a fee per extra user</td></tr>
 </tbody>
 </table>
-<p>At 15 or 20 users the gap gets wider, because Service Fusion's price doesn't move. Add the add-ons you'd need on each (GPS, AI call handling, marketing tools) before you decide.</p>
+<p>At 15 or 20 users the gap gets wider, because Service Fusion's price doesn't move. Add the add-ons you'd need on each (GPS, the phone system, marketing tools) before you decide.</p>
 
 <h2>Do you need Service Fusion at your size?</h2>
 <p><strong>Solo owners and 1 to 3 technicians.</strong> Unlimited users doesn't help much when there are two of you, and $259 a month is a lot to pay for a calendar and invoices. At this size the money is usually in answering every call, following up on quotes and getting Google reviews, which is CRM work. If you also need the field side, FieldTask runs inside a HighLevel CRM for dispatch, work orders, job photos, signatures, time tracking and invoices. Read ${A("/guides/field-service-software-for-one-person-business", "field service software for a one-person business")}.</p>
@@ -385,7 +385,7 @@ export const guidesSw4 = [
 
 <h2>Questions to ask before you switch to Service Fusion</h2>
 <ul>
-<li>Which add-ons will I need (GPS, AI call handling, e-sign), and what do they cost?</li>
+<li>Which add-ons will I need (GPS, the phone system, e-sign), and what do they cost?</li>
 <li>How long does onboarding and data migration take, and who does it?</li>
 <li>How does the mobile app work offline?</li>
 <li>What's the notice period for price changes?</li>
@@ -393,7 +393,7 @@ export const guidesSw4 = [
 </ul>
 
 <h2>Where we fit</h2>
-<p>${WHO} We don't sell Service Fusion. If it runs your crew well, keep it, and we'll add a CRM for leads, follow-up, reviews and campaigns, connected through Zapier or Make. If you're small and Service Fusion is more than you need, we can run your business on a HighLevel CRM with FieldTask for the field side. ${WE_BUILD} The CRM costs {{PRICE:crm}}. See ${A("/services/crm-automation", "our CRM and automation service")} or ${A("/pricing", "pricing")}.</p>
+<p>${WHO} We don't sell Service Fusion. If it runs your crew well, keep it, and we'll add a CRM for leads, follow-up, reviews and campaigns, connected through Zapier (Service Fusion lists Zapier on its Pro plan; on Starter or Plus, ask us). If you're small and Service Fusion is more than you need, we can run your business on a HighLevel CRM with FieldTask for the field side. ${WE_BUILD} The CRM costs {{PRICE:crm}}. See ${A("/services/crm-automation", "our CRM and automation service")} or ${A("/pricing", "pricing")}.</p>
 `,
     faq: [
       ["How much does Service Fusion cost?", "In December 2026 Service Fusion's pricing page listed Starter at $259, Plus at $399 and Pro at $649 a month on monthly billing, or $220, $339 and $552 a month billed yearly, all with unlimited users. GPS and ServiceCall.ai were add-ons."],
