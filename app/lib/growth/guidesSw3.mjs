@@ -450,6 +450,7 @@ export const guidesSw3 = [
 <h2>If you buy Jobber: setup tips</h2>
 <ol>
 <li><strong>Start month-to-month.</strong> Switch to a commitment once you know you'll stay.</li>
+<li><strong>Put Jobber's request form on your website</strong> so web leads land in Jobber by themselves. See our <a href="/guides/jobber-website-integration">Jobber website integration guide</a>.</li>
 <li><strong>Turn on quote and invoice follow-ups on day one,</strong> if your plan has them. They're the fastest payback in the product.</li>
 <li><strong>Build quote templates</strong> for your five most common jobs so every tech prices the same way.</li>
 <li><strong>Connect QuickBooks Online</strong> before you send your first invoice, not after three months of double entry.</li>
