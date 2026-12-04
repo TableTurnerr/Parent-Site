@@ -28,6 +28,14 @@ const NICEJOB = (t = "NiceJob") => A("https://get.nicejob.com/pricing", t);
 const PCE_PLUMBER = (t = "Project Cost Estimator's plumber website guide") => A("https://projectcostestimator.com/blog/plumber-website-cost-2026", t);
 const PCE_HVAC = (t = "its HVAC guide") => A("https://projectcostestimator.com/blog/hvac-company-website-cost-2026", t);
 const HOOK = (t = "Hook Agency") => A("https://hookagency.com/blog/digital-marketing-costs-for-home-service-businesses-in-2026/", t);
+// contractor-website-cost (2026-12-03): builder, email, domain and care-plan figures reused from guides12.mjs (read
+// 2026-11-27) and guidesGsc12.mjs (read 2026-12-03), with the same links.
+const W_SQSP = (t = "Squarespace") => A("https://www.squarespace.com/pricing", t);
+const W_WIX = (t = "Wix") => A("https://www.wix.com/blog/how-much-is-a-wix-website", t);
+const W_GWS = (t = "Google Workspace") => A("https://workspace.google.com/pricing", t);
+const W_DNW = (t = "Domain Name Wire") => A("https://domainnamewire.com/2026/04/23/breaking-verisign-raising-wholesale-com-prices/", t);
+const W_WEBFX = (t = "WebFX's maintenance pricing guide") => A("https://www.webfx.com/web-development/pricing/website-maintenance", t);
+const W_PSI = (t = "PageSpeed Insights") => A("https://pagespeed.web.dev/", t);
 
 export const guides7 = [
   {
@@ -442,24 +450,46 @@ export const guides7 = [
   {
     slug: "contractor-website-cost",
     path: "/guides/contractor-website-cost",
-    title: "How Much Does a Contractor Website Cost? (2026)",
-    description: "What a contractor website costs in 2026: DIY, one-time builds and monthly plans compared, what drives the price, and the costly mistakes to avoid.",
-    h1: "How much does a contractor website cost?",
-    lede: "You can pay $10 a month or several thousand dollars up front. The right number depends on how many services and towns you cover, who writes it and who keeps it updated. Here's what drives the price and what to avoid.",
-    eyebrow: "Website costs", readMinutes: 5, article: { date: DATE },
+    title: "How Much Does a Contractor Website Cost? 2026 Prices",
+    description: "Contractor website cost in 2026: DIY builder, freelancer, agency and monthly website plans compared, with build price, monthly cost and first-year totals.",
+    h1: "How much does a contractor website cost? Build, monthly and first-year prices",
+    lede: "A contractor website costs about $240 to $445 in the first year if you build it yourself on a builder, about $2,200 to $6,700 with a freelancer, about $3,900 to $8,700 with an agency, or about $1,390 on a $99-a-month website plan with a setup fee. The right pick depends on how many services and towns you cover, who writes the pages and who keeps them updated.",
+    eyebrow: "Website costs", readMinutes: 8, article: { date: DATE, updated: "2026-12-03" },
     ctaTitle: "Want a site that makes the phone ring?",
     content: `
-<div class="callout"><p><strong>Short version:</strong> DIY builders cost about $9 to $20 a month plus your time. A freelancer or agency build for a plumbing or HVAC company typically runs about $1,800 to $6,500 up front, plus $30 to $180 a month for hosting and tools. Monthly website plans skip the big up-front bill. Whatever you choose, own your domain and get a page for each service you want calls for.</p></div>
-<h2>One-time build or monthly plan?</h2>
+<div class="callout"><p><strong>Short version:</strong> a DIY builder costs about $12 to $29 a month plus your time. A freelancer or agency build for a plumbing or HVAC company typically runs about $1,800 to $6,500 up front, plus $30 to $180 a month for hosting and tools. Monthly website plans swap the big up-front bill for a fixed monthly fee. Whatever you choose, get a page for each service and main town you want calls from, and get the ownership terms in writing.</p></div>
+<h2>How much does a contractor website cost? The quick answer</h2>
 <table>
-<tr><th>Option</th><th>Typical price</th><th>Good for</th><th>Watch for</th></tr>
-<tr><td>DIY builder</td><td>About $9 to $20/mo</td><td>A new business with time and a tight budget</td><td>Your evenings, thin pages, no one to fix it</td></tr>
-<tr><td>Freelancer build</td><td>Most plumber sites about $1,800 to $4,500 one-time</td><td>A clear scope and someone you trust</td><td>Who hosts and updates it later</td></tr>
-<tr><td>Agency build</td><td>Most HVAC sites about $3,500 to $6,500. Agencies run about 2 to 2.5 times freelancers.</td><td>Bigger companies, many services and towns</td><td>Contracts and who owns the site</td></tr>
-<tr><td>Monthly website plan</td><td>${NICEJOB()} Sites: $99/mo plus $199 setup</td><td>Owners who want updates handled and no big bill</td><td>What happens to the site if you cancel</td></tr>
-<tr><td>Hosting and tools on any build</td><td>About $30 to $180/mo</td><td>Everyone</td><td>Paying for plugins you don't use</td></tr>
+<tr><th>Route</th><th>Build cost</th><th>Monthly cost</th><th>First-year total</th></tr>
+<tr><td>DIY builder</td><td>$0 (your evenings)</td><td>About $19 to $36: a $12 to $29 builder plan plus one $7 email seat</td><td>About $240 to $445, with a .com</td></tr>
+<tr><td>Freelancer build</td><td>Most plumber sites about $1,800 to $4,500</td><td>About $30 to $180 for hosting and tools</td><td>About $2,160 to $6,660</td></tr>
+<tr><td>Agency build</td><td>Most HVAC sites about $3,500 to $6,500</td><td>About $30 to $180 for hosting and tools, or a care plan (WebFX lists $350 a month for WordPress care)</td><td>About $3,860 to $8,660 before any care plan</td></tr>
+<tr><td>Monthly website plan</td><td>$199 setup at NiceJob</td><td>$99 at NiceJob, hosting and edits included</td><td>$1,387</td></tr>
 </table>
-<p>Sources: ${PCE_PLUMBER()} ($800 to $8,000+ overall, most $1,800 to $4,500) and ${PCE_HVAC()} ($1,800 to $14,000 overall, most $3,500 to $6,500). ${HOOK()} puts a basic template site through an agency at $3,000 to $5,000. DIY builder prices are from ${A("https://mightysites.com/articles/website-builders-hvac-contractors-2026", "Mighty Sites")}. NiceJob's price was read on its own page. All seen on November 25, 2026.</p>
+<p>Sources: builder plans from ${W_SQSP()} ($12 a month paid yearly, its cheapest plan) and ${W_WIX()} (Core at $29 a month paid yearly), email from ${W_GWS()} ($7 per user a month on an annual plan), and the .com wholesale price of $10.97 a year from ${W_DNW()}. Build prices from ${PCE_PLUMBER()} ($800 to $8,000+ overall, most $1,800 to $4,500) and ${PCE_HVAC()} ($1,800 to $14,000 overall, most $3,500 to $6,500), which also gives the hosting-and-tools range. ${HOOK()} puts a basic agency template site at $3,000 to $5,000. Care plan from ${W_WEBFX()}. ${NICEJOB()} Sites price read on its own page. Builder and email prices were checked November 27, 2026, the rest November 25, 2026.</p>
+<div class="callout"><p><strong>First-year total = build or setup fee + (monthly cost x 12) + domain</strong></p>
+<ul>
+<li><strong>DIY, low end:</strong> $0 + ($12 + $7) x 12 = $228, + $11 domain = <strong>about $240</strong>.</li>
+<li><strong>Freelancer, high end:</strong> $4,500 + $180 x 12 = $4,500 + $2,160 = <strong>$6,660</strong>.</li>
+<li><strong>Monthly plan:</strong> $199 + $99 x 12 = $199 + $1,188 = <strong>$1,387</strong>.</li>
+</ul>
+<p>Over three years the order changes: the monthly plan reaches about $3,760 ($199 + $99 x 36), more than a low-end freelancer build with hosting ($1,800 + $30 x 36 = $2,880). What you're paying for each month is someone else doing the updates.</p></div>
+<h2>Contractor website pricing packages: what to compare</h2>
+<p>Website companies sell contractors packages, not page counts, so two quotes at the same price can buy very different sites. Line them up on these points:</p>
+<table>
+<tr><th>In the package?</th><th>What to ask</th></tr>
+<tr><td>Pages</td><td>Is there a page for each service and each main town, or five pages total?</td></tr>
+<tr><td>Writing</td><td>Do they write the service pages, or do you?</td></tr>
+<tr><td>Hosting, security and edits</td><td>Included each month? How many edits, and how fast?</td></tr>
+<tr><td>Lead handling</td><td>Does the quote form go into a CRM that texts the lead back, or just to your inbox?</td></tr>
+<tr><td>Local SEO basics</td><td>Page titles, service-area pages and a link from your Google Business Profile</td></tr>
+<tr><td>Ownership</td><td>Who owns the domain, the content and the design if you cancel?</td></tr>
+</table>
+<h2>Monthly website plans for contractors</h2>
+<p>A monthly website plan bundles the build, hosting and edits into one fee, so there's no $4,000 bill up front. NiceJob Sites was $99 a month plus $199 setup when we checked. The trade-off is that you keep paying for as long as you use it, so the plan has to keep earning its fee: new pages, quick edits, and leads that get followed up. For every line item of a site's monthly bill, see <a href="/guides/website-cost-per-month">what a website costs per month</a>.</p>
+<p>Before you sign any monthly plan, ask the provider, us included, who owns the domain and the site if you cancel, and get the answer in writing. Also ask whether there's a contract term, a setup fee and a cancellation fee.</p>
+<h2>Website for contractors: build it yourself or hire someone?</h2>
+<p>Build it yourself if you're new, mostly booked through referrals, and willing to spend a few evenings writing real service pages. A builder will look fine. What it won't do is write your pages, add town pages each month or follow up on form leads. Hire someone when you want new customers from Google, cover several services or towns, or when your current site hasn't been touched in a year. If you hire, pick the route by who will keep the site current after launch, not by the build price alone: a cheap build nobody updates usually costs more in missed calls than it saved.</p>
 <h2>What drives the price</h2>
 <ul>
 <li><strong>Number of pages.</strong> A page per service, and pages for the towns you serve, add up fast.</li>
@@ -469,20 +499,22 @@ export const guides7 = [
 <li><strong>Forms, booking and tracking</strong> that connect to your CRM or job software.</li>
 <li><strong>Moving an old site.</strong> Redirecting old pages so you keep your rankings is extra work, and skipping it is expensive.</li>
 </ul>
-<h2>What a contractor site needs</h2>
-<ul>
-<li>Your phone number and a call button at the top, on a phone screen.</li>
-<li>A page for each service you want calls for.</li>
-<li>Your service area, stated plainly.</li>
-<li>Real reviews and job photos.</li>
-<li>A short quote form.</li>
-<li>Fast loading on a weak signal.</li>
-<li>Your name, phone and service area matching your Google Business Profile.</li>
-</ul>
+<h2>What a contractor website needs: the checklist</h2>
+<p>Whatever you pay, a website for contractors has one job: turning a homeowner on a phone into a call or a quote request. Check any quote, or your current site, against this list:</p>
+<table>
+<tr><th>Must have</th><th>Why it matters</th><th>How to check</th></tr>
+<tr><td>Click-to-call button</td><td>Most homeowners find you on a phone and want to call, not read</td><td>Open the site on your phone. The number should be tappable at the top of every page.</td></tr>
+<tr><td>A page for each service</td><td>Someone searching "water heater replacement" should land on that page, not your homepage</td><td>Count your services, then count the pages</td></tr>
+<tr><td>Service-area pages</td><td>Pages for your main towns help you show up when people search a town name</td><td>Your service area is stated plainly, with a page for each main town</td></tr>
+<tr><td>Quote form into a CRM</td><td>A form that only emails you gets answered tomorrow. One that lands in a CRM can text the lead back in minutes.</td><td>Fill in your own form and time the reply</td></tr>
+<tr><td>Real reviews</td><td>Homeowners check reviews before they call</td><td>Your Google reviews are shown or linked, not made-up quotes</td></tr>
+<tr><td>Job photos</td><td>Your trucks, crew and finished work beat stock photos</td><td>Every service page has at least one real photo</td></tr>
+<tr><td>Fast on mobile</td><td>A slow page on a weak signal loses the caller to the next result</td><td>Run your homepage through ${W_PSI()}</td></tr>
+</table>
+<p>Also make sure your business name, phone and service area match your Google Business Profile exactly.</p>
 <h2>What to avoid</h2>
 <ul>
-<li><strong>Not owning your domain.</strong> Register it in your name. If a vendor owns it, you can lose your rankings when you leave.</li>
-<li><strong>A site you can't take with you.</strong> Ask what you keep if you cancel: the domain, the content, the design.</li>
+<li><strong>Unclear ownership.</strong> Ask any provider, us included, who owns the domain and the site if you cancel, and get it in writing before you sign.</li>
 <li><strong>"SEO included"</strong> with no list of what that means.</li>
 <li><strong>A redesign without redirects.</strong> It can wipe out years of rankings.</li>
 <li><strong>Stock photos</strong> of smiling workers who aren't yours.</li>
@@ -490,13 +522,29 @@ export const guides7 = [
 </ul>
 <h2>Do you need one if you have a Google Business Profile?</h2>
 <p>It helps. Your profile gets most map calls, but many homeowners check the website before calling. AI search also leans on business websites: a ${A("https://www.brightlocal.com/research/local-ai-visibility-study/", "2026 BrightLocal study")} found business websites were 42% of the sources cited in local AI answers it tracked. Read more in <a href="/guides/how-to-get-recommended-by-chatgpt">how to get recommended by ChatGPT</a>.</p>
-<h2>What ours costs</h2>
-<p>Our <a href="/services/contractor-websites">contractor websites</a> are {{PRICE:website}}. The site is on your own domain, and if you leave, the site and domain stay yours. Pair it with <a href="/services/google-business-profile">Google Business Profile management</a> so the two match. All plans are on the <a href="/pricing">pricing page</a>.</p>`,
+<h2>Is a contractor website worth the money?</h2>
+<p>Check it with your own numbers: <strong>jobs a year to pay for the site = first-year cost ÷ profit on one typical job</strong>. Say a freelancer site costs $3,000 in year one and you clear $500 on a typical job. $3,000 ÷ $500 = 6 jobs. If the site brings in more than 6 jobs a year that wouldn't have found you anyway, it paid for itself. The $500 is an example, so use your own job profit.</p>
+<h2>Contractor website cost by trade</h2>
+<p>Trades need different pages and features, from storm-damage pages for roofers to emergency call buttons for plumbers, so we priced them separately:</p>
+<ul>
+<li><a href="/guides/roofing-website-cost">Roofing website cost</a></li>
+<li><a href="/guides/plumber-website-cost">Plumber website cost</a></li>
+<li><a href="/guides/hvac-website-cost">HVAC website cost</a></li>
+<li><a href="/guides/electrician-website-cost">Electrician website cost</a></li>
+<li><a href="/guides/landscaping-website-cost">Landscaping website cost</a></li>
+<li><a href="/guides/handyman-website-cost">Handyman website cost</a></li>
+<li><a href="/guides/website-cost-per-month">Website cost per month</a>, every line of the running bill</li>
+</ul>
+<h2>Where we fit</h2>
+<p>Our <a href="/services/contractor-websites">contractor websites</a> are {{PRICE:website}}, built around the checklist above. Pair the site with <a href="/services/google-business-profile">Google Business Profile management</a> so the two match. All plans are on the <a href="/pricing">pricing page</a>, month to month. Ask us the same ownership questions you'd ask anyone else.</p>`,
     faq: [
-      ["How much does a contractor website cost?", "DIY builders cost about $9 to $20 a month. One estimator puts most plumber sites at $1,800 to $4,500 and most HVAC sites at $3,500 to $6,500 to build, plus $30 to $180 a month for hosting and tools."],
-      ["Is it better to pay monthly or one-time for a website?", "One-time costs less over many years if you can update it yourself. Monthly suits owners who want edits and hosting handled. Either way, make sure you own the domain."],
+      ["How much does a contractor website cost?", "About $240 to $445 in the first year on a DIY builder, about $2,200 to $6,700 with a freelancer, about $3,900 to $8,700 with an agency, or about $1,390 on a $99-a-month plan with a $199 setup fee. Build figures are from one estimator's 2026 plumber and HVAC guides."],
+      ["How much does a contractor website cost per month?", "About $19 to $36 a month for a DIY builder plan and one email seat, about $30 to $180 a month for hosting and tools on a freelancer or agency build, or about $99 a month on a monthly website plan with hosting and edits included."],
+      ["What are monthly website plans for contractors?", "A monthly plan bundles the build, hosting and edits into one fee instead of a big up-front bill. NiceJob Sites was $99 a month plus $199 setup when we checked. Ask who owns the domain and site if you cancel, and get it in writing."],
+      ["What should contractor website pricing packages include?", "A page for each service and main town, page writing, hosting and edits, a quote form that goes into a CRM, basic local SEO, and written terms on who owns the domain and site if you cancel."],
+      ["Is it better to pay monthly or one-time for a website?", "One-time costs less over many years if you can update it yourself. Monthly suits owners who want edits and hosting handled. Either way, ask who owns the domain and site if you cancel."],
       ["How much does website hosting cost for a contractor?", "Hosting and tools usually add about $30 to $180 a month, depending on what's included. Some monthly plans bundle hosting and edits."],
-      ["Can I build my own contractor website?", "Yes, with a builder for about $9 to $20 a month. Plan on several evenings, and write a page for each service you want calls for."],
+      ["Can I build my own contractor website?", "Yes, with a builder for about $12 to $29 a month. Plan on several evenings, and write a page for each service you want calls for."],
       ["Do I need a website if I have a Google Business Profile?", "It helps. Many homeowners check your site before calling, and AI search tools often cite business websites."],
     ],
   },
