@@ -3,6 +3,7 @@
 // contractors", "jobber vs housecall pro", "how to follow up on an estimate", "ai receptionist for hvac / plumbers /
 // cost", "how to get more customers for my plumbing business".
 // Competitor prices: read on the vendor's own pricing page on 2026-11-24 (Jobber, Joist). Re-check when updating.
+import { PLUMBING_TOOLS } from "./tradeProof.mjs";
 const DATE = "2026-11-24";
 const JOBBER = `<a href="https://www.getjobber.com/pricing/" rel="noopener">Jobber's pricing page</a>`;
 const JOIST = `<a href="https://www.joist.com/pricing/" rel="noopener">Joist's pricing page</a>`;
@@ -72,7 +73,7 @@ export const guides5 = [
     description: "What a small plumbing business needs from a CRM, which type fits a solo plumber, a small crew or a growing shop, and the features worth paying for.",
     h1: "Best CRM for plumbers: what a small shop really needs",
     lede: "A plumbing CRM has to survive one test: it's 4 pm, you're under a sink and the phone rings. Here's what to look for, by the size of your shop.",
-    eyebrow: "CRM for plumbers", readMinutes: 3, article: { date: DATE },
+    eyebrow: "CRM for plumbers", readMinutes: 5, article: { date: "2026-12-04" },
     ctaTitle: "Want us to set up your follow-up?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> solo plumbers need call capture and simple invoicing. Shops with a few trucks need scheduling and dispatch. Every size needs automatic follow-up on estimates and a review request after each job. Buy for the problem you have today.</p></div>
@@ -86,10 +87,17 @@ export const guides5 = [
 <table>
 <tr><th>Your shop</th><th>What you need</th><th>What to look at</th></tr>
 <tr><td>Just you</td><td>Missed-call text-back, customer list, invoices from your phone</td><td>A simple invoicing app plus a follow-up tool, or an entry field-service plan</td></tr>
-<tr><td>2 to 5 trucks</td><td>Scheduling, dispatch, quotes, card payments, job history</td><td>Jobber, Housecall Pro or Workiz</td></tr>
-<tr><td>Growing past that</td><td>Call booking, memberships, reporting by technician</td><td>ServiceTitan or the upper plans of the tools above</td></tr>
+<tr><td>2 to 5 trucks</td><td>Scheduling, dispatch, quotes, card payments, job history, a price book</td><td>Housecall Pro, Jobber, Workiz or Service Fusion</td></tr>
+<tr><td>Growing past that</td><td>Call booking, memberships, reporting by technician</td><td>ServiceTitan, FieldEdge or the upper plans of the tools above</td></tr>
 <tr><td>Any size, leads leaking</td><td>One inbox, estimate follow-up, reviews, win-back texts</td><td>A marketing CRM connected to your job software</td></tr>
 </table>
+<h2>Software made for plumbing</h2>
+<p>We looked each one up on the maker's own plumbing and pricing pages in December 2026. Plans and prices change often, so check before you buy.</p>
+<table>
+<tr><th>Software</th><th>What it does for a plumbing shop</th><th>Fits</th><th>Starting price</th></tr>
+${PLUMBING_TOOLS.map((t) => `<tr><td><a href="${t.url}" rel="noopener">${t.name}</a></td><td>${t.does}</td><td>${t.fits}</td><td>${t.priceUrl ? `<a href="${t.priceUrl}" rel="noopener">${t.price}</a>` : t.price}</td></tr>`).join("\n")}
+</table>
+<p>Three plumbing features are worth asking every vendor about. <strong>A flat-rate price book</strong>, so every tech quotes a water heater or a drain the same way: ServiceTitan, Housecall Pro and FieldEdge build one in, and The New Flat Rate sits on top of other software. <strong>Memberships or service agreements</strong>, which turn one-off calls into yearly flushes and inspections: ServiceTitan, Housecall Pro, Workiz and FieldEdge list them. <strong>Equipment history</strong>, so you know the heater's age before you arrive: Housecall Pro and ServiceTitan list it on the customer record. Several now offer AI call answering too (Housecall Pro, Jobber Receptionist, Workiz Genius AI Answering), so check what your plan includes before paying for answering twice.</p>
 <h2>The features that pay for themselves</h2>
 <h3>Missed-call text-back</h3>
 <p>You can't answer with both hands in a wall. A text goes out right away: "Sorry we missed you, what's going on?" The caller has a reason to wait. Put your numbers into the free <a href="/tools/missed-call-calculator">missed call calculator</a> to see what it's worth to you.</p>

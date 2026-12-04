@@ -24,6 +24,7 @@ import * as reviewsTrades from "./guides-reviews-trades.mjs";
 import * as verify from "./guides-verify.mjs";
 import * as reviewAutomation from "./guides-review-automation.mjs";
 import * as textback from "./guides-textback.mjs";
+import { refineRankGuide } from "../blueprint/refine.mjs";
 import * as rank1 from "./guides-rank-1.mjs";
 import * as rank2 from "./guides-rank-2.mjs";
 import * as rank3 from "./guides-rank-3.mjs";
@@ -34,6 +35,7 @@ export const batchCombos = [
 ];
 
 const guideFiles = [rank1, rank2, rank3, rank4, reviewsTrades, verify, reviewAutomation, textback];
-export const batchGuides = guideFiles.flatMap((m) => m.guides);
+// Rank pages get the trade's own listings (see ../blueprint/refine.mjs).
+export const batchGuides = guideFiles.flatMap((m) => m.guides).map((g) => refineRankGuide(g));
 /** slug -> { topics: string[], trade?: string } */
 export const batchGuideMeta = Object.assign({}, ...guideFiles.map((m) => m.meta));

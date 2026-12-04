@@ -11,6 +11,7 @@
 // 2026-12-01: eight more trades (fence, tree, remodeling, pressure washing, holiday lighting, painting, decks, concrete).
 // All but holiday lighting now have a <trade>-answering-service-cost guide (guidesTr1-3); `cost` stays optional and falls back to /guides/answering-service-cost.
 import { CRM_TRADE_TOOLS } from "./guidesCrm.mjs";
+import { PLUMBING_TOOLS as PLUMBING_SOFTWARE } from "./tradeProof.mjs";
 
 const DATE = "2026-11-30";
 // 2026-12-04 (owner: pages must be genuinely trade-specific): each page now names the job software its trade runs,
@@ -19,11 +20,7 @@ const DATE = "2026-11-30";
 const JOB_SOFTWARE = new Set(["Jobber", "Housecall Pro", "ServiceTitan", "Workiz", "Service Fusion", "FieldEdge", "Successware", "FieldPulse", "JobNimbus", "AccuLynx", "Roofr", "Leap", "Buildertrend", "JobTread", "Projul", "Houzz Pro", "ArboStar", "SingleOps", "Arborgold", "LMN", "Aspire", "RealGreen (by WorkWave)", "RealGreen", "Service Autopilot", "FieldRoutes", "PestPac by WorkWave", "PestPac", "GorillaDesk", "Briostack", "Pocomos", "ZenMaid", "Launch27", "BookingKoala", "Swept (janitorial)", "Swept", "ResponsiBid", "QuoteIQ", "DripJobs", "PaintScout", "Markate", "Joist"]);
 /** Answering-guide key -> CRM guide key, plus plumbing (its CRM guide lives in guides5.mjs). */
 const CRM_KEY = { "cleaning-businesses": "cleaning-business" };
-const PLUMBING_TOOLS = [
-  ["ServiceTitan", "", "", "https://www.servicetitan.com/industries/plumbing-software"],
-  ["Housecall Pro", "", "", "https://www.housecallpro.com/industries/plumbing-software/"],
-  ["Jobber", "", "", "https://www.getjobber.com/industries/plumbing-software/"],
-];
+const PLUMBING_TOOLS = PLUMBING_SOFTWARE.filter((t) => t.name !== "The New Flat Rate").map((t) => [t.name, "", "", t.url]);
 const jobTools = (t) => (t.key === "plumbers" ? PLUMBING_TOOLS : CRM_TRADE_TOOLS[CRM_KEY[t.key] ?? t.key] ?? [])
   .filter(([n]) => JOB_SOFTWARE.has(n)).slice(0, 4);
 const list = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ") + " or " + xs[xs.length - 1];
