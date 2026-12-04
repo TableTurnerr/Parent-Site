@@ -27,6 +27,17 @@ function applySecurityHeaders(response: NextResponse): NextResponse {
 export async function updateSession(request: NextRequest) {
   let supabaseResponse = NextResponse.next({ request });
 
+  // Without Supabase settings (e.g. a host set up without them) the public site must
+  // still load. Sign-in areas can't work, so they answer 503 instead of crashing
+  // every page.
+  if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) {
+    const p = request.nextUrl.pathname;
+    if (p.startsWith("/admin") || p.startsWith("/portal") || p === "/login") {
+      return applySecurityHeaders(new NextResponse("Sign-in is temporarily unavailable.", { status: 503 }));
+    }
+    return applySecurityHeaders(supabaseResponse);
+  }
+
   const supabase = createServerClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
