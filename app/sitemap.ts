@@ -7,9 +7,13 @@ import { REVIEW_CITY_SLUGS } from "./lib/review-cities";
 import { getPublishedPostSlugs } from "./lib/blog";
 import { combos, guides, results, services, trades } from "./lib/growth";
 import { tools } from "./lib/growth/tools";
-import { SITE_UPDATED } from "./lib/growth";
 
 const baseUrl = "https://www.tableturnerr.com";
+
+// lastmod must be true. Google and Bing only trust it when it matches real edits, and a date
+// that changes every day on pages that didn't change teaches them to ignore it site-wide.
+// So only pages with a real edit date (guides, blog posts, the guides hub) send one.
+const guideDate = (g: (typeof guides)[number]) => new Date(`${g.article.updated ?? g.article.date}T12:00:00Z`);
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entry = (
@@ -21,10 +25,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     url: `${baseUrl}${path}`,
     changeFrequency,
     priority,
-    lastModified: lastModified ?? new Date(SITE_UPDATED),
+    ...(lastModified ? { lastModified } : {}),
   });
 
   const posts = await getPublishedPostSlugs();
+  const newestGuide = guides.reduce<Date | undefined>((latest, g) => {
+    const d = guideDate(g);
+    return !latest || d > latest ? d : latest;
+  }, undefined);
 
   return [
     entry("", 1.0, "weekly"),
@@ -57,8 +65,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...services.map((s) => entry(s.path, 0.8)),
     entry("/services/everything-we-set-up", 0.8),
     ...combos.map((c) => entry(c.path, 0.7)),
-    entry("/guides", 0.8, "weekly"),
-    ...guides.map((g) => entry(g.path, 0.7, "monthly", new Date(`${g.article.updated ?? g.article.date}T12:00:00Z`))),
+    entry("/guides", 0.8, "weekly", newestGuide),
+    ...guides.map((g) => entry(g.path, 0.7, "monthly", guideDate(g))),
     entry("/tools", 0.8),
     ...tools.map((t) => entry(t.path, 0.8)),
     entry("/glossary", 0.7),
