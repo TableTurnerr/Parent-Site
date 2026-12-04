@@ -77,6 +77,13 @@ import { guidesGsc1 } from "./guidesGsc1.mjs";
 import { guidesAi, AI_TRADE_GUIDES } from "./guidesAi.mjs";
 import { batchCombos, batchGuides, batchGuideMeta } from "./batch/index.mjs";
 import { blueprintGuides, blueprintMeta } from "./blueprint/index.mjs";
+import { guidesReviewsHub, reviewTextUpgradesFsm } from "./guidesReviewsHub.mjs";
+import { guidesReviewsNew1 } from "./guidesReviewsNew1.mjs";
+import { guidesReviewsNew2 } from "./guidesReviewsNew2.mjs";
+import { reviewTextUpgrades1 } from "./reviewTextUpgrades1.mjs";
+import { reviewTextUpgrades2 } from "./reviewTextUpgrades2.mjs";
+import { reviewTextUpgrades3 } from "./reviewTextUpgrades3.mjs";
+import { applyReviewTextUpgrade } from "./reviewTextKit.mjs";
 import { guides14 } from "./guides14.mjs";
 import { guides15 } from "./guides15.mjs";
 import { guides12 } from "./guides12.mjs";
@@ -162,7 +169,10 @@ const BLUEPRINT_META = blueprintMeta as Record<string, { topics: string[]; trade
 const AI_GUIDE_TOPICS: Record<string, string[]> = Object.fromEntries(
   (guidesAi as { slug: string }[]).map((g) => [g.slug, g.slug.startsWith("best-") ? ["calls", "trades"] : ["calls"]]),
 );
-export const guides: Guide[] = (withPrices(toGuides([...guidesPlatforms1, ...guidesPlatforms2, ...guidesPlatforms3, ...guidesPlatforms4, ...guidesTr1, ...guidesTr2, ...guidesTr3, ...guidesTr4, ...guidesTr5, ...guidesTr6, ...guidesTr7, ...guidesTr8, ...guidesTr9, ...guidesTr10, ...guidesTr11, ...guidesTr12, ...guidesTr13, ...guidesTr14, ...guidesTr15, ...guidesTr16, ...guidesTr17, ...guidesTr18, ...guidesTr19, ...guidesSw1, ...guidesSw2, ...guidesSw3, ...guidesSw4, ...guidesSw5, ...guidesSw6, ...guidesSw7, ...guidesSw8, ...guidesSw9, ...guidesSw10, ...guidesSw11, ...guidesSw12, ...guidesSw13, ...guidesWeb1, ...guidesGsc1, ...guidesGsc2, ...guidesGsc3, ...guidesGsc4, ...guidesGsc5, ...guidesGsc6, ...guidesGsc7, ...guidesGsc8, ...guidesGsc9, ...guidesGsc10, ...guidesGsc11, ...guidesGsc12, ...guidesGsc13, ...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi, ...batchGuides, ...blueprintGuides])) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
+// "Your software already sends a stock review text" sections (2026-12-04), dropped into the existing review guides by slug.
+const REVIEW_TEXT_UPGRADES = { ...reviewTextUpgrades1, ...reviewTextUpgrades2, ...reviewTextUpgrades3, ...reviewTextUpgradesFsm } as Record<string, unknown>;
+const withReviewText = <T extends { slug: string }>(list: T[]): T[] => list.map((g) => applyReviewTextUpgrade(g, REVIEW_TEXT_UPGRADES[g.slug]) as T);
+export const guides: Guide[] = (withPrices(toGuides(withReviewText([...guidesReviewsHub, ...guidesReviewsNew1, ...guidesReviewsNew2, ...guidesPlatforms1, ...guidesPlatforms2, ...guidesPlatforms3, ...guidesPlatforms4, ...guidesTr1, ...guidesTr2, ...guidesTr3, ...guidesTr4, ...guidesTr5, ...guidesTr6, ...guidesTr7, ...guidesTr8, ...guidesTr9, ...guidesTr10, ...guidesTr11, ...guidesTr12, ...guidesTr13, ...guidesTr14, ...guidesTr15, ...guidesTr16, ...guidesTr17, ...guidesTr18, ...guidesTr19, ...guidesSw1, ...guidesSw2, ...guidesSw3, ...guidesSw4, ...guidesSw5, ...guidesSw6, ...guidesSw7, ...guidesSw8, ...guidesSw9, ...guidesSw10, ...guidesSw11, ...guidesSw12, ...guidesSw13, ...guidesWeb1, ...guidesGsc1, ...guidesGsc2, ...guidesGsc3, ...guidesGsc4, ...guidesGsc5, ...guidesGsc6, ...guidesGsc7, ...guidesGsc8, ...guidesGsc9, ...guidesGsc10, ...guidesGsc11, ...guidesGsc12, ...guidesGsc13, ...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi, ...batchGuides, ...blueprintGuides]))) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
   ...g,
   topics: (guideTopics as Record<string, string[]>)[g.slug] ?? AI_GUIDE_TOPICS[g.slug] ?? BATCH_META[g.slug]?.topics ?? BLUEPRINT_META[g.slug]?.topics ?? ["trades"],
 })) as Guide[];
