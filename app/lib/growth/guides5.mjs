@@ -184,10 +184,10 @@ export const guides5 = [
   {
     slug: "jobber-vs-housecall-pro",
     path: "/guides/jobber-vs-housecall-pro",
-    title: "Jobber vs Housecall Pro: Which Fits Your Business? (2026)",
-    description: "Jobber vs Housecall Pro from a team that sells neither: what each publishes about plans and add-ons, how to run a fair trial, and what both leave to you.",
+    title: "Jobber vs Housecall Pro (2026): Which Is Cheaper and Better?",
+    description: "Jobber vs Housecall Pro, from a team that sells neither: which is cheaper for 1 user or a crew, plan prices side by side, a two-week trial plan, and the gaps.",
     h1: "Jobber vs Housecall Pro: which one fits your business?",
-    lede: "Both do scheduling, quotes, invoices and payments for home-service businesses. We sell neither. Here's what their own pages say, how to decide in two weeks, and what neither does for you.",
+    lede: "For one person, Jobber is cheaper: its entry plan listed at $49 a month against Housecall Pro's $79 (monthly list prices, November 2026). For a crew, price both with your real team size, because Housecall Pro's $189 plan includes 5 users and Jobber's listed prices are for one. Both do scheduling, quotes, invoices and payments well, so the better one is the one your crew actually uses. We sell neither.",
     eyebrow: "Software comparison", readMinutes: 3, article: { date: DATE },
     ctaTitle: "Using one of these? We connect to both.",
     content: `

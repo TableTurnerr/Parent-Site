@@ -297,7 +297,7 @@ export const guides10 = [
 <li><strong>Target margin check.</strong> Add a buffer for callbacks and warranty. Example: $420 + $1,050 = $1,470, plus a $100 warranty buffer = $1,570.</li>
 </ol>
 <p>Then sanity-check it: what do you actually earn per hour on this job, and how does it compare with what local competitors charge? Our <a href="/tools/job-price-calculator">job price calculator</a> does this math.</p>
-<p>Write every common task into a price book: task name, what's included, price, and add-ons (haul-away, permit, code upgrades). Start with your 20 most common jobs, not 500. Review it twice a year when parts prices move.</p>
+<p>Write every common task into a price book: task name, what's included, price, and add-ons (haul-away, permit, code upgrades). Start with your 20 most common jobs, not 500. Review it twice a year when parts prices move. Plumbers: our <a href="/guides/flat-rate-pricing-for-plumbers">step-by-step guide to building a plumbing flat-rate price book</a> works through four common jobs.</p>
 <h2>Good, better, best options</h2>
 <p>Giving three options lets the homeowner choose instead of just yes or no. Build each tier so it's a real choice:</p>
 <table>

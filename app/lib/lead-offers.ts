@@ -121,7 +121,7 @@ const RULES: [OfferKind, RegExp][] = [
   // Reviews and reputation.
   ["reviews", /^\/(guides\/[^/]*(review|reputation)[^/]*|services\/review-generation|marketing\/[^/]+\/review-generation|features\/(review-reactivation|why-reviews-matter|ai-review-requests-and-replies|review-widgets-and-social-posts)|tools\/(google-review-calculator|google-review-link-generator|review-request-templates|review-response-templates)|alternatives\/[^/]+|results\/(cooling-comfort-google-reviews|presidential-roofing))$/],
   // Ranking, SEO, marketing plans, leads and ads: the free audit is the natural next step.
-  ["audit", /^\/(guides\/[^/]*(seo|rank|google-maps|marketing|lead|ads|listings|aeo|chatgpt|website|customers|ai-mode|thumbtack|homeadvisor|lead-sources)[^/]*|services\/(local-seo|ai-search-optimization|contractor-websites)|marketing(\/.*)?|seo|locations(\/.*)?|industries(\/.*)?)$/],
+  ["audit", /^\/(guides\/[^/]*(seo|rank|google-maps|marketing|lead|ads|listings|aeo|chatgpt|website|customers|ai-mode|thumbtack|homeadvisor|lead-sources|direct-mail)[^/]*|services\/(local-seo|ai-search-optimization|contractor-websites)|marketing(\/.*)?|seo|locations(\/.*)?|industries(\/.*)?)$/],
 ];
 
 export function offerKindFor(pathname: string): OfferKind {

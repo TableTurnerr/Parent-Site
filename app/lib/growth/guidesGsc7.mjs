@@ -393,6 +393,7 @@ export const guidesGsc7 = [
 <tr><td>Exclusive lead vendors</td><td>Example: $150 to $180 for exclusive bathroom remodeling leads</td><td>${FIXR("Fixr")}, 2026 averages</td><td>What counts as "exclusive" and as a lead</td></tr>
 <tr><td>Google Business Profile, reviews, SEO</td><td>No fee per lead; monthly cost ÷ calls, falling over time</td><td>Your own numbers</td><td>Takes months to build</td></tr>
 <tr><td>Referrals and repeat customers</td><td>Near zero</td><td>Your own numbers</td><td>Only grows if you ask and stay in touch</td></tr>
+<tr><td>Postcards and door hangers</td><td>Postage plus printing ÷ calls; see <a href="/guides/direct-mail-for-contractors">direct mail for contractors</a></td><td>Your own numbers</td><td>Needs a tracking number to measure</td></tr>
 </tbody>
 </table>
 <p>For more detail on single channels, see ${A("/guides/google-local-services-ads-cost-per-lead", "Local Services Ads cost per lead")}, ${A("/guides/facebook-and-nextdoor-ads-for-contractors", "Facebook and Nextdoor ads for contractors")} and ${A("/guides/angi-vs-thumbtack-vs-homeadvisor", "Angi vs Thumbtack vs HomeAdvisor")}.</p>

@@ -14,6 +14,11 @@
 //    ai answering service for hvac 3, can ai answer maintenance calls 3, answering service pricing for contractors 2,
 //    call screening service for contractors 2, best hvac ai answering service 1, what are the best ai answering
 //    services for a handyman business 1. Intent: compare voicemail, live answering, AI and text-back, and prices.
+//    2026-12-03 upgrade: Search Console Dec 1-3 showed answering service for contractors 39 @46.5, answering service
+//    for roofers 23 @51, garage door answering service 28 @32, answering service for plumbers 11 @40.6, contractor
+//    answering service 6 @60, answering service for roofing contractors 6 @3.5, best answering service for contractors
+//    2 @20, contractor phone answering service 2. Added a plain best-service answer up top, a by-trade table linking
+//    each trade's page, and FAQs for roofers, plumbers and garage door. No new outside figures.
 // 4. charge-out-rate: calculate charge out rate 7, charge out rate calculator 6, handyman hourly rate calculator 4,
 //    contractor hourly rate calculator 4, how much deposit can a contractor ask for 2. Intent: the formula and a
 //    worked example; the calculator itself lives at /tools/hourly-rate-calculator.
@@ -239,13 +244,36 @@ export const guidesGsc5 = [
     slug: "answering-service-for-contractors",
     path: "/guides/answering-service-for-contractors",
     title: "Answering Service for Contractors: Live, AI or Text-Back?",
-    description: "Answering service for contractors, roofers and HVAC: voicemail vs live service vs AI receptionist vs text-back, what each handles, and live-service prices.",
+    description: "Answering service for contractors, roofers, plumbers and garage door companies: the best option by trade, live vs AI vs text-back, and real prices.",
     h1: "Answering service for contractors: live, AI or text-back?",
-    lede: "Contractors have four ways to handle calls they can't take: voicemail, a live answering service, an AI receptionist or missed-call text-back. On the live services we checked, plans work out to about $1.69 to $5 a minute, or $8.50 to $11.50 a call. AI answering can pick up several calls at once, day and night, and text-back catches callers who won't talk to a machine. Most roofers, HVAC companies and handymen do best with AI or text-back first and a person for real emergencies.",
-    eyebrow: "Answering services", readMinutes: 9, article: { date: DATE },
+    lede: "The best answering service for contractors is the one that picks up every call, even several at once after a storm, sorts emergencies from routine jobs, and gets urgent calls to you or your on-call tech within minutes. For most small contractors that means AI answering or missed-call text-back first and a person for real emergencies. A live service is worth its $1.69 to $5 a minute (or $8.50 to $11.50 a call, on the plans we checked) when callers need a human voice.",
+    eyebrow: "Answering services", readMinutes: 11, article: { date: DATE, updated: "2026-12-03" },
     ctaTitle: "Want every call answered, even in storm season?",
     content: `
-<div class="callout"><p><strong>Short version:</strong> voicemail loses most callers. A live answering service sounds human but charges by the minute or call, and the bill jumps in storm weeks. An AI answering service for contractors answers every call at once, books or takes details, and can pass emergencies to you. Missed-call text-back is the cheapest safety net and suits customers who'd rather text. Call our demo line, {{DEMO}}, to hear an AI receptionist answer like a contractor's office.</p></div>
+<div class="callout"><p><strong>Short version:</strong> the best contractor answering service answers every call, follows your emergency rules every time and books or texts you the job. For most roofers, plumbers, HVAC and garage door companies that's an AI answering service with urgent calls passed to a person, plus missed-call text-back for customers who'd rather text. A live service sounds human but charges by the minute or call, and the bill jumps in storm weeks. Voicemail works only if your customers already know you'll call back. Call our demo line, {{DEMO}}, to hear an AI receptionist answer like a contractor's office.</p></div>
+<h2>What is the best answering service for contractors?</h2>
+<p>There's no single best brand, because a roofer after a hailstorm and a landscaper in March need different things. The best one for you passes these four tests:</p>
+<ol>
+<li><strong>It answers when you can't.</strong> Nights, weekends, and while you're already on another call, including several callers at once.</li>
+<li><strong>It knows what's urgent in your trade.</strong> A burst pipe, no heat in a freeze or a car trapped behind a broken garage door goes to a person now. A quote request gets booked.</li>
+<li><strong>It reaches you fast.</strong> A text with the name, address and problem within minutes, and a call to the next person if your on-call tech doesn't pick up.</li>
+<li><strong>The bill doesn't punish busy weeks.</strong> Per-minute and per-call plans grow with every call. A flat monthly fee with included minutes doesn't spike the same way.</li>
+</ol>
+<p>Run any service through those tests with the five test calls further down this page before you sign. The table below shows what each trade needs it to handle.</p>
+<h2>Answering service by trade: what calls come in after hours</h2>
+<table>
+<thead><tr><th>Trade</th><th>Calls that come in after hours</th><th>What the service must do</th><th>Trade guide</th></tr></thead>
+<tbody>
+<tr><td>Roofing</td><td>Active leaks during storms, then a flood of storm-damage and insurance calls for days after</td><td>Take many calls at once, flag water coming inside, collect address, roof type and insurance details, book inspections</td><td><a href="/guides/best-ai-answering-service-for-roofers">Answering service for roofers</a></td></tr>
+<tr><td>Plumbing</td><td>Burst pipes, sewer backups, no hot water, leaking water heaters</td><td>Ask if water is running now, tell the caller to shut the main valve if it is, send the job to the on-call plumber</td><td><a href="/marketing/plumbing/ai-answering-service">Answering service for plumbers</a></td></tr>
+<tr><td>HVAC</td><td>No heat in a freeze, no cooling in a heat wave, gas smells</td><td>Gas smell: get out and call the gas company or 911 first. Vulnerable people at home: on-call tech now. Tune-ups: book</td><td><a href="/guides/best-ai-answering-service-for-hvac">HVAC answering service</a></td></tr>
+<tr><td>Electrical</td><td>Power out in part of the house, burning smell, sparking outlets or panels</td><td>Burning smell or sparks: leave the area and call 911 first, then alert you. Partial outages: take details and dispatch or book</td><td><a href="/guides/best-ai-answering-service-for-electricians">Electrician answering service</a></td></tr>
+<tr><td>Garage door</td><td>Broken springs, doors stuck open at night, cars trapped inside</td><td>Ask if the door is stuck open or a car is trapped, warn not to force it, book a same-day or next-morning visit</td><td><a href="/guides/garage-door-answering-service-cost">Garage door answering service</a></td></tr>
+<tr><td>Tree service</td><td>Trees down on houses, cars or power lines after storms</td><td>Anything touching a power line: stay away and call the utility. Tree on a house: urgent to you. Trimming quotes: book</td><td><a href="/guides/best-ai-answering-service-for-tree-service">Tree service answering service</a></td></tr>
+<tr><td>Landscaping</td><td>Mostly quote requests and scheduling, irrigation leaks in season</td><td>Take the job and address, ask for photos, book estimates. Few true emergencies, so a texting AI often fits</td><td><a href="/guides/best-ai-answering-service-for-landscapers">Landscaping answering service</a></td></tr>
+</tbody>
+</table>
+<p>Handyman calls look like landscaping: small jobs and quotes, few emergencies. See the handyman section below.</p>
 
 <h2>What are the options for a contractor answering service?</h2>
 <table>
@@ -274,20 +302,25 @@ export const guidesGsc5 = [
 <tr><td>${SMITH()}</td><td>$300 for 30 calls up to $2,100 for 300 calls</td><td>Billed per call: $11.50 a call over 30, down to $8.50 over 300</td></tr>
 </tbody>
 </table>
-<p>The catch for contractors is volume swings. A hailstorm or the first cold snap can triple calls in a week, and a per-minute bill triples with it. Our <a href="/guides/answering-service-cost">answering service cost guide</a> works through a storm week, and we have trade versions for <a href="/guides/roofing-answering-service-cost">roofing</a>, <a href="/guides/hvac-answering-service-cost">HVAC</a> and <a href="/guides/handyman-answering-service-cost">handyman</a> businesses.</p>
+<p>The catch for contractors is volume swings. A hailstorm or the first cold snap can multiply calls in a week, and a per-minute bill grows with every one. Our <a href="/guides/answering-service-cost">answering service cost guide</a> works through a storm week, and we have trade versions for <a href="/guides/roofing-answering-service-cost">roofing</a>, <a href="/guides/hvac-answering-service-cost">HVAC</a> and <a href="/guides/handyman-answering-service-cost">handyman</a> businesses.</p>
 
-<h2>Answering service for roofers: what's different?</h2>
-<p>Roofing calls come in waves. After a storm, dozens of homeowners call the same day about leaks and damage, and the roofer who answers first usually gets the inspection. A roofing contractor AI answering service suits this well because it can take many calls at the same time without a per-call bill spiking. Set it up to:</p>
+<h2>Answering service for roofers and roofing contractors</h2>
+<p>Roofing calls come in waves. After a storm, many homeowners call the same day about leaks and damage, and they often call two or three roofers. An AI answering service suits this because it takes many calls at the same time without a per-call bill spiking. Set it up to:</p>
 <ul>
 <li>Ask if water is coming inside now, and pass active leaks to you or your on-call person.</li>
 <li>Take the address, roof type, damage description and whether insurance is involved.</li>
-<li>Book inspection slots or promise a callback window.</li>
-<li>Send the details to you by text right away.</li>
+<li>Book inspection slots or promise a callback window, and text you the details right away.</li>
 </ul>
-<p>Roofing customers also tend to compare two or three companies, so a fast callback after the AI takes the details matters as much as the answer itself. See <a href="/marketing/roofing/ai-answering-service">AI answering for roofing companies</a>.</p>
+<p>Because homeowners compare roofers, a fast callback after the AI takes the details matters as much as the answer itself. See <a href="/marketing/roofing/ai-answering-service">AI answering for roofing companies</a> and <a href="/guides/roofing-answering-service-cost">roofing answering service cost</a>.</p>
+
+<h2>Answering service for plumbers</h2>
+<p>A plumber's worst calls come at night: water pouring through a ceiling, a sewer backing up. The service should ask one question first, "Is water running right now?", remind the caller to shut off the main water valve if they can, and get the job to the on-call plumber with the address. Drain cleaning and water heater quotes can wait for a booked slot. Compare options in <a href="/guides/best-ai-answering-service-for-plumbers">the best AI answering services for plumbers</a>, and prices in <a href="/guides/plumbing-answering-service-cost">plumbing answering service cost</a>.</p>
+
+<h2>Garage door answering service</h2>
+<p>Garage door calls are urgent in a different way: a door stuck open at night is a security problem, and a broken spring can trap the car someone needs for work. The service should find out which one it is, tell the caller not to force a door with a broken spring, and book the earliest visit or pass it to you. See <a href="/guides/best-ai-answering-service-for-garage-door-companies">AI answering for garage door companies</a>.</p>
 
 <h2>AI answering service for HVAC: the emergency question</h2>
-<p>For HVAC, the hard calls are no heat in winter, no cooling in a heat wave, and anything involving a gas smell. A good setup decides what counts as urgent with you in advance. A gas smell should always get a "leave the house and call the gas company or 911" message first, then a call to you. No heat with a baby or elderly person at home goes straight to the on-call tech. A tune-up request gets booked. When people ask for the best HVAC AI answering service, the honest answer is the one that follows those rules every time, so test it yourself before you sign.</p>
+<p>For HVAC, the hard calls are no heat in winter, no cooling in a heat wave, and anything involving a gas smell. Decide with the service in advance what counts as urgent, using the rules in the table above. When people ask for the best HVAC AI answering service, the honest answer is the one that follows those rules every time, so test it yourself before you sign.</p>
 
 <h2>Can AI answer maintenance calls?</h2>
 <p>Yes, and it's one of the best uses for it. Maintenance and repair requests follow a pattern: who are you, where's the property, what's wrong, how urgent is it, when can someone come. An AI receptionist can collect all of that, book a visit or log a request, and pass anything urgent (active leak, no power, no heat) to a person. It works for property managers' tenants, maintenance plan members and handyman customers alike. What it shouldn't do is diagnose problems or promise prices you haven't given it.</p>
@@ -319,7 +352,9 @@ export const guidesGsc5 = [
     faq: [
       ["What is the best answering service for contractors?", "It depends on your calls. For storm-driven trades like roofing, an AI answering service that takes many calls at once avoids per-minute spikes. For upset or complex callers, a person is better. Many contractors use AI or text-back first and pass real emergencies to a person."],
       ["How much does a contractor answering service cost?", "On the live services we checked on November 30, 2026, plans worked out to about $1.69 to $5 a minute, or $8.50 to $11.50 a call, depending on the company and plan size. AI answering is usually a monthly fee with included minutes."],
-      ["Is there an answering service for roofers?", "Yes. Roofers benefit most from a service that can answer many calls at once after a storm, flag active leaks as urgent, take the address, damage and insurance details, and book inspections or promise a callback."],
+      ["What is the best answering service for roofers and roofing contractors?", "One that can answer many calls at once after a storm without a per-call bill spiking, flags active leaks as urgent, takes the address, damage and insurance details, and books inspections or promises a callback. For most roofers that's AI answering with leaks passed to a person."],
+      ["Is there an answering service for plumbers?", "Yes. A plumbing answering service should ask whether water is running right now, remind the caller to shut off the main valve, and send burst pipes and sewer backups to the on-call plumber with the address. Routine drain and water heater jobs can be booked."],
+      ["What does a garage door answering service do?", "It answers when you can't, finds out whether a door is stuck open or a car is trapped, tells the caller not to force a door with a broken spring, and books the earliest visit or passes urgent calls to you."],
       ["Can AI answer maintenance calls?", "Yes. An AI receptionist can collect the caller's name, property, problem and urgency, book a visit or log the request, and pass urgent issues like active leaks or no heat to a person. It shouldn't diagnose problems or quote prices you haven't given it."],
       ["Can an answering service screen sales calls?", "Live agents can screen them, though you may pay for the minutes. Most AI receptionists can be told to take a message from salespeople and only pass real customers through. Ask before you sign."],
       ["How can I hear an AI receptionist before buying?", "Call our demo line at (270) 207-9006 and talk to it like a customer: ask about a job, try an emergency, and see how it handles you."],

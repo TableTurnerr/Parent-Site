@@ -199,7 +199,7 @@ const TRADES = [
   },
   {
     key: "landscapers", single: "landscaper", plural: "landscapers", shop: "landscaping or lawn care business", what: "landscaping and lawn care", marketing: "/marketing/landscaping",
-    title: "Best CRM for Landscaping and Lawn Care Businesses",
+    title: "Best Landscaping CRM Software for Lawn Care Companies",
     description: "What landscapers and lawn care companies need from a CRM: recurring service renewals, design quote follow-up, seasonal upsells and reviews. Best fit by size.",
     h1: "Best CRM for landscaping and lawn care businesses",
     lede: "Landscaping is seasonal and recurring. The CRM that pays is the one that renews customers every spring and sells the extras. Here's how to pick.",
