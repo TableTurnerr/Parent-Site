@@ -238,24 +238,26 @@ export const tools2: Tool[] = [
   {
     slug: "google-review-link-generator",
     path: "/tools/google-review-link-generator",
-    name: "Google review link & QR code",
-    title: "Google Review Link Generator + Free QR Code",
+    name: "Google review link, QR code & card",
+    title: "Google Review Link, QR Code and Review Card Generator",
     description:
-      "Free Google review link and QR code generator. Paste your Place ID or profile link, get the direct review link, a QR code to print and a text to send.",
-    h1: "Google review link and QR code generator",
+      "Free Google review link and QR code generator. Get your direct review link, a QR code, a printable Google review card with QR code and a text to send.",
+    h1: "Google review link, QR code and review card generator",
     lede:
-      "Paste your Google Place ID or profile link and get the link that opens the review box, a QR code you can print on cards and invoices, and a text to send. Free, with no sign-up.",
-    card: "Your direct Google review link, a QR code to print and a text to send.",
+      "Paste your Google Place ID or profile link and get the link that opens the review box, a QR code, a business-card-size Google review card with your name and the QR code ready to print, and a text to send. Free, with no sign-up.",
+    card: "Your direct Google review link, a QR code, a printable review card and a text to send.",
     heading: "How to use it",
     method: [
       ["Get your link", "In your Google Business Profile, tap Ask for reviews and copy the link. Or use Google's Place ID finder and paste the ID here."],
-      ["Print the code", "Put it on invoices, leave-behind cards, the truck or a counter sign. Scan it with your own phone first."],
+      ["Print the code or the card", "Download the QR code for invoices, the truck or a counter sign, or download the ready-made review card (3.5 x 2 in, the size of a business card) and send it to any print shop. Scan it with your own phone first."],
       ["Ask everyone", "Send every customer the same link, right after the job. Don't offer anything for a review and don't filter out unhappy customers."],
     ],
     faq: [
       ["How do I find my Google review link?", "Search your business name on Google while signed in to the account that manages it, open your profile and choose Ask for reviews. Google shows a link and a QR code you can copy."],
       ["Does the QR code expire?", "No. The code is just your link drawn as a picture, so it works as long as Google keeps your profile at that link. We don't track scans and there's no subscription."],
       ["What is a Google Place ID?", "The code Google uses for one place on the map. It starts with letters such as ChIJ. Added to Google's write-a-review address, it opens the review box for your business."],
+      ["How do I make Google review cards with a QR code?", "Paste your review link above, type your business name, and tap Download review card. You get a business-card-size image with your name, a short ask and the QR code. Upload it to any business card printer (most print 3.5 x 2 inch cards from an image), or print it on card stock at home. Hand one to every customer after the job and send the same link by text."],
+      ["What should a Google review card say?", "Keep it short: your business name, one line such as \"Happy with the work? Scan to leave us a quick Google review\", and the QR code. Don't offer a discount or a gift for the review, and don't say \"5-star reviews only\"; Google doesn't allow either."],
       ["Are QR code reviews allowed by Google?", "Yes. Google offers its own review QR code. What isn't allowed is paying for reviews, asking only happy customers or having reviews left by people who weren't customers."],
     ],
     next: [

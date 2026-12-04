@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/app/components/site/JsonLd";
 import { AuditBand, FaqSection, GrowthHero, NextSteps, SectionHead, faqSchemaItems } from "@/app/components/growth/Growth";
-import { MissedCallCalculator, ReviewCalculator, ReviewTemplates, RoiCalculator } from "@/app/components/growth/Calculators";
+import { MissedCallCalculator, ReviewCalculator, StarRatingChecker, ReviewTemplates, RoiCalculator } from "@/app/components/growth/Calculators";
 import DocMaker from "@/app/components/growth/DocMaker";
 import {
   ContractorMessages, HourlyRateCalculator, JobPriceCalculator, MaintenancePlanCalculator, PhoneScripts, ReviewLinkMaker,
@@ -18,7 +18,14 @@ import { getTool, tools, type ToolSlug } from "@/app/lib/growth/tools";
 const base = "https://www.tableturnerr.com";
 
 const COMPONENTS: Record<ToolSlug, () => React.JSX.Element> = {
-  "google-review-calculator": ReviewCalculator,
+  "google-review-calculator": () => (
+    <>
+      <ReviewCalculator />
+      <h2 id="star-rating-calculator" className="mt-14 scroll-mt-24 text-2xl font-bold text-ink md:text-3xl">Google star rating calculator: your exact rating</h2>
+      <p className="mt-3 max-w-2xl text-ink-soft">Google shows your rating to one decimal. Put in how many reviews you have at each star level to see the exact average and how many 5-star reviews it takes to move it up.</p>
+      <div className="mt-6"><StarRatingChecker /></div>
+    </>
+  ),
   "missed-call-calculator": MissedCallCalculator,
   "marketing-roi-calculator": RoiCalculator,
   "review-request-templates": ReviewTemplates,

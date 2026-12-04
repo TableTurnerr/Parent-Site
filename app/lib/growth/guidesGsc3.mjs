@@ -451,7 +451,7 @@ export const guidesGsc3 = [
 <ul>
 <li><strong>It's shown to one decimal place,</strong> like 4.6. Google doesn't publish how it rounds, so the 4.2 you see could be a little above or below 4.2 underneath.</li>
 <li><strong>Updates aren't instant.</strong> Google says that after a new review, "it may take up to 2 weeks" for the score to update.</li>
-<li><strong>Only published ratings count.</strong> If a review is removed, it drops out of the average.</li>
+<li><strong>Only published ratings count.</strong> If a review is removed, it drops out of the average. If reviews you expected never appear, see <a href="/guides/google-reviews-not-showing-up">why Google reviews aren't showing up</a>.</li>
 </ul>
 
 <h2>The formula, in plain words</h2>

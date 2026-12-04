@@ -122,6 +122,54 @@ export function ReviewCalculator() {
   );
 }
 
+/** Exact average from star counts, the way Google works it out (a plain average of every published star rating). */
+export function StarRatingChecker() {
+  const [c5, setC5] = useState(40);
+  const [c4, setC4] = useState(6);
+  const [c3, setC3] = useState(1);
+  const [c2, setC2] = useState(0);
+  const [c1, setC1] = useState(3);
+
+  const counts = [c5, c4, c3, c2, c1].map((v) => clamp(Math.round(v), 0, 1e6));
+  const total = counts.reduce((a, b) => a + b, 0);
+  const stars = counts.reduce((a, n, i) => a + n * (5 - i), 0);
+  const avg = total > 0 ? stars / total : 0;
+  // Next 0.1 step above the exact average, and the 5-star reviews it takes: (stars + 5n) / (total + n) >= next.
+  const next = Math.min(5, Math.floor(avg * 10 + 1e-9) / 10 + 0.1);
+  const need = total === 0 || avg >= 5 || next >= 5 ? Infinity : Math.ceil((next * total - stars) / (5 - next) - 1e-9);
+  const lowShare = total > 0 ? (counts[3] + counts[4]) / total : 0;
+
+  return (
+    <Shell
+      inputs={
+        <>
+          <p className="text-sm leading-relaxed text-ink-soft">Open your Google profile, tap your rating, and copy the number of reviews at each star level.</p>
+          <div className="grid gap-5 sm:grid-cols-2">
+            <Input id="sr-5" label="5-star reviews" value={c5} onChange={setC5} />
+            <Input id="sr-4" label="4-star reviews" value={c4} onChange={setC4} />
+            <Input id="sr-3" label="3-star reviews" value={c3} onChange={setC3} />
+            <Input id="sr-2" label="2-star reviews" value={c2} onChange={setC2} />
+          </div>
+          <Input id="sr-1" label="1-star reviews" value={c1} onChange={setC1} />
+        </>
+      }
+      results={
+        <>
+          <Stat big value={total > 0 ? `${avg.toFixed(2)}★` : "-"} label={total > 0 ? `exact average of ${num(total)} reviews` : "add your review counts"} />
+          <Stat big value={total > 0 ? `${avg.toFixed(1)}★` : "-"} label="about what Google shows (one decimal)" />
+          <Stat value={need === Infinity ? "-" : num(need)} label={need === Infinity ? "no higher step to reach" : `5-star reviews in a row to average ${next.toFixed(1)}★`} />
+          <Stat value={`${Math.round(lowShare * 100)}%`} label="of your reviews are 1 or 2 stars" />
+        </>
+      }
+      summary={
+        total === 0
+          ? "Put in your counts to see your exact rating."
+          : `Your exact average is ${avg.toFixed(2)} stars from ${num(total)} reviews. ${need === Infinity ? "" : `It takes ${num(need)} 5-star reviews in a row to average ${next.toFixed(1)}. `}The more reviews you have, the more each new one takes to move the number, so a steady flow after every job beats a one-time push.`
+      }
+    />
+  );
+}
+
 export function MissedCallCalculator() {
   const [calls, setCalls] = useState(40);
   const [missed, setMissed] = useState(25);
