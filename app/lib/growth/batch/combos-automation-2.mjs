@@ -24,7 +24,7 @@ export const combos = [
 <tr><td>Plan up for renewal, or a one-time customer months later</td><td>Renewal and reactivation follow-up</td><td>A friendly note before the season their pest usually comes back</td></tr>
 </tbody>
 </table>
-<p>It runs alongside the software you dispatch from. Jobber is an official integration, Housecall Pro connects on its plan that allows integrations, and other tools connect through Zapier or Make. No software yet? We import your customer list from a spreadsheet or your phone. Either way, the list is yours.</p>
+<p>It runs alongside the software you dispatch from. Jobber is an official integration, Housecall Pro connects on its plan that allows integrations, and tools like FieldRoutes, PestPac or GorillaDesk connect through Zapier or Make where the software allows it. No software yet? We import your customer list from a spreadsheet or your phone. Either way, the list is yours.</p>
 <p>Want just the pieces? See <a href="/marketing/pest-control/missed-call-text-back">missed-call text-back for pest control</a> and <a href="/marketing/pest-control/review-generation">review requests for pest control</a>, or the full <a href="/services/crm-automation">CRM and follow-up service</a>.</p>`,
     tactics: [
       [`Reminders tied to your service cycle`, `Quarterly, bi-monthly or monthly: reminders follow the schedule each customer is on, so the homeowner knows when you're coming and lets you into the backyard.`],
@@ -35,7 +35,7 @@ export const combos = [
     ],
     faq: [
       [`How much does a CRM with automations cost for a pest control company?`, `Ours costs {{PRICE:crm}}. Month to month, no contract. We set it up, write the messages and keep it running.`],
-      [`I already use routing software. Do I have to switch?`, `No. Jobber connects officially and Housecall Pro connects on its plan that allows integrations. Other pest software can usually connect through Zapier or Make; we check yours on the first call. If it can't connect, we import your list instead.`],
+      [`I already use routing software. Do I have to switch?`, `No. Jobber connects officially and Housecall Pro connects on its plan that allows integrations. Other pest software, such as FieldRoutes, PestPac or GorillaDesk, can usually connect through Zapier or Make; we check yours on the first call. If it can't connect, we import your list instead.`],
       [`Will customers get too many texts?`, `No. Each customer gets the messages that fit where they are: a reminder before a visit, a renewal note once a year, a seasonal note now and then. Every text has an easy opt-out, and we handle the US carrier registration (10DLC) business texting needs.`],
       [`Do review requests go to Google?`, `Yes, every request goes to your Google review page, and every customer gets the same request. No filtering out unhappy customers and no incentives.`],
       [`Who owns the customer list?`, `You do. The CRM setup and the automations we build stay with us if you ever leave, but your customers are yours.`],
@@ -62,7 +62,7 @@ export const combos = [
 <tr><td>Late summer</td><td>Seasonal campaign</td><td>An offer for aeration, overseeding or fall cleanup</td></tr>
 </tbody>
 </table>
-<p>It runs next to the software you already use. Jobber is an official integration, Housecall Pro connects on its plan that allows integrations, and other landscaping software connects through Zapier or Make. If your customer list lives in a spreadsheet, we import it. The list stays yours.</p>
+<p>It runs next to the software you already use. Jobber is an official integration, Housecall Pro connects on its plan that allows integrations, and tools like LMN, Aspire or RealGreen connect through Zapier or Make where the software allows it. If your customer list lives in a spreadsheet, we import it. The list stays yours.</p>
 <p>Related: <a href="/marketing/landscaping/missed-call-text-back">missed-call text-back for landscapers</a>, <a href="/marketing/landscaping/review-generation">review requests for landscapers</a>, and our <a href="/services/crm-automation">CRM and follow-up service</a>.</p>`,
     tactics: [
       [`Spring signups started early`, `We send last year's maintenance customers a renewal text before the grass starts growing, so you know which routes are full before the first cut.`],
@@ -100,7 +100,7 @@ export const combos = [
 <tr><td>Fence finished</td><td>Review request</td><td>A link to your Google review page while the new fence still looks its best</td></tr>
 </tbody>
 </table>
-<p>It works next to your current setup: Jobber is an official integration, Housecall Pro connects on its plan that allows integrations, and other software connects through Zapier or Make. No software? We import your list. Your customer list stays yours.</p>
+<p>It works next to your current setup: Jobber is an official integration, Housecall Pro connects on its plan that allows integrations, and tools like JobNimbus connect through Zapier or Make where the software allows it. No software? We import your list. Your customer list stays yours.</p>
 <p>See also <a href="/marketing/fence-companies/missed-call-text-back">missed-call text-back for fence companies</a>, <a href="/marketing/fence-companies/review-generation">review requests for fence companies</a> and <a href="/guides/how-to-follow-up-on-an-estimate">how to follow up on an estimate</a>.</p>`,
     tactics: [
       [`Follow-up timed to how fence buyers decide`, `A check-in a few days after the quote, another a week or so later, then a last note. Messages mention the fence they asked about and stop the moment they reply.`],
@@ -138,7 +138,7 @@ export const combos = [
 <tr><td>A year later, or before storm season</td><td>Reactivation campaign</td><td>A reminder to have the trees over the house looked at</td></tr>
 </tbody>
 </table>
-<p>It runs alongside your existing software. Jobber is an official integration, Housecall Pro connects on its plan that allows integrations, and other tools connect through Zapier or Make. Starting from a notebook? We import your list. Either way, the customer list is yours.</p>
+<p>It runs alongside your existing software. Jobber is an official integration, Housecall Pro connects on its plan that allows integrations, and tools like ArboStar, SingleOps or Arborgold connect through Zapier or Make where the software allows it. Starting from a notebook? We import your list. Either way, the customer list is yours.</p>
 <p>More: <a href="/marketing/tree-service/missed-call-text-back">missed-call text-back for tree service</a>, <a href="/marketing/tree-service/review-generation">review requests for tree service</a>, and our <a href="/services/crm-automation">CRM and follow-up service</a>.</p>`,
     tactics: [
       [`A storm-mode message`, `When a storm hits, we switch the missed-call text to one that asks what came down, where, and whether it's on the house or a line. Anything involving power lines tells the caller to stay clear and call the utility. You see the worst jobs first.`],
@@ -176,7 +176,7 @@ export const combos = [
 <tr><td>Project finished</td><td>Review request</td><td>A link to your Google review page</td></tr>
 </tbody>
 </table>
-<p>It works alongside the software you run projects in. Jobber is an official integration, Housecall Pro connects on its plan that allows integrations, and other tools connect through Zapier or Make. If your leads live in email and a spreadsheet, we import them. The customer list stays yours.</p>
+<p>It works alongside the software you run projects in. Jobber is an official integration, Housecall Pro connects on its plan that allows integrations, and tools like Buildertrend, JobTread or Leap connect through Zapier or Make where the software allows it. If your leads live in email and a spreadsheet, we import them. The customer list stays yours.</p>
 <p>See also <a href="/marketing/remodeling/missed-call-text-back">missed-call text-back for remodelers</a>, <a href="/marketing/remodeling/review-generation">review requests for remodelers</a> and <a href="/guides/remodeling-leads-cost">what remodeling leads cost</a>.</p>`,
     tactics: [
       [`Follow-up measured in months, not days`, `Remodeling prospects aren't ready in a week. We space check-ins out over months, mention the project they asked about, and stop the moment they reply.`],
@@ -214,7 +214,7 @@ export const combos = [
 <tr><td>About a year later</td><td>Re-wash reminder</td><td>A note that it's time again, with an easy reply to book</td></tr>
 </tbody>
 </table>
-<p>It runs next to whatever you book jobs in. Jobber is an official integration, Housecall Pro connects on its plan that allows integrations, and other tools connect through Zapier or Make. If your past customers are only in your phone, we import them. The customer list is yours.</p>
+<p>It runs next to whatever you book jobs in. Jobber is an official integration, Housecall Pro connects on its plan that allows integrations, and tools like ResponsiBid, QuoteIQ or GorillaDesk connect through Zapier or Make where the software allows it. If your past customers are only in your phone, we import them. The customer list is yours.</p>
 <p>Related: <a href="/marketing/pressure-washing/missed-call-text-back">missed-call text-back for pressure washing</a>, <a href="/marketing/pressure-washing/review-generation">review requests for pressure washing</a> and <a href="/guides/win-back-past-customers">how to win back past customers</a>.</p>`,
     tactics: [
       [`Re-wash reminders by surface`, `Siding, driveways, roofs and decks get dirty at different speeds. Reminders follow the gap you choose for each, so a soft-washed roof doesn't get the same note as a driveway.`],
