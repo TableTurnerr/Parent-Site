@@ -227,7 +227,7 @@ export const guides8 = [
 <li>Require reviews on the premises, set solicitation quotas, or ask for specific content, including naming staff.</li>
 <li>Post or encourage reviews with a conflict of interest, such as current or former employees.</li>
 </ul>
-<p>Google treats incentivized or biased reviews as rating manipulation. The risk isn't a fine from Google. It's reviews being removed and, in bad cases, restrictions on your profile.</p>
+<p>Google treats incentivized or biased reviews as rating manipulation. The risk isn't a fine from Google. It's reviews being removed and, in bad cases, restrictions on your profile. (Removed reviews are one of the most common reasons <a href="/guides/google-reviews-not-showing-up">Google reviews stop showing up</a> on a profile.)</p>
 <h2>What's allowed and what isn't</h2>
 <table>
 <tr><th>Practice</th><th>FTC rule</th><th>Google policy</th><th>Our call</th></tr>

@@ -234,6 +234,7 @@ export function ReviewLinkMaker() {
   const [raw, setRaw] = useState("");
   const [name, setName] = useState("");
   const link = reviewLink(raw);
+  const biz = name.trim().replace(/\.+$/, "") || "{business}";
   const matrix = useMemo(() => (link ? qrMatrix(link) : null), [link]);
   const size = matrix ? matrix.length + 8 : 0;
   const path = matrix ? matrix.flatMap((row, y) => row.map((d, x) => (d ? `M${x + 4} ${y + 4}h1v1h-1z` : ""))).join("") : "";
@@ -255,6 +256,56 @@ export function ReviewLinkMaker() {
     a.click();
   };
 
+  /** A business-card-size review card (3.5 x 2 in at 300 dpi): name, a short ask, five stars and the QR code. */
+  const downloadCard = () => {
+    if (!matrix) return;
+    const W = 1050, H = 600, pad = 56;
+    const c = document.createElement("canvas");
+    c.width = W;
+    c.height = H;
+    const g = c.getContext("2d");
+    if (!g) return;
+    g.fillStyle = "#fff";
+    g.fillRect(0, 0, W, H);
+    // QR on the right, with its quiet zone.
+    const qrBox = H - pad * 2;
+    const cell = Math.floor(qrBox / size);
+    const qrSize = cell * size;
+    const qx = W - pad - qrSize, qy = (H - qrSize) / 2;
+    g.fillStyle = "#000";
+    matrix.forEach((row, y) => row.forEach((d, x) => { if (d) g.fillRect(qx + (x + 4) * cell, qy + (y + 4) * cell, cell, cell); }));
+    // Text on the left, wrapped to the space beside the QR code.
+    const maxW = qx - pad * 1.6;
+    const wrap = (text: string, font: string, lineH: number, y0: number, color: string, maxLines: number) => {
+      g.font = font;
+      g.fillStyle = color;
+      const words = text.split(/\s+/);
+      let line = "", y = y0, lines = 0;
+      for (const w of words) {
+        const test = line ? `${line} ${w}` : w;
+        if (g.measureText(test).width > maxW && line) {
+          g.fillText(line, pad, y);
+          line = w; y += lineH; lines++;
+          if (lines >= maxLines) return y;
+        } else line = test;
+      }
+      if (line) { g.fillText(line, pad, y); y += lineH; }
+      return y;
+    };
+    g.textBaseline = "top";
+    const sans = "system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif";
+    let y = wrap(name.trim() || "Thanks for choosing us", `700 54px ${sans}`, 64, pad + 8, "#111", 2);
+    g.font = `48px ${sans}`;
+    g.fillStyle = "#f5a623";
+    g.fillText("★★★★★", pad, y + 18);
+    y = wrap("Happy with the work? Scan to leave us a quick Google review.", `36px ${sans}`, 46, y + 96, "#333", 4);
+    wrap("Point your phone camera at the code.", `26px ${sans}`, 34, H - pad - 30, "#666", 1);
+    const a = document.createElement("a");
+    a.href = c.toDataURL("image/png");
+    a.download = "google-review-card.png";
+    a.click();
+  };
+
   return (
     <div className="grid gap-5 lg:grid-cols-12" data-analytics-section="free_tool">
       <form className="card grid grid-cols-1 content-start gap-5 p-6 md:p-8 lg:col-span-7" onSubmit={(e) => e.preventDefault()} aria-label="Your Google profile">
@@ -272,7 +323,7 @@ export function ReviewLinkMaker() {
           </p>
         </div>
         <div>
-          <label htmlFor="rl-name" className="text-sm font-medium text-ink">Business name (optional, for the message)</label>
+          <label htmlFor="rl-name" className="text-sm font-medium text-ink">Business name (optional, for the text and the card)</label>
           <input id="rl-name" value={name} onChange={(e) => setName(e.target.value)} maxLength={80} autoComplete="organization" className="mt-2 w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink outline-none focus:border-primary" />
         </div>
         <a href={PLACE_ID_FINDER} target="_blank" rel="noopener" className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
@@ -285,8 +336,8 @@ export function ReviewLinkMaker() {
               <p className="mt-2 break-all text-sm text-ink-soft">{link}</p>
             </div>
             <div className="rounded-xl bg-surface p-4">
-              <div className="flex items-center justify-between gap-3"><p className="text-sm font-bold text-ink">Text message</p><CopyButton text={`Hi {first name}, thanks for choosing ${name.trim() || "{business}"}. Would you leave us a quick Google review? ${link}`} /></div>
-              <p className="mt-2 [overflow-wrap:anywhere] text-sm text-ink-soft">Hi {"{first name}"}, thanks for choosing {name.trim() || "{business}"}. Would you leave us a quick Google review? {link}</p>
+              <div className="flex items-center justify-between gap-3"><p className="text-sm font-bold text-ink">Text message</p><CopyButton text={`Hi {first name}, thanks for choosing ${biz}. Would you leave us a quick Google review? ${link}`} /></div>
+              <p className="mt-2 [overflow-wrap:anywhere] text-sm text-ink-soft">Hi {"{first name}"}, thanks for choosing {biz}. Would you leave us a quick Google review? {link}</p>
             </div>
           </div>
         )}
@@ -298,8 +349,11 @@ export function ReviewLinkMaker() {
             <svg viewBox={`0 0 ${size} ${size}`} className="mx-auto mt-5 w-full max-w-[16rem] rounded-2xl bg-[#fff]" role="img" aria-label="QR code that opens your Google review page" shapeRendering="crispEdges">
               <path d={path} fill="#000" />
             </svg>
-            <button type="button" onClick={downloadPng} className="btn btn-light mt-5"><Download className="h-4 w-4" aria-hidden /> Download PNG</button>
-            <p className="mt-3 text-xs text-white/60">Scan it with your own phone before you print it.</p>
+            <div className="mt-5 flex flex-col items-center gap-3">
+              <button type="button" onClick={downloadPng} className="btn btn-light"><Download className="h-4 w-4" aria-hidden /> Download QR code (PNG)</button>
+              <button type="button" onClick={downloadCard} className="btn btn-light"><Download className="h-4 w-4" aria-hidden /> Download review card</button>
+            </div>
+            <p className="mt-3 text-xs text-white/60">The card is business-card size (3.5 × 2 in) with your name from the form. Scan it with your own phone before you print.</p>
           </>
         ) : (
           <p className="mx-auto mt-10 max-w-xs text-sm leading-relaxed text-white/70">Paste your link or Place ID and the code shows here, ready to print on invoices, yard signs or a card.</p>

@@ -375,7 +375,7 @@ export const guidesGsc9 = [
 <p>${COMPARE}</p>
 
 <h2>How we work with plumbers</h2>
-<p>TableTurnerr is a small, owner-run marketing company for home-service businesses; you talk to an owner, not a sales team. For plumbers we manage your Google Business Profile (you own it, we manage it), ask every customer for a Google review and reply to reviews, text back every missed call, and on higher packages answer calls with an AI receptionist (150 minutes included on Growth and Complete), build the website and service pages, and run campaigns to past customers. We sell {{PRICE:plans}}. ${LEAVE} ${CONNECT}</p>
+<p>TableTurnerr is a small, owner-run marketing company for home-service businesses; you talk to an owner, not a sales team. For plumbers we manage your Google Business Profile (you own it, we manage it), ask every customer for a Google review and reply to reviews, text back every missed call, and on higher packages answer calls with an AI receptionist ({{PRICE:aiShort}} on its own, or 150 minutes included on Growth and Complete), build the website and service pages, and run campaigns to past customers. We sell {{PRICE:plans}}. ${LEAVE} ${CONNECT}</p>
 <p>We don't have a plumbing case study to show yet, so we won't invent one. Our real results so far: Cooling Comfort (HVAC) got <a href="/results/cooling-comfort-google-reviews">30 Google reviews in 25 days</a> and Presidential Roofing went from <a href="/results/presidential-roofing">27 to 43 reviews in 20 days</a>. See <a href="/marketing/plumbing">plumbing marketing</a>, try the <a href="/free-google-maps-audit">free Google Maps audit</a>, or see <a href="/pricing">pricing</a>.</p>
 `,
     faq: [

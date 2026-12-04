@@ -12,7 +12,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Check, Crown, Globe2, MapPin, Phone, PhoneCall, Sparkles, Star, Target } from "lucide-react";
 import { growthSite } from "@/app/lib/growth";
-import { PLANS, TOP_PLAN, type Plan } from "@/app/lib/pricing";
+import { ANSWERING, PLANS, TOP_PLAN, type Plan } from "@/app/lib/pricing";
 import EliteShowcase from "@/app/components/growth/EliteShowcase";
 
 export type Billing = "monthly" | "yearly";
@@ -38,6 +38,8 @@ function quote(picked: ReadonlySet<string>, elite: boolean) {
   const chosen = NEEDS.filter((n) => picked.has(n.id));
   const tier = chosen.reduce((m, n) => Math.max(m, tierOf(n.plan)), 0);
   const plan = PLANS[tier];
+  // AI answering switched on by itself is its own plan (owner, 2026-12-03): $197 with 100 minutes and the CRM.
+  if (chosen.length === 1 && chosen[0].id === "calls") return { tier, plan, price: ANSWERING.price, full: false };
   const sum = PLANS[0].price + chosen.reduce((s, n) => s + n.add, 0);
   return { tier, plan, price: Math.min(sum, plan.price), full: sum >= plan.price };
 }
@@ -136,7 +138,8 @@ function Builder({ billing, picked, toggle, elite, setElite }: {
 }) {
   const { tier, plan, price, full } = quote(picked, elite);
   const shownPrice = billing === "yearly" ? `$${(price * 10).toLocaleString("en-US")}/yr` : `$${price.toLocaleString("en-US")}/mo`;
-  const label = elite ? `${TOP_PLAN.name}: everything included` : full ? `The full ${plan.name} package` : "Your custom plan";
+  const solo = !elite && picked.size === 1 && picked.has("calls");
+  const label = elite ? `${TOP_PLAN.name}: everything included` : solo ? `AI answering + CRM, ${ANSWERING.minutes} minutes included` : full ? `The full ${plan.name} package` : "Your custom plan";
   return (
     <div className="grid gap-5 lg:grid-cols-12">
       <div className="card p-4 sm:p-6 lg:col-span-7">

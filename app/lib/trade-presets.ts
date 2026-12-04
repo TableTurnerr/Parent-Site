@@ -42,9 +42,12 @@ export const TRADE_PRESETS: Record<string, TradePreset> = {
 };
 
 const noSubscribe = () => () => {};
+/** Other spellings guides use for the same trade (e.g. ?trade=electrical). */
+const ALIASES: Record<string, string> = { electrical: "electricians", electrician: "electricians", plumber: "plumbing", plumbers: "plumbing", roofers: "roofing" };
 const tradeFromUrl = () => {
   try {
-    return new URLSearchParams(window.location.search).get("trade") ?? "";
+    const raw = new URLSearchParams(window.location.search).get("trade") ?? "";
+    return ALIASES[raw] ?? raw;
   } catch {
     return "";
   }

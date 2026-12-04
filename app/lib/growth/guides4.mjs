@@ -167,8 +167,8 @@ export const guides4 = [
   {
     slug: "google-reviews-not-showing-up",
     path: "/guides/google-reviews-not-showing-up",
-    title: "Why Aren't My Google Reviews Showing Up? 11 Owner Fixes",
-    description: "Why aren't your Google reviews showing up? The 11 reasons Google holds, hides or removes reviews on a business profile, a 60-second check, and what to fix.",
+    title: "Google Reviews Not Showing Up? 11 Reasons and Owner Fixes",
+    description: "Google reviews not showing up on your business profile? The 11 reasons Google holds, hides or removes reviews, a 60-second check, and what owners can fix.",
     h1: "Google reviews not showing up on your business profile? 11 reasons and fixes for owners",
     lede: "If customers say they left your business a Google review but it isn't showing up, it's usually still being checked (Google says that can take a few days) or Google removed it for breaking its review policy, which it says it won't undo. This guide is for business owners: how to tell which one hit your profile, and what you can actually fix.",
     eyebrow: "Missing reviews", readMinutes: 10, article: { date: DATE, updated: "2026-12-02" },
@@ -254,6 +254,8 @@ export const guides4 = [
 <h2>When to get help</h2>
 <p>If reviews keep vanishing, or your profile has been suspended, unverified or merged and you're not sure what's left, a second pair of eyes saves weeks. Our <a href="/free-google-maps-audit">free Google Maps audit</a> shows how your profile and reviews compare with the businesses winning calls in your area. If you'd rather hand it off, our <a href="/services/review-generation">review generation service</a> sends a request after every finished job, to Google only, the same way to every customer. Packages start at {{PRICE:from}} with no contract: <a href="/pricing">see pricing</a>.</p>`,
     faq: [
+      ["Why are my Google reviews not showing up?", "Usually one of two things: Google is still checking a new review (it says that can take a few days), or it removed the review for breaking its review policy. Less often, the whole profile is suspended, merged with a duplicate, or you're looking at a different listing. The 60-second check on this page tells you which."],
+      ["How do I get my Google reviews to show up again?", "If a review is still being checked, wait a few days. If Google removed it for a policy reason, Google says it won't put it back, so the fix is getting new reviews the right way: ask every customer the same way, right after the job, with no incentives and no filter. If your whole profile lost its reviews, check whether it was suspended or merged, and fix that first."],
       ["How long does it take for a Google review to show up?", "Often it's quick, but Google says its policy checks might take a few days. If it still isn't there after about five days, it was probably filtered or posted on another profile."],
       ["Why are my Google reviews disappearing?", "Usually because Google removed them for breaking its policy, such as incentives, reviews from employees or family, asking only happy customers, or an unusual burst of reviews, or because its spam filter caught real reviews by mistake."],
       ["Can I get a removed Google review back?", "Google says reviews removed for policy violations won't be restored. If you believe the spam filter removed a genuine review by mistake, contact Google Business Profile support with the reviewer's name, the date and a screenshot."],
@@ -276,7 +278,7 @@ export const guides4 = [
     eyebrow: "Review cards", readMinutes: 3, article: { date: DATE },
     ctaTitle: "Want custom review cards with your logo, free?",
     content: `
-<div class="callout"><p><strong>Short version:</strong> Google gives you a review link and QR code for free in your Business Profile. Print the QR code on a card, or put the same link on an NFC card customers tap with their phone. Hand it over after the job and follow up by text.</p></div>
+<div class="callout"><p><strong>Short version:</strong> Google gives you a review link and QR code for free in your Business Profile. Print the QR code on a card (our free <a href="/tools/google-review-link-generator">review link and QR code generator</a> makes a ready-to-print review card), or put the same link on an NFC card customers tap with their phone. Hand it over after the job and follow up by text.</p></div>
 <h2>How to make a free Google review QR code</h2>
 <ol>
 <li>Sign in to the Google account that manages your Business Profile.</li>
@@ -304,7 +306,7 @@ export const guides4 = [
 <h2>How your crew should hand it over</h2>
 <p>At the end of the job, after the walkthrough: "Here's our card. If you get a chance, a Google review helps us out." Then go. Don't wait while they write it, don't hand them your phone, and don't ask them to mention anyone by name. Google's policy covers pressure, staff quotas and scripted content. See <a href="/guides/how-to-get-more-google-reviews">what gets reviews removed</a>.</p>
 <h2>A card alone isn't enough</h2>
-<p>Cards end up in kitchen drawers. Pair the card with a text the same day, so the link is also on their phone. Then go back to the people you never asked: <a href="/guides/ask-past-customers-for-google-reviews">how to ask past customers for reviews</a>.</p>
+<p>Cards end up in kitchen drawers. Pair the card with a text the same day, so the link is also on their phone. Hand cards to every customer, not only the happy ones: a sudden run of reviews from hand-picked customers is the kind of pattern that gets reviews held or removed (more in <a href="/guides/google-reviews-not-showing-up">Google reviews not showing up</a>). Then go back to the people you never asked: <a href="/guides/ask-past-customers-for-google-reviews">how to ask past customers for reviews</a>.</p>
 <h2>Get custom cards free</h2>
 <p>Every new TableTurnerr client gets custom NFC review cards with their logo, designed and shipped free. Packages start at {{PRICE:from}}, with no contract. <a href="/pricing">See the cards and prices</a>.</p>`,
     faq: [

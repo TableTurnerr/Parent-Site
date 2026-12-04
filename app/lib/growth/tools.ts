@@ -37,9 +37,9 @@ const tools1: Tool[] = [
     slug: "google-review-calculator",
     path: "/tools/google-review-calculator",
     name: "Google review calculator",
-    title: "Google Review Calculator: How Many 5-Star Reviews You Need",
+    title: "Google Review Calculator: 5-Star Reviews You Need to Rank",
     description:
-      "Free Google review and star rating calculator: the 5-star reviews you need to go from 4.2 to 4.5, how many to pass the top competitor, and how long it takes.",
+      "Free Google review and star rating calculator: your exact rating from star counts, the 5-star reviews to go from 4.2 to 4.5, and how many to pass competitors.",
     h1: "Google review calculator: how many 5-star reviews you need",
     lede:
       "Example: with 50 reviews at 4.2 stars, you need 30 new 5-star reviews to reach 4.5. Put in your review count, your rating and what the top competitors near you have. You get the number of reviews you need to pass them, the 5-star reviews it takes to reach your target rating, and how many months that takes at your job volume.",
@@ -47,11 +47,14 @@ const tools1: Tool[] = [
     method: [
       ["Reviews to pass the leader", "The leader's review count minus yours, plus one. Google doesn't rank on count alone, but in most map packs the top three have more reviews than the businesses below them."],
       ["5-star reviews to reach a rating", "Your current total stars plus N five-star reviews, divided by your review count plus N, has to reach the target. We solve for N and round up."],
+      ["Your exact star rating", "Google's rating is the average of every published review: (5 × five-star count + 4 × four-star count + ... + 1 × one-star count) ÷ total reviews. Google shows it to one decimal, so the star rating calculator below gives you the exact figure behind it."],
       ["Months to get there", "Jobs per month times the share of customers who leave a review when asked. Owners who ask every customer by text right after the job get far more reviews than owners who don't ask. Use your own rate if you know it; 10% is a cautious starting point."],
     ],
     faq: [
       ["How many Google reviews does a home-service business need?", "Enough to sit with the top three in your area, and a steady flow of new ones. In a small town that can be 30 to 50. In a big metro the leaders can have several hundred. The number that matters is the gap to the businesses you're competing with, which is what this calculator works out."],
       ["How many 5-star reviews do I need to go from 4.2 to 4.5?", "It depends on how many reviews you have now. With 50 reviews you need 30 more 5-star reviews, with 100 you need 60, and with 200 you need 120. The formula: (current rating × current reviews + 5 × N) ÷ (current reviews + N) has to reach your target. Solve for N and round up. Any review under 5 stars along the way means you need more."],
+      ["How is the Google star rating calculated?", "It's the average of all the star ratings on your published reviews. Add up the stars (five for each 5-star review, four for each 4-star, and so on) and divide by the number of reviews. Removed or still-pending reviews don't count. Google shows the result to one decimal, so a 4.84 and a 4.76 can both look like 4.8."],
+      ["How many more 5-star reviews do I need?", "Use the formula (current rating × current reviews + 5 × N) ÷ (current reviews + N) and solve for the target. Or put your star counts into the star rating calculator on this page: it shows how many 5-star reviews in a row it takes to reach the next tenth of a star."],
       ["Can I get my Google rating back to 5.0?", "Not once you have a review below 5 stars. Every new 5-star review moves the average closer to 5.0, but it never quite gets there. Aim for a strong rating and a steady flow of recent reviews instead."],
       ["Do more reviews help me rank higher on Google Maps?", "Reviews are one of the main local ranking signals, along with relevance, distance and how complete your profile is. Count, rating, how recent the reviews are and whether you reply all play a part. More reviews also get you more calls from the people who do find you."],
       ["Can I buy reviews or only ask happy customers?", "No. Fake or paid reviews break Google's rules and can get reviews removed or your profile suspended. Asking only happy customers (review gating) is also against Google's policy. Ask every customer, the same way, and reply to every review."],

@@ -3,7 +3,7 @@
 // the live demo line, and a minutes calculator. Sample calls are illustrations (not recordings) and say so.
 import { useState } from "react";
 import { PhoneCall, MessageSquareText, CalendarCheck } from "lucide-react";
-import { AI_MINUTE_RATE, DEMO_PHONE_DISPLAY, DEMO_PHONE_E164, planById } from "@/app/lib/pricing";
+import { AI_MINUTE_RATE, ANSWERING, DEMO_PHONE_DISPLAY, DEMO_PHONE_E164, planById } from "@/app/lib/pricing";
 
 type Sample = { trade: string; time: string; lines: [who: "ai" | "caller", text: string][]; summary: string };
 
@@ -43,6 +43,7 @@ export default function AiAnsweringDemo() {
   const [minutes, setMinutes] = useState(300);
   const s = SAMPLES[i];
   const rows = [
+    { name: "AI answering on its own", base: ANSWERING.price, inc: ANSWERING.minutes, note: "with the CRM and missed-call text-back" },
     { name: `${planById("growth").name} package`, base: planById("growth").price, inc: planById("growth").aiMinutes, note: "with reviews, website, GBP, CRM" },
     { name: `${planById("complete").name} package`, base: planById("complete").price, inc: planById("complete").aiMinutes, note: "plus local SEO and AI search" },
     { name: `${planById("partner").name} package`, base: planById("partner").price, inc: planById("partner").aiMinutes, note: "with everything, ads and strategy" },
