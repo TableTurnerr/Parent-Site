@@ -3,6 +3,7 @@
 // ideas, Google profile suspensions, AI assistants). Built for roofing first, then copied to every trade in that
 // trade's own words. One file per writer: <trade>-<letter>.mjs exporting `guides`. Generated list; registered in
 // ../index.ts. Topics come from the slug's family; `trade` lists the guide on /marketing/<trade>.
+import { refineGuide } from "./refine.mjs";
 import { guides as g_cleaning_services_a } from "./cleaning-services-a.mjs";
 import { guides as g_cleaning_services_b } from "./cleaning-services-b.mjs";
 import { guides as g_cleaning_services_c } from "./cleaning-services-c.mjs";
@@ -124,6 +125,7 @@ const FAMILIES = [
 ];
 const topicsFor = (slug) => FAMILIES.find(([re]) => re.test(slug))?.[1] ?? ["trades"];
 
-export const blueprintGuides = FILES.flatMap(([, g]) => g);
+// Trade-specific pass (see ./refine.mjs): swaps sections the trades shared word for word for trade facts.
+export const blueprintGuides = FILES.flatMap(([t, g]) => g.map((x) => refineGuide(x, t)));
 /** slug -> { topics, trade } */
 export const blueprintMeta = Object.fromEntries(FILES.flatMap(([t, g]) => g.map((x) => [x.slug, { topics: topicsFor(x.slug), trade: t }])));
