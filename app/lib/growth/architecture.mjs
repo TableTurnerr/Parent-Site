@@ -237,6 +237,7 @@ export const guideTopics = {
   'workiz-software-guide': ['crm'],
   'service-fusion-software-guide': ['crm'],
   'jobber-website-integration': ['crm', 'booking'],
+  'jobber-marketing-reports': ['crm', 'seo'],
   'housecall-pro-reviews': ['crm'],
   'servicetitan-reviews': ['crm'],
   'workiz-reviews': ['crm'],
