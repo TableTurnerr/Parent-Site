@@ -367,6 +367,8 @@ export const guides = [
 </ol>
 <p>Only then add more channels. Each new one should earn its place on cost per booked job, with the estimate visits counted.</p>
 
+<p>If part of the budget is going to an agency, our guide on <a href="/guides/painting-marketing-company">how to choose a painting contractor marketing agency</a> covers published prices, contract red flags and the questions to ask.</p>
+
 <h2>Signs your painting budget is too low, or too high</h2>
 <ul>
 <li><strong>Too low:</strong> crews have gaps in peak season, or one source (often a lead site or one builder) brings almost all your work.</li>

@@ -679,6 +679,22 @@
 .growth-prose .jw-path-dot.is-risk { border: 2px dashed #ea580c; margin-left: 0.6rem; }
 @media (min-width: 700px) { .growth-prose ol.remind-year-months { grid-template-columns: repeat(12, minmax(0, 1fr)); } .growth-prose ol.remind-year-touches { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 
+/* Quote split on /guides/painting-marketing-company: one example agency price split into ad spend, fee, SEO and tools. */
+.growth-prose .pmc-split { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .pmc-split-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .pmc-split-bar { display: flex; overflow: hidden; height: 3.1rem; border-radius: 0.6rem; }
+.growth-prose .pmc-seg { display: flex; flex: 0 0 var(--w); flex-direction: column; justify-content: center; min-width: 0; padding: 0 0.5rem; overflow: hidden; color: var(--color-ink); font-size: 0.74rem; line-height: 1.2; white-space: nowrap; }
+.growth-prose .pmc-seg b { font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+.growth-prose .pmc-seg.is-spend, .growth-prose .pmc-dot.is-spend { background: color-mix(in oklab, #3b82f6 30%, var(--color-surface)); }
+.growth-prose .pmc-seg.is-fee, .growth-prose .pmc-dot.is-fee { background: color-mix(in oklab, #f59e0b 35%, var(--color-surface)); }
+.growth-prose .pmc-seg.is-seo, .growth-prose .pmc-dot.is-seo { background: color-mix(in oklab, #22c55e 30%, var(--color-surface)); }
+.growth-prose .pmc-seg.is-tools, .growth-prose .pmc-dot.is-tools { background: color-mix(in oklab, #a855f7 30%, var(--color-surface)); }
+.growth-prose ul.pmc-split-key { display: grid; gap: 0.45rem; margin: 0.9rem 0 0; padding: 0; list-style: none; }
+.growth-prose ul.pmc-split-key li { margin: 0; color: var(--color-ink-soft); font-size: 0.86rem; line-height: 1.45; }
+.growth-prose .pmc-dot { display: inline-block; width: 0.8rem; height: 0.8rem; margin-right: 0.4rem; border-radius: 0.25rem; vertical-align: -0.1rem; }
+.growth-prose .pmc-split-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+@media (min-width: 700px) { .growth-prose ul.pmc-split-key { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
 /* Plan x routes price grid on /guides/gorilladesk-reviews: cell shade grows with the monthly price (--h). */
 .growth-prose .route-grid { padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
 .growth-prose .route-grid-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }

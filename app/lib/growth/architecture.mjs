@@ -2,7 +2,7 @@
 // Every guide belongs to at least one topic. Each topic has a pillar (a service page) that the guides link up to,
 // and the pillar links back down to its guides. Trade pages link to the guides most useful to that trade.
 
-export const SITE_UPDATED = '2026-12-03';
+export const SITE_UPDATED = '2026-12-04';
 
 export const topics = {
   maps: { name: 'Google Maps & Business Profile', pillar: '/services/google-business-profile',
@@ -180,6 +180,7 @@ export const guideTopics = {
   'house-painting-leads': ['trades', 'seo'],
   'local-services-ads-for-contractors': ['seo', 'maps'],
   'handyman-marketing-company': ['seo', 'trades'],
+  'painting-marketing-company': ['seo', 'trades'],
   'google-maps-marketing-for-handyman': ['maps', 'reviews'],
   'answering-service-for-contractors': ['calls'],
   'email-marketing-for-contractors': ['repeat', 'reviews'],
@@ -342,7 +343,7 @@ export const tradeGuides = {
   electricians: ['best-crm-for-electricians', 'google-business-profile-for-electricians', 'how-to-get-more-google-reviews-for-electricians', 'electrician-marketing-ideas', 'electrical-contractor-software-reviews', 'fieldpulse-reviews', 'electrician-marketing-company', 'google-business-profile-suspended-electrician', 'electrician-review-management', 'why-isnt-my-phone-ringing', 'local-services-ads-vs-google-ads', 'how-many-google-reviews-to-rank', 'ai-receptionist-cost', 'electrician-website-cost', 'electrician-answering-service-cost', 'email-marketing-for-electricians'],
   'deck-builders': ['best-crm-for-deck-builders', 'google-business-profile-for-deck-builders', 'deck-builder-review-management', 'deck-builder-marketing-ideas', 'deck-builder-software-reviews', 'deck-builder-seo', 'fence-company-marketing-guide', 'contractor-seo-cost', 'how-to-rank-higher-on-google-maps', 'deck-builder-answering-service-cost'],
   landscaping: ['gorilladesk-reviews', 'best-crm-for-landscapers', 'google-business-profile-for-landscapers', 'how-to-get-more-google-reviews-for-landscapers', 'landscaping-marketing-ideas', 'snow-removal-software-reviews', 'irrigation-company-software-reviews', 'lawn-care-software-reviews', 'landscaping-software-reviews', 'landscaping-reputation-management', 'how-to-rank-higher-on-google-maps', 'landscaping-website-cost', 'landscaping-answering-service-cost', 'ask-past-customers-for-google-reviews'],
-  painting: ['best-crm-for-painters', 'google-business-profile-for-painters', 'how-to-get-more-google-reviews-for-painters', 'painting-contractor-marketing-ideas', 'painting-contractor-software-reviews', 'house-painting-leads', 'painting-contractor-seo', 'painting-company-reputation-management', 'how-to-rank-higher-on-google-maps', 'painting-contractor-website-cost', 'ask-past-customers-for-google-reviews', 'painting-contractor-answering-service-cost'],
+  painting: ['painting-marketing-company', 'best-crm-for-painters', 'google-business-profile-for-painters', 'how-to-get-more-google-reviews-for-painters', 'painting-contractor-marketing-ideas', 'painting-contractor-software-reviews', 'house-painting-leads', 'painting-contractor-seo', 'painting-company-reputation-management', 'how-to-rank-higher-on-google-maps', 'painting-contractor-website-cost', 'ask-past-customers-for-google-reviews', 'painting-contractor-answering-service-cost'],
   'cleaning-services': ['best-crm-for-cleaning-business', 'google-business-profile-for-cleaning-businesses', 'cleaning-business-review-management', 'cleaning-business-marketing-ideas', 'kickserv-reviews', 'carpet-cleaning-software-reviews', 'window-cleaning-software-reviews', 'cleaning-business-software-reviews', 'how-to-rank-higher-on-google-maps', 'cleaning-business-website-cost', 'cleaning-business-answering-service-cost', 'ask-past-customers-for-google-reviews'],
   'tree-service': ['best-crm-for-tree-service', 'google-business-profile-for-tree-service', 'how-to-get-more-google-reviews-for-tree-service', 'tree-service-marketing-ideas', 'tree-service-software-reviews', 'tree-service-seo', 'tree-service-review-management', 'how-to-rank-higher-on-google-maps', 'tree-service-website-cost', 'ask-past-customers-for-google-reviews', 'tree-service-answering-service-cost'],
   remodeling: ['best-crm-for-remodelers', 'google-business-profile-for-remodelers', 'remodeling-review-management', 'remodeling-marketing-ideas', 'general-contractor-software-reviews', 'flooring-contractor-software-reviews', 'remodeling-software-reviews', 'gohighlevel-for-construction', 'remodeling-leads-cost', 'construction-company-seo-cost', 'how-to-rank-higher-on-google-maps', 'remodeling-contractor-website-cost', 'ask-past-customers-for-google-reviews', 'remodeling-contractor-answering-service-cost'],
