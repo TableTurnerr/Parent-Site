@@ -117,7 +117,7 @@ export const combos2 = [
   },
   {
     trade: 'electricians', service: 'missed-call-text-back',
-    title: 'Missed-Call Text-Back for Electricians',
+    title: 'Missed-Call Text-Back for Electricians: Text Every Caller Back',
     description: `Missed-call text-back for electricians: every missed call gets a text in seconds, so panel, EV charger and repair leads hear from you while you work.`,
     h1: 'Missed-call text-back for electricians on the job',
     lede: `Working in a panel, you don't answer. A homeowner pricing an EV charger install calls the next electrician on the list. A text in seconds keeps you in the running.`,
