@@ -5,6 +5,9 @@
 // Competitor prices: read on the vendor's own pricing page on 2026-11-24 (Jobber, Joist). Re-check when updating.
 import { PLUMBING_TOOLS } from "./tradeProof.mjs";
 const DATE = "2026-11-24";
+const A_JCMP = `<a href="https://www.getjobber.com/comparison/jobber-vs-housecall-pro/" rel="noopener">Jobber's comparison page</a>`;
+const A_HCMP = `<a href="https://www.housecallpro.com/housecall-pro-vs-jobber/" rel="noopener">Housecall Pro's comparison page</a>`;
+const A_HINFO = `<a href="https://www.housecallpro.com/llm-info/" rel="noopener">product info page</a>`;
 const JOBBER = `<a href="https://www.getjobber.com/pricing/" rel="noopener">Jobber's pricing page</a>`;
 const JOIST = `<a href="https://www.joist.com/pricing/" rel="noopener">Joist's pricing page</a>`;
 const HCP = `<a href="https://www.housecallpro.com/pricing/" rel="noopener">Housecall Pro's pricing page</a>`;
@@ -193,10 +196,10 @@ ${PLUMBING_TOOLS.map((t) => `<tr><td><a href="${t.url}" rel="noopener">${t.name}
     slug: "jobber-vs-housecall-pro",
     path: "/guides/jobber-vs-housecall-pro",
     title: "Jobber vs Housecall Pro (2026): Which Is Cheaper and Better?",
-    description: "Jobber vs Housecall Pro, from a team that sells neither: which is cheaper for 1 user or a crew, plan prices side by side, a two-week trial plan, and the gaps.",
+    description: "Jobber vs Housecall Pro, from a team that sells neither: price for 1 user or a crew, routing, add-ons, reporting, who each fits, a two-week trial plan and the gaps.",
     h1: "Jobber vs Housecall Pro: which one fits your business?",
     lede: "For one person, Jobber is cheaper: its entry plan listed at $49 a month against Housecall Pro's $79 (monthly list prices, November 2026). For a crew, price both with your real team size, because Housecall Pro's $189 plan includes 5 users and Jobber's listed prices are for one. Both do scheduling, quotes, invoices and payments well, so the better one is the one your crew actually uses. We sell neither.",
-    eyebrow: "Software comparison", readMinutes: 3, article: { date: DATE },
+    eyebrow: "Software comparison", readMinutes: 7, article: { date: "2026-12-04" },
     ctaTitle: "Using one of these? We connect to both.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> they cover the same basics, so don't pick from a feature list. Trial both on real jobs for a week each and pick the one your crew uses without complaining. Check that texting, quote follow-up and QuickBooks sync are in the plan you're pricing.</p></div>
@@ -229,12 +232,38 @@ ${PLUMBING_TOOLS.map((t) => `<tr><td><a href="${t.url}" rel="noopener">${t.name}
 <li>Can I export all my customers and job history if I leave?</li>
 <li>What are the card processing rates on my plan?</li>
 </ul>
+<h2>Which should you pick? A quick decision table</h2>
+<table>
+<thead><tr><th>If this is you</th><th>Lean toward</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Solo, price matters most</td><td>Jobber</td><td>Lowest listed entry plan ($49 a month, or $29 paid yearly)</td></tr>
+<tr><td>Crew of 3 to 5</td><td>Price both</td><td>Housecall Pro's Essentials includes 5 users; Jobber's listed plan prices are for one user, so add your team before comparing</td></tr>
+<tr><td>Lots of daily stops that need routing</td><td>Jobber, then test it</td><td>Jobber's comparison page (Oct 2026) lists routing as built in and says Housecall Pro needs a third-party tool. That's the vendor's own claim: check it in the trial</td></tr>
+<tr><td>Recurring service plans (tune-ups, maintenance)</td><td>Housecall Pro, then check the add-on</td><td>Housecall Pro markets service plans, but its own info page says Service Plans and Pipeline are paid add-ons on some plans</td></tr>
+<tr><td>You want to see which marketing brings jobs</td><td>Jobber</td><td>Jobber has a lead source report (leads and first-invoice value by channel); its AI custom report builder is on the Plus plan only</td></tr>
+<tr><td>You'll mostly live in QuickBooks</td><td>Either</td><td>Jobber syncs QuickBooks Online from Connect; Housecall Pro lists QuickBooks Online and Desktop</td></tr>
+</tbody>
+</table>
+
+<h2>What each company says about the other</h2>
+<p>Both publish a comparison page, and both are sales pages, so read them as claims to test, not facts.</p>
+<ul>
+<li><strong>${A_JCMP}</strong> (last updated October 2026) says Jobber publishes fixed prices for every industry while Housecall Pro's pricing varies by industry, lists routing as built into Jobber but needing a third-party tool on Housecall Pro, and lists phone, chat, email and live training as Jobber support options.</li>
+<li><strong>${A_HCMP}</strong> leads with built-in pipeline management, recurring service plans, an integrated phone system and 24/7 call handling. Its own ${A_HINFO} (updated September 10, 2026) says Pipeline, Service Plans and the Sales Proposal Tool are paid add-ons depending on the plan, and that extra users are available on the MAX plan.</li>
+</ul>
+<p>The fair reading: the core of both (schedule, quote, invoice, get paid) is close. The differences that cost money are the add-ons, the per-user maths and whether your crew likes the phone app.</p>
+
+<h2>Reporting: which shows you more?</h2>
+<p>For a growing shop, the report that matters is "which marketing brought paid jobs". Jobber's lead source report tracks leads and revenue from each marketing channel, and every exportable Jobber report can be emailed to you as a CSV. Neither tool knows what you spent on ads, so you add that yourself. Our <a href="/guides/jobber-marketing-reports">Jobber reporting guide</a> shows how to get those numbers into Google Sheets and Looker Studio and which five to track. Whichever you pick, make your team set a lead source on every new customer from day one; it's the field most shops leave blank.</p>
+
 <h2>What neither one does for you</h2>
 <p>Both are built to run jobs you've already won. Neither is your marketing team. Getting found on Google Maps, replying to reviews, working your past customers and rebuilding a website that doesn't convert are still on you, whichever you choose.</p>
 <p>That's the part we do. We connect to <a href="/integrations/jobber">Jobber</a> and <a href="/integrations/housecall-pro">Housecall Pro</a>, so finished jobs trigger review requests and follow-ups. Guides for doing it yourself: <a href="/guides/jobber-google-reviews">reviews from Jobber</a> and <a href="/guides/housecall-pro-google-reviews">reviews from Housecall Pro</a>. Still deciding what type of tool you need? Start with <a href="/guides/best-crm-for-home-service-business">how to choose a CRM</a>.</p>`,
     faq: [
       ["Is Jobber or Housecall Pro better?", "They cover the same basics. The better one is the one your crew uses easily at the price of the plan that has the features you need. Trial both on real jobs."],
       ["Which is cheaper, Jobber or Housecall Pro?", "It depends on team size, plan and add-ons. In November 2026 Jobber listed one-user plans at $49, $139 and $199 paid monthly. Housecall Pro listed $79 for 1 user, $189 for 5 users and $329 for 8 users. For one person Jobber's entry plan was cheaper. For a team, compare the plans that have the features you need."],
+      ["Does Jobber or Housecall Pro have built-in routing?", "Jobber's own comparison page (October 2026) lists route optimization as built in and says Housecall Pro needs a third-party integration for it. That's a vendor claim; test routing with your real stops during the free trial."],
+      ["Which has better reporting, Jobber or Housecall Pro?", "Jobber has a lead source report that shows leads and first-invoice revenue by marketing channel, and its AI custom report builder is on the Plus plan. Neither knows your ad spend, so cost per job needs a spreadsheet or dashboard you build."],
       ["Can I switch from Jobber to Housecall Pro?", "Yes. Export your customers first and ask the new vendor what they'll import for you, especially job history."],
       ["Does TableTurnerr work with both?", "Yes. We connect to both, so review requests and follow-ups go out when a job is done."],
     ],

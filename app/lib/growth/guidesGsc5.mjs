@@ -481,7 +481,7 @@ export const guidesGsc5 = [
     slug: "jobber-automations",
     path: "/guides/jobber-automations",
     title: "Jobber Automations and Integrations: What Works in 2026",
-    description: "What Jobber automates on its own, what needs Zapier, Make or its app marketplace (Google Sheets, Looker Studio, website forms, LSA) and what to add on top.",
+    description: "What Jobber automates on its own, what needs Zapier, Make or its app marketplace (Google Sheets, website forms, LSA) and what to add on top.",
     h1: "Jobber automations and integrations: what it does and what it doesn't",
     lede: "Jobber automates quote and invoice follow-ups, client reminders and, with its Reviews feature, Google review requests after a job. It connects to Google Local Services Ads, embeds request and booking forms on your website, and links to other tools through its app marketplace, Zapier and Make. Google Sheets works through Zapier or Make; we found no official Jobber connector for Looker Studio.",
     eyebrow: "Jobber", readMinutes: 9, article: { date: DATE },
@@ -515,7 +515,7 @@ export const guidesGsc5 = [
 <li>${J_ZAP_SHEETS()} has ready-made recipes, for example adding a row when a new quote, invoice or client is created in Jobber.</li>
 <li>${J_MAKE()} describes its Jobber app as maintained by Jobber, and mentions syncing invoices, receipts and payments to Google Sheets.</li>
 </ul>
-<p>Keep it simple: one sheet per thing you want to track (new requests, approved quotes, paid invoices), and only the columns you'll actually look at.</p>
+<p>Keep it simple: one sheet per thing you want to track (new requests, approved quotes, paid invoices), and only the columns you'll actually look at. For the full reporting setup (CSV exports, the Report Scheduler app, Looker Studio and the five numbers worth tracking), see <a href="/guides/jobber-marketing-reports">Jobber reports to Google Sheets and Looker Studio</a>.</p>
 
 <h3>Example: log approved quotes to a sheet</h3>
 <ol>
@@ -528,7 +528,7 @@ export const guidesGsc5 = [
 <p>Zapier and Make charge for their own plans based on how many tasks run, so check their pricing before you build a lot of these.</p>
 
 <h2>Jobber to Looker Studio</h2>
-<p>We couldn't find an official Jobber connector for Looker Studio (Google's free dashboard tool) in Jobber's or Google's listings. The common approach is two steps: send Jobber data into Google Sheets with Zapier or Make, then connect that sheet to Looker Studio, which reads Google Sheets directly. Some paid third-party data tools also offer Jobber connections; check what data they pull and what they cost before you sign up. If all you want is a weekly number or two, Jobber's own reports may be enough.</p>
+<p>We couldn't find an official Jobber connector for Looker Studio (Google's free dashboard tool) in Jobber's or Google's listings. The common approach is two steps: send Jobber data into Google Sheets with Zapier or Make, then connect that sheet to Looker Studio, which reads Google Sheets directly. Some paid third-party data tools also offer Jobber connections; check what data they pull and what they cost before you sign up. If all you want is a weekly number or two, Jobber's own reports may be enough. Our <a href="/guides/jobber-marketing-reports">Jobber reporting guide</a> has the step-by-step setup and the five numbers to put on the dashboard.</p>
 
 <h2>Jobber integrations: what connects and how</h2>
 <table>
