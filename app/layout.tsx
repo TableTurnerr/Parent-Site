@@ -1,7 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { SpeedInsights } from "@vercel/speed-insights/next";
-import { Analytics } from "@vercel/analytics/next";
 import AnalyticsProvider from "@/app/components/analytics/AnalyticsProvider";
 import ConsentManager from "@/app/components/analytics/ConsentManager";
 import JsonLd from "@/app/components/site/JsonLd";
@@ -107,8 +105,8 @@ export default function RootLayout({
         {children}
         <AnalyticsProvider />
         <ConsentManager />
-        <SpeedInsights />
-        <Analytics />
+        {/* Visits and page speed: Cloudflare Web Analytics, which Cloudflare adds to every
+            page itself (cookieless). The Vercel scripts were removed with the move off Vercel. */}
       </body>
     </html>
   );
