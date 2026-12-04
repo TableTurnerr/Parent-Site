@@ -74,10 +74,10 @@ export const guides15 = [
 <tr><td>PATLive (live, per minute)</td><td>$189</td><td>$479</td><td>$938</td><td>$4,467</td></tr>
 <tr><td>Smith.ai (per call: 25, 75, 150 calls)</td><td>$300</td><td>$810</td><td>$1,440</td><td>$7,290</td></tr>
 <tr><td>Rosie (AI), with booking and transfers</td><td>$149</td><td>$149</td><td>$149</td><td>$1,788</td></tr>
-<tr><td>TableTurnerr (Growth package)</td><td>{{PRICE:aiAt100}}</td><td>{{PRICE:aiAt300}}</td><td>{{PRICE:aiAt600}}</td><td>6 × {{PRICE:aiAt100}} + 5 × {{PRICE:aiAt300}} + {{PRICE:aiAt600}}</td></tr>
+<tr><td>TableTurnerr (AI answering + CRM)</td><td>{{PRICE:aiAt100}}</td><td>{{PRICE:aiAt300}}</td><td>{{PRICE:aiAt600}}</td><td>6 × {{PRICE:aiAt100}} + 5 × {{PRICE:aiAt300}} + {{PRICE:aiAt600}}</td></tr>
 </table>
 <p>How the harder cells work: MAP at 300 minutes is its $339 plan plus 50 extra minutes at $1.28, a few dollars less than its $179 plan plus 175 minutes at $1.30. Specialty at 600 minutes is the $649 plan plus 100 minutes at $1.34. Smith.ai at 150 calls is the $810 plan plus 60 calls at $10.50. A first-year cell is six times the shoulder price, plus five times the busy price, plus one heat wave: Specialty is $954 + $1,920 + $783. Live figures exclude taxes, after-hours fees and transfer charges, which some services add.</p>
-<p>The honest read: in a quiet month, a low-cost live plan or a self-serve AI tool is cheaper than ours. In a heat wave, the cheapest live services land close to our price, and ours includes the rest of the Growth package, not just answering. The self-serve tools stay cheapest throughout if you're willing to write and tune the script yourself.</p>
+<p>The honest read: in a quiet month, a low-cost live plan or a self-serve AI tool is cheaper than ours. In a heat wave, the cheapest live services land close to our price, and ours also includes the CRM, missed-call text-back and review requests, not just answering. The self-serve tools stay cheapest throughout if you're willing to write and tune the script yourself.</p>
 <h2>The HVAC call mix: what an answering service actually gets</h2>
 <p>Before you price minutes, look at what kind of calls you'd be sending. An HVAC phone carries five kinds, and they behave differently on the bill and in the script:</p>
 <table>
@@ -122,7 +122,7 @@ export const guides15 = [
 </ol>
 <p>For the general picture, see <a href="/guides/answering-service-cost">answering service costs</a> and <a href="/guides/ai-receptionist-cost">AI receptionist costs</a>. To weigh live, AI and text-back side by side, read <a href="/guides/answering-service-for-contractors">answering services for contractors</a>. Plumbers face a similar night problem with different rules: see <a href="/guides/plumbing-answering-service-cost">plumbing answering service costs</a>. Everything we do for heating and cooling companies is on our <a href="/marketing/hvac">HVAC marketing page</a>.</p>
 <h2>What ours costs and does</h2>
-<p>Our <a href="/services/ai-answering-service">AI answering service</a> costs {{PRICE:ai}}. It answers in your company name, takes several calls at once so a heat wave doesn't hit voicemail, picks up when you're already on the phone, and forwards emergencies to your on-call tech by your rules. Routine calls get booked or texted to you. We write the script and tune it, and the price includes the rest of the Growth package: CRM, follow-ups, review requests and your website. Call our demo line at {{DEMO}} and describe a dead AC to it.</p>`,
+<p>Our <a href="/services/ai-answering-service">AI answering service</a> costs {{PRICE:ai}}. It answers in your company name, takes several calls at once so a heat wave doesn't hit voicemail, picks up when you're already on the phone, and forwards emergencies to your on-call tech by your rules. Routine calls get booked or texted to you. We write the script and tune it, and the price includes the CRM, follow-ups on quotes, missed-call text-back and review requests. Call our demo line at {{DEMO}} and describe a dead AC to it.</p>`,
     faq: [
       ["How much does an HVAC answering service cost per month?", "Live plans we checked in November 2026 ranged from about $159 for 100 minutes to $1,499 for 1,000 minutes, or $300 for 30 calls. Self-serve AI tools ran $49 to $299 a month. Your real bill depends on how hard summer and winter hit your phones."],
       ["Do HVAC answering services charge more in summer?", "The rate usually stays the same, but you use more minutes, so overage drives the bill up. Some services also list after-hours or holiday fees. Ask whether you can change plans before the season starts."],
@@ -170,7 +170,7 @@ export const guides15 = [
 <tr><td>${RUBY()} (live)</td><td>$720</td><td>$8,640</td><td>Over $1,725 (extra-minute rate not listed)</td><td>Over $20,700</td></tr>
 <tr><td>${SMITH()} (per call)</td><td>$415</td><td>$4,980</td><td>$1,125</td><td>$13,500</td></tr>
 <tr><td>${GOODCALL()} (AI, per caller)</td><td>$79</td><td>$948</td><td>$129</td><td>$1,548</td></tr>
-<tr><td>TableTurnerr (Growth package)</td><td>{{PRICE:aiAt200}}</td><td>12 × {{PRICE:aiAt200}}</td><td>{{PRICE:aiAt600}}</td><td>12 × {{PRICE:aiAt600}}</td></tr>
+<tr><td>TableTurnerr (AI answering + CRM)</td><td>{{PRICE:aiAt200}}</td><td>12 × {{PRICE:aiAt200}}</td><td>{{PRICE:aiAt600}}</td><td>12 × {{PRICE:aiAt600}}</td></tr>
 </table>
 <p>The math: MAP at 200 minutes is the $179 plan plus 75 minutes at $1.30. At 600 minutes it's the $649 plan plus 100 at $1.28, and Specialty is $649 plus 100 at $1.34. PATLive at 600 is its $759 plan plus 100 at $1.79. Smith.ai at 40 calls is $300 plus 10 calls at $11.50, and at 120 calls it's $810 plus 30 at $10.50. Goodcall counts unique callers, so a customer who calls three times about one leak counts once. Live prices exclude taxes and any after-hours fees. PATLive's plans were checked again on December 3, 2026 for our <a href="/guides/answering-service-cost">general answering service cost guide</a> and hadn't changed.</p>
 <h2>Per minute or per call for emergency plumbing?</h2>
@@ -224,7 +224,7 @@ export const guides15 = [
 </ol>
 <p>More background: <a href="/guides/answering-service-cost">answering service costs</a> and <a href="/guides/ai-receptionist-cost">AI receptionist costs</a>. If you're still deciding between a person, AI or text-back, <a href="/guides/answering-service-for-contractors">answering services for contractors</a> compares them. HVAC shops face the same night problem driven by weather: <a href="/guides/hvac-answering-service-cost">HVAC answering service costs</a>. The rest of what we do for plumbers is on our <a href="/marketing/plumbing">plumbing marketing page</a>.</p>
 <h2>What ours costs</h2>
-<p>Our <a href="/services/ai-answering-service">AI answering service</a> is {{PRICE:ai}}. It answers in your name day and night, takes several calls at once, picks up when you're already on another call, and forwards emergencies to whoever is on call by your rules. Everything else gets booked or texted to you with the address and the problem. It's part of the Growth package, so the CRM, follow-ups, review requests and website come with it. Call our demo line at {{DEMO}} and tell it your basement is flooding.</p>`,
+<p>Our <a href="/services/ai-answering-service">AI answering service</a> is {{PRICE:ai}}. It answers in your name day and night, takes several calls at once, picks up when you're already on another call, and forwards emergencies to whoever is on call by your rules. Everything else gets booked or texted to you with the address and the problem. The CRM, follow-ups and review requests come with it, and the Growth package adds your website and Google profile. Call our demo line at {{DEMO}} and tell it your basement is flooding.</p>`,
     faq: [
       ["How much does a 24/7 plumbing answering service cost?", "On the live plans we checked in November 2026, about $270 to $720 a month for 200 minutes of nights and weekends, and $777 to $938 for 600 minutes on the lower-cost services. Self-serve AI tools ran $49 to $299 a month."],
       ["Is per-call or per-minute better for a plumber?", "Per-call pricing suits long emergency calls; per-minute suits many short routine calls. Check your call log for average length before you choose, and ask how each service rounds call time."],
@@ -280,7 +280,7 @@ export const guides15 = [
 <tr><td>Smith.ai (per call)</td><td>$335</td><td>$4,020</td><td>$915</td><td>$10,980</td></tr>
 <tr><td>Goodcall (AI)</td><td>$79</td><td>$948</td><td>$79</td><td>$948</td></tr>
 <tr><td>Jobber Receptionist (AI)</td><td>$99 + Jobber plan</td><td>$1,188 + Jobber plan</td><td>$99 + Jobber plan</td><td>$1,188 + Jobber plan</td></tr>
-<tr><td>TableTurnerr (Growth package)</td><td>{{PRICE:aiAt100}}</td><td>12 × {{PRICE:aiAt100}}</td><td>{{PRICE:aiAt300}}</td><td>12 × {{PRICE:aiAt300}}</td></tr>
+<tr><td>TableTurnerr (AI answering + CRM)</td><td>{{PRICE:aiAt100}}</td><td>12 × {{PRICE:aiAt100}}</td><td>{{PRICE:aiAt300}}</td><td>12 × {{PRICE:aiAt300}}</td></tr>
 </table>
 <p>How we got them: Specialty at 300 minutes is its $269 plan plus 80 minutes at $1.44. Smith.ai at 33 calls is $300 plus 3 calls at $11.50, and at 100 calls it's the $810 plan plus 10 at $10.50. Goodcall counts unique callers, and 100 fits in its first plan. Short calls are where per-call pricing hurts most: Smith.ai's per-call price on a three-minute call works out to more than $3 a minute. If an outage brings a burst of generator calls, ask each service what that does to the month's bill.</p>
 <h2>What missed calls cost an electrician: a worked example</h2>
@@ -334,7 +334,7 @@ export const guides15 = [
 </ul>
 <p>For the full price picture, read <a href="/guides/answering-service-cost">answering service costs</a> and <a href="/guides/ai-receptionist-cost">AI receptionist costs</a>. To compare a live service, AI and text-back for your shop, see <a href="/guides/answering-service-for-contractors">answering services for contractors</a>. For a trade with the opposite pattern, many small jobs, see <a href="/guides/handyman-answering-service-cost">handyman answering service costs</a>. What we do for electrical contractors is on our <a href="/marketing/electricians">electrician marketing page</a>.</p>
 <h2>What ours costs</h2>
-<p>Our <a href="/services/ai-answering-service">AI answering service</a> is {{PRICE:ai}}. It answers in your company name, takes several calls at once, picks up when you're on another call, collects the quote details above and books the estimate or texts you the summary. Emergencies go to your on-call electrician by your rules. It comes with the rest of the Growth package, including follow-up texts on quotes that go quiet. Call our demo line at {{DEMO}} and ask about an EV charger.</p>`,
+<p>Our <a href="/services/ai-answering-service">AI answering service</a> is {{PRICE:ai}}. It answers in your company name, takes several calls at once, picks up when you're on another call, collects the quote details above and books the estimate or texts you the summary. Emergencies go to your on-call electrician by your rules. It comes with the CRM, including follow-up texts on quotes that go quiet. Call our demo line at {{DEMO}} and ask about an EV charger.</p>`,
     faq: [
       ["How much does an answering service cost for an electrician?", "Live plans we checked in November 2026 cost about $159 to $395 for 100 minutes, or $300 for 30 calls. Self-serve AI tools ran $49 to $299 a month, and Jobber's add-on was $99 plus a Jobber plan."],
       ["Do electricians need a 24/7 answering service?", "Many don't need 24/7 dispatch, because most calls are planned work. What they need is fast answers to quote calls, so buyers don't move on to the next electrician. Emergency forwarding can cover the rare night call."],
@@ -369,7 +369,7 @@ export const guides15 = [
 <tr><td>${SMITH()} (per call)</td><td>$300</td><td>$2,100</td><td>$7,200</td></tr>
 <tr><td>${ROSIE()} (AI)</td><td>$49, or $149 to book and transfer</td><td>$149</td><td>$1,788 on the $149 plan</td></tr>
 <tr><td>${GOODCALL()} (AI, per caller)</td><td>$79</td><td>$129</td><td>$1,048</td></tr>
-<tr><td>TableTurnerr (Growth package)</td><td>{{PRICE:aiAt100}}</td><td>{{PRICE:aiAt1000}}</td><td>10 × {{PRICE:aiAt100}} + 2 × {{PRICE:aiAt1000}}</td></tr>
+<tr><td>TableTurnerr (AI answering + CRM)</td><td>{{PRICE:aiAt100}}</td><td>{{PRICE:aiAt1000}}</td><td>10 × {{PRICE:aiAt100}} + 2 × {{PRICE:aiAt1000}}</td></tr>
 </table>
 <p>How the storm column works: MAP is its $649 plan plus 500 minutes at $1.28. Smith.ai's 300-call plan at $2,100 beats its $810 plan plus 160 extra calls at $10.50. Specialty and PATLive have 1,000-minute plans. Ruby tops out on its page at 500 minutes for $1,725, with no listed rate past that. A first-year cell is ten quiet months plus two storm months: Specialty is $1,590 + $2,398. Live prices exclude taxes and after-hours fees. PATLive's plans were checked again on December 3, 2026 for our <a href="/guides/answering-service-cost">general answering service cost guide</a> and hadn't changed.</p>
 <p>Being straight with you: in a quiet month, a low-cost live plan or a self-serve AI tool costs less than ours. Where ours pulls ahead is the storm month, and because it includes the CRM and follow-ups that turn those calls into inspections.</p>
@@ -439,7 +439,7 @@ export const guides15 = [
 </ol>
 <p>The general versions of this math are in <a href="/guides/answering-service-cost">answering service costs</a> and <a href="/guides/ai-receptionist-cost">AI receptionist costs</a>. For live service vs AI vs text-back across trades, read <a href="/guides/answering-service-for-contractors">answering services for contractors</a>. HVAC owners face the same surge with heat waves: <a href="/guides/hvac-answering-service-cost">HVAC answering service costs</a>. Everything else we do for roofers is on our <a href="/marketing/roofing">roofing marketing page</a>.</p>
 <h2>What ours costs</h2>
-<p>Our <a href="/services/ai-answering-service">AI answering service</a> is {{PRICE:ai}}. It answers every call in your company name, takes several at once so a storm doesn't stack them in voicemail, picks up when you're already on the phone or on a roof, books inspections or texts you the details, and forwards emergencies by your rules. The Growth package also follows up on every inspection that hasn't signed. Call our demo line at {{DEMO}} and report hail damage to it.</p>`,
+<p>Our <a href="/services/ai-answering-service">AI answering service</a> is {{PRICE:ai}}. It answers every call in your company name, takes several at once so a storm doesn't stack them in voicemail, picks up when you're already on the phone or on a roof, books inspections or texts you the details, and forwards emergencies by your rules. The CRM that comes with it also follows up on every inspection that hasn't signed. Call our demo line at {{DEMO}} and report hail damage to it.</p>`,
     faq: [
       ["How much does a roofing answering service cost?", "In November 2026, live plans we checked cost $159 to $300 for a quiet month of about 100 minutes, and roughly $1,199 to $2,100 for a 1,000-minute storm month. Self-serve AI tools stayed between $49 and $299 a month."],
       ["Why does storm season make answering services so expensive for roofers?", "Live services charge per minute or per call, so a month with ten times the calls costs about ten times as much, often at overage rates. AI plans with large minute bundles change much less."],
@@ -474,7 +474,7 @@ export const guides15 = [
 <tr><td>${ROSIE()}</td><td>AI, minute bundle</td><td>$49 (texts a booking link) or $149 (books directly)</td><td>Same</td></tr>
 <tr><td>${GOODCALL()}</td><td>AI, per caller</td><td>$79</td><td>$79</td></tr>
 <tr><td>${JOBBER("Jobber Receptionist")}</td><td>AI add-on</td><td>$99 + Jobber plan</td><td>$99 + Jobber plan</td></tr>
-<tr><td>TableTurnerr (Growth package)</td><td>AI, set up for you</td><td>{{PRICE:aiAt100}}</td><td>{{PRICE:aiAt200}}</td></tr>
+<tr><td>TableTurnerr (AI answering + CRM)</td><td>AI, set up for you</td><td>{{PRICE:aiAt100}}</td><td>{{PRICE:aiAt200}}</td></tr>
 </table>
 <p>The math: MAP at 200 minutes is its $179 plan plus 75 minutes at $1.30. Smith.ai at 40 calls is $300 plus 10 at $11.50, and at 80 calls its $810 plan is cheaper than $300 plus 50 extra calls. Pay-as-you-go live plans look cheap at $49 a month, but PATLive charges $2.99 a minute on top and MAP $1.37, so they only win if you send very few calls.</p>
 <h2>Handyman calls: many, short and all different</h2>
@@ -483,7 +483,7 @@ export const guides15 = [
 <p>Two kinds of callers deserve special handling. Real estate agents and property managers call with punch lists before a closing or a move-in, on a deadline, and they come back with more work if you're reliable. Tell the service to flag them for a fast callback instead of the next open slot. And past customers calling with a new list are your best calls of the week, so they should never sit behind a stranger's TV-mount question. Busy stretches tend to follow the calendar, such as spring to-do lists and the weeks before holiday guests arrive, so check your own call log for when your phone peaks.</p>
 <h2>The break-even math on a $300 job</h2>
 <p>Fixr's handyman guide puts ${FIXR_HANDY("the average job at about $300")}, mostly $150 to $600, with $130 the most common minimum charge (updated January 2025). That's the number to divide by.</p>
-<p>The formula: monthly cost, divided by what you keep from an average job. Example numbers, labeled as examples: if you keep about $150 of a $300 job after materials, gas and time, a $49 tool pays for itself with one saved job a month. A $349 live plan needs a little over two. Run the same division on our {{PRICE:aiAt100}} to see how many saved jobs it takes for you, and remember that our price is the whole Growth package, including your website, review requests and follow-ups, not answering alone.</p>
+<p>The formula: monthly cost, divided by what you keep from an average job. Example numbers, labeled as examples: if you keep about $150 of a $300 job after materials, gas and time, a $49 tool pays for itself with one saved job a month. A $349 live plan needs a little over two. Run the same division on our {{PRICE:aiAt100}} to see how many saved jobs it takes for you, and remember that our price also covers the CRM, review requests and follow-ups, not answering alone.</p>
 <p>Look at the job mix too. If you take a lot of $130 minimum-charge calls, each saved call is worth less. If one call usually becomes a half-day list, it's worth more. Our <a href="/tools/missed-call-calculator">missed call calculator</a> does the division for you.</p>
 <h2>What the answering service must handle</h2>
 <ul>
