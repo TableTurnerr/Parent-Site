@@ -266,7 +266,7 @@ export const guides6 = [
 <h2>6. Put the link everywhere</h2>
 <p>Website button, Google profile, missed-call text, email signature and invoices. Here's <a href="/guides/book-online-button-on-google">how to add it to Google</a>.</p>
 <h2>Which software?</h2>
-<p>If you use Jobber or Housecall Pro, look at theirs first, since it sees your crews. If your visits are estimates and you want booking tied to follow-up, a CRM booking page works well. That's <a href="/services/online-booking">what we set up</a>.</p>`,
+<p>If you use Jobber or Housecall Pro, look at theirs first, since it sees your crews (here's <a href="/guides/jobber-website-integration">how to put Jobber's booking form on your website</a>). If your visits are estimates and you want booking tied to follow-up, a CRM booking page works well. That's <a href="/services/online-booking">what we set up</a>.</p>`,
     faq: [
       ["Should a plumber offer online booking?", "Yes for estimates, water heaters, drain cleaning and other predictable visits. Keep a phone number at the top for leaks and emergencies."],
       ["How do I stop people booking too far away?", "Ask for the address or zip code first, say which towns you serve, and confirm anything outside your area before it counts."],

@@ -663,6 +663,20 @@
 .growth-prose ol.remind-year-touches li { margin: 0; padding: 0.5rem 0.7rem; border-left: 3px solid var(--color-primary); border-radius: 0 0.5rem 0.5rem 0; background: var(--color-primary-soft); color: var(--color-ink); font-size: 0.85rem; }
 .growth-prose ol.remind-year-touches strong { display: block; color: var(--color-primary); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; }
 .growth-prose .remind-year-note { margin: 0.9rem 0 0; color: var(--color-muted); font-size: 0.85rem; line-height: 1.5; }
+
+/* Lead path on /guides/jobber-website-integration: 6 steps from search to Google review, Jobber steps vs leak points. */
+.growth-prose .jw-path { padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .jw-path-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose ol.jw-path-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.5rem; margin: 0; padding: 0; list-style: none; counter-reset: jw; }
+.growth-prose ol.jw-path-steps li { position: relative; margin: 0; padding: 0.65rem 0.75rem 0.7rem; border: 1px solid var(--color-line); border-radius: 0.6rem; background: var(--color-bg, transparent); color: var(--color-ink-soft); font-size: 0.82rem; line-height: 1.4; counter-increment: jw; }
+.growth-prose ol.jw-path-steps li strong { display: block; margin-bottom: 0.2rem; color: var(--color-ink); font-size: 0.86rem; }
+.growth-prose ol.jw-path-steps li strong::before { content: counter(jw) ". "; color: var(--color-primary); }
+.growth-prose ol.jw-path-steps li.is-jobber { border-color: transparent; background: color-mix(in oklab, #22c55e 22%, var(--color-surface)); }
+.growth-prose ol.jw-path-steps li.is-risk { border: 2px dashed #ea580c; background: color-mix(in oklab, #f97316 14%, var(--color-surface)); }
+.growth-prose .jw-path-key { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.82rem; }
+.growth-prose .jw-path-dot { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 0.25rem; vertical-align: -0.1rem; }
+.growth-prose .jw-path-dot.is-jobber { background: color-mix(in oklab, #22c55e 45%, var(--color-surface)); }
+.growth-prose .jw-path-dot.is-risk { border: 2px dashed #ea580c; margin-left: 0.6rem; }
 @media (min-width: 700px) { .growth-prose ol.remind-year-months { grid-template-columns: repeat(12, minmax(0, 1fr)); } .growth-prose ol.remind-year-touches { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 
 /* Plan x routes price grid on /guides/gorilladesk-reviews: cell shade grows with the monthly price (--h). */

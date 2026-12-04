@@ -345,7 +345,7 @@ export const guides5 = [
   {
     slug: "ai-receptionist-for-contractors",
     path: "/guides/ai-receptionist-for-contractors",
-    title: "AI Receptionist for Contractors: Cost, Pros and Cons",
+    title: "AI Receptionist for Contractors (2026): Cost, Pros & Cons",
     description: "What an AI receptionist does for plumbers, HVAC and other contractors, what it costs, where it goes wrong and how it compares with text-back.",
     h1: "AI receptionist for contractors: what it does, costs and gets wrong",
     lede: "An AI receptionist picks up when you can't, asks what's wrong, and books or passes on the job. Here's what it costs, where it helps, where it doesn't, and how to test one before your customers do.",
