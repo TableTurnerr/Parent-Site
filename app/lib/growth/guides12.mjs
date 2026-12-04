@@ -5,6 +5,12 @@
 // BrightLocal, web.dev, Google Search Console help, USD CPIL) unless the text says otherwise. Speed-to-lead studies are
 // the same ones cited in guides10.mjs. Re-check dated figures when updating. TableTurnerr prices are never typed here:
 // {{PRICE:<key>}} and {{DEMO}} tokens are filled from app/lib/pricing.ts.
+// 2026-12-03 upgrade of how-much-does-a-website-cost from Search Console (Dec 1-3, 2026: 539 impressions, avg position
+// 65.9, 0 clicks): how much does a website cost 84, ... per month 28, website cost 17, average website cost 14, how much
+// for a website 14, how much is a website 12, cost of a website 10, ... to have a web page 10, professional website cost
+// 7, website pricing 7, ... per year 4, roofing/contractor/plumber website cost 5/3/3. Added the average-cost table,
+// per-year and small-business answers, and a by-trade block. No new outside figures: the yearly math reuses the
+// figures above (Squarespace, Durable, Hostinger, Google Workspace, Domain Name Wire, Clutch, Hook, NiceJob, WebFX).
 const DATE = "2026-11-27";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 const WIX = (t = "Wix") => A("https://www.wix.com/blog/how-much-is-a-wix-website", t);
@@ -37,15 +43,28 @@ export const guides12 = [
   {
     slug: "how-much-does-a-website-cost",
     path: "/guides/how-much-does-a-website-cost",
-    title: "How Much Does a Website Cost? 2026 Prices and Packages",
-    description: "How much does a website cost? Builders run $12 to $49 a month, freelancers a few hundred dollars, agencies $3,000+. Package prices and monthly costs compared.",
-    h1: "How much does a website cost in 2026? Prices per month and package prices",
+    title: "How Much Does a Website Cost? 2026 Prices Per Month & Year",
+    description: "How much does a website cost? Builders run $12 to $49 a month, freelancers a few hundred dollars, agencies $3,000+. Average costs per month and per year.",
+    h1: "How much does a website cost? 2026 prices per month, per year and by package",
     lede: "A small-business website costs about $12 to $49 a month on an AI or DIY builder, a few hundred dollars one time from a marketplace freelancer, usually $3,000 and up from an agency, or about $99 to several hundred dollars a month for a done-for-you package with hosting and edits included. Those are real prices checked in November 2026. Here's what each route includes, what it costs per month after launch, and which one fits a local service business.",
-    eyebrow: "Website costs", readMinutes: 9, article: { date: DATE, updated: "2026-11-30" },
+    eyebrow: "Website costs", readMinutes: 11, article: { date: DATE, updated: "2026-12-03" },
     ctaTitle: "Want a website that brings in customers?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> an AI or DIY builder plan costs about $12 to $50 a month. A basic freelancer site from a marketplace is usually a few hundred dollars one time, and an agency build is a few thousand dollars and up. Done-for-you monthly plans that include hosting and edits started around $99 a month in our checks. The cheapest site isn't the best deal if nobody finds it, so price the work that brings customers, not just the pages.</p></div>
-<h2>The four ways to get a website, with real prices</h2>
+<h2>Average website cost: the quick answer</h2>
+<p>There's no single average price for a website, because a $12 builder plan and a $20,000 custom build are both "a website." What you can compare is what each route costs to build and what it costs to keep running for a year. These totals use the prices sourced further down the page, checked in November 2026.</p>
+<table>
+<thead><tr><th>Route</th><th>To build</th><th>Per year after that</th><th>How we got the yearly number</th></tr></thead>
+<tbody>
+<tr><td>DIY or AI builder</td><td>$0 (your time)</td><td>About $240 to $680</td><td>$12 to $49 a month for the plan ($144 to $588 a year), plus one email seat ($84) and a .com renewal (about $11)</td></tr>
+<tr><td>Marketplace freelancer</td><td>About $150 to $500</td><td>About $500 in our example</td><td>Example: $25 a month hosting plus 4 paid edits at $50. Your freelancer's rates will differ.</td></tr>
+<tr><td>Small agency (template build)</td><td>About $3,000 to $5,000</td><td>About $420 to $1,200</td><td>A care plan at $35 to $100 a month, the small-business range WebFX lists</td></tr>
+<tr><td>Custom agency build</td><td>$10,000 and up</td><td>About $600 to $6,000</td><td>Maintenance at $50 to $500 a month, GoDaddy's range for small and medium business sites</td></tr>
+<tr><td>Done-for-you monthly</td><td>$0 to a setup fee</td><td>About $1,190 and up</td><td>NiceJob's $99 a month is $1,188 a year, plus $199 setup in year one</td></tr>
+</tbody>
+</table>
+<p>So how much is a website for most local service businesses? Usually somewhere between a few hundred dollars a year (a builder you run yourself) and $3,000 to $5,000 up front plus about $1,000 a year (a small agency). Custom builds over $10,000 are mostly for larger companies: ${CLUTCH()} says agencies charge $2,000 to $100,000, and most projects reviewed on its site cost under $10,000.</p>
+<h2>Website pricing: the four ways to get a site, with real prices</h2>
 <p>All prices below were read on the source pages in November 2026. Vendors change prices often, so check before you buy.</p>
 <table>
 <thead><tr><th>Route</th><th>What it costs</th><th>Where the number comes from</th></tr></thead>
@@ -56,7 +75,8 @@ export const guides12 = [
 <tr><td>Done-for-you monthly</td><td>About $99 to several hundred dollars a month</td><td>${NICEJOB()}: $99 a month plus $199 setup. Ours: {{PRICE:planStarter}}, with marketing work included.</td></tr>
 </tbody>
 </table>
-<p>Running a contracting business with several services and towns? Our <a href="/guides/contractor-website-cost">contractor website cost guide</a> covers trade-specific build prices for plumbing and HVAC sites.</p>
+<h2>How much does a professional website cost?</h2>
+<p>If "professional" means someone else designs and writes it, plan on about $3,000 to $5,000 for a basic template build for a home-service company, per ${HOOK()}, or a done-for-you monthly plan from about $99 a month. A marketplace freelancer can make a professional-looking site for a few hundred dollars, but it usually comes without page writing, local SEO or anyone to update it. What you're paying extra for is planning, writing and upkeep, not the design itself.</p>
 <h2>Side by side: what you get for the money</h2>
 <table>
 <thead><tr><th></th><th>AI/DIY builder</th><th>Marketplace freelancer</th><th>Agency</th><th>Done-for-you monthly</th></tr></thead>
@@ -70,17 +90,30 @@ export const guides12 = [
 </tbody>
 </table>
 <h2>How much does a website cost per month?</h2>
-<p>After launch, every website has a monthly cost, even the "one-time" ones. Here's what you keep paying on each route:</p>
-<table>
-<thead><tr><th>Route</th><th>Typical monthly cost</th><th>What it covers</th></tr></thead>
-<tbody>
-<tr><td>AI or DIY builder</td><td>About $12 to $49</td><td>The builder plan and hosting. Email at your domain and paid apps are extra.</td></tr>
-<tr><td>Freelancer-built site</td><td>Hosting, plus whatever each edit costs</td><td>Usually only hosting. Changes are billed one at a time.</td></tr>
-<tr><td>Agency-built site</td><td>A care plan, often around $100 a month or more</td><td>Hosting, updates and a set amount of edits, depending on the plan.</td></tr>
-<tr><td>Done-for-you monthly package</td><td>About $99 to several hundred dollars</td><td>Design, hosting and edits in one fee. Some include marketing work.</td></tr>
-</tbody>
-</table>
-<p>On top of any route: a domain (the .com wholesale price is $10.97 a year, per ${DNW()}) and email at your domain (${GWS()} Business Starter was $7 per user a month on an annual plan). The agency care-plan figure is an example used in our three-year math below, not a quote. More detail in <a href="/guides/website-maintenance-cost">how much website maintenance costs</a>.</p>
+<p>About $12 to $49 a month on a builder plan, about $35 to $100 a month for an agency care plan on a small site (WebFX's range), or about $99 a month and up for a done-for-you package with hosting and edits. Every site has a monthly cost after launch, even a "one-time" build, because hosting, a domain and email at your domain keep billing. For every line item, see <a href="/guides/website-cost-per-month">the full monthly cost breakdown</a>.</p>
+<h2>How much does a website cost per year?</h2>
+<p>Take the monthly cost, multiply by 12, then add the yearly items: a domain renewal and email seats. In year one, add any build or setup fee.</p>
+<div class="callout"><p><strong>Yearly cost = (monthly plan x 12) + domain + (email seats x $84) + build or setup fee in year one</strong></p>
+<ul>
+<li><strong>Builder, run yourself:</strong> Wix Core at $29 x 12 = $348, plus one ${GWS("Google Workspace")} seat at $7 x 12 = $84, plus a .com at about $11 = <strong>about $443 a year</strong>.</li>
+<li><strong>Small agency build:</strong> a $4,000 build (example inside Hook's $3,000 to $5,000 range) plus a $75 a month care plan (example inside WebFX's range) = $4,900 in year one, then <strong>$900 a year</strong> plus domain and email.</li>
+<li><strong>Done-for-you monthly:</strong> $99 x 12 = $1,188, plus $199 setup = <strong>$1,387 in year one</strong> at NiceJob's prices, with hosting and edits included.</li>
+</ul></div>
+<p>The .com figure is the registry's wholesale price of $10.97 a year, per ${DNW()}. Retail renewals are often higher. More on what upkeep includes in <a href="/guides/website-maintenance-cost">how much website maintenance costs</a>.</p>
+<h2>How much should a website cost for a small business?</h2>
+<p>Enough that the site can bring in more profit than it costs, and no more. For a local service business that means a few hundred dollars a year if you're new or busy with referrals, and roughly $1,000 to $5,000 in year one if you want new customers from Google, because that's what it takes to get service and town pages written and kept current. Check it with your own numbers:</p>
+<div class="callout"><p><strong>Jobs a year to pay for the site = yearly website cost ÷ profit on one typical job</strong></p>
+<p>Say your site costs $1,400 in year one and you make $350 profit on a typical job. $1,400 ÷ $350 = 4 jobs a year. If the site brings in more than 4 jobs you wouldn't have gotten anyway, it paid for itself. The $350 is an example, so use your own.</p></div>
+<h2>Website cost by trade</h2>
+<p>Trades need different pages (emergency service, financing, storm work), so we priced them separately:</p>
+<ul>
+<li><a href="/guides/contractor-website-cost">Contractor website cost</a>, for general and multi-trade companies</li>
+<li><a href="/guides/plumber-website-cost">Plumber website cost</a></li>
+<li><a href="/guides/roofing-website-cost">Roofing website cost</a></li>
+<li><a href="/guides/hvac-website-cost">HVAC website cost</a></li>
+<li><a href="/guides/electrician-website-cost">Electrician website cost</a></li>
+<li><a href="/guides/landscaping-website-cost">Landscaping website cost</a></li>
+</ul>
 <h2>Website package prices: what's usually included</h2>
 <p>Most website companies sell packages instead of pricing page by page. When you compare website package pricing, line up what's actually in each one:</p>
 <table>
@@ -95,17 +128,16 @@ export const guides12 = [
 <tr><td>Who owns the site and domain</td><td>What happens if you cancel</td></tr>
 </tbody>
 </table>
-<p>For contractor website packages by trade, see the <a href="/guides/contractor-website-cost">contractor website cost guide</a> and trade pages like <a href="/guides/handyman-website-cost">handyman website cost</a>. For examples of what a good trade site looks like, see <a href="/guides/best-plumbing-websites">the best plumbing websites</a>.</p>
+<p>For a small-job trade, see <a href="/guides/handyman-website-cost">handyman website cost</a>. For what a good trade site looks like, see <a href="/guides/best-plumbing-websites">the best plumbing websites</a>.</p>
 <h2>The costs nobody puts in the quote</h2>
 <ul>
-<li><strong>Domain.</strong> The registry's wholesale price for a .com rose to $10.97 a year on November 1, 2026, according to ${DNW()}, so no retailer can sell it for less over time. Builders often give a free first year, then renew at their own rate. ${SQSP()} says this on its own pricing page.</li>
+<li><strong>Domain.</strong> The .com wholesale price rose to $10.97 a year on November 1, 2026, so no retailer can sell it for less over time. Builders often give a free first year, then renew at their own rate, as ${SQSP()} says on its pricing page.</li>
 <li><strong>Intro pricing.</strong> Hostinger's $1.99 a month means paying $95.52 up front for four years, and the renewal is $10.99 a month. Read the renewal line, not the headline.</li>
-<li><strong>Email at your domain.</strong> ${GWS()} Business Starter was $7 per user per month on an annual plan. Three people is $21 a month that never shows up in a website quote.</li>
+<li><strong>Email at your domain.</strong> At $7 per user a month, three people is $21 a month that never shows up in a website quote.</li>
 <li><strong>Edits.</strong> A freelancer who built your site for $300 may charge for every change after launch. New photos, a price change and a holiday banner add up.</li>
 <li><strong>Apps and plugins.</strong> Booking widgets, review displays, chat and forms with file upload are often paid add-ons on builders and WordPress.</li>
 <li><strong>SSL.</strong> A basic security certificate should cost nothing. ${LE()} issues them free, so don't pay extra for the standard one.</li>
 </ul>
-<p>For the full monthly picture, see <a href="/guides/website-maintenance-cost">how much website maintenance costs</a>.</p>
 <h2>Three-year math for a small service business</h2>
 <p>Example numbers, not quotes. Your own will differ, but this shows how the routes compare over time.</p>
 <table>
@@ -136,15 +168,16 @@ export const guides12 = [
 <h2>What ours costs</h2>
 <p>Our <a href="/services/contractor-websites">website service</a> costs {{PRICE:website}}. That package also includes review requests, AI review replies and missed-call text-back. If you want every form lead texted back instantly and followed up, that's the CRM in our Growth package, which costs {{PRICE:crm}}. New service-and-town pages each month and AI search work are in our Complete package. All plans are on the <a href="/pricing">pricing page</a>.</p>`,
     faq: [
-      ["How much does a website cost for a small business?", "In November 2026, builder plans cost about $12 to $49 a month, basic marketplace freelancer sites a few hundred dollars, and agency builds usually $3,000 and up. Done-for-you monthly plans started around $99 a month."],
+      ["How much does a website cost?", "In November 2026, builder plans cost about $12 to $49 a month, basic marketplace freelancer sites a few hundred dollars, and agency builds usually $3,000 and up. Done-for-you monthly plans started around $99 a month."],
+      ["What is the average cost of a website?", "There's no single average. A builder you run yourself costs about $240 to $680 a year with email and a domain. A small agency template build is about $3,000 to $5,000 plus roughly $420 to $1,200 a year for upkeep. Custom builds start around $10,000."],
+      ["How much does a website cost per year?", "Multiply the monthly cost by 12 and add a domain renewal and email seats. A Wix Core site with one Google Workspace seat and a .com comes to about $443 a year. A $99 a month done-for-you plan is $1,188 a year, plus any setup fee in year one."],
+      ["How much should a website cost for a small business?", "Enough that it brings in more profit than it costs. Divide the yearly cost by the profit on one typical job: a $1,400 site and $350 profit per job means it needs 4 extra jobs a year to pay for itself."],
       ["Is an AI website builder good enough?", "For a brand-new or referral-only business, often yes. It gets you a decent-looking site fast. You still have to write service pages, add real photos, keep it updated and follow up on leads yourself."],
       ["Why do agencies charge so much more than freelancers?", "Agencies usually include planning, copywriting, custom design and project management. Clutch reports US agencies commonly charge $100 to $149 an hour. Whether it's worth it depends on what the site has to do."],
       ["What are the hidden costs of a website?", "Domain renewals, email at your domain, paid apps and plugins, edits after launch and renewal prices that are higher than the intro rate. A basic SSL certificate should be free."],
       ["Should I pay monthly or one time for a website?", "One time is cheaper if you'll maintain it yourself and don't need it to bring new customers. Monthly makes sense when someone else keeps it updated and adds pages that help you rank."],
       ["Do I own my website if I pay monthly?", "It depends on the company, so ask before you sign. At minimum you should own your domain. With us: if you cancel, you can buy your website for a one-time fee. Our CRM, backend and automations stay with us."],
-      ["How much does a website cost per month?", "About $12 to $49 a month on a builder plan, or about $99 to several hundred dollars a month for a done-for-you package with hosting and edits, based on prices checked in November 2026. Add a domain and email at your domain on any route."],
-      ["What should a website package include?", "Enough pages for each main service and town, hosting, edits after launch, someone to write the pages, basic local SEO, a way to follow up on form leads quickly, and clear terms on who owns the site and domain."],
-    ],
+      ["How much does a website cost per month?", "About $12 to $49 a month on a builder plan, or about $99 to several hundred dollars a month for a done-for-you package with hosting and edits, based on prices checked in November 2026. Add a domain and email at your domain on any route."],    ],
   },
 
   {
