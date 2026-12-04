@@ -10,7 +10,40 @@
 // or feature claims here. TableTurnerr prices only via {{PRICE:<key>}}.
 // 2026-12-01: eight more trades (fence, tree, remodeling, pressure washing, holiday lighting, painting, decks, concrete).
 // All but holiday lighting now have a <trade>-answering-service-cost guide (guidesTr1-3); `cost` stays optional and falls back to /guides/answering-service-cost.
+import { CRM_TRADE_TOOLS } from "./guidesCrm.mjs";
+
 const DATE = "2026-11-30";
+// 2026-12-04 (owner: pages must be genuinely trade-specific): each page now names the job software its trade runs,
+// from the researched lists in guidesCrm.mjs, and explains how answered calls should land in it.
+/** Job, dispatch and CRM software (not drawing or measuring tools) worth asking an answering service about. */
+const JOB_SOFTWARE = new Set(["Jobber", "Housecall Pro", "ServiceTitan", "Workiz", "Service Fusion", "FieldEdge", "Successware", "FieldPulse", "JobNimbus", "AccuLynx", "Roofr", "Leap", "Buildertrend", "JobTread", "Projul", "Houzz Pro", "ArboStar", "SingleOps", "Arborgold", "LMN", "Aspire", "RealGreen (by WorkWave)", "RealGreen", "Service Autopilot", "FieldRoutes", "PestPac by WorkWave", "PestPac", "GorillaDesk", "Briostack", "Pocomos", "ZenMaid", "Launch27", "BookingKoala", "Swept (janitorial)", "Swept", "ResponsiBid", "QuoteIQ", "DripJobs", "PaintScout", "Markate", "Joist"]);
+/** Answering-guide key -> CRM guide key, plus plumbing (its CRM guide lives in guides5.mjs). */
+const CRM_KEY = { "cleaning-businesses": "cleaning-business" };
+const PLUMBING_TOOLS = [
+  ["ServiceTitan", "", "", "https://www.servicetitan.com/industries/plumbing-software"],
+  ["Housecall Pro", "", "", "https://www.housecallpro.com/industries/plumbing-software/"],
+  ["Jobber", "", "", "https://www.getjobber.com/industries/plumbing-software/"],
+];
+const jobTools = (t) => (t.key === "plumbers" ? PLUMBING_TOOLS : CRM_TRADE_TOOLS[CRM_KEY[t.key] ?? t.key] ?? [])
+  .filter(([n]) => JOB_SOFTWARE.has(n)).slice(0, 4);
+const list = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ") + " or " + xs[xs.length - 1];
+
+const SOFTWARE = (t) => {
+  const tools = jobTools(t);
+  if (!tools.length) return "";
+  const names = tools.map(([n, , , u]) => `<a href="${u}" rel="noopener">${n.replace(/ \(.*\)$/, "")}</a>`);
+  const crmPage = CRM_KEY[t.key] ?? t.key;
+  const others = tools.map(([n]) => n.replace(/ \(.*\)$/, "")).filter((n) => n !== "Jobber" && n !== "Housecall Pro");
+  return `
+<h2>Getting answered calls into the software ${t.plural} run</h2>
+<p>Most ${t.plural} already run the work in a job app such as ${list(names)}. An answering service is only as useful as what reaches that app. Before you choose one, ask a plain question: when the AI books a call, does a customer and a job appear in your software, or do you get a text you have to retype at night?</p>
+<ul>
+<li><strong>Best:</strong> the caller's name, number, address and the job details land in your job app as a new customer or request.</li>
+<li><strong>Fine for a small crew:</strong> a clear text or email summary you can turn into a job in a minute.</li>
+<li><strong>Not good enough:</strong> a recording you have to listen to, or a dashboard you have to log in to.</li>
+</ul>
+<p>Ours connects to <a href="/integrations/jobber">Jobber</a> directly and to <a href="/integrations/housecall-pro">Housecall Pro</a> on its plan that allows integrations${others.length ? `. Tools like ${list(others)} connect through Zapier or Make where the software allows it` : ", and to most other job software through Zapier or Make"}. If you run none of them, the CRM we set up keeps the customer list for you. Which software fits which size of ${t.single}: <a href="/guides/best-crm-for-${crmPage}">the best CRM for ${t.plural}</a>.</p>`;
+};
 const PILLAR = "how-to-test-an-ai-answering-service-free";
 
 const CHOICE = (t) => `
@@ -30,7 +63,6 @@ const OURS = (t) => `
 <li>It picks up when you're already on another call.</li>
 <li>Urgent calls go to you or your on-call tech, by your rules. Routine calls get booked or noted.</li>
 <li>You get a text summary after each call.</li>
-<li>It connects to <a href="/integrations/jobber">Jobber</a> directly, to <a href="/integrations/housecall-pro">Housecall Pro</a> on its plan that allows integrations, and to most other job software through Zapier or Make.</li>
 </ul>
 <p>It costs {{PRICE:ai}}. See <a href="/services/ai-answering-service">how our AI answering service works</a>${t.combo ? `, or the <a href="/marketing/${t.trade}/ai-answering-service">AI answering plan for ${t.plural}</a>` : ""}.</p>`;
 
@@ -70,6 +102,7 @@ ${t.tests.map(([say, good]) => `<li><strong>Say: ${say}</strong> A good answer: 
 <p>Afterwards, check what reached you: was there a text summary, with the caller's name, number, address and what they need? If you had to call the customer back to ask the basics, the service didn't do its job. The full checklist, for any trade, is in <a href="/guides/${PILLAR}">how to test an AI answering service for free</a>.</p>
 <h2>What to look for in an AI answering service for ${t.plural}</h2>
 ${t.musts.map(([h, p]) => `<h3>${h}</h3>\n<p>${p}</p>`).join("\n")}
+${SOFTWARE(t)}
 ${CHOICE(t)}
 <h2>Red flags</h2>
 <ul>
