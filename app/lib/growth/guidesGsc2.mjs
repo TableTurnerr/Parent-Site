@@ -478,7 +478,7 @@ ${TRADE_CLOSE({ plural: "painting companies", single: "painting", marketing: "/m
   {
     slug: "cant-see-google-reviews",
     path: "/guides/cant-see-google-reviews",
-    title: "Why Can't I See Google Reviews? Causes and Quick Fixes",
+    title: "Why Can't I See Google Reviews Anymore? Causes and Fixes",
     description: "Can't see Google reviews, or the newest ones? Why reviews vanish on mobile or in the browser, how to sort by newest, and when it's Google's side, not yours.",
     h1: "Why can't I see Google reviews? Causes and quick fixes",
     lede: "If you can't see Google reviews, the cause is usually on your end: you're signed out, a browser extension or network is triggering a \"limited view\", the app is out of date, or the reviews are sorted by \"Most relevant\" so new ones are buried. Sometimes it's the business: Google can turn off reviews for a profile for a while. Sign in, sort by Newest, and try another device to find out which.",

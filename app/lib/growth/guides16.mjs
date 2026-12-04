@@ -23,7 +23,7 @@ export const guides16 = [
   {
     slug: "garage-door-answering-service-cost",
     path: "/guides/garage-door-answering-service-cost",
-    title: "How Much Does a Garage Door Answering Service Cost? (2026)",
+    title: "Garage Door Answering Service: Cost, Live vs AI (2026)",
     description: "Garage door answering service prices, checked November 2026: live per-minute and per-call plans vs AI, the math at 200 minutes, and stuck-door triage rules.",
     h1: "How much does an answering service cost a garage door company?",
     lede: "Garage door calls are short, urgent and easy to lose to the next listing. Here's what live and AI answering cost for that kind of call, with prices checked in November 2026 and the math for a typical shop.",

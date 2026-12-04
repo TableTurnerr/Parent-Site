@@ -83,7 +83,7 @@ export const guidesGsc4 = [
   {
     slug: "tree-service-seo",
     path: "/guides/tree-service-seo",
-    title: "Tree Service SEO Company: What It Should Do and Cost",
+    title: "Tree Service SEO: What a Good SEO Company Does and Costs",
     description: "What a tree service SEO company should do: storm and removal pages, town pages, photos and reviews. Real agency prices, red flags and DIY steps.",
     h1: "Tree service SEO: what a good SEO company does, and what it costs",
     lede: "A tree service SEO company should get you into the Google Maps results for tree removal, trimming and emergency storm work in the towns you serve, and make sure those searches turn into answered calls. Home-service SEO usually runs $1,000 to $3,500 a month at an agency, per Hook Agency's 2026 guide. Here's the work that matters, what prices look like, the red flags, and what you can do yourself.",
