@@ -68,6 +68,7 @@ export const guides11 = [
 <tr><td>Weave</td><td>Practice communications</td><td>Dental, vet, optometry</td><td>Practice software</td><td>Published: from $199/mo</td></tr>
 </tbody>
 </table>
+<p>Want the full cost picture, with setup fees, annual terms and a cost-per-review worked example? See ${A("/guides/review-management-cost", "how much review management costs")}.</p>
 <h2>Each option, and who it fits</h2>
 <h3>1. TableTurnerr</h3>
 <p>Our service. We send the review requests, write replies with AI, run missed-call text-back, ship NFC review cards and send a monthly report. It costs {{PRICE:reviews}}. Jobber is an official integration, Housecall Pro connects on its premium plan, and other software connects through Zapier or Make. The trade-off: it's a service, so you get less hands-on control than a self-serve dashboard. <strong>Best for:</strong> owner-operators who know they should ask for reviews but never get to it.</p>
