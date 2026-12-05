@@ -103,6 +103,7 @@ export const guideTopics = {
   'contractor-website-cost': ['seo', 'maps'],
   // Added 2026-11-27 (content expansion).
   'best-review-management-software-for-contractors': ['reviews'],
+  'review-management-cost': ['reviews'],
   'review-software-by-trade': ['reviews', 'trades'],
   'how-to-respond-to-negative-google-reviews': ['reviews'],
   'how-to-remove-fake-google-reviews': ['reviews'],

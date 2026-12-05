@@ -1023,6 +1023,27 @@
 .growth-prose .jst-keep { color: var(--color-ink-soft); font-size: 0.82rem; }
 .growth-prose .jst-rule { color: var(--color-muted); font-size: 0.72rem; }
 
+/* Plumbing review request clock on /guides/plumbing-review-management (.prr-*). */
+.growth-prose .prr-clock { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .prr-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .prr-rows { display: grid; gap: 0.45rem; }
+.growth-prose .prr-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.55rem 0.75rem; border: 1px solid var(--color-line); border-radius: 0.55rem; }
+.growth-prose .prr-job { color: var(--color-ink-soft); font-size: 0.9rem; }
+.growth-prose .prr-send { padding: 0.2rem 0.6rem; border-radius: 999px; color: #fff; font-size: 0.78rem; font-weight: 700; white-space: nowrap; }
+.growth-prose .prr-now { background: #16a34a; }
+.growth-prose .prr-hold { background: #2563eb; }
+.growth-prose .prr-late { background: #7c3aed; }
+.growth-prose .prr-who { background: #b45309; }
+.growth-prose .prr-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+
+/* Review management cost bars on /guides/review-management-cost (.rmc-*). */
+.growth-prose .rmc-chart { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .rmc-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .rmc-row { display: grid; grid-template-columns: minmax(8rem, 12rem) 1fr; align-items: center; gap: 0.6rem; margin: 0.4rem 0; font-size: 0.85rem; color: var(--color-ink-soft); }
+.growth-prose .rmc-bar { display: flex; align-items: center; height: 1.6rem; padding: 0 0.5rem; border-radius: 0.4rem; background: #0ea5e9; color: #fff; font-size: 0.78rem; font-weight: 700; white-space: nowrap; min-width: 3.2rem; }
+.growth-prose .rmc-bar.rmc-alt { background: #f59e0b; }
+.growth-prose .rmc-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+
 /* ServiceTrade money loop on /guides/servicetrade-reviews (.stx-*). */
 .growth-prose .stx-loop { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
 .growth-prose .stx-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
