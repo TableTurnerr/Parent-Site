@@ -49,6 +49,8 @@ const SNIPPET = (t = "Google's review snippet documentation") => A("https://deve
 const REPORT = (t = "report it to Google") => A("https://support.google.com/business/answer/4596773", t);
 const LSA = (t = "Reviews and ratings on Local Services Ads") => A("https://support.google.com/localservices/answer/7496631", t);
 const LIMITED = (t = "9to5Google reported") => A("https://9to5google.com/2026/02/23/google-maps-limited-view-signed-out/", t);
+// Added 2026-12-05 for the stars page: Search Engine Roundtable on the local pack "No reviews" display bug.
+const PACK_BUG = (t = "Search Engine Roundtable reported") => A("https://seroundtable.com/google-local-pack-no-reviews-bug-42624.html", t);
 
 // Shared closing section for the three trade guides.
 const TRADE_CLOSE = (t) => `
@@ -388,7 +390,7 @@ ${TRADE_CLOSE({ plural: "painting companies", single: "painting", marketing: "/m
     content: `
 <div class="callout"><p><strong>Short version:</strong> open Google Maps, go to your profile and look at your reviews. If yours says "Not posted", "Private" or "Not accepted", Google's checks stopped it. Remove anything that breaks the rules (links, phone numbers, insults, personal details) and repost, or appeal once if you think Google got it wrong. If it shows normally for you but not for others, give it a few days. Don't post the same review over and over or from another account.</p></div>
 
-<p>This page is for the person who <em>wrote</em> the review. If you own the business and reviews are missing from your profile, read <a href="/guides/google-reviews-not-showing-up">Google reviews not showing up: 11 reasons, for business owners</a> instead.</p>
+<p>This page is for the person who <em>wrote</em> the review. If you own the business and reviews are missing from your profile, read <a href="/guides/google-reviews-not-showing-up">Google reviews not showing up: 12 reasons, for business owners</a> instead.</p>
 
 <h2>Why is my review not showing up on Google?</h2>
 <p>Google explains in ${HOW_WORKS()} that every review goes to its moderation system as soon as it's posted. Machines check the content, the account's history and the place being reviewed. If nothing looks wrong, the review can post within seconds. If something does, it's held, rejected or sent to a person to check. Here are the nine reasons we see, in order of how often they come up:</p>
@@ -579,14 +581,28 @@ ${TRADE_CLOSE({ plural: "painting companies", single: "painting", marketing: "/m
   {
     slug: "google-review-stars-not-showing",
     path: "/guides/google-review-stars-not-showing",
-    title: "Google Review Stars Not Showing? How to Check Your Rating",
-    description: "Why Google review stars aren't showing in Search or Maps, why your site can't get stars for its own reviews, how the rating is worked out and how to check it.",
-    h1: "Google review stars not showing? Why, and how to check your Google rating",
+    title: "Google Review Stars Not Showing? 9 Causes and How to Fix",
+    description: "Google review stars not showing in Maps, the map pack, search results or a site widget? 9 causes, the fix for each, and how to check your Google rating.",
+    h1: "Google review stars not showing? 9 causes, the fixes, and how to check your rating",
     lede: "Google review stars show on your Business Profile in Search and Maps once you have published reviews. They won't show next to your own website in search results for reviews about your own business: Google's rules say LocalBusiness and Organization pages that control their own reviews aren't eligible for review stars. Your Google star rating is the average of all published ratings, and it can take up to 2 weeks to update.",
-    eyebrow: "Google rating", readMinutes: 8, article: { date: DATE },
+    eyebrow: "Google rating", readMinutes: 9, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want a higher Google rating, the honest way?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> stars on your Google Business Profile come from your Google reviews and show once you have them, unless Google has reviews turned off for your profile. Stars next to your <em>website</em> in search results are a different thing, and Google doesn't give them to a business's own reviews of itself. Your rating is the simple average of your published Google ratings, updated within about 2 weeks. To raise it, get more real reviews from every customer.</p></div>
+
+<h2>Google review stars not showing: 9 causes at a glance</h2>
+<ol>
+<li><strong>No published reviews yet.</strong> Fix: start asking every customer.</li>
+<li><strong>A new review hasn't been counted.</strong> Fix: wait. Google says the score can take up to 2 weeks to update.</li>
+<li><strong>Google has reviews switched off for your profile or category for now.</strong> Fix: nothing to do but wait; it's on Google's side.</li>
+<li><strong>Your profile was just merged, moved or reinstated.</strong> Fix: give it a few days, then check which listing the reviews are on.</li>
+<li><strong>Your profile is suspended or unverified.</strong> Fix: get it reinstated or verified first.</li>
+<li><strong>You're seeing Google Maps in "limited view".</strong> Fix: sign in to Google or try another browser, then check again.</li>
+<li><strong>The map pack shows "No reviews" but your full profile shows stars.</strong> Fix: nothing on your side. It's a display problem Google has to fix.</li>
+<li><strong>You expected stars next to your website's link in search results.</strong> Fix: none. Google doesn't give those stars to a business's own reviews of itself.</li>
+<li><strong>The review widget on your website broke.</strong> Fix: reconnect it to the right Google profile and clear its cache.</li>
+</ol>
+<p>Each one is explained below, in the order owners usually run into them.</p>
 
 <h2>Which Google review stars are missing?</h2>
 <p>"Google review stars" means three different things, and each has a different fix:</p>
@@ -607,6 +623,8 @@ ${TRADE_CLOSE({ plural: "painting companies", single: "painting", marketing: "/m
 <li><strong>Reviews are turned off for now.</strong> Google says it may temporarily turn off reviews for certain profiles or business categories (see ${MISSING()}).</li>
 <li><strong>Your profile was merged or reinstated.</strong> Google says reviews can take a few days to show after a merge, and are sometimes removed after a reinstatement.</li>
 <li><strong>Your profile is suspended or unverified.</strong> See <a href="/guides/google-business-profile-suspended">suspended profile fixes</a>, or call us for free help getting verified.</li>
+<li><strong>Stars missing only in the map pack.</strong> On November 26, 2026, ${PACK_BUG()} that some businesses showed "No reviews" or no stars in the three-pack of local results, while their full profile still showed them (one example had 83 reviews at 4.7). Google hadn't commented. If your full profile shows your stars, your reviews are fine: screenshot it with the date and check again in a few days.</li>
+<li><strong>You're looking at a "limited view" of Maps.</strong> In February 2026, ${LIMITED()} that some signed-out users saw a limited version of Google Maps that hid reviews and photos for every business, not just yours. If no business shows stars, sign in or try another browser before you worry.</li>
 </ul>
 <p>If individual reviews are missing too, read <a href="/guides/google-reviews-not-showing-up">why Google reviews don't show up</a>.</p>
 
@@ -624,6 +642,16 @@ ${TRADE_CLOSE({ plural: "painting companies", single: "painting", marketing: "/m
 <li><strong>Don't fake it.</strong> Marking up reviews that aren't on the page, or that you made up, goes against Google's guidelines.</li>
 <li><strong>Put the effort into your Business Profile.</strong> That's where your stars show in local results anyway, right next to your phone number.</li>
 </ol>
+
+<h2>Why aren't stars showing in the reviews widget on my website?</h2>
+<p>If you use a plugin or widget to show your Google reviews on your site, the stars there come from the widget, not from Google Search. When they disappear, it's usually one of these:</p>
+<ul>
+<li><strong>The connection expired.</strong> Many widgets sign in to your Google account or use a Google API key. If the key was removed, the billing card on it expired or the account password changed, the widget goes blank. Reconnect it in the widget's settings.</li>
+<li><strong>It points at the wrong listing.</strong> After a merge, a move or a new profile, the widget may still be pulling the old listing. Check that it uses your current profile.</li>
+<li><strong>It only shows a few reviews.</strong> Google's own Places data returns a handful of reviews per business, not all of them, so free widgets often show only five. That's normal, not a bug.</li>
+<li><strong>A cache or filter is hiding them.</strong> Clear the plugin's cache, and check you haven't set a "4 stars and up only" filter that hides everything when there's nothing new to show.</li>
+</ul>
+<p>Whatever widget you use, link it to your real Google profile so visitors can read every review there.</p>
 
 <h2>How is the Google star rating calculated?</h2>
 <p>Simply. ${SCORE()} says the review score is the average of all ratings published on Google for that business, on a scale of 1 to 5 stars. Reviews that were removed aren't published, so they aren't part of that average. A few worked examples:</p>
@@ -672,6 +700,9 @@ ${TRADE_CLOSE({ plural: "painting companies", single: "painting", marketing: "/m
       ["How long does it take for my Google rating to update?", "Google says it may take up to 2 weeks for the review score to update after someone leaves a new review."],
       ["How do I check my Google rating?", "Search your business name and town on Google or Google Maps. Your profile shows the star rating and review count; tap Reviews to see the breakdown. Check signed out to see what customers see."],
       ["How many 5-star reviews do I need to raise my Google rating?", "It depends on your current count and rating. With 50 reviews at 4.2, you need 30 new 5-star reviews to average 4.5. Our free Google review calculator works it out for your numbers."],
+      ["Why does Google say \"No reviews\" in the map pack when I have reviews?", "In late November 2026, Search Engine Roundtable reported a display problem where some businesses showed no stars or \"No reviews\" in the local three-pack while their full profile still showed every review. If your full profile looks right, your reviews haven't gone anywhere."],
+      ["Why are Google stars not showing for any business on Maps?", "You may be seeing a limited view of Google Maps. In February 2026 some signed-out users saw a version that hid reviews and photos for every business. Sign in to Google or try another browser and check again."],
+      ["Why did the Google review stars disappear from my website?", "If the stars were in a reviews widget or plugin, its connection to Google probably broke: an expired API key or login, or it points at an old listing. Reconnect it to your current profile and clear its cache."],
     ],
   },
 ];

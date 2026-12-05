@@ -5,6 +5,11 @@
 // "quote-based". Keep competitor claims structural and fair (same rule as app/lib/alternatives.ts).
 // The same verified facts feed app/lib/alternatives-others.ts: update both together.
 // TableTurnerr prices are never typed here: {{PRICE:<key>}} tokens are filled from app/lib/pricing.ts.
+// 2026-12-05 upgrade of best-review-management-software-for-contractors (avg position 41.5 from Search Console): answer-
+// first lede, native review triggers by job software, contract terms, a cost-per-review worked example (vendor-official
+// prices already in this file; NiceJob re-checked on get.nicejob.com/pricing per the 2026-12-05 research: Starter $95,
+// Pro $135, month to month), a 2026 rule check (Google policy 7400114 staff quota and staff-name lines, re-read
+// 2026-12-05) and 3 FAQs. Same day: review-software-by-trade no longer tells owners to get customers to name the tech.
 const DATE = "2026-11-27";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -30,11 +35,11 @@ export const guides11 = [
   {
     slug: "best-review-management-software-for-contractors",
     path: "/guides/best-review-management-software-for-contractors",
-    title: "Best Review Management Software for Contractors (2026)",
-    description: "14 review management tools for contractors compared on trade fit, job-software triggers, pricing model and DIY vs done-for-you. Prices checked November 2026.",
-    h1: "Best review management software for contractors (2026)",
-    lede: "There is no single best review tool for every contractor. Here are 14 real options, the five criteria we judged them on, and who each one fits, with prices read on each vendor's own site on November 27, 2026.",
-    eyebrow: "Review software", readMinutes: 9, article: { date: DATE },
+    title: "14 Best Review Management Software for Contractors (2026)",
+    description: "14 review tools for contractors compared: published prices, contract terms, which job software sends requests on its own, cost per review and 2026 rules.",
+    h1: "Best review management software for contractors: 14 tools compared (2026)",
+    lede: "For most contractors, the best review management software is the review feature in the job software they already pay for (Jobber, Housecall Pro or ServiceTitan), set up properly. Small shops that want a separate tool usually fit NiceJob or GatherUp, and owners short on time fit a done-for-you service. Here are 14 real options, the criteria we judged them on, their contract terms and what each review really costs, with prices read on each vendor's own site.",
+    eyebrow: "Review software", readMinutes: 12, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want reviews handled without running another app?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> if you already pay for Jobber, Housecall Pro or ServiceTitan, try their built-in review requests first. If you want a cheap tool you'll run yourself, look at NiceJob or GatherUp. If your bottleneck is time, a done-for-you service such as TableTurnerr fits better. Birdeye, Podium and Reputation suit bigger, multi-location teams.</p></div>
@@ -69,6 +74,54 @@ export const guides11 = [
 </tbody>
 </table>
 <p>Want the full cost picture, with setup fees, annual terms and a cost-per-review worked example? See ${A("/guides/review-management-cost", "how much review management costs")}.</p>
+<h2>Does your job software already send review requests?</h2>
+<p>Check this before you buy anything. If the request can fire on its own when a job closes, you may only need to switch it on and write a better message.</p>
+<table>
+<thead><tr><th>Job software</th><th>Sends Google review requests on its own?</th><th>What triggers it</th><th>Our setup guide</th></tr></thead>
+<tbody>
+<tr><td>Jobber</td><td>Yes, with the Reviews add-on (${JOBBER_REVIEWS("Jobber's Reviews page")})</td><td>A visit, a completed job or a paid invoice</td><td>${A("/guides/jobber-google-reviews", "Jobber Google reviews")}</td></tr>
+<tr><td>Housecall Pro</td><td>Yes, on all three plans (${HCP_REVIEWS("Housecall Pro's reviews page")})</td><td>A finished job or a payment</td><td>${A("/guides/housecall-pro-google-reviews", "Housecall Pro Google reviews")}</td></tr>
+<tr><td>ServiceTitan</td><td>Yes, in Marketing Pro, which is quote-based (${ST_REP()})</td><td>A completed job</td><td>${A("/guides/servicetitan-review-requests", "ServiceTitan review requests")}</td></tr>
+<tr><td>Other job software (Workiz, roofing CRMs and others)</td><td>Varies. Check your plan.</td><td>Often through Zapier or Make, or a connected review tool</td><td>${A("/guides/review-software-by-trade", "Review software by trade")}</td></tr>
+<tr><td>No job software</td><td>No</td><td>You send it by hand, or a service works from your customer list</td><td>${A("/guides/how-to-get-more-google-reviews", "How to get more Google reviews")}</td></tr>
+</tbody>
+</table>
+<p>The catch with built-in requests is the message. The default text is written for every business in every trade, so it can't mention the job. Edit it to sound like you, and check which job status fires it.</p>
+<h2>Contract terms: what you're signing up for</h2>
+<p>The monthly price is only half of it. A 12-month agreement on a tool nobody runs costs you the whole year. Here's what each vendor's own pricing page showed when we checked:</p>
+<table>
+<thead><tr><th>Tool</th><th>Term shown on its pricing page</th></tr></thead>
+<tbody>
+<tr><td>NiceJob</td><td>No contracts, 14-day trial</td></tr>
+<tr><td>GatherUp</td><td>Annual billing, or a higher month-to-month price</td></tr>
+<tr><td>Jobber and Housecall Pro</td><td>Monthly, or a lower price billed yearly</td></tr>
+<tr><td>Broadly</td><td>12-month agreement plus a $250 setup fee</td></tr>
+<tr><td>Signpost</td><td>6-month agreement</td></tr>
+<tr><td>TableTurnerr</td><td>Month to month</td></tr>
+<tr><td>Birdeye, Podium, pulseM, ServiceTitan, Reputation</td><td>Not shown: ask for the term, the renewal date and how to cancel in writing</td></tr>
+</tbody>
+</table>
+<h2>What a review really costs: a worked example</h2>
+<p>Compare tools by cost per review, not by monthly price. Here's the math with stated assumptions you can swap for your own: a shop that finishes <strong>60 jobs a month</strong> and gets a review from <strong>1 in 4</strong> customers it asks, so about <strong>15 new reviews a month</strong>, using month-to-month prices from the vendors' own pages.</p>
+<table>
+<thead><tr><th>Option</th><th>Monthly price</th><th>Cost per review at 15 a month</th></tr></thead>
+<tbody>
+<tr><td>NiceJob Starter</td><td>$95</td><td>About $6.33</td></tr>
+<tr><td>NiceJob Pro</td><td>$135</td><td>About $9.00</td></tr>
+<tr><td>GatherUp, month to month</td><td>$124</td><td>About $8.27</td></tr>
+<tr><td>Broadly AI Front Desk</td><td>$299, plus $250 setup</td><td>About $19.93, before the setup fee</td></tr>
+<tr><td>Built into your job software</td><td>Included or an add-on</td><td>Close to $0 extra if it's already in your plan</td></tr>
+</tbody>
+</table>
+<p>The assumption that moves the answer most isn't the price, it's whether anyone actually runs the tool. A $95 tool that nobody switches on costs $95 per zero reviews. That's the case for built-in requests if you'll set them up, and for done-for-you if you won't.</p>
+<h2>2026 rule check: settings to switch off</h2>
+<p>Some review tools ship with features that now clash with ${GOOGLE_POLICY()}. Whatever you buy, check these:</p>
+<ul>
+<li><strong>"Happy? Unhappy?" screens</strong> that send only happy customers to Google. That's review gating, and Google lists selectively asking for positive reviews as manipulation.</li>
+<li><strong>Tech leaderboards used as targets.</strong> Google's policy lists asking staff to get a certain number of reviews as manipulation. A leaderboard is fine for spotting praise; turning it into "five reviews each this month" is a quota.</li>
+<li><strong>Templates that ask customers to name the tech.</strong> The policy also lists asking for reviews with content that identifies a staff member. Thank the customer by the tech's name in your message, but leave what they write to them.</li>
+<li><strong>Rewards of any kind</strong>, including raffles and "a discount on your next visit".</li>
+</ul>
 <h2>Each option, and who it fits</h2>
 <h3>1. TableTurnerr</h3>
 <p>Our service. We send the review requests, write replies with AI, run missed-call text-back, ship NFC review cards and send a monthly report. It costs {{PRICE:reviews}}. Jobber is an official integration, Housecall Pro connects on its premium plan, and other software connects through Zapier or Make. The trade-off: it's a service, so you get less hands-on control than a self-serve dashboard. <strong>Best for:</strong> owner-operators who know they should ask for reviews but never get to it.</p>
@@ -79,7 +132,7 @@ export const guides11 = [
 <h3>4. ServiceTitan Reputation</h3>
 <p>Part of Marketing Pro. ${ST_REP()} says it sends requests after a completed job and links each review to the customer, job and technician, with Google, Facebook and Yelp in one feed. ${ST_PRICING()} is quote-based. <strong>Best for:</strong> larger ServiceTitan shops that want reviews tied to tech performance.</p>
 <h3>5. NiceJob</h3>
-<p>A self-serve review tool with SMS and email requests, website widgets and a team leaderboard. ${NICEJOB()} shows Starter at $95/mo and Pro at $135/mo, no contracts and a 14-day trial. <strong>Best for:</strong> small shops happy to run an affordable tool themselves.</p>
+<p>A self-serve review tool with SMS and email requests, website widgets and a team leaderboard (use it to spot praise, not as a review quota for techs). ${NICEJOB()} shows Starter at $95/mo and Pro at $135/mo, no contracts and a 14-day trial. <strong>Best for:</strong> small shops happy to run an affordable tool themselves.</p>
 <h3>6. GatherUp</h3>
 <p>Review requests, AI-drafted replies, surveys and monitoring across 100+ sites. ${GATHERUP()} shows $99/mo for one location billed annually ($124/mo month to month) and $60 per location for multiple locations billed annually. Job-software links run mainly through Zapier. <strong>Best for:</strong> owners who want surveys and monitoring and don't mind some setup.</p>
 <h3>7. Grade.us</h3>
@@ -114,6 +167,9 @@ export const guides11 = [
       ["Is per-location pricing a problem for contractors?", "Only if you run several locations or brands. A one-shop contractor pays one location price, but costs multiply as you add shops."],
       ["Can review software only ask happy customers?", "It shouldn't. Google's policy bans selectively asking for positive reviews, so ask every customer the same way."],
       ["Is TableTurnerr the right choice for every contractor?", "No. If your job software already handles requests and you have time to reply, you may not need us. We fit owners who want requests, replies and follow-up handled for them."],
+      ["Is there free review management software for contractors?", "Close to it. Google gives you a free review link and QR code in your Business Profile, and Jobber, Housecall Pro and ServiceTitan can send requests from plans you may already pay for. Paid tools add automation, widgets and monitoring."],
+      ["Does Jobber or Housecall Pro send review requests automatically?", "Yes. Jobber does with its Reviews add-on, after a visit, a completed job or a paid invoice. Housecall Pro lists review requests on all three plans, after a job or payment. Edit the default message so it mentions the job."],
+      ["Which review software has no contract?", "Of the vendors that show terms, NiceJob listed no contracts and GatherUp offered a month-to-month price. Broadly showed a 12-month agreement and Signpost a 6-month one. Quote-based vendors don't show terms, so ask before you sign."],
     ],
   },
   {
@@ -136,15 +192,15 @@ export const guides11 = [
 </ul>
 <p>One rule applies to every trade: ${GOOGLE_POLICY()} bans incentives for reviews and asking only customers you think are happy. Ask everyone the same way.</p>
 <h2>HVAC</h2>
-<p>HVAC demand spikes in the first heat wave and the first cold snap, and so does the chance to build reviews. Ask the same day, while the house is cool again. Reviews that name the tech ("Mike fixed our AC in an hour") help, so make sure the request comes from the tech's job. Photos of new installs are useful on your Google profile. Many shops run ServiceTitan or Housecall Pro, so built-in or connected requests usually fit. Busy summers are when owners stop asking, which is where done-for-you helps most. More: ${A("/industries/hvac", "HVAC industry page")} and ${A("/marketing/hvac/review-generation", "review generation for HVAC")}.</p>
+<p>HVAC demand spikes in the first heat wave and the first cold snap, and so does the chance to build reviews. Ask the same day, while the house is cool again. Customers often name the tech on their own ("Mike fixed our AC in an hour"), and those reviews build trust. Thank them by the tech's name in your request, but don't ask them to mention the tech: Google's policy doesn't allow asking for reviews that identify a staff member. Photos of new installs are useful on your Google profile. Many shops run ServiceTitan or Housecall Pro, so built-in or connected requests usually fit. Busy summers are when owners stop asking, which is where done-for-you helps most. More: ${A("/industries/hvac", "HVAC industry page")} and ${A("/marketing/hvac/review-generation", "review generation for HVAC")}.</p>
 <h2>Plumbing</h2>
-<p>Plumbing calls are often emergencies, so the relief right after the fix is the best moment to ask. Send the request within an hour or two of closing the job. Name the plumber, and expect reviews to mention speed and cleanliness. Drain and water heater jobs bring repeat customers, so a review from a past customer still counts. Jobber, Housecall Pro and ServiceTitan are all common here. More: ${A("/industries/plumbing", "plumbing industry page")} and ${A("/marketing/plumbing/review-generation", "review generation for plumbers")}.</p>
+<p>Plumbing calls are often emergencies, so the relief right after the fix is the best moment to ask. Send the request within an hour or two of closing the job. Thank them by the plumber's name, and expect reviews to mention speed and cleanliness. Drain and water heater jobs bring repeat customers, so a review from a past customer still counts. Jobber, Housecall Pro and ServiceTitan are all common here. More: ${A("/industries/plumbing", "plumbing industry page")} and ${A("/marketing/plumbing/review-generation", "review generation for plumbers")}.</p>
 <h2>Electricians</h2>
 <p>Electrical work splits into quick service calls and longer projects like panel upgrades or EV charger installs. Ask after service calls the same day. For projects, ask after the final inspection passes, not after the rough-in. Reviews that mention the specific job ("installed our EV charger") help you show up for that service. Our ${A("/guides/electrician-review-management", "electrician review guide")} goes deeper. More: ${A("/industries/electrical", "electrical industry page")} and ${A("/marketing/electricians/review-generation", "review generation for electricians")}.</p>
 <h2>Roofing</h2>
 <p>Roofing has fewer, bigger jobs, so every review matters more. Ask at completion when the yard is clean and the homeowner can see the new roof, not weeks later when the final invoice is paid. Before-and-after photos are your strongest proof. Storm seasons bring a wave of jobs, then a quiet stretch where asking past customers pays off. Many roofers run a roofing CRM such as AccuLynx or JobNimbus. If yours doesn't send review requests the way you want, a tool that connects through Zapier or Make, or works from a customer list, fills the gap. Presidential Roofing in Utah went from 27 to 43 Google reviews in 20 days with our help. More: ${A("/industries/roofing", "roofing industry page")} and ${A("/marketing/roofing/review-generation", "review generation for roofers")}.</p>
 <h2>Garage door</h2>
-<p>Garage door repairs are fast, urgent and usually done in one visit. A broken spring means a stuck car, so customers are grateful when it's fixed. Ask before the tech leaves the driveway, or within the hour. Tech names matter because homeowners compare companies on trust. Volume is high, so automation from your job software (often Housecall Pro, ServiceTitan or Workiz) is a must. More: ${A("/industries/garage-door-repair", "garage door industry page")} and ${A("/marketing/garage-door-repair/review-generation", "review generation for garage door companies")}.</p>
+<p>Garage door repairs are fast, urgent and usually done in one visit. A broken spring means a stuck car, so customers are grateful when it's fixed. Ask before the tech leaves the driveway, or within the hour. Homeowners compare companies on trust, so put the tech's name in your thank-you text (never in a "please mention" line). Volume is high, so automation from your job software (often Housecall Pro, ServiceTitan or Workiz) is a must. More: ${A("/industries/garage-door-repair", "garage door industry page")} and ${A("/marketing/garage-door-repair/review-generation", "review generation for garage door companies")}.</p>
 <h2>Pest control</h2>
 <p>Pest control is recurring, so the first visit isn't the best time to ask. Results show after the treatment works. Ask after the second or third service, or once the problem is clearly gone, and limit requests so a monthly customer isn't asked every month. Routing software like GorillaDesk, FieldRoutes or PestPac is common. Pick a tool that can trigger on a chosen visit, not every visit. More: ${A("/industries/pest-control", "pest control industry page")} and ${A("/marketing/pest-control/review-generation", "review generation for pest control")}.</p>
 <h2>Landscaping and lawn care</h2>
@@ -153,7 +209,7 @@ export const guides11 = [
 <p>Handyman work covers lots of small, varied jobs, often for the same customers again and again. Ask after each completed job, but not more than once every few months for repeat clients. Reviews that list the type of work ("hung doors, fixed a leak") help you show up for those searches. Many handymen use Jobber, Housecall Pro or no job software at all. With no software, a done-for-you service that imports your customer list fits best. More: ${A("/industries/handyman", "handyman industry page")} and ${A("/marketing/handyman/review-generation", "review generation for handymen")}.</p>
 <h2>Which type of tool fits your trade</h2>
 <table>
-<thead><tr><th>Trade</th><th>Best moment to ask</th><th>What reviews should mention</th><th>Usually fits</th></tr></thead>
+<thead><tr><th>Trade</th><th>Best moment to ask</th><th>What reviews often mention</th><th>Usually fits</th></tr></thead>
 <tbody>
 <tr><td>HVAC</td><td>Same day, after the fix</td><td>Tech name, speed, comfort</td><td>Built-in or done-for-you</td></tr>
 <tr><td>Plumbing</td><td>Within an hour or two</td><td>Speed, cleanliness, the fix</td><td>Built-in or done-for-you</td></tr>
@@ -168,7 +224,7 @@ export const guides11 = [
 <p>Not sure where you stand? A ${A("/free-google-maps-audit", "free Google Maps audit")} shows how your reviews compare with the top three shops near you. If you'd rather not run it yourself, our ${A("/services/review-generation", "done-for-you review generation")} handles requests and replies. It costs {{PRICE:reviews}}.</p>`,
     faq: [
       ["When should a contractor ask for a Google review?", "As close to the moment the customer feels relief as you can. For service calls that's the same day. For big jobs like roofs, it's at completion, not when the last invoice is paid."],
-      ["Should reviews mention the technician's name?", "It helps in trades where customers worry about who is coming to the house, like HVAC, plumbing and garage door. Send the request from the tech's job so it's easy for customers to name them."],
+      ["Should reviews mention the technician's name?", "When customers name the tech on their own, it helps in trades where people worry about who is coming to the house, like HVAC, plumbing and garage door. But don't ask them to: Google's policy lists asking for reviews that identify a staff member as manipulation. Thank them by the tech's name in your message and leave the words to them."],
       ["How often should I ask recurring customers like pest control or lawn care clients?", "Not every visit. Ask once results are clear, then wait several months before asking the same customer again."],
       ["What if my job software doesn't send review requests?", "Use a tool that connects through Zapier or Make, or one that works from an imported customer list. Roofing CRMs and older systems often need this."],
       ["Do photos help with reviews?", "Yes, especially for roofing, landscaping and installs. Customers can add photos to their reviews, and you can post job photos on your Google profile."],

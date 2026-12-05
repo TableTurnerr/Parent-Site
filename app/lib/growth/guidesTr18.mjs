@@ -7,6 +7,9 @@
 // 1. tree-service-marketing-ideas: "tree service marketing ideas", "tree service marketing", "how to get tree service
 //    customers". Intent: a 1-3 crew tree company owner wants to know which channels bring booked removals and trims
 //    cheapest, and what to do first.
+//    2026-12-05 upgrade of remodeling-marketing-ideas (avg position 43.2 from Search Console): page 1 is numbered idea
+//    lists (WebFX, Hook, Angi, onthemap), so added 30 remodeling-specific ideas grouped by budget above the cost-per-
+//    signed-job ranking, new title/lede and 3 FAQs. No new outside figures.
 // 2. remodeling-marketing-ideas: "remodeling contractor marketing ideas", "remodeling marketing ideas", "how to get
 //    remodeling jobs". Intent: a small remodeler (owner sells, 1-2 crews) wants signed kitchen and bath jobs and needs to
 //    know where to put money and time.
@@ -169,16 +172,62 @@ export const guidesTr18 = [
   {
     slug: "remodeling-marketing-ideas",
     path: "/guides/remodeling-marketing-ideas",
-    title: "Remodeling Contractor Marketing Ideas That Win Big Jobs",
-    description: "Remodeling contractor marketing ideas ranked by cost per signed job: past clients, designer referrals, estimate follow-up, reviews, LSA and Google Ads.",
-    h1: "Remodeling contractor marketing ideas, ranked by cost per signed job",
-    lede: "The best remodeling contractor marketing ideas aren't the ones that bring the most leads. They're the ones that turn into signed kitchens and baths: past clients and trade referrals, following up on every estimate, and a Google profile full of finished projects and reviews. Paid ads and lead sites can work for remodelers, but they cost far more per signed job, so they come after the basics.",
-    eyebrow: "Remodeling marketing", readMinutes: 10, article: { date: DATE },
+    title: "30 Remodeling Marketing Ideas, by Budget and Cost per Job",
+    description: "30 remodeling marketing ideas sorted by budget: job-site signs, neighbor letters, designer and realtor referrals, estimate follow-up, reviews, LSA and ads.",
+    h1: "30 remodeling contractor marketing ideas, by budget and cost per signed job",
+    lede: "The remodeling marketing ideas that pay best are past clients, trade referrals, estimate follow-up and a Google profile full of finished projects, because they turn into signed jobs for little or no lead cost. Paid ads and lead sites can work for remodelers, but they cost far more per signed job, so they come after the basics. Below are 30 ideas sorted by budget, then the main channels ranked by cost per signed job.",
+    eyebrow: "Remodeling marketing", readMinutes: 13, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want help turning more estimates into signed remodels?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> remodeling jobs are big and rare, so one signed job can carry a lot of marketing cost. What usually loses remodelers money is not the cost of leads but estimates nobody follows up and too little proof. Do these in order: past clients and trade referrals, estimate follow-up, Google profile with project photos and reviews, then Local Services Ads (Google lists bathroom remodeling, kitchen remodeling and general contractor) and Google Ads. Bought leads come last.</p></div>
 
 <p>A handyman needs a steady stream of small jobs. A remodeler needs maybe two to five signed projects a month, and each one is a long sale with a couple deciding together. That changes which marketing pays. Here's a ranked list built for remodelers, with math you can check against your own books.</p>
+
+<h2>30 remodeling marketing ideas, by budget</h2>
+<p>Pick three or four from the first two groups before you spend on the last two. Every idea here is built for remodeling: big tickets, long decisions, and a house full of neighbors watching the dumpster.</p>
+<h3>Free: your time only</h3>
+<ol>
+<li><strong>Follow up on every open estimate</strong> on a set schedule (the one further down this page).</li>
+<li><strong>Call or text every past client</strong> from the last five years: how's the kitchen holding up, any next project?</li>
+<li><strong>Ask for a Google review at the final walkthrough</strong>, once the punch list is done.</li>
+<li><strong>Post one finished project a week</strong> to your Google Business Profile, with the town and room in the caption.</li>
+<li><strong>Shoot a 30-second before-and-after video</strong> on your phone for every job, from the same spot both times.</li>
+<li><strong>Reply to every review</strong>, naming the project.</li>
+<li><strong>Introduce yourself to two kitchen designers</strong> and their showrooms with a photo book of real jobs.</li>
+<li><strong>Meet the realtors</strong> who list in your best neighborhoods. Sellers want quick updates, buyers want a bathroom done before move-in.</li>
+<li><strong>Set up a free Nextdoor business page</strong> and ask past clients to recommend you there.</li>
+<li><strong>Answer the web form in minutes</strong>, not tomorrow. The first remodeler to call back often gets the consult.</li>
+<li><strong>Keep a "next project" note</strong> for every client (the basement, the second bath) and check in when the season fits.</li>
+</ol>
+<h3>Under $500</h3>
+<ol start="12">
+<li><strong>A job-site yard sign</strong> on every project, with permission.</li>
+<li><strong>A neighbor letter before demo day:</strong> dumpster dates, work hours and your number. It heads off complaints and reaches people with the same 1990s bathroom.</li>
+<li><strong>Door hangers to the 20 to 30 closest houses</strong> when the job wraps: "We just finished the kitchen at number 14."</li>
+<li><strong>A printed project book</strong> for consults, designers and showrooms.</li>
+<li><strong>Truck and trailer lettering</strong> with your name, number and website.</li>
+<li><strong>A thank-you gift at handover</strong> with two referral cards inside.</li>
+<li><strong>A free Houzz profile</strong> with your best project photos, since many remodeling clients browse there for ideas.</li>
+<li><strong>A finished-project open house:</strong> with the client's OK, invite their neighbors to see the new kitchen for an hour.</li>
+</ol>
+<h3>$500 to $2,000 a month</h3>
+<ol start="20">
+<li><strong>Local Services Ads</strong> for bathroom remodeling, kitchen remodeling or general contractor, paid per lead.</li>
+<li><strong>Google search ads on specific projects</strong> ("walk-in shower conversion" plus your town), sent to a matching project page.</li>
+<li><strong>Project and town pages</strong> on your website, one per project type and main town, with real jobs.</li>
+<li><strong>Estimate follow-up and review requests automated</strong> in a CRM, so nothing depends on memory.</li>
+<li><strong>A seasonal email or text to past clients:</strong> spring for decks and baths, fall for kitchens before the holidays.</li>
+<li><strong>Financing through a lender partner</strong>, mentioned on your site and estimates, so a $40,000 kitchen reads as a monthly number.</li>
+</ol>
+<h3>Bigger budgets</h3>
+<ol start="26">
+<li><strong>Video walkthroughs of finished projects</strong> with the client talking, for your site and social posts.</li>
+<li><strong>3D renderings in proposals</strong>, so a couple can agree on a design without imagining it.</li>
+<li><strong>A booth at a local home show</strong>, with your project book and a consult sign-up.</li>
+<li><strong>A showroom or design event</strong> with a cabinet or tile partner.</li>
+<li><strong>Bought leads</strong> (Angi, Fixr and others) to fill a gap in the calendar, tracked to signed jobs.</li>
+</ol>
+<p>How do you choose? The table below ranks the main channels by what one signed job costs, using numbers you can swap for your own.</p>
 
 <h2>What is one signed remodel worth?</h2>
 <p>${FIXR_BATH()} puts a bathroom remodel at $6,000 to $18,000 nationally, about $12,000 on average. ${FIXR_KITCHEN()} puts a kitchen at $15,000 to $45,000, about $27,000. Both were updated January 27, 2026. Prices vary a lot by region and finish level, so use your own average.</p>
@@ -266,6 +315,9 @@ export const guidesTr18 = [
       ["Are Angi and other lead sites worth it for remodelers?", "They can fill a gap in the calendar. Shared leads go to several contractors, so expect price comparisons. Exclusive leads cost more but close better. Track leads to signed jobs before buying more."],
       ["How do I get more remodeling referrals?", "Stay in touch with past clients, build relationships with kitchen designers, cabinet and tile showrooms and realtors, and send neighbors a courtesy letter before demo day. Thank referrers when a job signs."],
       ["How long does it take a remodeler to get enough Google reviews?", "From new jobs alone it's slow, often a couple of reviews a month. Asking past clients from the last five years closes the gap much faster."],
+      ["How do I market a remodeling business with no money?", "Start with the free list: follow up on every open estimate, contact past clients, ask for a Google review at every final walkthrough, post a finished project to your Google profile each week, and introduce yourself to kitchen designers and realtors."],
+      ["Do yard signs work for remodelers?", "They're one of the cheapest ideas for remodelers, because a project runs for weeks in front of neighbors with similar houses. Pair the sign with a courtesy letter before demo day and door hangers when the job wraps, and ask every new lead how they heard of you."],
+      ["Is Houzz worth it for remodelers?", "A free Houzz profile with your best project photos is worth setting up, since many remodeling clients browse there. Treat paid Houzz products like any lead source: track leads to signed jobs before you spend more."],
     ],
   },
 

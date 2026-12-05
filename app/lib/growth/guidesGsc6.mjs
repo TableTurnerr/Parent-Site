@@ -37,6 +37,11 @@
 // Left out (could not verify): Moz Local and Yext prices, Yelp minimum monthly ad spend, how many outside reviews
 // Thumbtack lets a pro import, whether Siri uses Apple Business data, whether Copilot uses Bing Places today.
 // TableTurnerr prices only via {{PRICE:<key>}} tokens.
+// 2026-12-05 upgrade of home-services-review-management (avg position 30.0 from Search Console): 2026 homeowner
+// benchmarks (BrightLocal Local Consumer Review Survey 2026, published Feb 11, 2026), when to ask by job type, the
+// 2025-2026 rule changes (Google policy 7400114 staff quota and staff-name lines, re-read 2026-12-05; Google's April 16,
+// 2026 Maps protection post; review restrictions help page 14114287; FTC figure reused from guides8.mjs), Apple Maps and
+// AI assistants as review sources, 3 FAQs.
 const DATE = "2026-11-30";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -52,6 +57,10 @@ const POLICY = (t = "Google's review policy") => A("https://support.google.com/c
 const QA_API = (t = "Google shut down the Q&amp;A API on November 3, 2025") => A("https://developers.google.com/my-business/content/qanda/change-log", t);
 const QA_MAPS = (t = "Search Engine Roundtable reported in December 2025") => A("https://www.seroundtable.com/google-maps-qa-feature-ask-40594.html", t);
 const MAPS_REPORT = (t = "report the listing on Google Maps") => A("https://support.google.com/maps/answer/3094088", t);
+// Read 2026-12-05 for home-services-review-management.
+const BL_SURVEY = (t = "BrightLocal's 2026 Local Consumer Review Survey") => A("https://www.brightlocal.com/research/local-consumer-review-survey/", t);
+const G_PROTECT = (t = "Google said in April 2026") => A("https://blog.google/products-and-platforms/products/maps/new-ways-were-protecting-businesses-on-maps/", t);
+const RESTRICT = (t = "Google's help page on review restrictions") => A("https://support.google.com/business/answer/14114287", t);
 
 // Other listing sites (read 2026-11-30)
 const APPLE = (t = "Apple's announcement") => A("https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/", t);
@@ -195,11 +204,11 @@ export const guidesGsc6 = [
   {
     slug: "home-services-review-management",
     path: "/guides/home-services-review-management",
-    title: "Home Services Review Management: Tools, Services and Steps",
-    description: "How review management works for any home-service business: getting Google reviews, replies, review platforms compared with prices, and guides for each trade.",
-    h1: "Home services review management: how it works and which platform to use",
+    title: "Home Services Review Management: 2026 Playbook and Rules",
+    description: "Review management for home service businesses: when to ask by job type, 2026 homeowner benchmarks, Google's stricter rules, platforms compared with prices.",
+    h1: "Home services review management: the 2026 playbook, rules and platforms",
     lede: "Home services review management is a simple loop: ask every customer for a Google review right after the job, reply to every review, and keep an eye on new ones. You can run it by hand, with the review feature in your job software, with a standalone review platform, or hand it to a done-for-you service. This guide compares those options with real prices and links to the review guide for your trade.",
-    eyebrow: "Home services reviews", readMinutes: 10, article: { date: DATE },
+    eyebrow: "Home services reviews", readMinutes: 13, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want your Google reviews handled for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> send a short text with your direct Google review link the same day each job is finished, send one reminder, ask your past customers once, and reply to every review within a few days. Ask every customer the same way, with no rewards and no filtering out unhappy ones. Start with the review feature in your job software if you have one; pay for a platform only if someone will actually run it; use a done-for-you service if time is the problem.</p></div>
@@ -216,6 +225,36 @@ export const guidesGsc6 = [
 <h2>Why Google reviews matter most for home services</h2>
 <p>Homeowners looking for a home-service business mostly start on Google, and the map results are where they compare you. ${RANK()} says more reviews and positive ratings can help your local ranking, alongside relevance and distance. So Google reviews do two jobs at once: they win the customer who's reading, and they help you show up for the next one.</p>
 <p>That's why we send every review request to Google. Other sites have their own rules. Yelp, for example, discourages businesses from asking for reviews at all (more in ${A("/guides/thumbtack-vs-yelp-for-contractors", "Thumbtack vs Yelp for contractors")}).</p>
+
+<h2>What homeowners expect from your reviews in 2026</h2>
+<p>${BL_SURVEY()} asked 1,002 US adults how they use reviews for local businesses. The numbers give you real targets instead of guesses:</p>
+<table>
+<thead><tr><th>What the survey found</th><th>What it means for you</th></tr></thead>
+<tbody>
+<tr><td>74% only consider reviews from the last 3 months</td><td>A steady flow beats a big push once a year. Aim for new reviews every month, all year.</td></tr>
+<tr><td>47% won't use a business with fewer than 20 reviews</td><td>Twenty is the first number to hit. A one-time ask to past customers usually gets you there fastest.</td></tr>
+<tr><td>68% need at least 4 stars, and 31% need 4.5 or more</td><td>Both numbers rose since the last survey. Every honest 5-star review protects you from the odd bad one.</td></tr>
+<tr><td>89% expect the owner to respond, and 81% expect it within a week</td><td>Reply to every review within a few days, not when you get around to it.</td></tr>
+<tr><td>50% are put off by templated replies</td><td>Start from a template if you like, but mention the job or the customer so it reads like a person wrote it.</td></tr>
+<tr><td>78% were asked for a review, and 83% of those left one</td><td>Asking works. Most businesses that lack reviews simply aren't asking every customer.</td></tr>
+</tbody>
+</table>
+<p>The same survey found Google's share of review reading fell from 83% to 71%, while Apple Maps rose to 27% and AI tools such as ChatGPT to 45%. Google is still the one to build first, but more on that below.</p>
+
+<h2>When to ask, by type of home-service job</h2>
+<p>The best moment is when the customer feels the result, not when your software closes the ticket. That moment differs by job:</p>
+<table>
+<thead><tr><th>Type of job</th><th>When to send the request</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Emergency repair (no heat, a burst pipe, a stuck garage door)</td><td>Within a few hours, or the next morning if the job ended late at night</td><td>Relief is highest right after. A text at 2 a.m. isn't welcome.</td></tr>
+<tr><td>Scheduled repair or service call</td><td>The same day, when the tech closes the job</td><td>They still remember the visit and the tech.</td></tr>
+<tr><td>Install or replacement (water heater, HVAC system, roof, door)</td><td>The day after, once they've used it</td><td>They've seen it working and the crew has cleaned up.</td></tr>
+<tr><td>Multi-day project (remodel, fence, concrete)</td><td>After the final walkthrough, not after day one</td><td>Reviewing mid-project gets you half a story.</td></tr>
+<tr><td>Recurring service (pest control, lawn care, cleaning)</td><td>Once, after results show (often the second or third visit), then roughly once a year</td><td>Asking after every visit wears people out.</td></tr>
+<tr><td>Repair that needs a return trip for a part</td><td>After the return visit, when it works again</td><td>A request after visit one lands while they're still waiting.</td></tr>
+</tbody>
+</table>
+<p>Most job software can send the request automatically on a job status. Set the status that triggers it to match the moment above.</p>
 
 <h2>How to get Google reviews for a home services business</h2>
 <ul>
@@ -272,8 +311,18 @@ export const guidesGsc6 = [
 </table>
 <p>Our ${A("/guides/review-software-by-trade", "review software by trade")} guide covers the rest.</p>
 
-<h2>Stay inside the rules</h2>
-<p>${POLICY()} bans offering money, discounts or gifts for reviews, asking only happy customers (review gating), and posting reviews for yourself. The FTC has its own rule on fake and bought reviews: see ${A("/guides/ftc-fake-review-rule-contractors", "the FTC fake review rule for contractors")} and ${A("/guides/is-review-gating-allowed", "is review gating allowed?")}. "10% off your next service for a 5-star review" breaks both.</p>
+<h2>Stay inside the rules: what changed in 2025 and 2026</h2>
+<p>${POLICY()} bans offering money, discounts or gifts for reviews, asking only happy customers (review gating), and posting reviews for yourself. The FTC has its own rule on fake and bought reviews: see ${A("/guides/ftc-fake-review-rule-contractors", "the FTC fake review rule for contractors")} and ${A("/guides/is-review-gating-allowed", "is review gating allowed?")}. "10% off your next service for a 5-star review" breaks both. A few newer points catch home-service businesses out:</p>
+<ul>
+<li><strong>No review quotas for staff.</strong> Google's policy lists asking staff to get "a certain number of reviews" as rating manipulation. "Each tech needs five reviews this month" is exactly that.</li>
+<li><strong>Don't ask customers to name the tech.</strong> The same policy lists asking staff to get reviews with specific content, including content that identifies a staff member. Thanking the customer by the tech's name in your own text is fine. Asking them to mention the tech in the review is not. Bonuses per review that names a tech push techs toward that, so reward job quality instead (more in ${A("/guides/can-you-incentivize-google-reviews", "can you incentivize Google reviews?")}).</li>
+<li><strong>Spam spikes now pause reviews.</strong> ${G_PROTECT()} that when a profile gets a spike of spam reviews, Maps removes them, pauses new reviews for a while, alerts the owner and shows customers a banner. If it happens to you, hold your requests until the pause lifts.</li>
+<li><strong>Profiles can be restricted.</strong> Per ${RESTRICT()}, Google can block new reviews for a set time, unpublish existing ones and show a warning when it finds suspicious activity. It emails the owner first, and you can appeal.</li>
+<li><strong>The FTC is enforcing.</strong> In December 2025 the FTC sent warning letters reminding businesses of penalties of up to $53,088 per violation under its rule on fake reviews.</li>
+</ul>
+
+<h2>Beyond Google: Apple Maps and AI assistants</h2>
+<p>Google is still where most homeowners compare you, so build your reviews there first. But don't ignore the rest. Apple's free ${A("/guides/business-listings-management-for-contractors", "Apple Business listing")} controls how you look in Apple Maps on iPhones, and AI assistants increasingly answer "who's a good plumber near me?" from what's written about you online. A steady stream of detailed Google reviews, a complete Google profile and a clear website feed both. More in ${A("/guides/google-ask-maps-ai-mode-local-business", "how AI search picks local businesses")}.</p>
 
 <h2>What we do for home-service businesses</h2>
 <p>${OWNER} ${REVIEWS_OURS} ${CONNECT}</p>
@@ -286,6 +335,9 @@ export const guidesGsc6 = [
       ["Can a reputation management company remove bad reviews?", "Not just because they're bad. Google only removes reviews that break its policies, such as fake or off-topic ones. Anyone promising to remove honest negative reviews can't deliver that."],
       ["Should I ask for reviews on Yelp too?", "Yelp discourages businesses from asking for reviews at all, and Google is where most homeowners find and compare home-service businesses. We send every request to Google for that reason."],
       ["Can I offer a discount for reviews?", "No. Google's review policy bans incentives for reviews, and the FTC's rule on fake reviews adds federal penalties for buying them."],
+      ["How many Google reviews does a home service business need?", "Start with 20. In BrightLocal's 2026 survey, 47% of people said they won't use a business with fewer than 20 reviews. After that, recency matters more than the total: 74% only consider reviews from the last 3 months, so aim for new reviews every month."],
+      ["Can I pay my techs a bonus for getting reviews?", "It's risky. Google's policy bans asking staff to get a certain number of reviews and asking for reviews that name a staff member. Reward job quality instead, such as callbacks, on-time arrival or your own customer survey, and thank techs who get praised."],
+      ["Should I respond to every Google review?", "Yes. In BrightLocal's 2026 survey, 89% of people expect the owner to respond and 81% expect a reply within a week. Keep it short, mention the job, and stay calm on bad ones."],
     ],
   },
 

@@ -13,6 +13,9 @@
 // 6. landscaping-software-reviews: landscaping software reviews, lawn care software reviews (Jobber, LMN, Aspire,
 //    Service Autopilot).
 //
+// 2026-12-05 upgrade of plumbing-software-reviews (avg position 29.4 from Search Console): fit-by-crew-size table and a
+// monthly vs annual price table from Jobber's and Housecall Pro's own pricing pages (read 2026-12-05; ServiceTitan
+// still quote only), 3 FAQs. No Capterra/G2 ratings quoted (not verifiable).
 // Fact-checked 2026-12-01 (second pass): HCP, Jobber, LMN/Granum, Service Autopilot/Xplor, Service Fusion, Roofr, Joist,
 // Aspire, Workiz, FieldEdge, ServiceTitan, HighLevel pricing pages and the Trustpilot scores quoted below re-read.
 // Housecall Pro's electrical page showed different (higher) plan prices than its main pricing page, so the electrical
@@ -194,11 +197,11 @@ export const guidesSw1 = [
   {
     slug: "plumbing-software-reviews",
     path: "/guides/plumbing-software-reviews",
-    title: "Plumbing Software Reviews: Honest Picks for 2026 Shops",
-    description: "Plumbing software reviews from an outsider: Housecall Pro, Jobber, ServiceTitan, Workiz, Service Fusion, FieldEdge. Pros, complaints and who each one fits.",
+    title: "Plumbing Software Reviews 2026: What Plumbers Really Say",
+    description: "Honest plumbing software reviews: Housecall Pro, Jobber, ServiceTitan, Workiz and more. Real monthly and annual prices, common complaints, fit by crew size.",
     h1: "Plumbing software reviews: honest pros, common complaints and who each one fits",
     lede: "Plumbing software reviews mostly agree: Housecall Pro and Jobber fit small and mid-size plumbing shops, ServiceTitan fits big shops with an office team, and Workiz, Service Fusion and FieldEdge each suit a particular kind of company. The common complaints are about price, contracts and support, not about scheduling. And none of these tools, by itself, makes the phone ring.",
-    eyebrow: "Plumbing software", readMinutes: 11, article: { date: DATE },
+    eyebrow: "Plumbing software", readMinutes: 13, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want a second opinion on your plumbing software?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> a plumbing shop with 5 to 10+ plumbers and an office should run real field service software and keep it. Housecall Pro is the most common pick, ServiceTitan for bigger shops. A shop with 1 to 3 plumbers often gets more out of a CRM that answers emergency calls, texts back missed calls and follows up on water heater and repipe quotes. Read every plan page closely: the features plumbers want most (flat-rate price book, service plans, QuickBooks sync) are rarely on the cheapest plan.</p></div>
@@ -220,6 +223,35 @@ export const guidesSw1 = [
 <tr><td>A CRM (GoHighLevel)</td><td>Getting more calls booked and quotes closed</td><td>Automation, unlimited users</td><td>Needs someone to set it up</td><td>Flat plans plus usage (${HL()})</td></tr>
 </tbody>
 </table>
+
+<h2>Plumbing software by crew size: which reviews to trust</h2>
+<p>Reviews of the same tool swing from glowing to angry mostly because the reviewers run different-sized shops. Read the reviews written by shops your size.</p>
+<table>
+<thead><tr><th>Your shop</th><th>What usually fits</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Solo plumber</td><td>Jobber Core or Housecall Pro Basic, or a CRM that answers calls</td><td>You need quotes, invoices and payments from your phone, and every call answered. A big system is overhead.</td></tr>
+<tr><td>2 to 4 plumbers</td><td>Jobber Connect or Grow, or Housecall Pro Essentials</td><td>Scheduling across trucks, automatic quote follow-up and, on Housecall Pro Essentials, a flat-rate price book.</td></tr>
+<tr><td>5 to 10 plumbers with an office</td><td>Housecall Pro Essentials or Max, Service Fusion, FieldEdge</td><td>Dispatch, service plans and more users. Service Fusion's unlimited users help when office staff grows.</td></tr>
+<tr><td>10+ trucks, dispatchers and CSRs</td><td>ServiceTitan, FieldEdge</td><td>Deep price book, memberships and reporting. Worth the cost and setup at this size.</td></tr>
+<tr><td>Phone-heavy emergency shop</td><td>Workiz, or any of the above plus a CRM</td><td>Calls and jobs in one place, or a CRM that answers and texts back every caller.</td></tr>
+</tbody>
+</table>
+
+<h2>What plumbing software costs: monthly vs annual</h2>
+<p>Official prices from each vendor's own pricing page, checked December 5, 2026. Paying yearly is cheaper, but it usually locks you in for 12 months.</p>
+<table>
+<thead><tr><th>Plan</th><th>Users included</th><th>Billed monthly</th><th>Billed yearly (per month)</th></tr></thead>
+<tbody>
+<tr><td>Jobber Core (${JOBBER("pricing")})</td><td>1</td><td>$49</td><td>$29</td></tr>
+<tr><td>Jobber Connect</td><td>1</td><td>$139</td><td>$99</td></tr>
+<tr><td>Jobber Grow</td><td>1</td><td>$199</td><td>$149</td></tr>
+<tr><td>Housecall Pro Basic (${HCP("pricing")})</td><td>1</td><td>$79</td><td>$59</td></tr>
+<tr><td>Housecall Pro Essentials</td><td>5</td><td>$189</td><td>$149</td></tr>
+<tr><td>Housecall Pro Max</td><td>8 (extra users $35 a month each)</td><td>$329</td><td>$299</td></tr>
+<tr><td>ServiceTitan (${ST("pricing")})</td><td>By quote</td><td>Not published</td><td>Not published</td></tr>
+</tbody>
+</table>
+<p>The headline price is rarely what you pay. For a plumber the real price is the cheapest plan with the features you need (flat-rate pricing, quote follow-up, QuickBooks sync), with your real number of users, plus add-ons like review requests or AI answering. Price that, for 12 months, before you compare.</p>
 
 <h2>What are the most common complaints in plumbing software reviews?</h2>
 <p>We read the Trustpilot pages for each tool in December 2026. The same five themes show up again and again, across almost every vendor:</p>
@@ -289,6 +321,9 @@ export const guidesSw1 = [
       ["Does Housecall Pro have a flat-rate price book?", "Its pricing page lists flat-rate pricing starting on the Essentials plan, not the Basic plan, as of December 2026. Check the current plan page before you buy, since features move between tiers."],
       ["Can plumbing software help me get more customers?", "Some offer marketing add-ons, mostly aimed at existing customers. New emergency calls come from answering every call, Google reviews, your Google Business Profile and following up on quotes, which is CRM work."],
       ["Do I need plumbing software as a one-man shop?", "Not necessarily. Many solo plumbers do fine with a CRM that texts back missed calls, books jobs and sends invoices, adding field service software once dispatching several plumbers becomes a daily job."],
+      ["How much does plumbing software cost per month?", "On December 5, 2026, Jobber listed $49 to $199 a month for one user billed monthly ($29 to $149 billed yearly), and Housecall Pro listed $79 (1 user), $189 (5 users) and $329 (8 users) billed monthly. ServiceTitan is quote only. Add-ons and extra users cost more."],
+      ["Jobber or Housecall Pro for plumbers?", "Jobber is simpler and suits solo plumbers and small crews doing service and small installs. Housecall Pro suits residential shops that want a flat-rate price book in the field, which starts on its Essentials plan with 5 users."],
+      ["Is there free plumbing software?", "Not among the tools plumbers usually shortlist. Most offer a free trial instead. A spreadsheet plus a phone that texts back missed calls can carry a brand-new shop until the paperwork gets heavy."],
     ],
   },
 

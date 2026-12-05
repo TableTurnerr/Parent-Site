@@ -3,6 +3,11 @@
 // contractors", "jobber vs housecall pro", "how to follow up on an estimate", "ai receptionist for hvac / plumbers /
 // cost", "how to get more customers for my plumbing business".
 // Competitor prices: read on the vendor's own pricing page on 2026-11-24 (Jobber, Joist). Re-check when updating.
+// 2026-12-05 rebuild of best-crm-for-home-service-business (Search Console: 50 impressions, avg position 36.2, 0 clicks;
+// page was 562 words). SERP study that day: top 3 are Jobber, Housecall Pro and ServiceTitan listicles ranking themselves
+// first, so the page is now a neutral 8-option comparison with stated criteria, team-size cost table, switching advice and
+// trade links. Prices: Jobber and Housecall Pro pricing pages read 2026-12-05; ServiceTitan quote-based 2026-12-05;
+// FieldEdge, Service Fusion and Workiz as read 2026-12-01 (see guidesSw1.mjs).
 import { PLUMBING_TOOLS } from "./tradeProof.mjs";
 const DATE = "2026-11-24";
 const A_JCMP = `<a href="https://www.getjobber.com/comparison/jobber-vs-housecall-pro/" rel="noopener">Jobber's comparison page</a>`;
@@ -11,61 +16,125 @@ const A_HINFO = `<a href="https://www.housecallpro.com/llm-info/" rel="noopener"
 const JOBBER = `<a href="https://www.getjobber.com/pricing/" rel="noopener">Jobber's pricing page</a>`;
 const JOIST = `<a href="https://www.joist.com/pricing/" rel="noopener">Joist's pricing page</a>`;
 const HCP = `<a href="https://www.housecallpro.com/pricing/" rel="noopener">Housecall Pro's pricing page</a>`;
+// best-crm-for-home-service-business (rebuilt 2026-12-05): vendor links take their own link text.
+const L = (href) => (t) => `<a href="${href}" rel="noopener">${t}</a>`;
+const JOBBER_P = L("https://www.getjobber.com/pricing/");
+const HCP_P = L("https://www.housecallpro.com/pricing/");
+const ST_P = L("https://www.servicetitan.com/pricing");
+const FE_P = L("https://fieldedge.com/pricing/");
+const SF_P = L("https://www.servicefusion.com/pricing");
+const WORKIZ_P = L("https://www.workiz.com/pricing/");
+const HL_P = L("https://www.gohighlevel.com/pricing");
+const A_INT = (href, t) => `<a href="${href}">${t}</a>`;
 
 export const guides5 = [
   {
     slug: "best-crm-for-home-service-business",
     path: "/guides/best-crm-for-home-service-business",
-    title: "Best CRM for a Home Service Business: How to Choose (2026)",
-    description: "How to pick a CRM for a home service business: the three kinds, what each is good at, what Jobber and others charge, and when you don't need one yet.",
-    h1: "Best CRM for a home service business: how to choose",
-    lede: "Most owners shop for a CRM by brand. Start with the problem instead. If jobs are the mess, you need field-service software. If leads are the mess, you need a CRM that follows up. Here's how to tell.",
-    eyebrow: "CRM for home services", readMinutes: 3, article: { date: DATE },
+    title: "Best CRM for Home Service Businesses: 8 Compared (2026)",
+    description: "8 CRMs for home service businesses compared without a vendor ranking itself first: Jobber, Housecall Pro, ServiceTitan, Workiz and more, with real prices.",
+    h1: "Best CRM for home service businesses: 8 options compared",
+    lede: "The best CRM for a home service business is the one that fixes your biggest leak: Jobber or Housecall Pro if jobs and invoices are the mess, ServiceTitan or FieldEdge for a large dispatch team, and a marketing CRM if leads and callbacks are slipping. Below are eight options side by side, with the prices each vendor publishes and who each one actually fits.",
+    eyebrow: "CRM for home services", readMinutes: 9, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Not sure what you need? We'll tell you honestly.",
     content: `
-<div class="callout"><p><strong>Short version:</strong> choose field-service software such as Jobber or Housecall Pro if your problem is scheduling, dispatch and invoicing. Choose a marketing CRM if your problem is missed calls, cold estimates and no repeat work. Many businesses end up with one of each, connected. If you have fewer than about 10 customers a month, a spreadsheet is fine.</p></div>
-<h2>What a CRM does for a home service business</h2>
-<p>CRM stands for customer relationship management. In plain words, it's one place that answers three questions: who is this person, what did we last say to them, and what happens next? Without one, the answers live in your phone, a notebook, two inboxes and somebody's memory.</p>
-<h2>The three kinds</h2>
+<div class="callout"><p><strong>Short version:</strong> for a solo owner or small crew, start with Jobber or Housecall Pro. For a bigger HVAC, plumbing or electrical shop with dispatchers, look at ServiceTitan or FieldEdge. If you want unlimited users at a flat price, Service Fusion. If your real problem is missed calls, cold estimates and no reviews, add a marketing CRM on top of whatever runs your jobs. Under about 10 customers a month, a spreadsheet is fine. <strong>Our bias:</strong> we sell a marketing CRM, so we've kept ourselves out of the ranking and marked where we fit.</p></div>
+
+<h2>The best CRMs for home service businesses at a glance</h2>
+<p>Most "best CRM" lists you'll find are written by one of the vendors, and that vendor comes first. This one isn't. Prices were read on each vendor's own pricing page on the date shown. "Quote-based" means the page shows no price.</p>
 <table>
-<tr><th>Kind</th><th>Good at</th><th>Weak at</th><th>Examples</th></tr>
-<tr><td>Field-service software</td><td>Scheduling, dispatch, quotes, invoices, job history</td><td>Following up leads, winning back old customers</td><td>Jobber, Housecall Pro, Workiz, ServiceTitan</td></tr>
-<tr><td>Marketing CRM</td><td>Leads, calls, texts and emails in one inbox, automatic follow-up, reviews, campaigns</td><td>Routes, job costing, parts</td><td>HighLevel-based systems, including ours</td></tr>
-<tr><td>General sales CRM</td><td>Long sales cycles, several salespeople</td><td>Anything about jobs or crews</td><td>HubSpot, Pipedrive</td></tr>
+<thead><tr><th>Software</th><th>Kind</th><th>Best for</th><th>Published price</th></tr></thead>
+<tbody>
+<tr><td>${JOBBER_P("Jobber")}</td><td>Field service software</td><td>Solo owners and small crews who want simple quotes, scheduling and invoices</td><td>Core $29/mo billed yearly or $49 month to month, 1 user (Dec 5, 2026)</td></tr>
+<tr><td>${HCP_P("Housecall Pro")}</td><td>Field service software</td><td>Small residential teams that want online booking and a team plan with several users</td><td>Basic $59/mo yearly or $79 monthly with 1 user; Essentials $149 or $189 with 5 users (Dec 5, 2026)</td></tr>
+<tr><td>${ST_P("ServiceTitan")}</td><td>Field service software</td><td>Larger HVAC, plumbing and electrical shops with dispatchers and a call center</td><td>Quote-based (Dec 5, 2026)</td></tr>
+<tr><td>${FE_P("FieldEdge")}</td><td>Field service software</td><td>Multi-truck HVAC, plumbing and electrical shops that want something short of ServiceTitan</td><td>Quote-based; tiers by number of mobile licenses (Dec 1, 2026)</td></tr>
+<tr><td>${SF_P("Service Fusion")}</td><td>Field service software</td><td>Growing shops adding office staff, since every plan has unlimited users</td><td>Starter $259/mo month to month, about 15% less paid yearly (Dec 1, 2026)</td></tr>
+<tr><td>${WORKIZ_P("Workiz")}</td><td>Field service software with phones built in</td><td>Garage door, locksmith, appliance and other call-heavy repair shops</td><td>Request pricing; phone and AI tools sold separately (Dec 1, 2026)</td></tr>
+<tr><td>HubSpot or Pipedrive</td><td>General sales CRM</td><td>Commercial contractors with long bids and several salespeople</td><td>HubSpot offers free CRM tools; paid plans by seat</td></tr>
+<tr><td>HighLevel (GoHighLevel)</td><td>Marketing CRM</td><td>Catching every lead: missed-call text-back, follow-up, reviews and campaigns</td><td>${HL_P("Self-serve plans")}, or done for you (ours: {{PRICE:crm}})</td></tr>
+</tbody>
 </table>
+
+<h2>How we judged them</h2>
+<p>We don't have a favorite job app, and we don't earn anything from any of the vendors above. We looked at five things that matter to a home service owner, not a software buyer:</p>
+<ol>
+<li><strong>Fit by team size.</strong> A one-truck owner and a 20-tech shop need different tools.</li>
+<li><strong>Price you'll actually pay</strong> with your real number of users, not the headline plan.</li>
+<li><strong>What it does after the job:</strong> review requests, follow-up, repeat work.</li>
+<li><strong>Contract terms:</strong> monthly or yearly, and how hard it is to leave.</li>
+<li><strong>Whether it will get set up.</strong> Most CRMs fail because nobody finishes the setup.</li>
+</ol>
+
+<h2>Each option, and who it fits</h2>
+<h3>1. Jobber: best for solo owners and small crews</h3>
+<p>Quotes, scheduling, invoicing, payments and a client list, with a phone app crews can learn in a day. ${JOBBER_P("Jobber's pricing page")} listed Core at $29 a month billed yearly or $49 month to month, Connect at $99 or $139 and Grow at $149 or $199, each with one user included, on December 5, 2026. Watch for: automatic quote follow-ups and QuickBooks sync start at Connect, and two-way texting at Grow, so price the plan with the features you need. Our deeper look: ${A_INT("/guides/jobber-reviews", "Jobber reviews")}.</p>
+<h3>2. Housecall Pro: best for small residential teams that book online</h3>
+<p>Scheduling, online booking, estimates, invoices and payments, with plans that include more users as you go up. ${HCP_P("Housecall Pro's pricing page")} listed Basic at $59 a month yearly or $79 monthly with one user, Essentials at $149 or $189 with five users, and Max at $299 or $329 with eight users, plus $35 a month per extra user, on December 5, 2026. For a crew of four or five, the user count often matters more than the plan name. Compare it head to head in ${A_INT("/guides/jobber-vs-housecall-pro", "Jobber vs Housecall Pro")}.</p>
+<h3>3. ServiceTitan: best for larger HVAC, plumbing and electrical shops</h3>
+<p>Built for shops with dispatchers, a call center, pricebooks and memberships. ${ST_P("ServiceTitan's pricing page")} shows no prices; you get a quote after a demo. It's more system than most small shops need, and the setup takes real time. If you're under about five trucks, read ${A_INT("/guides/servicetitan-alternatives-for-small-hvac", "ServiceTitan alternatives for small shops")} first.</p>
+<h3>4. FieldEdge: best for multi-truck trade shops short of ServiceTitan</h3>
+<p>Aimed at HVAC, plumbing and electrical. ${FE_P("FieldEdge's pricing page")} listed three tiers by number of mobile app licenses and no prices, with fine print about annual memberships, as of December 1, 2026. Read the renewal terms before you sign.</p>
+<h3>5. Service Fusion: best for adding office staff without per-user fees</h3>
+<p>${SF_P("Service Fusion's pricing page")} says every plan has unlimited users, with flat monthly prices (Starter $259, Plus $399 and Pro $649 month to month in December 2026, about 15% less paid yearly). It costs more than Jobber for one person, and less once you have several people in the office.</p>
+<h3>6. Workiz: best for call-heavy repair trades</h3>
+<p>Workiz leans into phones: calls, call tracking and AI answering tools that sit next to scheduling and invoicing. ${WORKIZ_P("Workiz's pricing page")} asked you to request pricing and listed its phone and AI tools as sold separately, as of December 1, 2026. Fits garage door, locksmith and appliance repair shops where the phone is the business.</p>
+<h3>7. HubSpot or Pipedrive: best for commercial bids with long sales cycles</h3>
+<p>General sales CRMs are good at pipelines, email and several salespeople working long deals. They know nothing about crews, routes or invoices. Use one only if you sell big commercial contracts, and connect it to your job software.</p>
+<h3>8. A marketing CRM (HighLevel): best when leads are the leak</h3>
+<p>A marketing CRM answers a different question: did everyone who called hear back, did every estimate get a follow-up, did every finished job get a review request? HighLevel does that with missed-call text-back, two-way texting, automatic follow-up, review requests and one inbox for calls, texts, email and social messages. It's powerful, and it takes work to set up. That's the part we do: ${A_INT("/services/crm-automation", "our done-for-you CRM")} is HighLevel set up and run for you, connected to the job software you keep. It's not job software, and it doesn't replace Jobber or Housecall Pro.</p>
+
 <h2>Which problem do you have?</h2>
 <ul>
-<li><strong>Double-booked crews, lost addresses, late invoices:</strong> field-service software.</li>
+<li><strong>Double-booked crews, lost addresses, late invoices:</strong> field service software.</li>
 <li><strong>Missed calls, estimates nobody follows up, no reviews:</strong> marketing CRM.</li>
-<li><strong>Both:</strong> keep the field-service software you like and connect a marketing CRM to it. The job stays in one and the follow-up runs in the other.</li>
-<li><strong>Commercial bids with a long sales cycle:</strong> look at a general sales CRM.</li>
+<li><strong>Both:</strong> keep the field service software you like and connect a marketing CRM to it. The job stays in one and the follow-up runs in the other.</li>
+<li><strong>Commercial bids with a long sales cycle:</strong> a general sales CRM.</li>
 </ul>
-<h2>What it costs</h2>
-<p>On November 24, 2026, ${JOBBER} listed monthly, one-user prices of $49 for Core, $139 for Connect and $199 for Grow, before annual discounts and with higher prices for teams. Two details matter more than the headline price:</p>
-<ul>
-<li>Automatic quote and invoice follow-ups and QuickBooks sync start at Connect.</li>
-<li>Two-way texting starts at Grow.</li>
-</ul>
-<p>AI call answering and a sales pipeline are paid add-ons. Other vendors split their plans the same way, so price the plan that has the features you need, with your real number of users.</p>
+<p>The difference between the two is spelled out in ${A_INT("/guides/crm-vs-field-service-software", "field service software vs CRM")}.</p>
+
+<h2>What it really costs, by team size</h2>
+<p>Headline prices are for one user. Here's how the published numbers above play out, month to month (December 2026). Quote-based tools aren't included.</p>
+<table>
+<thead><tr><th>Your team</th><th>Jobber</th><th>Housecall Pro</th><th>Service Fusion</th></tr></thead>
+<tbody>
+<tr><td>Just you</td><td>$49 (Core)</td><td>$79 (Basic)</td><td>$259 (Starter)</td></tr>
+<tr><td>You plus 3 or 4 people</td><td>Ask: plans include 1 user and more users cost extra</td><td>$189 (Essentials, 5 users)</td><td>$259 (unlimited users)</td></tr>
+<tr><td>8 people</td><td>Ask for a team quote</td><td>$329 (Max, 8 users)</td><td>$259 to $649, by features</td></tr>
+</tbody>
+</table>
+<p>Paying yearly cuts each of these. Add the cost of anything you'll bolt on: texting, AI answering, review tools, payments processing.</p>
+
 <h2>Seven things to check before you buy</h2>
 <ol>
 <li><strong>Calls and texts in one place.</strong> Can you see every conversation with a customer on one screen?</li>
-<li><strong>Automatic follow-up.</strong> Does an estimate that goes quiet get chased without anyone remembering? See <a href="/guides/how-to-follow-up-on-an-estimate">how to follow up on an estimate</a>.</li>
+<li><strong>Automatic follow-up.</strong> Does an estimate that goes quiet get chased without anyone remembering? See ${A_INT("/guides/how-to-follow-up-on-an-estimate", "how to follow up on an estimate")}.</li>
 <li><strong>Missed-call text-back.</strong> Does a missed caller hear from you right away?</li>
-<li><strong>Review requests.</strong> Do they go out after every job, to every customer?</li>
+<li><strong>Review requests.</strong> Do they go out after every job, to every customer, to Google?</li>
 <li><strong>Import and export.</strong> Can you bring your customers in, and take them out again if you leave?</li>
 <li><strong>A phone app you'd use in the truck.</strong> If it's slow on site, nobody will use it.</li>
-<li><strong>Who sets it up.</strong> Most CRMs fail because they're never finished. Ask who builds the automations.</li>
+<li><strong>Who sets it up.</strong> Ask who builds the automations, and how long it takes.</li>
 </ol>
+
+<h2>Switching CRMs later: what to keep</h2>
+<p>Most owners switch at least once. Make it painless from day one: keep customer names, phone numbers, emails, addresses and job history in fields the software can export to a spreadsheet, and avoid storing anything only in free-text notes. Before you sign a yearly plan, ask how you get your data out and whether the export includes job history and photos. Moving is mostly a weekend of cleanup if the export is good, and weeks of retyping if it isn't.</p>
+
 <h2>When you don't need a CRM yet</h2>
-<p>If you do a handful of jobs a month and reply to everyone the same day, keep a spreadsheet. Here's <a href="/guides/how-to-keep-track-of-customers">a simple one that works</a>. Move up when you notice one of these: you forgot to call someone back, two people called the same lead, or you can't say how many estimates are still open.</p>
+<p>If you do a handful of jobs a month and reply to everyone the same day, keep a spreadsheet. Here's ${A_INT("/guides/how-to-keep-track-of-customers", "a simple one that works")}. Move up when you notice one of these: you forgot to call someone back, two people called the same lead, or you can't say how many estimates are still open.</p>
+
+<h2>The best CRM for your trade</h2>
+<p>Every trade leans on different features: HVAC needs maintenance agreements, cleaning needs recurring schedules, garage doors need fast dispatch. Trade-by-trade picks: ${A_INT("/guides/best-crm-for-hvac", "HVAC")}, ${A_INT("/guides/best-crm-for-plumbers", "plumbers")}, ${A_INT("/guides/best-crm-for-electricians", "electricians")}, ${A_INT("/guides/best-crm-for-roofers", "roofers")}, ${A_INT("/guides/best-crm-for-cleaning-business", "cleaning")}, ${A_INT("/guides/best-crm-for-garage-door-companies", "garage doors")}, ${A_INT("/guides/best-crm-for-handyman", "handymen")} and ${A_INT("/guides/best-crm-by-trade", "every other trade")}.</p>
+
 <h2>Our take</h2>
-<p>We run a marketing CRM for our clients, so we're biased. If scheduling is what's killing you, buy field-service software first. If leads are leaking, our <a href="/services/crm-automation">done-for-you CRM and follow-up</a> is {{PRICE:crm}}, and it connects to the job software you already use.</p>`,
+<p>We run a marketing CRM for our clients, so we're biased. If scheduling is what's killing you, buy field service software first, and Jobber or Housecall Pro is where most small shops land. If leads are leaking, our ${A_INT("/services/crm-automation", "done-for-you CRM and follow-up")} is {{PRICE:crm}}, and it connects to ${A_INT("/integrations/jobber", "Jobber")} directly, to ${A_INT("/integrations/housecall-pro", "Housecall Pro")} on its plan that allows integrations, and to most other job software through Zapier or Make.</p>`,
     faq: [
-      ["What is the best CRM for a small home service business?", "It depends on the problem. For scheduling, dispatch and invoicing, look at field-service software such as Jobber or Housecall Pro. For missed calls, follow-up and reviews, look at a marketing CRM. Many small businesses connect one of each."],
+      ["What is the best CRM for a small home service business?", "For most small shops, field service software such as Jobber or Housecall Pro, because it runs quotes, scheduling and invoices. If missed calls, estimate follow-up and reviews are the problem, add a marketing CRM connected to it."],
+      ["What CRM do most contractors use?", "Small residential contractors most often run Jobber or Housecall Pro. Larger HVAC, plumbing and electrical shops often use ServiceTitan or FieldEdge. Commercial contractors with long bids sometimes add a sales CRM such as HubSpot."],
+      ["Is Jobber or Housecall Pro better for a home service business?", "Jobber is often simpler for a solo owner, and its Core plan was cheaper in December 2026. Housecall Pro's team plans include more users, which can make it cheaper for a crew of four or five. Price both with your real number of users."],
+      ["Is there a free CRM for home service businesses?", "HubSpot offers free CRM tools, but they don't schedule crews or send invoices. For job management, most field service tools charge from the first user, often with a free trial. A spreadsheet works fine until you have more leads than you can remember."],
+      ["Do I need field service software or a CRM?", "Field service software runs the jobs you already have. A marketing CRM gets you more of them by answering, following up and asking for reviews. Fix the bigger leak first, and connect the other later."],
       ["Is Jobber a CRM?", "Jobber includes a client manager along with scheduling, quoting and invoicing, so it covers the basics of a CRM. Automatic quote follow-ups and two-way texting depend on the plan."],
-      ["Do I really need a CRM?", "Not if you handle a few jobs a month and reply to everyone. You do once leads, estimates or callbacks start slipping."],
-      ["How much does a CRM cost for contractors?", "Jobber's single-user plans listed at $49 to $199 a month before annual discounts in November 2026, and teams cost more. Done-for-you systems cost more because someone sets them up and runs them."],
+      ["How much does a CRM cost for contractors?", "In December 2026, Jobber's one-user plans listed from $29 a month billed yearly to $199 a month, Housecall Pro's from $59 to $329 a month by plan and users, and Service Fusion's from $259 a month with unlimited users. ServiceTitan and FieldEdge were quote-based."],
     ],
   },
 

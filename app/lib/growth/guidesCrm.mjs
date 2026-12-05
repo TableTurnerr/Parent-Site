@@ -9,7 +9,14 @@
 // Integration facts (owner, 2026-11-26): Jobber official; Housecall Pro on its plan that allows integrations; anything
 // else through Zapier or Make; no software at all = we import the contact list. Review requests go to Google only.
 const DATE = "2026-11-30";
-const UPDATED = "2026-12-04";
+const UPDATED = "2026-12-05";
+// 2026-12-05 SEO upgrade (Search Console: cleaning 36 impressions @27.9, hvac 22 @22.5, handyman 22 @25.9, garage door 24
+// @15.9, 0 clicks). Ranking pages for "best crm for <trade>" are numbered listicles, so every trade page now opens with
+// numbered "best for" picks (job software from its tools list, plus a marketing CRM), states how we picked, links the
+// priced comparison (/guides/best-crm-for-home-service-business) and answers cost and free-CRM questions. Still no
+// competitor prices on these pages.
+/** Job, dispatch and CRM software (not drawing, measuring or pricing tools). Also used by guidesAi.mjs. */
+export const JOB_SOFTWARE = new Set(["Jobber", "Housecall Pro", "ServiceTitan", "Workiz", "Service Fusion", "FieldEdge", "Successware", "FieldPulse", "JobNimbus", "AccuLynx", "Roofr", "Leap", "Buildertrend", "JobTread", "Projul", "Houzz Pro", "ArboStar", "SingleOps", "Arborgold", "LMN", "Aspire", "RealGreen (by WorkWave)", "RealGreen", "Service Autopilot", "FieldRoutes", "PestPac by WorkWave", "PestPac", "GorillaDesk", "Briostack", "Pocomos", "ZenMaid", "Launch27", "BookingKoala", "Swept (janitorial)", "Swept", "ResponsiBid", "QuoteIQ", "DripJobs", "PaintScout", "Markate", "Joist"]);
 
 const SETUP = (t) => `
 <h2>What we set up for ${t.plural}</h2>
@@ -27,6 +34,9 @@ const SETUP = (t) => `
 const LINKS = (t) => `
 <p>More reading: <a href="/guides/crm-vs-field-service-software">field service management software vs CRM</a>, <a href="/guides/gohighlevel-for-contractors">GoHighLevel for contractors</a>, <a href="/guides/best-crm-by-trade">the best CRM for every trade</a>${t.marketing ? ` and our <a href="${t.marketing}">marketing plan for ${t.plural}</a>` : ""}.</p>`;
 
+/** The job software in a trade's tools list, in the order listed (cost guides, design and pricing tools left out). */
+const picks = (t) => t.tools.filter(([n]) => JOB_SOFTWARE.has(n));
+
 const page = (t) => ({
   slug: `best-crm-for-${t.key}`,
   path: `/guides/best-crm-for-${t.key}`,
@@ -40,6 +50,12 @@ const page = (t) => ({
   ctaTitle: t.cta || `Want your ${t.single} CRM built for you?`,
   content: `
 <div class="callout"><p><strong>Short version:</strong> ${t.short}</p></div>
+<h2>The best CRM for ${t.plural} at a glance</h2>
+<ol>
+${picks(t).map(([n, , f]) => `<li><strong>${n.replace(/ \(.*\)$/, "")}:</strong> best for ${f.charAt(0).toLowerCase() + f.slice(1)}.</li>`).join("\n")}
+<li><strong>A marketing CRM such as HighLevel:</strong> best for answering every lead, chasing quotes and asking for reviews, connected to any of the above.</li>
+</ol>
+<p><strong>How we picked:</strong> we listed software built for ${t.what} or widely used in it, and matched each to the size of business it fits. We don't earn anything from these vendors, and we left our own service out of the ranking. Published prices by team size for Jobber, Housecall Pro, Service Fusion and others are in <a href="/guides/best-crm-for-home-service-business">our comparison of home service CRMs</a>.</p>
 <h2>What makes ${t.what} different</h2>
 <ul>
 ${t.pains.map(([h, p]) => `<li><strong>${h}</strong> ${p}</li>`).join("\n")}
@@ -70,7 +86,11 @@ ${t.skip.map((s) => `<li>${s}</li>`).join("\n")}
 </ul>
 ${SETUP(t)}
 ${LINKS(t)}`,
-  faq: t.faq,
+  faq: [
+    ...t.faq,
+    [`How much does CRM software cost for ${t.plural}?`, `It depends on how many users you need and which features. Entry plans for one person are usually tens of dollars a month, team plans and trade-specific systems cost more, and some are quote-based. Our comparison of home service CRMs lists published prices by team size. Our own done-for-you CRM is {{PRICE:crm}}.`],
+    [`Is there a free CRM for ${t.plural}?`, `Some general CRMs have free tiers, but they don't schedule work or send invoices. Most job software built for ${t.plural} charges from the first user, often after a free trial. Until you have more leads than you can remember, a simple spreadsheet works.`],
+  ],
 });
 
 const TRADES = [
@@ -81,9 +101,9 @@ const TRADES = [
     shop: "handyman business",
     what: "a handyman business",
     marketing: "/marketing/handyman",
-    title: "Best CRM for Handyman Businesses: What to Use (2026)",
+    title: "Best CRM for Handyman Businesses: 5 Picks Compared (2026)",
     description: "The apps handymen use to quote, schedule, invoice and price odd jobs, and where a CRM fits for missed calls, quote follow-up and repeat customers.",
-    "h1": "Best CRM for a handyman business",
+    "h1": "Best CRM for a handyman business: 5 picks compared",
     lede: "A handyman business is a lot of small jobs, a lot of quotes and a lot of repeat customers. The software that fits is light, works from a phone and remembers people for you.",
     short: "most handymen run quotes and invoices in Jobber, Housecall Pro, Joist or Markate, and price odd jobs from their own rates or a cost guide. Those tools do less to answer the call you miss on a ladder or bring past customers back for the next item on their list. A marketing CRM connected to them covers that.",
     pains: [
@@ -208,9 +228,9 @@ const TRADES = [
     shop: "HVAC business",
     what: "HVAC",
     marketing: "/marketing/hvac",
-    title: "Best CRM for HVAC Companies: What Shops Use (2026)",
-    description: "The software HVAC companies use to dispatch, price, size systems and manage agreements, and where a CRM fits for calls, quote follow-up and tune-ups.",
-    "h1": "Best CRM for HVAC companies",
+    title: "Best CRM for HVAC Companies: 5 Picks Compared (2026)",
+    description: "ServiceTitan, FieldEdge, Successware and Housecall Pro compared for HVAC: who each fits by size, agreements, and where a CRM fits for calls and tune-ups.",
+    "h1": "Best CRM for HVAC companies: 5 picks compared",
     lede: "HVAC software does two jobs: running the trucks, and keeping the phone, the quotes and the maintenance list working. Here is what HVAC shops use for each, and how they fit together.",
     short: "most HVAC shops run jobs in HVAC field software such as ServiceTitan, FieldEdge, Successware or Housecall Pro, price repairs from a flat-rate book and size systems with a load calc tool. What that software rarely does well is answer every call in a heat wave, chase replacement quotes and fill spring and fall. That is the job of a marketing CRM connected to it.",
     pains: [
@@ -399,9 +419,9 @@ const TRADES = [
     shop: "cleaning business",
     what: "a cleaning business",
     marketing: "/marketing/cleaning-services",
-    title: "Best CRM for Cleaning Businesses: Software Guide (2026)",
+    title: "Best CRM for Cleaning Businesses: 7 Picks Compared (2026)",
     description: "Cleaning business software compared: ZenMaid, Launch27, BookingKoala, Jobber, Swept and Aspire for house and janitorial work, and how to keep clients.",
-    "h1": "Best CRM for a cleaning business",
+    "h1": "Best CRM for a cleaning business: 7 picks compared",
     lede: "House cleaning and commercial janitorial are two different businesses, and the software follows that split. Here's what each kind of cleaning company uses, and where a follow-up system fits.",
     short: "for house cleaning, the common picks are ZenMaid, Launch27 or BookingKoala for online booking and recurring schedules, or Jobber if you want a broader tool. For commercial janitorial work, Swept and Aspire are built for multi-site contracts and inspections. Either way, the leaks are slow replies to new inquiries and regulars who quietly stop booking.",
     pains: [
@@ -713,9 +733,9 @@ const TRADES = [
     shop: "garage door business",
     what: "garage door repair",
     marketing: "/marketing/garage-door-repair",
-    title: "Best CRM for Garage Door Companies: What the Pros Use",
+    title: "Best CRM for Garage Door Companies: 5 Picks (2026)",
     description: "The software garage door companies run: Housecall Pro, Workiz, ServiceTitan or Service Fusion for dispatch, Clopay's MyDoor for doors, and a CRM for calls.",
-    "h1": "Best CRM for garage door companies",
+    "h1": "Best CRM for garage door companies: 5 picks compared",
     lede: "Garage door work is mostly urgent repairs plus some big door and opener sales. Here's the software garage door companies run, what each piece does, and where a CRM fits.",
     short: "most garage door companies run dispatch software (Housecall Pro, Workiz, ServiceTitan, Service Fusion or Jobber) and, if they sell new doors, a manufacturer's quoting tool such as Clopay's MyDoor. What those don't cover well is answering every call fast, chasing door and opener quotes, and bringing past customers back for a tune-up.",
     pains: [
