@@ -1,7 +1,10 @@
 // Software, booking, payment and compliance guides (added 2026-11-25). Topics from Google autosuggest and from what Jobber,
 // Housecall Pro, ServiceTitan and Workiz publish. HighLevel facts: its help center, read 2026-11-24/25. Jobber and Housecall
 // Pro prices: see guides5 (read 2026-11-24). Re-check dated figures when updating.
+import { jobFlow, crmVsTable, crmVsFaq } from "./crmPositioning.mjs";
+
 const DATE = "2026-11-25";
+const CRM_UPDATED = "2026-12-05"; // sales-and-marketing positioning section added to the three comparison guides
 const HL = (id, text) => `<a href="https://help.gohighlevel.com/support/solutions/articles/${id}" rel="noopener">${text}</a>`;
 const GOOGLE_REVIEWS = `<a href="https://support.google.com/contributionpolicy/answer/7400114" rel="noopener">Google's review policy</a>`;
 const FTC = `<a href="https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers" rel="noopener">the FTC's questions and answers</a>`;
@@ -65,8 +68,8 @@ export const guides6 = [
     description: "GoHighLevel vs Jobber for home-service businesses: what each is for, a side-by-side table, when to use both, and how they connect.",
     h1: "GoHighLevel vs Jobber: which one do you need?",
     lede: "They look alike on a feature list and do different jobs. Jobber runs the work you've won. HighLevel helps you win it. Here's how to choose, and when to use both.",
-    eyebrow: "Software comparison", readMinutes: 3, article: { date: DATE },
-    ctaTitle: "Keep Jobber. We'll add the follow-up.",
+    eyebrow: "Software comparison", readMinutes: 4, article: { date: DATE, updated: CRM_UPDATED },
+    ctaTitle: "Keep Jobber. We'll add the sales and marketing.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> choose Jobber if your mess is scheduling, quoting and invoicing. Choose HighLevel if your mess is missed calls, slow follow-up and few reviews. If you have crews and a lead problem, use both. We set up HighLevel for clients and don't sell Jobber.</p></div>
 <h2>Side by side</h2>
@@ -93,6 +96,9 @@ export const guides6 = [
 </ol>
 <h2>How they connect</h2>
 <p>HighLevel's Jobber app syncs ${HL("155000005429", "clients and contacts in both directions")}. The same article doesn't mention jobs or invoices. To start a review request or follow-up when a job closes, you need a connection that sees job status. Ours does that part: <a href="/integrations/jobber">how we connect to Jobber</a>.</p>
+<h2>Where we fit: the sales and marketing side</h2>
+<p>We don't sell Jobber and we don't try to replace it. Jobber is built to organize jobs and the people doing them: who goes where, what the quote says, whether the invoice is paid. We build the other half on HighLevel: the sales and marketing automations that answer every lead, chase every quote, ask for the Google review and bring past customers back. In short, Jobber runs the jobs. We bring in more of them.</p>
+${jobFlow({ tools: ["Jobber"] })}
 <h2>Mistakes to avoid</h2>
 <ul>
 <li>Sending invoices from both. Pick one.</li>
@@ -100,6 +106,7 @@ export const guides6 = [
 <li>Moving job history into a marketing CRM because someone promised it replaces everything.</li>
 </ul>`,
     faq: [
+      ...crmVsFaq({ tools: ["Jobber"] }),
       ["Is GoHighLevel better than Jobber?", "Neither is better. Jobber runs jobs and HighLevel runs leads and follow-up. Pick by which part is costing you work."],
       ["Can I use GoHighLevel and Jobber together?", "Yes. Contacts can sync both ways. Keep scheduling and invoicing in Jobber and use HighLevel for calls, follow-up, reviews and campaigns."],
       ["Can GoHighLevel do scheduling for contractors?", "It can book visits into a calendar with reminders. It isn't a dispatch board, and its Field Services module was in private beta in November 2026."],
@@ -113,8 +120,8 @@ export const guides6 = [
     description: "GoHighLevel vs Housecall Pro for home-service companies: what each is built for, a plain side-by-side, how they connect, and when it makes sense to use both.",
     h1: "GoHighLevel vs Housecall Pro: how to choose",
     lede: "Housecall Pro is built for the day of the job. HighLevel is built for everything before and after it. If you're comparing them, work out which half of the business is leaking first.",
-    eyebrow: "Software comparison", readMinutes: 3, article: { date: DATE },
-    ctaTitle: "On Housecall Pro? We work with it.",
+    eyebrow: "Software comparison", readMinutes: 4, article: { date: DATE, updated: CRM_UPDATED },
+    ctaTitle: "On Housecall Pro? We add the sales and marketing.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> for dispatch, technicians and job history, use Housecall Pro. For leads, missed calls, follow-up and campaigns, use HighLevel. They can share events, so plenty of companies run both. We set up HighLevel and don't sell Housecall Pro.</p></div>
 <h2>Side by side</h2>
@@ -132,6 +139,9 @@ export const guides6 = [
 <p>Read on November 24, 2026. Housecall Pro's range covers 1 to 8 users.</p>
 <h2>How they connect</h2>
 <p>HighLevel publishes ${HL("155000008060", "a Housecall Pro app for workflows")}. It checks Housecall Pro every few minutes for events and can update records there. It uses an API key and a premium fee per action, so confirm your Housecall Pro plan allows API access. We also connect finished jobs to review requests: <a href="/integrations/housecall-pro">Housecall Pro integration</a>.</p>
+<h2>Where we fit: the sales and marketing side</h2>
+<p>Housecall Pro is built around your technicians and the day of the job: dispatch, job history, estimates, invoices and payment in the driveway. We don't replace any of that. We build the sales and marketing side on HighLevel: missed-call text-back, AI answering, estimate follow-up, review requests and campaigns to past customers. Housecall Pro keeps your techs organized. We keep their calendars full.</p>
+${jobFlow({ tools: ["Housecall Pro"] })}
 <h2>Choose Housecall Pro if</h2>
 <ul><li>You have technicians to send around.</li><li>You sell service plans with visits to count.</li><li>You want job history and photos tied to the address.</li></ul>
 <h2>Choose HighLevel if</h2>
@@ -139,6 +149,7 @@ export const guides6 = [
 <h2>Choose both if</h2>
 <p>You answer yes in both lists. Let Housecall Pro own the schedule, invoice and payment. Let HighLevel own the lead, the follow-up and the review. Also see <a href="/guides/jobber-vs-housecall-pro">Jobber vs Housecall Pro</a> and <a href="/guides/crm-vs-field-service-software">CRM or field-service software</a>.</p>`,
     faq: [
+      ...crmVsFaq({ tools: ["Housecall Pro"] }),
       ["Can GoHighLevel replace Housecall Pro?", "Not for a company with technicians on the road. It can replace add-ons for follow-up, marketing and messaging."],
       ["Does GoHighLevel integrate with Housecall Pro?", "Yes, through a workflow app that uses an API key and checks for events every few minutes. Confirm your Housecall Pro plan includes API access."],
       ["Which is better for a solo owner?", "If you mostly need booking, texting and invoices, either works. Try the one that fixes your worst problem first."],
@@ -152,7 +163,7 @@ export const guides6 = [
     description: "Field service management software or a CRM? What each does for a home-service business, where they overlap, and six questions that tell you which to buy first.",
     h1: "Field service management software vs CRM: which do you need first?",
     lede: "A CRM looks after people. Field-service software looks after jobs. Vendors blur the line, so here's the difference in plain words and six questions to settle it.",
-    eyebrow: "Choosing software", readMinutes: 3, article: { date: DATE },
+    eyebrow: "Choosing software", readMinutes: 5, article: { date: DATE, updated: CRM_UPDATED },
     ctaTitle: "Tell us what's slipping. We'll say which one.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> a CRM tracks leads and customers and follows up with them. Field-service software schedules, dispatches, quotes and invoices jobs. Buy the one that fixes the problem costing you money now, then connect the other.</p></div>
@@ -177,13 +188,18 @@ export const guides6 = [
 <li>Do techs call the office for addresses and history? <strong>Field service.</strong></li>
 </ol>
 <p>Count each side. Buy the winner first. A tie usually means field service first if you have three or more people in the field.</p>
+<h2>Operations vs growth: the difference that matters</h2>
+<p>Field-service software such as Jobber and Housecall Pro is built for operations: organizing jobs and the technicians doing them. A sales and marketing CRM is built for growth: the automations that turn more calls, quotes and past customers into booked work. Here's how that plays out across one job, and how our CRM compares with job software line by line.</p>
+${jobFlow({ tools: ["Jobber", "Housecall Pro", "ServiceTitan"] })}
+${crmVsTable({ tools: ["Jobber", "Housecall Pro", "ServiceTitan"] })}
 <h2>Do you need both?</h2>
 <p>Often, after a while. The rule that keeps it sane: one system owns the schedule and the invoice, the other owns the conversation, and they share the customer. Check what syncs before you pay.</p>
 <h2>Examples</h2>
 <p>Field service: Jobber, Housecall Pro, Workiz, ServiceTitan. CRM and marketing: HighLevel-based systems such as ours. General sales CRMs such as HubSpot suit long commercial sales. More help: <a href="/guides/best-crm-for-home-service-business">how to choose a CRM</a>, <a href="/guides/gohighlevel-vs-jobber">GoHighLevel vs Jobber</a>, and <a href="/guides/best-crm-by-trade">the best CRM for your trade</a>.</p>
 <h2>Want both without running both?</h2>
-<p>Keep the job software you have. We set up a HighLevel (GoHighLevel) CRM around it with missed-call text-back, 24/7 AI answering, estimate follow-up, Google review requests and seasonal campaigns, and connect it to <a href="/integrations/jobber">Jobber</a>, <a href="/integrations/housecall-pro">Housecall Pro</a> or most other tools through Zapier or Make. It costs {{PRICE:crm}}. Call us or book a call and we'll tell you which half you need first.</p>`,
+<p>Keep the job software you have for operations. We set up the sales and marketing side, a HighLevel (GoHighLevel) CRM, around it with missed-call text-back, 24/7 AI answering, estimate follow-up, Google review requests and seasonal campaigns, and connect it to <a href="/integrations/jobber">Jobber</a>, <a href="/integrations/housecall-pro">Housecall Pro</a> or most other tools through Zapier or Make. It costs {{PRICE:crm}}. Call us or book a call and we'll tell you which half you need first.</p>`,
     faq: [
+      ...crmVsFaq({}),
       ["Is field service software a CRM?", "It includes a customer list and history, so it covers part of a CRM. It usually does less to follow up leads and past customers."],
       ["Is Jobber a CRM or field service software?", "Field-service software with a client manager built in."],
       ["Which should a new contractor buy first?", "Neither, until work is slipping. Then buy for the problem you have: missed leads or messy jobs."],

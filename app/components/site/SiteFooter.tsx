@@ -6,8 +6,9 @@ import EmailLink from "@/app/components/site/EmailLink";
 import { Logo } from "@/app/components/ui/Logo";
 import ConsentManager from "@/app/components/analytics/ConsentManager";
 import { SOCIAL_LINKS } from "@/app/lib/constants";
+import { OfferButtons } from "@/app/components/growth/FreeOffer";
 import {
-  AUDIT_HREF, BOOKING_URL, COMPANY_LINKS, PHONE_DISPLAY, PHONE_E164, RESOURCE_LINKS, SERVICE_GROUPS, SIGN_IN_URL, TRADE_LINKS, type NavItem,
+  BOOKING_URL, COMPANY_LINKS, PHONE_DISPLAY, PHONE_E164, RESOURCE_LINKS, SERVICE_GROUPS, SIGN_IN_URL, TRADE_LINKS, type NavItem,
 } from "@/app/lib/site-nav";
 
 const COLS: { title: string; links: NavItem[] }[] = [
@@ -40,7 +41,7 @@ export default function SiteFooter() {
             </p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row">
-            <Link href={AUDIT_HREF} className="btn btn-primary">Get a free Google Maps audit</Link>
+            <OfferButtons single className="" />
             <a href={`tel:${PHONE_E164}`} className="btn btn-ghost"><Phone className="h-4 w-4" aria-hidden /> Call {PHONE_DISPLAY}</a>
           </div>
         </div>

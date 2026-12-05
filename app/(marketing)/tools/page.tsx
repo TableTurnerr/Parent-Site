@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { pageTitle } from "@/app/lib/metadata";
 import Link from "next/link";
-import { AlarmClock, ArrowRight, CalendarSync, Calculator, Clock, DollarSign, FileText, MapPin, MessageSquareText, MessagesSquare, PenLine, PhoneMissed, Phone, QrCode, Reply, Smartphone, Receipt, Star, Target } from "lucide-react";
+import { AlarmClock, ArrowRight, CalendarSync, Calculator, Clock, DollarSign, FileText, Gift, MessageSquareText, MessagesSquare, PenLine, PhoneMissed, Phone, QrCode, Reply, Smartphone, Receipt, Star, Target } from "lucide-react";
 import JsonLd from "@/app/components/site/JsonLd";
-import { AuditBand, GrowthHero, NextSteps } from "@/app/components/growth/Growth";
+import { OfferBand, GrowthHero, NextSteps } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema } from "@/app/lib/schema";
-import { AUDIT_PATH } from "@/app/lib/growth";
+import { TRIAL_PATH } from "@/app/lib/lead-offers";
 import { tools, type ToolSlug } from "@/app/lib/growth/tools";
 
 const base = "https://www.tableturnerr.com";
@@ -63,24 +63,24 @@ export default function Page() {
         crumbs={[["/", "Home"], ["/tools", "Free tools"]]}
         eyebrow="Free tools"
         h1="Free tools for home-service businesses"
-        lede="Price a job, make an estimate or invoice, get your review link, and copy the messages that win work. Use your own numbers, no email needed. When you want the real picture from your Google data, get the free audit."
+        lede="Price a job, make an estimate or invoice, get your review link, and copy the messages that win work. Use your own numbers, no email needed. When you want the real thing on your business, try it free for 7 days."
         trust={false}
       />
       <section className="section bg-surface">
         <div className="container-tt">
           <div className="grid gap-5 md:grid-cols-2">
-            <Link href={AUDIT_PATH} className="group relative flex flex-col overflow-hidden rounded-[1.75rem] bg-night p-7 text-white md:col-span-2 md:p-9">
+            <Link href={TRIAL_PATH} className="group relative flex flex-col overflow-hidden rounded-[1.75rem] bg-night p-7 text-white md:col-span-2 md:p-9">
               <div aria-hidden className="hero-grid pointer-events-none absolute inset-0 opacity-60" />
               <div className="relative flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
                 <div className="max-w-2xl">
-                  <MapPin className="h-7 w-7 text-star" aria-hidden />
-                  <span className="mt-4 block text-2xl font-bold">Free Google Maps audit</span>
+                  <Gift className="h-7 w-7 text-star" aria-hidden />
+                  <span className="mt-4 block text-2xl font-bold">Try TableTurnerr free for 7 days</span>
                   <span className="mt-2 block leading-relaxed text-white/75">
-                    The one tool that uses your real data: where you rank across your service area, your top 5 competitors side by
-                    side, whether AI assistants recommend you, and what to fix first. Done by a person, walked through on a short call.
+                    These tools use your guesses. The trial runs on your real calls and customers: AI call answering, review
+                    requests, missed-call text-back or the CRM, set up for you. No credit card, no contract.
                   </span>
                 </div>
-                <span className="btn btn-light shrink-0">Get my free audit <ArrowRight className="h-4 w-4" /></span>
+                <span className="btn btn-light shrink-0">Start my free trial <ArrowRight className="h-4 w-4" /></span>
               </div>
             </Link>
           </div>
@@ -105,7 +105,7 @@ export default function Page() {
           ))}
         </div>
       </section>
-      <AuditBand title="Calculators use your guesses. The audit uses your Google data." />
+      <OfferBand title="Calculators use your guesses. The audit uses your Google data." />
       <NextSteps
         items={[
           ["/guides", "Guides for owners", "Plain-English guides on Google Maps, reviews, SEO and what marketing costs."],

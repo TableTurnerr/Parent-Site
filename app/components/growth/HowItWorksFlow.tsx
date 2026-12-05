@@ -1,11 +1,11 @@
-// "How it works" as a flow: free audit -> we fix and set up -> we run it every month. Boxes joined by arrows,
+// "How it works" as a flow: 7-day free trial -> we fix and set up -> we run it every month. Boxes joined by arrows,
 // side by side from md up and stacked (arrows pointing down) on phones. `tone="dark"` is for navy (bg-night) sections.
-import { ArrowDown, ArrowRight, Repeat, Search, Wrench, type LucideIcon } from "lucide-react";
+import { ArrowDown, ArrowRight, Gift, Repeat, Wrench, type LucideIcon } from "lucide-react";
 import { Fragment } from "react";
 
 export type FlowStep = { t: string; b: string };
 
-const ICONS: LucideIcon[] = [Search, Wrench, Repeat];
+const ICONS: LucideIcon[] = [Gift, Wrench, Repeat];
 
 export default function HowItWorksFlow({ steps, tone = "light", className = "" }: {
   steps: [FlowStep, FlowStep, FlowStep];

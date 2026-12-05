@@ -1,19 +1,18 @@
 "use client";
 // In-article lead magnet for guides: the same topic-matched offer as the floating widget (app/lib/lead-offers.ts),
-// as a card near the top of the article. Review pages render the free audit until the page loads, then switch to the
+// as a card near the top of the article. Review pages render the reviews trial until the page loads, then switch to the
 // first-10-reviews offer while it runs (that offer never appears in server-rendered HTML).
 import Link from "next/link";
-import { ArrowRight, BadgeCheck, Bot, CalendarCheck, MapPin, Phone, Star } from "lucide-react";
+import { ArrowRight, BadgeCheck, CalendarCheck, Gift, MapPin, Phone, Star } from "lucide-react";
 import { capture } from "@/app/lib/analytics/client";
 import { ANALYTICS_EVENTS } from "@/app/lib/analytics/events";
 import { OPEN_REVIEW_OFFER_EVENT, offerFor, type OfferKind } from "@/app/lib/lead-offers";
 import { useReviewOfferAvailable } from "@/app/components/growth/useReviewOffer";
 
-const ICONS: Record<OfferKind, typeof Phone> = { verify: BadgeCheck, answering: Bot, reviews: Star, consult: CalendarCheck, audit: MapPin, general: Phone };
+const ICONS: Record<OfferKind, typeof Phone> = { verify: BadgeCheck, reviews: Star, audit: MapPin, trial: Gift };
 
 export default function OfferCard({ path }: { path: string }) {
   const offer = offerFor(path, useReviewOfferAvailable());
-  if (offer.kind === "general") return null;
   const Icon = ICONS[offer.kind];
   const track = (cta: string) => capture(ANALYTICS_EVENTS.primaryCtaClicked, { cta: `offer_card_${offer.kind}_${cta}`, page: path });
   const cls = "btn btn-primary !px-5 !py-3 text-sm";
@@ -25,7 +24,7 @@ export default function OfferCard({ path }: { path: string }) {
           <Icon className="h-6 w-6" />
         </span>
         <div className="min-w-0 flex-1">
-          <p className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">Free · takes a few minutes</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">{offer.kind === "trial" ? "Free for 7 days · no credit card" : "Free · takes a few minutes"}</p>
           <p className="mt-1 text-xl font-bold leading-snug text-ink sm:text-2xl">{offer.title}</p>
           <p className="mt-2 text-sm leading-relaxed text-ink-soft">{offer.lines.join(" ")}</p>
           <div className="mt-4 flex flex-wrap items-center gap-3">

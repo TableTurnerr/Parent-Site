@@ -14,7 +14,6 @@ export interface NavGroup {
 
 export const PHONE_E164 = "+13323331008";
 export const PHONE_DISPLAY = "(332) 333-1008";
-export const AUDIT_HREF = "/free-google-maps-audit";
 export const BOOKING_URL = "https://portalapi.tableturnerr.com/widget/bookings/tableturnerr";
 export const SIGN_IN_URL = "https://portal.tableturnerr.com/";
 

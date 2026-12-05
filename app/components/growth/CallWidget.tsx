@@ -1,14 +1,14 @@
 "use client";
 // Floating lead-magnet widget (desktop and tablet; phones get the same offer in the sticky bar instead). A small
 // chat-style card with the offer that matches the page: free Google profile verification help on Google Business
-// Profile pages, the AI receptionist demo line on call-answering pages, the first-10-reviews offer on review pages,
-// the free audit on marketing and SEO pages, and a plain "call us" everywhere else (see app/lib/lead-offers.ts).
+// Profile pages, the first-10-reviews offer on review pages, the free audit on ranking and SEO pages, and the 7-day
+// free trial everywhere else, worded for the page topic (see app/lib/lead-offers.ts).
 // It opens by itself once per browser session after the visitor has spent a little time on the page, and folds
 // back into a labelled button when closed.
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { ArrowRight, BadgeCheck, Bot, CalendarCheck, MapPin, MessageSquareText, Phone, Star, X } from "lucide-react";
+import { ArrowRight, BadgeCheck, CalendarCheck, Gift, MapPin, MessageSquareText, Phone, Star, X } from "lucide-react";
 import { capture } from "@/app/lib/analytics/client";
 import { ANALYTICS_EVENTS } from "@/app/lib/analytics/events";
 import { OPEN_REVIEW_OFFER_EVENT, offerFor, type OfferKind } from "@/app/lib/lead-offers";
@@ -19,13 +19,12 @@ const SEEN_KEY = "tt-call-widget-seen";
 const AUTO_OPEN_MS = 25000;
 const AUTO_OPEN_TOPIC_MS = 15000;
 
-const ICONS: Record<OfferKind, typeof Phone> = { verify: BadgeCheck, answering: Bot, reviews: Star, consult: CalendarCheck, audit: MapPin, general: Phone };
+const ICONS: Record<OfferKind, typeof Phone> = { verify: BadgeCheck, reviews: Star, audit: MapPin, trial: Gift };
 
 export default function CallWidget() {
   const pathname = usePathname() ?? "/";
   const reviewsOk = useReviewOfferAvailable();
   const offer = offerFor(pathname, reviewsOk);
-  const topic = offer.kind !== "general";
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -39,9 +38,9 @@ export default function CallWidget() {
       setOpen(true);
       try { sessionStorage.setItem(SEEN_KEY, "1"); } catch {}
       capture(ANALYTICS_EVENTS.promotionViewed, { promotion: `call_widget_${offer.kind}`, trigger: "auto" });
-    }, topic ? AUTO_OPEN_TOPIC_MS : AUTO_OPEN_MS);
+    }, offer.topic === "general" ? AUTO_OPEN_MS : AUTO_OPEN_TOPIC_MS);
     return () => window.clearTimeout(t);
-  }, [offer.kind, topic]);
+  }, [offer.kind, offer.topic]);
 
   if (HIDE_ON.some((p) => pathname === p || pathname.startsWith(`${p}/`))) return null;
 
@@ -74,11 +73,11 @@ export default function CallWidget() {
         <div role="dialog" aria-labelledby="call-widget-title" className="w-[22rem] overflow-hidden rounded-2xl border border-line bg-bg text-ink shadow-2xl">
           <div className="flex items-center gap-3 bg-night px-4 py-3.5 text-white">
             <span aria-hidden className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-white/15 text-sm font-bold">
-              {topic ? <Icon className="h-4 w-4" /> : "TT"}
+              <Icon className="h-4 w-4" />
             </span>
             <div className="min-w-0 flex-1">
               <p id="call-widget-title" className="text-sm font-semibold leading-snug">{offer.title}</p>
-              <p className="text-xs text-white/70">{topic ? "Free · talk to an owner, not a sales rep" : "Talk to an owner, not a sales rep"}</p>
+              <p className="text-xs text-white/70">{offer.kind === "trial" ? "Free · no credit card · no contract" : "Free · talk to an owner, not a sales rep"}</p>
             </div>
             <button type="button" onClick={() => toggle(false)} aria-label="Close" className="grid h-8 w-8 shrink-0 place-items-center rounded-full text-white/80 hover:bg-white/10 hover:text-white">
               <X className="h-4 w-4" />
@@ -109,7 +108,7 @@ export default function CallWidget() {
         aria-label={open ? "Close" : offer.pill}
         className="relative inline-flex items-center gap-2 rounded-full bg-primary px-5 py-3.5 text-sm font-semibold text-white shadow-xl transition-transform hover:-translate-y-0.5"
       >
-        {topic && !open && (
+        {!open && (
           <span aria-hidden className="absolute -right-0.5 -top-0.5 flex h-3.5 w-3.5">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-success opacity-75 motion-reduce:hidden" />
             <span className="relative inline-flex h-3.5 w-3.5 rounded-full border-2 border-bg bg-success" />

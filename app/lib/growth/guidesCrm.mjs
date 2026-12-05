@@ -4,15 +4,27 @@
 // our HighLevel (GoHighLevel) CRM setup with the automations we build. TableTurnerr prices only via {{PRICE:<key>}}.
 // Integration facts (owner, 2026-11-26): Jobber official; Housecall Pro on its plan that allows integrations; anything
 // else through Zapier or Make; no software at all = we import the contact list. Review requests go to Google only.
+// Positioning refresh (owner request, 2026-12-05): every page now spells out that Jobber, Housecall Pro and trade job
+// software organize jobs and technicians, while our CRM is built for sales and marketing (the automations that bring in
+// more work). Shared section, diagram, table and FAQ live in crmPositioning.mjs; per-trade tools and stage labels below.
+import { crmVsSection, crmVsFaq, crmVsCallout, TRADE_POSITIONING } from "./crmPositioning.mjs";
+
 const DATE = "2026-11-30";
+const UPDATED = "2026-12-05";
+
+// Per-trade job software and diagram labels live in crmPositioning.mjs (keyed by /marketing trade slug).
+const GUIDE_TO_TRADE = { roofers: "roofing", landscapers: "landscaping", "cleaning-business": "cleaning-services", painters: "painting", remodelers: "remodeling", "garage-door-companies": "garage-door-repair" };
 
 const SETUP = (t) => `
-<h2>What we set up for ${t.plural}</h2>
+<h2>The sales and marketing system we build for ${t.plural}</h2>
+<p>We're not job software, and we don't want to be. We don't dispatch crews, run payroll or cost out jobs. We focus on the part that grows a ${t.shop}: getting more people to call, making sure every one of them hears back, and turning finished jobs into reviews, referrals and repeat work.</p>
 <p>Our CRM runs on HighLevel (often called GoHighLevel). You don't learn it or build it. We set it up for your ${t.shop}, connect your phone number, and build the automations for you, including:</p>
 <ul>
 <li><strong>Missed-call text-back</strong> within seconds, so a caller you couldn't answer gets a reply before they ring the next ${t.single}.</li>
 <li><strong>24/7 AI answering</strong> that takes the details, books the visit or passes the call to you.</li>
+<li><strong>Speed-to-lead</strong> for website forms and chat: a reply within a minute, plus a task for whoever calls back.</li>
 <li><strong>Estimate follow-up</strong> that stops the moment the customer replies.</li>
+<li><strong>A simple lead board</strong> showing every open lead and quote, so you know who's worth a call today.</li>
 <li><strong>A Google review request after every job</strong>, by text and email, plus replies to every review.</li>
 <li><strong>Seasonal and win-back campaigns</strong> to past customers, written for ${t.plural}.</li>
 <li><strong>One inbox</strong> for calls, texts, email, web chat, Facebook and Instagram, on your phone.</li>
@@ -22,7 +34,10 @@ const SETUP = (t) => `
 const LINKS = (t) => `
 <p>More reading: <a href="/guides/crm-vs-field-service-software">field service management software vs CRM</a>, <a href="/guides/gohighlevel-for-contractors">GoHighLevel for contractors</a>, <a href="/guides/best-crm-by-trade">the best CRM for every trade</a>${t.marketing ? ` and our <a href="${t.marketing}">marketing plan for ${t.plural}</a>` : ""}.</p>`;
 
-const page = (t) => ({
+const page = (t) => {
+  const pos = { ...TRADE_POSITIONING[GUIDE_TO_TRADE[t.key] || t.key], plural: t.plural };
+  pos.who = pos.work;
+  return {
   slug: `best-crm-for-${t.key}`,
   path: `/guides/best-crm-for-${t.key}`,
   title: t.title,
@@ -30,11 +45,11 @@ const page = (t) => ({
   h1: t.h1,
   lede: t.lede,
   eyebrow: `CRM for ${t.plural}`,
-  readMinutes: 4,
-  article: { date: DATE },
-  ctaTitle: t.cta || `Want your ${t.single} CRM built for you?`,
+  readMinutes: 6,
+  article: { date: DATE, updated: UPDATED },
+  ctaTitle: t.cta || `Want more ${pos.work} jobs on the calendar?`,
   content: `
-<div class="callout"><p><strong>Short version:</strong> ${t.short}</p></div>
+<div class="callout"><p><strong>Short version:</strong> ${t.short}</p>${crmVsCallout(pos)}</div>
 <h2>What makes ${t.what} different</h2>
 <ul>
 ${t.pains.map(([h, p]) => `<li><strong>${h}</strong> ${p}</li>`).join("\n")}
@@ -44,10 +59,8 @@ ${t.pains.map(([h, p]) => `<li><strong>${h}</strong> ${p}</li>`).join("\n")}
 <tr><th>Your business</th><th>What you need</th><th>What to look at</th></tr>
 ${t.sizes.map((r) => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("\n")}
 </table>
-<h2>Field service software or a CRM?</h2>
-<p>${t.fsm}</p>
-<p>The setup that works for most ${t.plural}: one system runs the jobs (schedule, quotes, invoices), the other runs the conversation (calls, follow-up, reviews, repeat work), and they share the customer list.</p>
-<h2>The automations that pay for themselves</h2>
+${crmVsSection({ ...pos, intro: t.fsm })}
+<h2>The sales automations that win more ${pos.work} jobs</h2>
 ${t.autos.map(([h, p]) => `<h3>${h}</h3>\n<p>${p}</p>`).join("\n")}
 <h2>Reminders that bring customers back</h2>
 <ul>
@@ -59,8 +72,9 @@ ${t.skip.map((s) => `<li>${s}</li>`).join("\n")}
 </ul>
 ${SETUP(t)}
 ${LINKS(t)}`,
-  faq: t.faq,
-});
+  faq: [...crmVsFaq(pos), ...t.faq],
+  };
+};
 
 const TRADES = [
   {
@@ -604,13 +618,13 @@ const hub = {
   title: "Best CRM by Trade: Home Service Software Guide (2026)",
   description: "The best CRM for each home service trade, from handymen and roofers to HVAC and cleaning: what each trade needs, the software commonly used, and how to choose.",
   h1: "The best CRM for every home service trade",
-  lede: "Every trade needs something different from a CRM. Pick yours below for a plain-English guide, or read the short version first.",
+  lede: "Every trade needs something different from a CRM. But in every trade, the same mix-up costs owners jobs: buying software that organizes work when the real problem is getting more of it. Pick your trade below, or read the short version first.",
   eyebrow: "CRM by trade",
-  readMinutes: 4,
-  article: { date: DATE },
+  readMinutes: 5,
+  article: { date: DATE, updated: UPDATED },
   ctaTitle: "Tell us your trade. We'll show you the setup.",
   content: `
-<div class="callout"><p><strong>Short version:</strong> field service software runs your jobs (schedule, quotes, invoices). A marketing CRM runs your leads and customers (calls, follow-up, reviews, repeat work). Choose the one that fixes your biggest leak first, then connect the other.</p></div>
+<div class="callout"><p><strong>Short version:</strong> field service software runs your jobs (schedule, quotes, invoices). A sales and marketing CRM runs your leads and customers (calls, follow-up, reviews, repeat work). Choose the one that fixes your biggest leak first, then connect the other.</p>${crmVsCallout({})}</div>
 <h2>Pick your trade</h2>
 <table>
 <tr><th>Trade</th><th>What matters most</th><th>Guide</th></tr>
@@ -634,8 +648,10 @@ ${[
   ["Any contractor", "How to choose, step by step", "contractors"],
 ].map(([t, m, k]) => `<tr><td>${t}</td><td>${m}</td><td><a href="/guides/best-crm-for-${k}">Best CRM for ${t === "Any contractor" ? "contractors" : t.toLowerCase()}</a></td></tr>`).join("\n")}
 </table>
-<h2>Field service management software vs CRM</h2>
-<p>Field service management (FSM) software such as Jobber, Housecall Pro, Workiz or ServiceTitan schedules and dispatches the work, sends quotes and invoices and stores job history. A marketing CRM such as HighLevel catches every lead, answers and follows up, asks for reviews and brings past customers back. The full comparison is in <a href="/guides/crm-vs-field-service-software">field service management software vs CRM</a>.</p>
+${crmVsSection({
+  heading: "Jobber and Housecall Pro vs a sales and marketing CRM",
+  intro: `Field service management (FSM) software such as Jobber, Housecall Pro, Workiz or ServiceTitan is built around technicians and the job: it schedules and dispatches the work, sends quotes and invoices and stores job history. A sales and marketing CRM such as the one we build on HighLevel is built around growth: it catches every lead, answers and follows up, asks for reviews and brings past customers back. The full comparison is in <a href="/guides/crm-vs-field-service-software">field service management software vs CRM</a>.`,
+})}
 <h2>Three questions that decide it</h2>
 <ol>
 <li><strong>Where do you lose money?</strong> Messy schedules and late invoices point to FSM. Missed calls and quiet estimates point to a CRM.</li>
@@ -646,7 +662,8 @@ ${SETUP({ plural: "home service businesses", shop: "business", single: "company"
 <p>More reading: <a href="/guides/best-crm-for-home-service-business">how to choose a home service CRM</a>, <a href="/guides/gohighlevel-vs-jobber">GoHighLevel vs Jobber</a>, <a href="/guides/gohighlevel-vs-housecall-pro">GoHighLevel vs Housecall Pro</a>.</p>`,
   faq: [
     ["What is the best CRM for home service businesses?", "It depends on the trade and the problem. Field service software suits running jobs; a marketing CRM suits catching leads, follow-up and reviews. Many businesses connect one of each."],
-    ["Is field service management software the same as a CRM?", "No. FSM software manages jobs and technicians. A CRM manages leads and customer relationships. FSM tools include a basic customer list, but usually less follow-up."],
+    ...crmVsFaq({}),
+    ["Is field service management software the same as a CRM?", "No. FSM software manages jobs and technicians. A sales and marketing CRM manages leads and customer relationships and runs the follow-up. FSM tools include a basic customer list, but usually less follow-up."],
     ["Do I need both a CRM and field service software?", "Often, once you're growing. Let one own the schedule and invoice and the other own calls, follow-up and reviews, and connect them."],
     ["Can you set up a CRM for my trade?", "Yes. We set up and run a HighLevel CRM with the automations for your trade, connected to your job software."],
   ],

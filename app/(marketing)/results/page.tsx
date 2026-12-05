@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowRight, BadgeCheck } from "lucide-react";
 import ReviewGrowthChart from "@/app/components/growth/ReviewGrowthChart";
 import JsonLd from "@/app/components/site/JsonLd";
-import { AuditBand, GrowthHero, NextSteps, SectionHead } from "@/app/components/growth/Growth";
+import { OfferBand, GrowthHero, NextSteps, SectionHead } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema } from "@/app/lib/schema";
 import { results } from "@/app/lib/growth";
 
@@ -72,7 +72,7 @@ export default function Page() {
         </div>
       </section>
       <ClientWall title="Every business we work with" />
-      <AuditBand title="Want results like these?" />
+      <OfferBand title="Want results like these?" />
       <CallNowBand title="Want to be next on this page? Call us" />
       <NextSteps
         items={[

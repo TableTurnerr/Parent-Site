@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd from "@/app/components/site/JsonLd";
-import { AuditBand, FaqSection, GrowthHero, NextSteps, SectionHead, faqSchemaItems } from "@/app/components/growth/Growth";
+import { OfferBand, FaqSection, GrowthHero, NextSteps, SectionHead, faqSchemaItems } from "@/app/components/growth/Growth";
 import { MissedCallCalculator, ReviewCalculator, ReviewTemplates, RoiCalculator } from "@/app/components/growth/Calculators";
 import DocMaker from "@/app/components/growth/DocMaker";
 import {
@@ -113,7 +113,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         </div>
       </section>
       <FaqSection faq={t.faq} />
-      <AuditBand />
+      <OfferBand />
       <NextSteps items={t.next} />
     </>
   );

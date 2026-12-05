@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import { Check } from "lucide-react";
 import SignupBookingWidget from "@/app/components/site/SignupBookingWidget";
 
 export const metadata: Metadata = {
   title: "Start Your Free Trial",
   description:
-    "Start your 14-day free trial of TableTurnerr review automation. No credit card required. Built for HVAC, roofing, plumbing and electrical pros.",
+    "Try TableTurnerr free for 7 days: AI call answering, review requests, missed-call text-back or the CRM, set up for you. No credit card, no contract.",
   alternates: { canonical: "https://www.tableturnerr.com/signup" },
   // Bing ranked /signup second for the brand, above every real page (ROADMAP 2026-11-16). It's a utility
   // page, so keep it out of search results but let crawlers follow its links.
@@ -19,16 +20,21 @@ export default function SignupPage() {
       <div className="container-tt relative">
         <div className="mx-auto flex max-w-6xl flex-col gap-10">
           <div className="mx-auto max-w-3xl text-center lg:pb-8">
-            <span className="eyebrow">Start free trial</span>
+            <span className="eyebrow">7-day free trial</span>
             <h1 className="display-2 mt-6 text-ink">
-              Start collecting 5-star reviews this week
+              Try TableTurnerr free for 7 days
             </h1>
             <p className="lead mx-auto mt-5 max-w-2xl">
-              The conversation is completely free. Discuss anything about your
-              business, whether you work with us or not, and get practical advice
-              and reports. If we can help directly, we&apos;ll set you up with a
-              14-day free trial.
+              Pick a time for a 15-minute setup call, or fill in the form. Tell us
+              what you want to try: AI call answering, review requests, missed-call
+              text-back or the CRM. We set it up for you and you use it free for a
+              week.
             </p>
+            <ul className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-ink-soft">
+              {["No credit card", "No contract", "Set up for you", "You talk to an owner"].map((t) => (
+                <li key={t} className="inline-flex items-center gap-2"><Check className="h-4 w-4 text-success" />{t}</li>
+              ))}
+            </ul>
           </div>
 
           <SignupBookingWidget />

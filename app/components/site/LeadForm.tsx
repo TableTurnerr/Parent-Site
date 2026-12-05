@@ -93,7 +93,7 @@ export default function LeadForm({ variant }: { variant: "trial" | "contact" }) 
         </h3>
         <p className="mt-2 text-sm text-ink-soft">
           {isTrial
-            ? "Check your inbox to finish setting up your 14-day free trial."
+            ? "Check your inbox to finish setting up your 7-day free trial."
             : "We'll reach out within one business day to book your demo."}
         </p>
         <Link href="/" className="btn btn-ghost mt-6">Back to home</Link>
@@ -189,7 +189,7 @@ export default function LeadForm({ variant }: { variant: "trial" | "contact" }) 
       </p>
       <p className="mt-3 text-center text-xs text-muted">
         {isTrial
-          ? "14-day free trial · no credit card required · cancel anytime"
+          ? "7-day free trial · no credit card required · cancel anytime"
           : "We'll never share your details. No spam, ever."}
       </p>
     </form>

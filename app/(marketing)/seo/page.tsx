@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Bot, MapPin, Search } from "lucide-react";
 import JsonLd from "@/app/components/site/JsonLd";
-import { AuditBand, FaqSection, Glance, GrowthHero, GuideCards, NextSteps, SectionHead, faqSchemaItems } from "@/app/components/growth/Growth";
+import { OfferBand, FaqSection, Glance, GrowthHero, GuideCards, NextSteps, SectionHead, faqSchemaItems } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
 import { AUDIT_PATH, guidesInTopic, type Pair } from "@/app/lib/growth";
 
@@ -123,7 +123,7 @@ export default function Page() {
       )}
       <BookCallBand title="Want to know if SEO or AEO is worth it for you? Book 15 minutes" />
       <FaqSection faq={faq} />
-      <AuditBand title="See if Google and ChatGPT recommend you" text="Your free audit shows where you rank on Google Maps across your service area, your top competitors, and whether ChatGPT, Claude, Gemini, Grok, Meta AI and Perplexity name you. Free, and you keep the report." />
+      <OfferBand title="See if Google and ChatGPT recommend you" text="Your free audit shows where you rank on Google Maps across your service area, your top competitors, and whether ChatGPT, Claude, Gemini, Grok, Meta AI and Perplexity name you. Free, and you keep the report." />
       <NextSteps
         items={[
           ["/guides/how-to-get-recommended-by-chatgpt", "Get recommended by ChatGPT", "Where each AI assistant looks, and the 10-step checklist we use."],

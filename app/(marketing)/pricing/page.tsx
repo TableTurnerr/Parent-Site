@@ -26,7 +26,8 @@ import AiAnsweringDemo from "@/app/components/growth/AiAnsweringDemo";
 import { VideoSection } from "@/app/components/growth/Growth";
 import { CustomPricingBar, PricingNote } from "@/app/components/growth/PricingTiers";
 import PricingExplorer from "@/app/components/growth/PricingExplorer";
-import { AUDIT_PATH, getResult, growthSite } from "@/app/lib/growth";
+import { getResult, growthSite } from "@/app/lib/growth";
+import { TRIAL_PATH } from "@/app/lib/lead-offers";
 
 export const metadata: Metadata = {
   title: pageTitle("Pricing: 5 Simple Packages from $97/mo"),
@@ -201,13 +202,13 @@ export default function PricingPage() {
           <div className="relative overflow-hidden rounded-[1.75rem] bg-night px-7 py-14 text-center md:px-16 md:py-20">
             <div aria-hidden className="hero-grid pointer-events-none absolute inset-0 opacity-60" />
             <div className="relative mx-auto max-w-2xl">
-              <h2 className="display-2 text-white">Find out what your business actually needs</h2>
+              <h2 className="display-2 text-white">Try it free for 7 days before you pay</h2>
               <p className="lead mt-4 text-white/70">
-                Start with the free Google Maps audit. We&apos;ll show you where you stand against your top competitors,
-                tell you what we&apos;d do first and what it would cost.
+                Pick what you want to try: AI call answering, review requests, missed-call text-back or the CRM. We set it
+                up for you. No credit card, no contract, and you pick a package only if it works for you.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-                <Link href={AUDIT_PATH} className="btn btn-light">Get your free audit <ArrowRight className="h-4 w-4" /></Link>
+                <Link href={TRIAL_PATH} className="btn btn-light">Start my 7-day free trial <ArrowRight className="h-4 w-4" /></Link>
                 <a href={growthSite.bookingUrl} className="btn btn-outline-light">Book a 15-minute call</a>
               </div>
             </div>

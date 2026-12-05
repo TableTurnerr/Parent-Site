@@ -616,6 +616,18 @@
 .growth-prose .job-flow-note { display: block; margin-top: 0.2rem; color: var(--color-muted); font-size: 0.8rem; line-height: 1.35; }
 .growth-prose .job-flow-note-all { margin: 0.9rem 0 0; color: var(--color-muted); font-size: 0.85rem; line-height: 1.5; }
 @media (min-width: 900px) { .growth-prose ol.job-flow-steps { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+/* split variant (CRM guides): our sales and marketing CRM owns both ends of the job, job software owns the middle */
+.growth-prose .job-flow-steps .is-crm { border: 2px solid var(--color-primary); background: var(--color-primary-soft); }
+.growth-prose .job-flow-steps .is-crm::before { color: var(--color-primary); }
+.growth-prose .job-flow-steps .is-ops { border: 1px dashed var(--color-line); background: transparent; }
+.growth-prose .job-flow-steps .is-ops::before { color: var(--color-muted); }
+.growth-prose .job-flow-steps .is-ops .job-flow-step { color: var(--color-ink-soft); font-weight: 600; }
+.growth-prose .job-flow-legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin: 0.9rem 0 0; color: var(--color-muted); font-size: 0.85rem; line-height: 1.4; }
+.growth-prose .job-flow-key { display: inline-flex; align-items: center; gap: 0.45rem; }
+.growth-prose .job-flow-key::before { content: ""; flex: none; width: 0.95rem; height: 0.95rem; border-radius: 0.3rem; }
+.growth-prose .job-flow-key.is-crm { color: var(--color-ink); font-weight: 600; }
+.growth-prose .job-flow-key.is-crm::before { border: 2px solid var(--color-primary); background: var(--color-primary-soft); }
+.growth-prose .job-flow-key.is-ops::before { border: 1px dashed var(--color-muted); }
 
 /* Example audit report screenshots on /free-google-maps-audit */
 .audit-shot a { display: block; background: var(--color-surface-2); border-bottom: 1px solid var(--color-line); }

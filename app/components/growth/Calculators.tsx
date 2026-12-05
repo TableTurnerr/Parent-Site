@@ -1,12 +1,11 @@
 "use client";
 // Free tools on /tools/<slug>: three calculators and the review-request templates. All math runs in the browser;
-// nothing is sent anywhere. Each result ends with the free audit, which is the real next step.
+// nothing is sent anywhere. Each result ends with the page's free offer (usually the 7-day free trial), the real next step.
 import { useState, type ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight, Check, Copy } from "lucide-react";
 
-// Kept local: importing the growth index here would pull all the content data into the client bundle.
-const AUDIT_PATH = "/free-google-maps-audit";
+import { usePageOffer } from "@/app/components/growth/FreeOffer";
 
 export const usd = (n: number) => (Number.isFinite(n) ? n.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 }) : "-");
 export const num = (n: number) => (Number.isFinite(n) ? Math.round(n).toLocaleString("en-US") : "-");
@@ -48,6 +47,7 @@ export function Stat({ value, label, big = false }: { value: string; label: stri
 }
 
 export function Shell({ inputs, results, summary }: { inputs: ReactNode; results: ReactNode; summary: ReactNode }) {
+  const offer = usePageOffer();
   return (
     <div className="grid gap-5 lg:grid-cols-12" data-analytics-section="free_tool">
       <form className="card grid content-start gap-5 p-6 md:p-8 lg:col-span-6" onSubmit={(e) => e.preventDefault()} aria-label="Your numbers">
@@ -61,9 +61,13 @@ export function Shell({ inputs, results, summary }: { inputs: ReactNode; results
           <div className="mt-5 grid gap-3 sm:grid-cols-2">{results}</div>
           <p className="mt-6 text-sm leading-relaxed text-white/75">{summary}</p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-            <Link href={AUDIT_PATH} className="btn btn-light">Get my free audit <ArrowRight className="h-4 w-4" /></Link>
+            <Link href={offer.primary.href} className="btn btn-light">{offer.primary.label} <ArrowRight className="h-4 w-4" /></Link>
           </div>
-          <p className="mt-3 text-xs text-white/55">The free audit uses your real Google data: your rankings, your competitors&apos; reviews and what to fix first.</p>
+          <p className="mt-3 text-xs text-white/55">
+            {offer.kind === "audit"
+              ? "The free audit uses your real Google data: your rankings, your competitors' reviews and what to fix first."
+              : "This used your guesses. The free trial runs on your real calls and customers. No credit card."}
+          </p>
         </div>
       </div>
     </div>

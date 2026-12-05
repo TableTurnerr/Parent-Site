@@ -22,6 +22,7 @@ export function GET() {
     "",
     "## Start here",
     line("/", "Home", "Done-for-you online marketing for home-service businesses: websites, SEO and AEO, Google Business Profile, reviews, CRM and automations."),
+    line("/signup", "7-day free trial", "Try AI call answering, review requests, missed-call text-back or the CRM free for 7 days, set up for you. No credit card, no contract."),
     line(AUDIT_PATH, "Free Google Maps audit", "Ranking heatmap, top 5 competitors, AI-assistant visibility and a homepage check, free."),
     line("/services", "Done-for-you services", "Everything we run for home-service businesses, month to month."),
     line("/services/everything-we-set-up", "Everything we set up", "The full list of what we set up for home-service companies, with an example and the limits of each, and what we don't replace."),

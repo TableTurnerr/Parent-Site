@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd from "@/app/components/site/JsonLd";
-import { AuditBand, GrowthHero, NextSteps } from "@/app/components/growth/Growth";
+import { OfferBand, GrowthHero, NextSteps } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema } from "@/app/lib/schema";
 import { slugify } from "@/app/lib/growth";
 import { GLOSSARY } from "@/app/lib/growth/glossary";
@@ -66,7 +66,7 @@ export default function Page() {
           </div>
         </section>
       ))}
-      <AuditBand />
+      <OfferBand />
       <NextSteps
         items={[
           ["/guides", "Guides for owners", "The longer answers, written for home-service companies."],

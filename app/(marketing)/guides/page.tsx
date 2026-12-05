@@ -3,7 +3,7 @@ import { pageTitle } from "@/app/lib/metadata";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, CircleDollarSign, MapPin, Star, type LucideIcon } from "lucide-react";
 import JsonLd from "@/app/components/site/JsonLd";
-import { AuditBand, GrowthHero, GuideCards, InlineHtml, NextSteps, SectionHead } from "@/app/components/growth/Growth";
+import { OfferBand, GrowthHero, GuideCards, InlineHtml, NextSteps, SectionHead } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema } from "@/app/lib/schema";
 import { getGuide, guides, services, slugify, topics, trades } from "@/app/lib/growth";
 
@@ -84,7 +84,7 @@ export default function Page() {
           <p className="text-ink-soft">Looking for news and updates? See the <Link href="/blog" className="font-semibold text-primary">TableTurnerr blog</Link>.</p>
         </div>
       </section>
-      <AuditBand />
+      <OfferBand />
       <NextSteps
         items={[
           ["/services", "Done-for-you services", "Google Business Profile, reviews, local SEO, websites, missed-call text-back and CRM follow-up."],

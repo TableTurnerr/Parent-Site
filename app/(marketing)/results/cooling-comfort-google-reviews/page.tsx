@@ -9,7 +9,7 @@ import { ArrowRight, BadgeCheck, Camera, Globe, MessageSquareText, Send, Share2,
 import PlainImage from "@/app/components/site/PlainImage";
 import JsonLd from "@/app/components/site/JsonLd";
 import { CallNowBand } from "@/app/components/growth/ContactCtas";
-import { AuditBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
+import { OfferBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
 import { generateArticleSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
 
 const base = "https://www.tableturnerr.com";
@@ -357,7 +357,7 @@ export default function Page() {
       </section>
 
       <CallNowBand title="Want 30 reviews in a month? Call us" />
-      <AuditBand title="See how your Google profile stacks up first" />
+      <OfferBand title="See how your Google profile stacks up first" />
       <NextSteps
         items={[
           ["/results/cooling-comfort", "Cooling Comfort: verified in 3 days", "How we got his Google profile verified after months stuck."],

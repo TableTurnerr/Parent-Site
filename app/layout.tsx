@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     template: "%s | TableTurnerr",
   },
   description:
-    "Done-for-you online marketing for home-service businesses: Google Business Profile, local SEO, websites, Google reviews and missed-call text-back, run on our own software. Get a free Google Maps audit.",
+    "Done-for-you online marketing for home-service businesses: Google Business Profile, local SEO, websites, Google reviews and missed-call text-back, run on our own software. Try it free for 7 days.",
   keywords: [
     "home service review management software",
     "review automation for home services",
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Home-Service Marketing Agency: Websites, SEO & Reviews | TableTurnerr",
     description:
-      "Done-for-you online marketing for home-service businesses, with our own review and call-capture software behind it. Get a free Google Maps audit.",
+      "Done-for-you online marketing for home-service businesses, with our own review and call-capture software behind it. Try it free for 7 days.",
     url: "https://www.tableturnerr.com",
   },
   twitter: {

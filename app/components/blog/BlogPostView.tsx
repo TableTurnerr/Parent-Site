@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Container from "@/app/components/ui/Container";
-import { AuditBand } from "@/app/components/growth/Growth";
+import { OfferBand } from "@/app/components/growth/Growth";
 import { BookCallBand } from "@/app/components/growth/ContactCtas";
 import ReadingProgress from "@/app/components/blog/ReadingProgress";
 import ArticleShare from "@/app/components/blog/ArticleShare";
@@ -209,7 +209,7 @@ export default function BlogPostView({
       )}
 
       <BookCallBand />
-      <AuditBand />
+      <OfferBand />
     </>
   );
 }

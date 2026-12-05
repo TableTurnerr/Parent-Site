@@ -12,13 +12,14 @@ import type { TopicKey } from "@/app/components/visuals/icons";
 import AnswerOptions from "@/app/components/visuals/AnswerOptions";
 import { ServiceExplainer } from "@/app/components/visuals/Explainers";
 import { AuditPreview, MapPackShare } from "@/app/components/visuals/RankVisuals";
+import { TRIAL_PATH, pageOfferFor } from "@/app/lib/lead-offers";
 import {
-  FaqSection, Glance, GrowthHero, GuideCards, Html, NextSteps, SectionHead, faqSchemaItems,
+  FaqSection, Glance, GrowthHero, GuideCards, Html, NextSteps, OfferBand, SectionHead, faqSchemaItems,
   TradeProof,
 } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
 import {
-  AUDIT_PATH, FSM, combos, combosForService, combosForTrade, getCombo, getService, getTrade, guidesForTrade, plain, serviceTopics, type Link3,
+  AUDIT_PATH, FSM, combos, combosForService, crmVsPositioning, combosForTrade, getCombo, getService, getTrade, guidesForTrade, plain, serviceTopics, type Link3,
 } from "@/app/lib/growth";
 
 // Trade + service pages, e.g. /marketing/hvac/google-business-profile. Content is hand-written per pair in combos.mjs;
@@ -50,6 +51,8 @@ export default async function Page({ params }: Params) {
   const t = getTrade(slug);
   const s = getService(service);
   if (!c || !t || !s) notFound();
+  // Ranking services keep the free audit; CRM, booking, estimates and call pages get the 7-day free trial.
+  const audit = pageOfferFor(c.path).kind === "audit";
 
   const sameTrade = combosForTrade(t.slug).filter((x) => x.service !== s.slug);
   const sameService = combosForService(s.slug).filter((x) => x.trade !== t.slug);
@@ -90,7 +93,9 @@ export default async function Page({ params }: Params) {
           ["Works with", `${FSM}, or no software at all.`],
           ["Terms", "Done for you, month to month. You talk to an owner."],
           t.slug === "roofing" ? ["Proof", <Link key="r" href="/results/presidential-roofing" className="font-semibold text-primary">Presidential Roofing went from 27 to 43 Google reviews in 20 days</Link>] : null,
-          ["First step", <span key="a">A <Link href={AUDIT_PATH} className="font-semibold text-primary">free Google Maps audit</Link> of your business and the top competitors near you.</span>],
+          audit
+            ? ["First step", <span key="a">A <Link href={AUDIT_PATH} className="font-semibold text-primary">free Google Maps audit</Link> of your business and the top competitors near you.</span>]
+            : ["First step", <span key="a">A <Link href={TRIAL_PATH} className="font-semibold text-primary">7-day free trial</Link>. No credit card, no contract.</span>],
         ]}
       />
 
@@ -108,6 +113,20 @@ export default async function Page({ params }: Params) {
         </div>
       </section>
 
+      {s.slug === "crm-automation" && (() => {
+        const crm = crmVsPositioning(t.slug);
+        return (
+          <section className="section pt-0 md:pt-0">
+            <div className="container-tt max-w-3xl">
+              <SectionHead
+                title="Job software vs our sales and marketing CRM"
+                intro={`${crm.tools.join(", ")} and tools like them organize the jobs you've already won. Our CRM is built to win more of them.`}
+              />
+              <Html html={crm.html} className="mt-6" />
+            </div>
+          </section>
+        );
+      })()}
       <ServiceExplainer service={s.slug} trade={t.slug} className="pt-0 md:pt-0" />
       {(s.slug === "ai-answering-service" || s.slug === "missed-call-text-back") && <AnswerOptions current={s.slug === "ai-answering-service" ? "voice" : "text"} />}
       {(s.slug === "google-business-profile" || s.slug === "review-generation") && (
@@ -122,7 +141,7 @@ export default async function Page({ params }: Params) {
       </section>
 
       <div className="pt-16 md:pt-20"><TradeProof trade={t.slug} tradeName={softLower(t.name)} /></div>
-      <section className="section bg-surface"><div className="container-tt"><AuditPreview trade={softLower(t.name)} query={t.searches[0]} /></div></section>
+      {audit ? <section className="section bg-surface"><div className="container-tt"><AuditPreview trade={softLower(t.name)} query={t.searches[0]} /></div></section> : <OfferBand />}
       <FaqSection faq={c.faq} />
 
       <section className="section">

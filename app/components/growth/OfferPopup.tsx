@@ -13,7 +13,7 @@ import { readConsent } from "@/app/components/analytics/AnalyticsProvider";
 import { capture } from "@/app/lib/analytics/client";
 import { ANALYTICS_EVENTS } from "@/app/lib/analytics/events";
 import { REVIEW_OFFER_ENDS_AT, reviewOfferActive } from "@/app/lib/review-offer";
-import { OPEN_REVIEW_OFFER_EVENT, offerKindFor } from "@/app/lib/lead-offers";
+import { OPEN_REVIEW_OFFER_EVENT, topicFor } from "@/app/lib/lead-offers";
 
 // Pages where the visitor is already mid-task (or reading legal text).
 const HIDE_ON = ["/free-google-maps-audit", "/signup", "/login", "/contact", "/privacy", "/terms", "/blog/preview"];
@@ -52,7 +52,7 @@ export default function OfferPopup() {
   const pathname = usePathname() ?? "/";
   const hidden = HIDE_ON.some((p) => pathname === p || pathname.startsWith(`${p}/`));
   // Pages about Google profile verification or call answering push their own offer in the call widget instead.
-  const offTopic = ["verify", "answering"].includes(offerKindFor(pathname));
+  const offTopic = ["verify", "answering"].includes(topicFor(pathname));
   const ref = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
   const [daysLeft, setDaysLeft] = useState(0);

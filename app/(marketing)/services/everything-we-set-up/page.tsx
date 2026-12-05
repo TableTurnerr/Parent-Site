@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd from "@/app/components/site/JsonLd";
 import { BookCallBand, CallNowBand } from "@/app/components/growth/ContactCtas";
-import { AuditBand, CardGrid, FaqSection, Glance, GrowthHero, NextSteps, SectionHead, faqSchemaItems } from "@/app/components/growth/Growth";
+import { OfferBand, CardGrid, FaqSection, Glance, GrowthHero, NextSteps, SectionHead, faqSchemaItems } from "@/app/components/growth/Growth";
+import { TRIAL_PATH } from "@/app/lib/lead-offers";
 import { generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
 import { FSM, type Pair } from "@/app/lib/growth";
 import { CAPABILITIES, NOT_FOR } from "@/app/lib/growth/capabilities";
@@ -71,7 +72,7 @@ export default function Page() {
           ["Works with", `${FSM}, or no software at all.`],
           ["Price", <span key="p">From $97 a month for reviews to $1,797 for Partner, no contracts. Custom pricing on a call. See <Link href="/pricing" className="font-semibold text-primary">pricing</Link>.</span>],
           ["Not included", "Dispatch, routes, job costing, payroll, bookkeeping and paid ads."],
-          ["First step", <span key="f">A <Link href="/free-google-maps-audit" className="font-semibold text-primary">free Google Maps audit</Link>, then one call about what to fix first.</span>],
+          ["First step", <span key="f">A <Link href={TRIAL_PATH} className="font-semibold text-primary">7-day free trial</Link> of whatever you want to try first. No credit card, no contract.</span>],
         ]}
       />
       <nav aria-label="On this page" className="container-tt pt-10">
@@ -112,7 +113,7 @@ export default function Page() {
         </div>
       </section>
       <BookCallBand title="Tell us what's slipping. We'll tell you what to set up first." />
-      <AuditBand />
+      <OfferBand />
       <FaqSection faq={faq} />
       <CallNowBand />
       <NextSteps

@@ -6,7 +6,7 @@ import { SITE_CONFIG } from "@/app/lib/constants";
 import { createPageMetadata } from "@/app/lib/metadata";
 import { generateBreadcrumbSchema } from "@/app/lib/schema";
 import { getPublishedPosts, formatPostDate } from "@/app/lib/blog";
-import { AuditBand, GrowthHero, GuideCards, SectionHead } from "@/app/components/growth/Growth";
+import { OfferBand, GrowthHero, GuideCards, SectionHead } from "@/app/components/growth/Growth";
 import { guides } from "@/app/lib/growth";
 
 // Revalidate hourly so newly published posts appear without a redeploy.
@@ -100,7 +100,7 @@ export default async function BlogPage() {
           <p className="mt-8"><Link href="/guides" className="font-semibold text-primary">See all {guides.length} guides</Link></p>
         </div>
       </section>
-      <AuditBand />
+      <OfferBand />
     </>
   );
 }

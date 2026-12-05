@@ -1,5 +1,5 @@
 // Three ways in, each placed for a different kind of visitor:
-//  - wants proof first      → free audit (AuditBand, already on most pages)
+//  - wants to try it first  → OfferBand: the 7-day free trial (the free audit on ranking and SEO pages)
 //  - wants to talk it over  → BookCallBand: a 15-minute call booked for later
 //  - ready now, hates forms → CallNowBand: call the main line right now
 // Plus the floating CallWidget (site-wide) that nudges toward a call.

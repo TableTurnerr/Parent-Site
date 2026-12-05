@@ -10,10 +10,11 @@ import {
 import JsonLd from "@/app/components/site/JsonLd";
 import HowItWorksFlow, { type FlowStep } from "@/app/components/growth/HowItWorksFlow";
 import {
-  AuditBand, FaqSection, Glance, GrowthHero, GuideCards, NextSteps, SectionHead, VideoSection, faqSchemaItems,
+  OfferBand, FaqSection, Glance, GrowthHero, GuideCards, NextSteps, SectionHead, VideoSection, faqSchemaItems,
 } from "@/app/components/growth/Growth";
+import { TRIAL_PATH } from "@/app/lib/lead-offers";
 import { generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
-import { AUDIT_PATH, FSM, clientStatesText, getGuide, services, type Guide, type Pair } from "@/app/lib/growth";
+import { FSM, clientStatesText, getGuide, services, type Guide, type Pair } from "@/app/lib/growth";
 
 const base = "https://www.tableturnerr.com";
 const description =
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
 };
 
 const STEPS: [FlowStep, FlowStep, FlowStep] = [
-  { t: "Free Google Maps audit", b: "We show you where you rank across your service area, how you compare to the top competitors near you and what to fix first." },
+  { t: "Try it free for 7 days", b: "Pick a service to try: AI call answering, review requests, missed-call text-back or the CRM. We set it up for you. No credit card." },
   { t: "We fix and set up", b: "Google profile fixed, review requests connected to your job software, call capture switched on. Usually within the first week or two." },
   { t: "We run it every month", b: "Ongoing posts, photos, review replies, pages and follow-up, with a plain-English monthly report on reviews, rankings and calls." },
 ];
@@ -103,7 +104,7 @@ export default function Page() {
           ["Works with", `${FSM}, or no software at all.`],
           ["Where", `Anywhere in the US. Current clients in ${clientStatesText}.`],
           ["Terms", "Done for you, month to month. No long contracts."],
-          ["First step", <span key="a">A <Link href={AUDIT_PATH} className="font-semibold text-primary">free Google Maps audit</Link> of your business against the top competitors near you.</span>],
+          ["First step", <span key="a">A <Link href={TRIAL_PATH} className="font-semibold text-primary">7-day free trial</Link>. No credit card, no contract.</span>],
         ]}
       />
       <ClientLogoStrip />
@@ -140,7 +141,7 @@ export default function Page() {
 
       <section className="section">
         <div className="container-tt">
-          <SectionHead eyebrow="How it works" title="From audit to a phone that rings" />
+          <SectionHead eyebrow="How it works" title="From free trial to a phone that rings" />
           <HowItWorksFlow steps={STEPS} className="mt-10" />
           <p className="mt-8 text-sm text-ink-soft">
             Proof, not promises: <Link href="/results/presidential-roofing" className="font-semibold text-primary">Presidential Roofing went from 27 to 43 Google reviews in 20 days</Link>.
@@ -149,7 +150,7 @@ export default function Page() {
       </section>
 
       <BookCallBand />
-      <AuditBand />
+      <OfferBand />
       <FaqSection faq={faq} />
       <CallNowBand />
 

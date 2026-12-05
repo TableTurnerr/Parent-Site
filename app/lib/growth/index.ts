@@ -58,6 +58,7 @@ import { combos as combos1 } from "./combos.mjs";
 import { combos2 } from "./combos2.mjs";
 import { combos3 } from "./combos3.mjs";
 import { site as siteRaw } from "./config.mjs";
+import { crmVsSection, crmVsFaq, TRADE_POSITIONING } from "./crmPositioning.mjs";
 import { fillPriceTokens } from "../pricing";
 import {
   SITE_UPDATED as SITE_UPDATED_RAW,
@@ -218,7 +219,19 @@ export interface Combo {
   trade: string; service: string; path: string; title: string; description: string; h1: string; lede: string;
   why: string; tactics: Pair[]; faq: Pair[];
 }
-export const combos = withPrices([...combos1, ...combos2, ...combos3, ...batchCombos, ...nicheCombos]) as Combo[];
+export const combos = (withPrices([...combos1, ...combos2, ...combos3, ...batchCombos, ...nicheCombos]) as Combo[]).map((c) =>
+  // Every CRM page answers "how is this different from Jobber or Housecall Pro?" (sales and marketing vs job management).
+  c.service === "crm-automation" ? { ...c, faq: [...crmVsPositioning(c.trade).faq, ...c.faq] } : c,
+);
+
+/** Job software vs our sales and marketing CRM, for a /marketing trade slug: section HTML (no heading) plus FAQ. */
+export function crmVsPositioning(trade: string): { html: string; tools: string[]; faq: Pair[] } {
+  const pos = (TRADE_POSITIONING as Record<string, { work: string; tools: string[]; call: string; quote: string; repeat: string }>)[trade]
+    ?? TRADE_POSITIONING.contractors;
+  const plural = trades.find((t) => t.slug === trade)?.plural ?? "home-service businesses";
+  const opts = { ...pos, who: pos.work, plural };
+  return { html: crmVsSection({ ...opts, heading: false }), tools: pos.tools, faq: crmVsFaq(opts) as Pair[] };
+}
 export const getCombo = (trade: string, service: string) => combos.find((c) => c.trade === trade && c.service === service);
 export const combosForTrade = (trade: string) => combos.filter((c) => c.trade === trade);
 export const combosForService = (service: string) => combos.filter((c) => c.service === service);

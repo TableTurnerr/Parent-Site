@@ -219,10 +219,10 @@ export const services = [
     slug: 'crm-automation', short: 'CRM & follow-up automation',
     path: '/services/crm-automation',
     title: 'CRM & Follow-Up Automation for Contractors | TableTurnerr',
-    description: 'A done-for-you CRM for home-service businesses: every lead, call and text in one inbox, with estimate and appointment follow-ups that run themselves.',
+    description: 'A done-for-you sales and marketing CRM for home-service businesses. Not another job app: automations that answer every lead, chase every estimate and bring past customers back.',
     eyebrow: 'CRM & follow-up',
     h1: 'A CRM that follows up while you\'re on the job',
-    lede: 'Most owners don\'t lose jobs on price. They lose them because nobody called back. We set up the CRM, move your customers in, write the follow-ups and keep it running, so no lead or estimate is forgotten.',
+    lede: 'Most owners don\'t lose jobs on price. They lose them because nobody called back. Jobber and Housecall Pro organize the jobs you\'ve won. Our CRM is built for sales and marketing: we set it up, move your customers in, write the follow-ups and keep it running, so more leads turn into booked jobs.',
     includedIntro: 'Set up and run for you. You keep working the way you work now.',
     included: [
       ['Your customers, imported', 'We move your contacts out of your phone, spreadsheet or old software into one clean list.'],
@@ -238,13 +238,15 @@ export const services = [
       ['Run', 'Follow-ups go out on their own. You get a message when a real person needs you.'],
     ],
     deepDive: `
-<h2>Do you need a CRM or job software?</h2>
-<p>Job software such as Jobber or Housecall Pro runs the work: schedule, dispatch, quotes and invoices. A CRM with follow-up runs the relationship: who called, who went quiet and who\'s due. If you already have job software you like, keep it. We connect to it. <a href="/guides/best-crm-for-home-service-business">Here\'s how to choose between them.</a></p>
+<h2>Not another job management app</h2>
+<p>Job software such as Jobber or Housecall Pro is built to organize jobs and technicians: schedule, dispatch, quotes, invoices and payments. That\'s operations, and those tools do it well. Our CRM is built for sales and marketing: answering every lead, chasing every quiet estimate, asking for every Google review and running campaigns that bring past customers back. That\'s growth.</p>
+<p>So we don\'t ask you to switch. Keep running jobs where you run them today. We build the automations that bring in more of them, and connect the two so a finished job starts the review request and the follow-up on its own. <a href="/guides/crm-vs-field-service-software">See the difference side by side</a>, or find <a href="/guides/best-crm-by-trade">the best CRM setup for your trade</a>.</p>
 <h2>No CRM yet?</h2>
 <p>Plenty of good businesses run on a phone and a notebook. Start with <a href="/guides/how-to-keep-track-of-customers">a simple customer list</a>. When callbacks start slipping, we\'ll import it and take it from there.</p>
 <h2>Texting the right way</h2>
 <p>Business texting in the US needs carrier registration (10DLC), permission from the customer and an easy way to opt out. We handle the registration and build opt-outs in. You tell us who you have permission to message.</p>`,
     faq: [
+      ['How is this different from Jobber or Housecall Pro?', 'Jobber and Housecall Pro are built to organize jobs and technicians. Our CRM is built for sales and marketing: the automations that answer, follow up and bring customers back so you win more jobs. Most clients use both.'],
       ['Do I have to leave Jobber or Housecall Pro?', 'No. We connect to the job software you already use.'],
       ['Can you move my customers from a spreadsheet or my phone?', 'Yes. Send us what you have and we import it.'],
       ['Will the messages sound like a robot?', 'No. We write them in your voice and you approve them. A reply goes to a real person.'],

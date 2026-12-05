@@ -8,10 +8,11 @@ import { pageTitle } from "@/app/lib/metadata";
 import { Check } from "lucide-react";
 import JsonLd from "@/app/components/site/JsonLd";
 import {
-  AuditBand, CardGrid, FaqSection, Glance, GrowthHero, NextSteps, SectionHead, VideoSection, faqSchemaItems,
+  OfferBand, CardGrid, FaqSection, Glance, GrowthHero, NextSteps, SectionHead, VideoSection, faqSchemaItems,
 } from "@/app/components/growth/Growth";
 import { FOUNDERS, generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
-import { AUDIT_PATH, FSM, clientStatesText, growthSite, ownersReady, results, services, SITE_UPDATED, trades, type Pair } from "@/app/lib/growth";
+import { FSM, clientStatesText, growthSite, ownersReady, results, services, SITE_UPDATED, trades, type Pair } from "@/app/lib/growth";
+import { TRIAL_PATH } from "@/app/lib/lead-offers";
 
 const base = "https://www.tableturnerr.com";
 const title = "About TableTurnerr: Owner-Run Home-Service Marketing";
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
 // How we work: the same order every engagement follows. Each step is something we actually do (see the
 // audit page, the services and the monthly client reports in /report).
 const METHOD: Pair[] = [
-  ["Audit before we pitch", "Every engagement starts with a free Google Maps audit: a ranking heatmap across your service area, your top 5 competitors' ratings and review counts, an AI-assistant check (ChatGPT, Claude, Gemini, Grok, Meta AI, Perplexity) and a homepage check. You see the gap before you spend anything."],
+  ["Look before we pitch", "Every engagement starts with a look at where you stand: a ranking heatmap across your service area, your top 5 competitors' ratings and review counts, an AI-assistant check (ChatGPT, Claude, Gemini, Grok, Meta AI, Perplexity) and a homepage check. You see the gap before you spend anything."],
   ["Fix the foundation", "Google Business Profile first: the right primary and secondary categories, every service you offer, service areas, hours, photos and a steady stream of posts. It's the fastest lever for map-pack visibility."],
   ["Turn finished jobs into reviews", `Review requests go to every customer after every job, connected to ${FSM}, with a past-customer campaign to start. No gating, no incentives, nothing that puts your profile at risk.`],
   ["Make the website earn the call", "A page for each profitable service and the towns you serve, fast on a phone, with your reviews and click-to-call where people decide."],
@@ -49,7 +50,7 @@ const faq: Pair[] = [
   ["Which businesses do you work with?", `US home-service businesses: ${trades.slice(0, 8).map((t) => softLower(t.name)).join(", ")} and more. We have clients in ${clientStatesText}.`],
   ["Do you require a contract?", "No. Month to month."],
   ["What do I keep if I leave?", "If you cancel, you can buy your website from us for a one-time fee (ask us for the amount). Our CRM, the backend and the automations stay with us."],
-  ["How do I start?", "Request a free Google Maps audit. We build the report, walk you through it on a short call and tell you honestly whether we can help."],
+  ["How do I start?", "Start a 7-day free trial, with no credit card and no contract. Pick what you want to try (AI call answering, review requests, missed-call text-back or the CRM), we set it up, and you decide at the end of the week."],
 ];
 
 export default function AboutPage() {
@@ -130,7 +131,7 @@ export default function AboutPage() {
           />
           <CardGrid items={METHOD} numbered />
           <p className="mt-8 text-sm text-ink-soft">
-            Want to see step one on your own business? <Link href={AUDIT_PATH} className="font-semibold text-primary">Get the free Google Maps audit</Link>, or read how we think about it in our <Link href="/guides" className="font-semibold text-primary">guides for owners</Link>.
+            Want to see it on your own business first? <Link href={TRIAL_PATH} className="font-semibold text-primary">Try it free for 7 days</Link>, or read how we think about it in our <Link href="/guides" className="font-semibold text-primary">guides for owners</Link>.
           </p>
         </div>
       </section>
@@ -192,7 +193,7 @@ export default function AboutPage() {
       )}
 
       <ClientWall surface />
-      <AuditBand title="Talk to an owner, starting with a free audit" />
+      <OfferBand title="Talk to an owner, starting with a free audit" />
       <FaqSection faq={faq} />
       <CallNowBand />
       <NextSteps

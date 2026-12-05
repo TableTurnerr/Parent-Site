@@ -9,9 +9,10 @@ import { ArrowRight, Nfc } from "lucide-react";
 import { toolsForPage } from "@/app/lib/growth/tools";
 import JsonLd from "@/app/components/site/JsonLd";
 import {
-  FaqSection, ToolCallout, Glance, GrowthHero, GuideCards, Html, SectionHead, TradeChips, faqSchemaItems,
+  FaqSection, OfferBand, ToolCallout, Glance, GrowthHero, GuideCards, Html, SectionHead, TradeChips, faqSchemaItems,
 } from "@/app/components/growth/Growth";
 import { ON_CRM_PRICE, SERVICE_PRICE } from "@/app/lib/pricing";
+import { pageOfferFor } from "@/app/lib/lead-offers";
 import AiAnsweringDemo from "@/app/components/growth/AiAnsweringDemo";
 import MissedCallTextBack from "@/app/components/growth/MissedCallTextBack";
 import NfcCard from "@/app/components/growth/NfcCard";
@@ -174,7 +175,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </section>
       <BookCallBand />
       <ToolCallout items={toolsForPage(s.path)} />
-      <section className="section bg-surface"><div className="container-tt"><AuditPreview query={SCENE_QUERIES[s.slug]?.[0]} /></div></section>
+      {pageOfferFor(s.path).kind === "audit" ? <section className="section bg-surface"><div className="container-tt"><AuditPreview query={SCENE_QUERIES[s.slug]?.[0]} /></div></section> : <OfferBand />}
       <FaqSection faq={s.faq} />
       <CallNowBand />
       {topicGuides.length > 0 && (

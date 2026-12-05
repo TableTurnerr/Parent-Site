@@ -7,7 +7,7 @@ import { Check } from "lucide-react";
 import JsonLd from "@/app/components/site/JsonLd";
 import NfcCard from "@/app/components/growth/NfcCard";
 import { CallNowBand } from "@/app/components/growth/ContactCtas";
-import { AuditBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
+import { OfferBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
 import { generateArticleSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
 
 const base = "https://www.tableturnerr.com";
@@ -136,7 +136,7 @@ export default function Page() {
       </section>
 
       <CallNowBand title="Profile stuck unverified? Call us, the call is free" />
-      <AuditBand title="Already verified? See how your profile stacks up" />
+      <OfferBand title="Already verified? See how your profile stacks up" />
       <NextSteps
         items={[
           ["/services/google-business-profile", "Google Business Profile management", "We set it up, keep it accurate and post to it every month."],

@@ -10,12 +10,12 @@ export default function SignupBookingWidget() {
       <div className="flex flex-col gap-4 border-b border-line bg-white px-6 py-5 text-left sm:px-8 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p className="text-sm font-semibold text-ink">
-            {showForm ? "Tell us about your business" : "Book a meeting"}
+            {showForm ? "Tell us about your business" : "Book your 15-minute setup call"}
           </p>
           <p className="mt-1 text-sm leading-relaxed text-ink-soft">
             {showForm
               ? "Share your details and we’ll be in touch."
-              : "Choose a time that works for you and tell us a little about your business."}
+              : "Choose a time and tell us what you want to try. We set up your 7-day free trial on the call."}
           </p>
         </div>
         <button

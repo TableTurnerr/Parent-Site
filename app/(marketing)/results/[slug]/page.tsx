@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Check } from "lucide-react";
 import JsonLd from "@/app/components/site/JsonLd";
-import { AuditBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
+import { OfferBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
 import { generateArticleSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
 import { getResult, results, trades } from "@/app/lib/growth";
 
@@ -85,7 +85,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         </div>
       </section>
       {r.slug === "presidential-roofing" && <ClientPodcast caseStudyLink={false} />}
-      <AuditBand title={`Where would you be in ${r.days} days?`} text="Our free audit shows your review count and Maps ranking next to the top competitors in your area, and how many reviews it would take to pass them." />
+      <OfferBand title={`Where would you be in ${r.days} days?`} text="Our free audit shows your review count and Maps ranking next to the top competitors in your area, and how many reviews it would take to pass them." />
       <NextSteps
         items={[
           ["/services/review-generation", "How our review generation works", "Requests after every job, a past-customer campaign, and nothing that breaks Google's rules."],

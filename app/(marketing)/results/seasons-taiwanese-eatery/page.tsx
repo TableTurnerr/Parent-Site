@@ -6,7 +6,7 @@ import { Check } from "lucide-react";
 import JsonLd from "@/app/components/site/JsonLd";
 import ShortPlayer from "@/app/components/growth/ShortPlayer";
 import { CallNowBand } from "@/app/components/growth/ContactCtas";
-import { AuditBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
+import { OfferBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
 import { generateArticleSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
 import { SEASONS_SHORTS, clientShortSchema } from "@/app/lib/growth/video";
 
@@ -108,7 +108,7 @@ export default function Page() {
         </div>
       </section>
 
-      <AuditBand title="Where would your business be with the same playbook?" />
+      <OfferBand title="Where would your business be with the same playbook?" />
       <CallNowBand title="Want results like this? Call us" />
       <NextSteps
         items={[

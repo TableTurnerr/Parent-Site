@@ -94,8 +94,8 @@ export default function AlternativePage({ alt }: { alt: Alternative }) {
               </div>
             ) : null}
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Link href="/free-google-maps-audit" className="btn btn-primary">
-                Get your free audit <ArrowRight className="h-4 w-4" />
+              <Link href="/signup" className="btn btn-primary">
+                Start my 7-day free trial <ArrowRight className="h-4 w-4" />
               </Link>
               <Link href="/contact" className="btn btn-ghost">Book a 15-minute call</Link>
             </div>
@@ -328,11 +328,11 @@ export default function AlternativePage({ alt }: { alt: Alternative }) {
                 See why shops switch from {alt.competitor}
               </h2>
               <p className="lead mt-4 text-white/70">
-                We set it up and run it for you. Start with a free Google Maps audit.
+                We set it up and run it for you. Try it free for 7 days, no credit card.
                 Month to month, no contracts.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-                <Link href="/free-google-maps-audit" className="btn btn-light">Get your free audit <ArrowRight className="h-4 w-4" /></Link>
+                <Link href="/signup" className="btn btn-light">Start my 7-day free trial <ArrowRight className="h-4 w-4" /></Link>
                 <a href="https://portalapi.tableturnerr.com/widget/bookings/tableturnerr" className="btn btn-outline-light">Book a 15-minute call</a>
               </div>
             </div>

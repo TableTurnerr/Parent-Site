@@ -3,7 +3,11 @@
 // contractors", "jobber vs housecall pro", "how to follow up on an estimate", "ai receptionist for hvac / plumbers /
 // cost", "how to get more customers for my plumbing business".
 // Competitor prices: read on the vendor's own pricing page on 2026-11-24 (Jobber, Joist). Re-check when updating.
+import { crmVsSection, crmVsFaq, crmVsCallout, TRADE_POSITIONING } from "./crmPositioning.mjs";
+
 const DATE = "2026-11-24";
+const CRM_UPDATED = "2026-12-05"; // sales-and-marketing positioning added to the two CRM guides below
+const PLUMBING = { ...TRADE_POSITIONING.plumbing, who: TRADE_POSITIONING.plumbing.work };
 const JOBBER = `<a href="https://www.getjobber.com/pricing/" rel="noopener">Jobber's pricing page</a>`;
 const JOIST = `<a href="https://www.joist.com/pricing/" rel="noopener">Joist's pricing page</a>`;
 const HCP = `<a href="https://www.housecallpro.com/pricing/" rel="noopener">Housecall Pro's pricing page</a>`;
@@ -15,11 +19,11 @@ export const guides5 = [
     title: "Best CRM for a Home Service Business: How to Choose (2026)",
     description: "How to pick a CRM for a home service business: the three kinds, what each is good at, what Jobber and others charge, and when you don't need one yet.",
     h1: "Best CRM for a home service business: how to choose",
-    lede: "Most owners shop for a CRM by brand. Start with the problem instead. If jobs are the mess, you need field-service software. If leads are the mess, you need a CRM that follows up. Here's how to tell.",
-    eyebrow: "CRM for home services", readMinutes: 3, article: { date: DATE },
+    lede: "Most owners shop for a CRM by brand. Start with the problem instead. If jobs are the mess, you need field-service software that organizes them. If you need more jobs, you need a sales and marketing CRM that follows up. Here's how to tell.",
+    eyebrow: "CRM for home services", readMinutes: 5, article: { date: DATE, updated: CRM_UPDATED },
     ctaTitle: "Not sure what you need? We'll tell you honestly.",
     content: `
-<div class="callout"><p><strong>Short version:</strong> choose field-service software such as Jobber or Housecall Pro if your problem is scheduling, dispatch and invoicing. Choose a marketing CRM if your problem is missed calls, cold estimates and no repeat work. Many businesses end up with one of each, connected. If you have fewer than about 10 customers a month, a spreadsheet is fine.</p></div>
+<div class="callout"><p><strong>Short version:</strong> choose field-service software such as Jobber or Housecall Pro if your problem is scheduling, dispatch and invoicing. Choose a marketing CRM if your problem is missed calls, cold estimates and no repeat work. Many businesses end up with one of each, connected. If you have fewer than about 10 customers a month, a spreadsheet is fine.</p>${crmVsCallout({})}</div>
 <h2>What a CRM does for a home service business</h2>
 <p>CRM stands for customer relationship management. In plain words, it's one place that answers three questions: who is this person, what did we last say to them, and what happens next? Without one, the answers live in your phone, a notebook, two inboxes and somebody's memory.</p>
 <h2>The three kinds</h2>
@@ -29,6 +33,7 @@ export const guides5 = [
 <tr><td>Marketing CRM</td><td>Leads, calls, texts and emails in one inbox, automatic follow-up, reviews, campaigns</td><td>Routes, job costing, parts</td><td>HighLevel-based systems, including ours</td></tr>
 <tr><td>General sales CRM</td><td>Long sales cycles, several salespeople</td><td>Anything about jobs or crews</td><td>HubSpot, Pipedrive</td></tr>
 </table>
+${crmVsSection({ heading: "Jobber and Housecall Pro vs a sales and marketing CRM" })}
 <h2>Which problem do you have?</h2>
 <ul>
 <li><strong>Double-booked crews, lost addresses, late invoices:</strong> field-service software.</li>
@@ -56,8 +61,9 @@ export const guides5 = [
 <h2>When you don't need a CRM yet</h2>
 <p>If you do a handful of jobs a month and reply to everyone the same day, keep a spreadsheet. Here's <a href="/guides/how-to-keep-track-of-customers">a simple one that works</a>. Move up when you notice one of these: you forgot to call someone back, two people called the same lead, or you can't say how many estimates are still open.</p>
 <h2>Our take</h2>
-<p>We run a marketing CRM for our clients, so we're biased. If scheduling is what's killing you, buy field-service software first. If leads are leaking, our <a href="/services/crm-automation">done-for-you CRM and follow-up</a> is {{PRICE:crm}}, and it connects to the job software you already use.</p>`,
+<p>We run a sales and marketing CRM for our clients, so we're biased. If scheduling is what's killing you, buy field-service software first. If you need more jobs, or leads are leaking, our <a href="/services/crm-automation">done-for-you CRM and follow-up</a> is {{PRICE:crm}}, and it connects to the job software you already use.</p>`,
     faq: [
+      ...crmVsFaq({}),
       ["What is the best CRM for a small home service business?", "It depends on the problem. For scheduling, dispatch and invoicing, look at field-service software such as Jobber or Housecall Pro. For missed calls, follow-up and reviews, look at a marketing CRM. Many small businesses connect one of each."],
       ["Is Jobber a CRM?", "Jobber includes a client manager along with scheduling, quoting and invoicing, so it covers the basics of a CRM. Automatic quote follow-ups and two-way texting depend on the plan."],
       ["Do I really need a CRM?", "Not if you handle a few jobs a month and reply to everyone. You do once leads, estimates or callbacks start slipping."],
@@ -72,10 +78,10 @@ export const guides5 = [
     description: "What a small plumbing business needs from a CRM, which type fits a solo plumber, a small crew or a growing shop, and the features worth paying for.",
     h1: "Best CRM for plumbers: what a small shop really needs",
     lede: "A plumbing CRM has to survive one test: it's 4 pm, you're under a sink and the phone rings. Here's what to look for, by the size of your shop.",
-    eyebrow: "CRM for plumbers", readMinutes: 3, article: { date: DATE },
-    ctaTitle: "Want us to set up your follow-up?",
+    eyebrow: "CRM for plumbers", readMinutes: 5, article: { date: DATE, updated: CRM_UPDATED },
+    ctaTitle: "Want more plumbing jobs on the calendar?",
     content: `
-<div class="callout"><p><strong>Short version:</strong> solo plumbers need call capture and simple invoicing. Shops with a few trucks need scheduling and dispatch. Every size needs automatic follow-up on estimates and a review request after each job. Buy for the problem you have today.</p></div>
+<div class="callout"><p><strong>Short version:</strong> solo plumbers need call capture and simple invoicing. Shops with a few trucks need scheduling and dispatch. Every size needs automatic follow-up on estimates and a review request after each job. Buy for the problem you have today.</p>${crmVsCallout(PLUMBING)}</div>
 <h2>What makes plumbing different</h2>
 <ul>
 <li><strong>Half your calls can't wait.</strong> A homeowner with water on the floor calls the next plumber if you don't answer.</li>
@@ -90,7 +96,12 @@ export const guides5 = [
 <tr><td>Growing past that</td><td>Call booking, memberships, reporting by technician</td><td>ServiceTitan or the upper plans of the tools above</td></tr>
 <tr><td>Any size, leads leaking</td><td>One inbox, estimate follow-up, reviews, win-back texts</td><td>A marketing CRM connected to your job software</td></tr>
 </table>
-<h2>The features that pay for themselves</h2>
+${crmVsSection({
+  ...PLUMBING,
+  plural: "plumbers",
+  intro: "Plumbing shops commonly run Jobber, Housecall Pro or ServiceTitan. They're built for the day of the job: dispatching trucks, pricing from a price book, keeping job notes and taking payment on site. That's a different job from answering the 4 pm call while you're under a sink, chasing the repipe quote you sent last Tuesday, or reminding last year's drain customer that their water heater is getting old.",
+})}
+<h2>The sales automations that win more plumbing jobs</h2>
 <h3>Missed-call text-back</h3>
 <p>You can't answer with both hands in a wall. A text goes out right away: "Sorry we missed you, what's going on?" The caller has a reason to wait. Put your numbers into the free <a href="/tools/missed-call-calculator">missed call calculator</a> to see what it's worth to you.</p>
 <h3>Estimate follow-up</h3>
@@ -116,8 +127,9 @@ export const guides5 = [
 <li>Then review requests. Three automations cover most of the benefit.</li>
 </ol>
 <h2>Have it built for you</h2>
-<p>We set up and run <a href="/services/crm-automation">CRM and follow-up automation</a> for plumbers and connect it to the job software you use. It's part of our <a href="/marketing/plumbing">plumbing marketing plan</a>. For how it compares with Jobber and others, read <a href="/guides/best-crm-for-home-service-business">how to choose a home service CRM</a>, or see <a href="/guides/best-crm-by-trade">the best CRM for other trades</a>.</p>`,
+<p>We set up and run a <a href="/services/crm-automation">sales and marketing CRM with follow-up automation</a> for plumbers and connect it to the job software you use. Your job software keeps dispatching trucks; ours keeps the phone ringing. It's part of our <a href="/marketing/plumbing">plumbing marketing plan</a>. For how it compares with Jobber and others, read <a href="/guides/best-crm-for-home-service-business">how to choose a home service CRM</a>, or see <a href="/guides/best-crm-by-trade">the best CRM for other trades</a>.</p>`,
     faq: [
+      ...crmVsFaq({ ...PLUMBING, plural: "plumbers" }),
       ["What CRM do most plumbers use?", "Small shops commonly use field-service software such as Jobber, Housecall Pro or Workiz, and larger ones often use ServiceTitan. Some add a marketing CRM for missed calls, follow-up and reviews."],
       ["Does a solo plumber need a CRM?", "Not a big one. A customer list, quick invoicing and missed-call text-back cover most of it. Add estimate follow-up when quotes start slipping."],
       ["Can a CRM answer my phone?", "Some can. An AI receptionist can answer, take the details and book a visit, and missed-call text-back covers the rest."],

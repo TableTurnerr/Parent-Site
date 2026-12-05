@@ -21,14 +21,15 @@ import { HomeDoneForYou } from "@/app/components/growth/HomeSections";
 import AiAnsweringDemo from "@/app/components/growth/AiAnsweringDemo";
 import HowItWorksFlow, { type FlowStep } from "@/app/components/growth/HowItWorksFlow";
 import { growthSite } from "@/app/lib/growth";
-import { AuditPreview, MapPackShare, RankLevers } from "@/app/components/visuals/RankVisuals";
+import { MapPackShare, RankLevers } from "@/app/components/visuals/RankVisuals";
+import { TRIAL_PATH } from "@/app/lib/lead-offers";
 
 export const metadata: Metadata = {
   // Absolute title so the root "%s | TableTurnerr" template doesn't double-brand
   // the homepage. Keyword-first so the crawler reads the target phrase first.
   title: { absolute: "Home-Service Marketing Agency, SEO & Reviews | TableTurnerr" },
   description:
-    "Done-for-you marketing for home-service businesses: websites and SEO, Google profile, reviews, CRM, automations and seasonal campaigns. Get a free Maps audit.",
+    "Done-for-you marketing for home-service businesses: websites and SEO, Google profile, reviews, CRM, automations and seasonal campaigns. Try it free for 7 days.",
   alternates: { canonical: "https://www.tableturnerr.com" },
 };
 
@@ -61,8 +62,8 @@ function Hero() {
           </ul>
 
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-            <Link href="/free-google-maps-audit" className="btn btn-primary">
-              Get your free Google Maps audit <ArrowRight className="h-4 w-4" />
+            <Link href={TRIAL_PATH} className="btn btn-primary">
+              Start your 7-day free trial <ArrowRight className="h-4 w-4" />
             </Link>
             <a href={growthSite.bookingUrl} className="btn btn-ghost">
               Book a 15-minute call
@@ -70,7 +71,7 @@ function Hero() {
           </div>
 
           <ul className="mt-7 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-ink-soft">
-            {[`${growthSite.businessesServed} businesses served`, "Month to month, no contracts", "You talk to an owner, not a rep"].map((t) => (
+            {[`${growthSite.businessesServed} businesses served`, "7 days free, no credit card", "Month to month, no contracts"].map((t) => (
               <li key={t} className="inline-flex items-center gap-2">
                 <Check className="h-4 w-4 text-success" /> {t}
               </li>
@@ -161,7 +162,7 @@ function Features() {
 
 /* ── How it works ───────────────────────────────────────── */
 const STEPS: [FlowStep, FlowStep, FlowStep] = [
-  { t: "Free Google Maps audit", b: "We map where you rank across your service area, compare you with your top competitors and show you what's missing." },
+  { t: "Try it free for 7 days", b: "Pick what you want to try: AI call answering, review requests, missed-call text-back or the CRM. We set it up, you use it free. No credit card." },
   { t: "We fix and set up", b: "You might not need a new website, or SEO, or reviews. We only quote what will move the needle, and set it all up for you." },
   { t: "We run it every month", b: "Content, reviews, campaigns and follow-ups keep running. You get a plain-English report on rankings, reviews and calls." },
 ];
@@ -171,7 +172,7 @@ function How() {
       <div className="container-tt">
         <div className="max-w-2xl">
           <span className="eyebrow border-white/15 bg-white/5 text-white">How working with us works</span>
-          <h2 className="display-2 mt-5 text-white">Audit first. Then we do the work, every month.</h2>
+          <h2 className="display-2 mt-5 text-white">Try it free first. Then we do the work, every month.</h2>
         </div>
         <Reveal className="mt-12">
           <HowItWorksFlow steps={STEPS} tone="dark" />
@@ -333,7 +334,7 @@ function Pricing() {
 /* ── FAQ ────────────────────────────────────────────────── */
 const FAQS = [
   { q: "Is TableTurnerr software or a marketing agency?", a: "A marketing agency first. We're a done-for-you team for home-service businesses, and we built our own software to do the work: websites and SEO, Google Business Profile, reviews, CRM and automations, seasonal campaigns and missed-call text-back. The software is included, so there's nothing extra to buy." },
-  { q: "What does the free Google Maps audit include?", a: "A ranking heatmap across your service area, your top 5 competitors' ratings and review counts next to yours, whether AI assistants like ChatGPT recommend you, a homepage check, and what to fix first. We walk you through it on a short call and you keep the report." },
+  { q: "Is there a free trial?", a: "Yes. Try TableTurnerr free for 7 days, with no credit card and no contract. Pick what you want to try: AI call answering, review requests, missed-call text-back or the CRM. We set it up for you, and you decide at the end of the week." },
   { q: "How fast will I see new reviews?", a: "Usually as soon as the past-customer campaign goes out. For example, Presidential Roofing in Utah went from 27 to 43 Google reviews in 20 days, and new jobs keep the reviews coming after that." },
   { q: "Which platforms do you collect reviews on?", a: "Google. It's where most people look before they call a local company, and it's what moves you up the map pack, so every request we send goes to your Google review page. We don't run review requests for Facebook, Yelp or Angi." },
   { q: "Does it work with my software?", a: "Yes. Jobber has an official integration, Housecall Pro connects on its plan that allows integrations, and any other software (ServiceTitan, Workiz, QuickBooks and more) connects through Zapier or Make. No software? We import your customer list." },
@@ -367,15 +368,15 @@ function FinalCTA() {
           <div aria-hidden className="hero-grid pointer-events-none absolute inset-0 opacity-60" />
           <div className="relative mx-auto max-w-2xl">
             <div className="stars mb-5 text-2xl" aria-hidden>★★★★★</div>
-            <h2 className="display-2 text-white">See exactly why competitors get the call</h2>
+            <h2 className="display-2 text-white">Try TableTurnerr free for 7 days</h2>
             <p className="lead mt-4 text-white/70">
-              Get a free Google Maps audit: where you rank across your service
-              area, how you compare to the top competitors near you, and what to
-              fix first. Owner to owner, and you keep the report.
+              Pick what you want to try: AI call answering, review requests,
+              missed-call text-back or the CRM. We set it up for you, and you use
+              it free for a week. No credit card, no contract.
             </p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-              <Link href="/free-google-maps-audit" className="btn btn-light">
-                Get your free audit <ArrowRight className="h-4 w-4" />
+              <Link href={TRIAL_PATH} className="btn btn-light">
+                Start my free trial <ArrowRight className="h-4 w-4" />
               </Link>
               <a href={growthSite.bookingUrl} className="btn btn-outline-light">
                 Book a 15-minute call
@@ -491,14 +492,13 @@ export default function HomePage() {
       <Stats />
       <ClientWall />
       <TrustMarquee />
-      {/* Problem, then the full done-for-you program + free audit, then proof, then the software story. */}
+      {/* Problem, then the full done-for-you program, then proof, then the software story and the free trial. */}
       <Problem />
       <section className="section"><div className="container-tt"><MapPackShare query="roofer near me" /></div></section>
       <section className="section bg-surface"><div className="container-tt"><RankLevers /></div></section>
       <HomeDoneForYou />
       <HomeResult />
       <BookCallBand />
-      <section className="section"><div className="container-tt"><AuditPreview /></div></section>
       <Features />
       <How />
       <Industries />

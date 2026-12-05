@@ -3,7 +3,7 @@ import { pageTitle } from "@/app/lib/metadata";
 import Link from "next/link";
 import JsonLd from "@/app/components/site/JsonLd";
 import {
-  AuditBand, CardGrid, ClientProof, FaqSection, Glance, GrowthHero, NextSteps, SectionHead, faqSchemaItems,
+  OfferBand, CardGrid, ClientProof, FaqSection, Glance, GrowthHero, NextSteps, SectionHead, faqSchemaItems,
 } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
 import { AUDIT_PATH, type Pair } from "@/app/lib/growth";
@@ -83,7 +83,7 @@ export default function Page() {
           <CardGrid items={WHAT} cols={2} />
         </div>
       </section>
-      <AuditBand title="See where your restaurant shows up on Google Maps" />
+      <OfferBand title="See where your restaurant shows up on Google Maps" />
       <FaqSection faq={faq} />
       <NextSteps
         items={[

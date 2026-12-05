@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { toolsForPage } from "@/app/lib/growth/tools";
 import JsonLd from "@/app/components/site/JsonLd";
 import OfferCard from "@/app/components/growth/OfferCard";
+import { pageOfferFor } from "@/app/lib/lead-offers";
 import TopicScene from "@/app/components/visuals/TopicScene";
 import GuideRoadmap from "@/app/components/visuals/GuideRoadmap";
 import { ServiceExplainer, guideExplainerService } from "@/app/components/visuals/Explainers";
@@ -13,7 +14,7 @@ import { AuditPreview, MapPackShare, RankLevers } from "@/app/components/visuals
 import { DemoCallCard, DemoCallFloat } from "@/app/components/visuals/DemoCall";
 import { DEMO_PHONE_DISPLAY, DEMO_PHONE_E164 } from "@/app/lib/pricing";
 import type { TopicKey } from "@/app/components/visuals/icons";
-import { AuditBand, Crumbs, FaqSection, ToolCallout, GuideCards, Html, InlineHtml, SectionHead, TradeChips, faqSchemaItems } from "@/app/components/growth/Growth";
+import { OfferBand, Crumbs, FaqSection, ToolCallout, GuideCards, Html, InlineHtml, SectionHead, TradeChips, faqSchemaItems } from "@/app/components/growth/Growth";
 import { generateArticleSchema, generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
 import { getGuide, guides, plain, relatedGuides, services, slugify, topics, tradeForGuide, withToc } from "@/app/lib/growth";
 
@@ -25,7 +26,6 @@ const isAiAnsweringGuide = (slug: string) => /ai-receptionist|answering-service/
 const mentionsDemoLine = (html: string) => html.includes(DEMO_PHONE_E164) || html.includes(DEMO_PHONE_DISPLAY);
 // Guides about showing up on Google Maps get the map-pack stat, the ranking levers and the audit example.
 const isRankGuide = (slug: string, topics: string[]) => topics[0] === "maps" || /rank|google-maps|map-pack/.test(slug);
-const sellsAudit = (topics: string[]) => topics.some((t) => t === "maps" || t === "seo" || t === "trades");
 const fmt = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 
 // Only the slugs built at deploy time exist; anything else is a real 404, not a soft 404.
@@ -117,7 +117,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <ToolCallout items={toolsForPage(g.path)} />
       <BookCallBand title={g.ctaTitle} />
       <FaqSection faq={g.faq} heading="Quick answers" />
-      {sellsAudit(g.topics) ? <section className="section bg-surface"><div className="container-tt"><AuditPreview trade={trade ? softLower(trade.name) : undefined} query={query} /></div></section> : <AuditBand />}
+      {pageOfferFor(g.path).kind === "audit" ? <section className="section bg-surface"><div className="container-tt"><AuditPreview trade={trade ? softLower(trade.name) : undefined} query={query} /></div></section> : <OfferBand />}
       {related.length > 0 && (
         <section className="section">
           <div className="container-tt">

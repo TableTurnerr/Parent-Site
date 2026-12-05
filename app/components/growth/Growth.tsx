@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { ArrowRight, Check, Star } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
+import { OfferButtons } from "@/app/components/growth/FreeOffer";
 import Accordion from "@/app/components/site/Accordion";
 import JsonLd from "@/app/components/site/JsonLd";
 import VideoPlayer from "@/app/components/growth/VideoPlayer";
@@ -8,7 +9,7 @@ import { vslSchema } from "@/app/lib/growth/video";
 import { topicIcon } from "@/app/components/visuals/icons";
 import type { Client } from "@/app/lib/growth/clients";
 import type { Tool } from "@/app/lib/growth/tools";
-import { AUDIT_PATH, growthSite, plain, topics, trades, type Guide, type Link3, type Pair } from "@/app/lib/growth";
+import { plain, topics, trades, type Guide, type Link3, type Pair } from "@/app/lib/growth";
 
 /** Visual touches for content-file HTML: "1. Step" headings get a number badge, and tables get a scrolling frame. */
 export function decorateProse(html: string): string {
@@ -41,16 +42,8 @@ export function Crumbs({ items }: { items: Pair[] }) {
   );
 }
 
-export function AuditButtons({ light = false }: { light?: boolean }) {
-  return (
-    <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-      <Link href={AUDIT_PATH} className={`btn ${light ? "btn-light" : "btn-primary"}`}>
-        Get your free Google Maps audit <ArrowRight className="h-4 w-4" />
-      </Link>
-      <a href={growthSite.bookingUrl} className={`btn ${light ? "btn-outline-light" : "btn-ghost"}`}>Book a 15-minute call</a>
-    </div>
-  );
-}
+/** The page's free offer (7-day trial, or the free audit on ranking and SEO pages) plus "Book a 15-minute call". */
+export { OfferButtons, OfferBand } from "@/app/components/growth/FreeOffer";
 
 export function GrowthHero({ crumbs, eyebrow, h1, lede, trust = true, children, aside }: {
   crumbs: Pair[]; eyebrow: string; h1: string; lede: string; trust?: boolean; children?: ReactNode;
@@ -67,7 +60,7 @@ export function GrowthHero({ crumbs, eyebrow, h1, lede, trust = true, children, 
           <span className="eyebrow">{eyebrow}</span>
           <InlineHtml as="h1" html={h1} className="display mt-6 text-ink" />
           <InlineHtml as="p" html={lede} className="lead mt-6" />
-          {children ?? <AuditButtons />}
+          {children ?? <OfferButtons />}
           {trust && (
             <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-soft">
               {["Done for you", "Month to month", "You talk to an owner, not a rep"].map((t) => (
@@ -167,27 +160,6 @@ export function TradeChips({ except }: { except?: string }) {
   );
 }
 
-export function AuditBand({
-  title = "See exactly why competitors get the call",
-  text = "We'll pull your Google Maps rankings, reviews and profile against the top competitors in your area, then walk you through it on a short call, owner to owner. Free, and you keep the report.",
-}: { title?: string; text?: string }) {
-  return (
-    <section className="section">
-      <div className="container-tt">
-        <div className="relative overflow-hidden rounded-[1.75rem] bg-night px-7 py-14 text-center md:px-16 md:py-20">
-          <div aria-hidden className="hero-grid pointer-events-none absolute inset-0 opacity-60" />
-          <div className="relative mx-auto max-w-2xl">
-            <div className="mb-5 flex justify-center gap-1 text-star" aria-hidden>{[0, 1, 2, 3, 4].map((i) => <Star key={i} className="h-5 w-5 fill-current" />)}</div>
-            <h2 className="display-2 text-white">{plain(title)}</h2>
-            <p className="lead mt-4 text-white/70">{text}</p>
-            <div className="flex justify-center"><AuditButtons light /></div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 export function FaqSection({ faq, heading = "Questions owners ask us" }: { faq: Pair[]; heading?: string }) {
   return (
     <section className="section bg-surface">
@@ -219,7 +191,7 @@ export function VideoSection({
           <span className="eyebrow">{eyebrow}</span>
           <h2 className="display-2 mt-5 text-ink">{title}</h2>
           <p className="lead mt-4">{intro}</p>
-          <AuditButtons />
+          <OfferButtons />
         </div>
         <div className="min-w-0 lg:col-span-7"><VideoPlayer /></div>
       </div>
@@ -227,8 +199,8 @@ export function VideoSection({
   );
 }
 
-/** Done-for-you bridge on the software pages (industries, integrations, alternatives, features): the free audit
- *  plus the matching done-for-you page, so no software page is a dead end for owners who'd rather not DIY. */
+/** Done-for-you bridge on the software pages (industries, integrations, alternatives, features): the page's free
+ *  offer (the 7-day trial) plus the matching done-for-you page, so no software page is a dead end for owners who'd rather not DIY. */
 export function DoneForYouBand({ tradePath, label }: { tradePath?: string; label?: string }) {
   return (
     <section className="section pt-0" data-analytics-section="done_for_you_bridge">
@@ -240,7 +212,7 @@ export function DoneForYouBand({ tradePath, label }: { tradePath?: string; label
             <p className="mt-3 leading-relaxed text-ink-soft">
               TableTurnerr is also a done-for-you marketing agency for home-service businesses. We run your Google Business
               Profile, review generation, local SEO, website and missed-call text-back on our own software, month to month.
-              Start with a free Google Maps audit to see where you stand against the top competitors near you.
+              Try it free for 7 days first. No credit card, no contract.
             </p>
             <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
               {tradePath && <li><Link href={tradePath} className="text-primary hover:underline">{label ?? "Marketing plan for your trade"}</Link></li>}
@@ -248,7 +220,7 @@ export function DoneForYouBand({ tradePath, label }: { tradePath?: string; label
               <li><Link href="/results/presidential-roofing" className="text-primary hover:underline">Client result: 27 to 43 reviews in 20 days</Link></li>
             </ul>
           </div>
-          <div className="lg:col-span-5"><AuditButtons /></div>
+          <div className="lg:col-span-5"><OfferButtons /></div>
         </div>
       </div>
     </section>

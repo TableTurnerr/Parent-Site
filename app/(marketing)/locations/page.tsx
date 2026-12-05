@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { pageTitle } from "@/app/lib/metadata";
 import { MapPin, ArrowRight } from "lucide-react";
 import { REVIEW_CITIES } from "@/app/lib/review-cities";
-import { AuditBand, ClientProof } from "@/app/components/growth/Growth";
+import { OfferBand, ClientProof } from "@/app/components/growth/Growth";
 import { TEXAS_CLIENTS } from "@/app/lib/growth/clients";
 
 export const metadata: Metadata = {
@@ -57,7 +57,7 @@ export default function LocationsIndex() {
         </div>
       </section>
       <ClientProof clients={TEXAS_CLIENTS} title="Texas businesses we already work with" />
-      <AuditBand title="See where you rank in your Texas market" />
+      <OfferBand title="See where you rank in your Texas market" />
     </>
   );
 }

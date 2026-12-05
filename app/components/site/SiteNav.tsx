@@ -1,7 +1,8 @@
 "use client";
 
 // Header: Services / Who we help / Resources open menus organised the way prospects think (see app/lib/site-nav.ts);
-// the phone number sits next to the free-audit button so "call now" is always one tap away.
+// the phone number sits next to the free-offer button (the page's offer from app/lib/lead-offers.ts: the 7-day free
+// trial, or the free audit on ranking and SEO pages) so "call now" is always one tap away.
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -10,8 +11,9 @@ import { Logo } from "@/app/components/ui/Logo";
 import ThemeToggleButton from "@/app/components/ui/ThemeToggleButton";
 import { useMarketingTheme } from "@/app/components/site/MarketingThemeProvider";
 import {
-  AUDIT_HREF, PHONE_DISPLAY, PHONE_E164, RESOURCE_LINKS, SERVICE_GROUPS, SIGN_IN_URL, TRADE_LINKS, type NavItem,
+  PHONE_DISPLAY, PHONE_E164, RESOURCE_LINKS, SERVICE_GROUPS, SIGN_IN_URL, TRADE_LINKS, type NavItem,
 } from "@/app/lib/site-nav";
+import { TRIAL_DAYS, TRIAL_PATH, pageOfferFor } from "@/app/lib/lead-offers";
 
 type MenuId = "services" | "trades" | "resources";
 const MENUS: { id: MenuId; label: string }[] = [
@@ -52,10 +54,10 @@ function ServicesPanel({ close }: { close: () => void }) {
       <div className="flex flex-col justify-between rounded-2xl bg-night p-5 text-white lg:col-span-3">
         <div>
           <p className="text-sm font-semibold">Not sure where to start?</p>
-          <p className="mt-1.5 text-sm leading-relaxed text-white/70">A free Google Maps audit shows where you rank and what to fix first.</p>
+          <p className="mt-1.5 text-sm leading-relaxed text-white/70">Try any service free for {TRIAL_DAYS} days. We set it up for you. No credit card, no contract.</p>
         </div>
         <div className="mt-4 flex flex-col gap-2">
-          <Link href={AUDIT_HREF} onClick={close} className="btn btn-light !py-2 text-sm">Get my free audit</Link>
+          <Link href={TRIAL_PATH} onClick={close} className="btn btn-light !py-2 text-sm">Start my free trial</Link>
           <Link href="/services" onClick={close} className="inline-flex items-center justify-center gap-1 text-sm font-semibold text-white/80 hover:text-white">All services <ArrowRight className="h-4 w-4" /></Link>
         </div>
       </div>
@@ -101,6 +103,7 @@ const PANELS: Record<MenuId, (p: { close: () => void }) => React.ReactElement> =
 
 export default function SiteNav() {
   const pathname = usePathname();
+  const offer = pageOfferFor(pathname ?? "/");
   const [open, setOpen] = useState(false);
   const [menu, setMenu] = useState<MenuId | null>(null);
   const [mobileSection, setMobileSection] = useState<MenuId | null>(null);
@@ -179,7 +182,7 @@ export default function SiteNav() {
               </a>
               <ThemeToggleButton theme={theme} onToggle={toggle} />
               <a href={SIGN_IN_URL} className="whitespace-nowrap px-2 text-sm font-semibold text-ink-soft hover:text-ink">Sign in</a>
-              <Link href={AUDIT_HREF} onClick={close} className="btn btn-primary whitespace-nowrap px-5 py-2 text-sm">Free audit</Link>
+              <Link href={offer.primary.href} onClick={close} className="btn btn-primary whitespace-nowrap px-5 py-2 text-sm">{offer.mobile}</Link>
             </div>
 
             <div className="flex items-center gap-2 lg:hidden">
@@ -233,7 +236,7 @@ export default function SiteNav() {
                   <Link key={l.href} href={l.href} onClick={close} className="border-b border-line/70 px-1 py-3.5 text-[0.95rem] font-semibold text-ink">{l.label}</Link>
                 ))}
                 <div className="mt-4 flex flex-col gap-2">
-                  <Link href={AUDIT_HREF} className="btn btn-primary w-full" onClick={close}>Get a free Google Maps audit</Link>
+                  <Link href={offer.primary.href} className="btn btn-primary w-full" onClick={close}>{offer.kind === "audit" ? "Get a free Google Maps audit" : offer.primary.label}</Link>
                   <a href={`tel:${PHONE_E164}`} className="btn btn-ghost w-full"><Phone className="h-4 w-4" aria-hidden /> Call {PHONE_DISPLAY}</a>
                   <a href={SIGN_IN_URL} className="py-2 text-center text-sm font-semibold text-ink-soft" onClick={close}>Client sign in</a>
                 </div>
