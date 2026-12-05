@@ -1,8 +1,9 @@
 // Page upgrades (2026-12-05), one file per page family, merged here and applied in ../index.ts. Format: ./apply.mjs.
 import { applyGuideUpgrade, applyComboUpgrade } from "./apply.mjs";
+import * as aeo from "./aeo-chatgpt.mjs";
 import * as ai from "./ai-answering.mjs";
 
-const files = [ai];
+const files = [ai, aeo];
 const merge = (key) => {
   const out = {};
   for (const f of files) for (const [k, v] of Object.entries(f[key] ?? {})) {
