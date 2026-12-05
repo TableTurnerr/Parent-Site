@@ -27,6 +27,18 @@ const HCP = (t = "Housecall Pro's pricing page") => A("https://www.housecallpro.
 const ST_REP = (t = "ServiceTitan's Reputation page") => A("https://www.servicetitan.com/features/pro/marketing/reputation", t);
 const TWILIO_10DLC = (t = "A2P 10DLC registration") => A("https://www.twilio.com/docs/messaging/compliance/a2p-10dlc", t);
 
+// smith-ai-vs-ruby-answering-service (added 2026-12-05 afternoon, AEO run): "Smith.ai vs Ruby" is a classic answer-engine
+// comparison. Page 1 is Smith.ai's own comparison page, G2, getvoip, dialzara and other generic SaaS blogs: none is written
+// for a contractor, none models a contractor's month, a storm month or a long emergency call, and none says whether either
+// one books into Jobber, Housecall Pro or ServiceTitan. Prices read on smith.ai/pricing, smith.ai/pricing/ai-receptionist
+// and ruby.com/pricing on 2026-12-05 and dated in the copy. Ruby's page shows two price sets for the same minute tiers
+// (e.g. $250 and $255 for 50 minutes) without saying which billing option each is: the copy says so. Smith.ai's AI Pro
+// price levels ($150/75 calls, $270/150 calls) follow its per-call table ($2.00, $1.80). Worked months use stated
+// assumptions, not results. TableTurnerr prices only via {{PRICE:<key>}} tokens. Safety brake on: the run's single new page.
+const SMITH_HUMAN = (t = "Smith.ai's pricing page") => A("https://smith.ai/pricing", t);
+const SMITH_AI = (t = "Smith.ai's AI Receptionist pricing page") => A("https://smith.ai/pricing/ai-receptionist", t);
+const RUBY = (t = "Ruby's pricing page") => A("https://www.ruby.com/pricing/", t);
+
 export const guidesCost1 = [
   {
     slug: "review-management-cost",
@@ -118,6 +130,111 @@ export const guidesCost1 = [
       ["Do I need review software if I use Jobber or Housecall Pro?", "Maybe not. Housecall Pro lists review management on all plans, and Jobber offers review requests as an add-on. Turn those on and set them to send by text when a job closes before paying for another tool."],
       ["Can I pay a company to get me Google reviews?", "You can pay a company to ask your real customers for reviews. You can't pay for fake reviews or offer customers anything in exchange for one. Google's policy and the FTC's fake-review rule ban both."],
       ["What does TableTurnerr's review management cost?", "It costs {{PRICE:reviews}}. It is month to month with no contract, and covers review requests after every job, replies to every review, a monthly report and free NFC review cards."],
+    ],
+  },
+  {
+    slug: "smith-ai-vs-ruby-answering-service",
+    path: "/guides/smith-ai-vs-ruby-answering-service",
+    title: "Smith.ai vs Ruby for Contractors: Prices, Billing & Fit (2026)",
+    description: "Smith.ai vs Ruby for home-service contractors: per-call vs per-minute billing, 2026 plan prices, a normal and a storm month worked out, and who each one suits.",
+    h1: "Smith.ai vs Ruby: which answering service fits a contractor?",
+    lede: "Smith.ai and Ruby are both US live answering services, but they bill differently: Smith.ai charges per call (live plans from $300 for 30 calls, AI plans from $50 for 25 calls), and Ruby charges per minute (from $250 for 50 minutes of live receptionist time), going by their pricing pages on December 5, 2026. For a contractor, that one difference decides most of the bill: per-call billing is kinder to long emergency calls, per-minute billing is kinder to lots of short ones. Here's how the two compare on price, booking, integrations and contracts, worked out for a normal month and a storm month.",
+    eyebrow: "Answering service comparison", readMinutes: 10, article: { date: DATE },
+    ctaTitle: "Want to hear an AI answer your calls first?",
+    content: `
+<div class="callout"><p><strong>Short version:</strong> Ruby is the pick if your callers must reach a live person every time and your calls are short. Smith.ai is the pick if your calls run long (emergencies, insurance questions) or you want an AI-first plan with live people as backup. For about 60 calls a month, Smith.ai's live plan worked out to about $645 and Ruby's to about $720; Smith.ai's AI plan was $150. Neither pricing page names Jobber, Housecall Pro or ServiceTitan, so ask how calls get into your job software before you sign.</p></div>
+
+<h2>What are Smith.ai and Ruby?</h2>
+<p><strong>Smith.ai</strong> is a virtual receptionist company with three ways to answer: AI first, a hybrid, or live people first. It bills per call, and its live plans are "live-staffed 24/7", per ${SMITH_HUMAN()}. Its AI Receptionist answers first and can hand a caller to a live North America-based agent, per ${SMITH_AI()}.</p>
+<p><strong>Ruby</strong> is a live virtual receptionist service. Every call is answered by a person, and it bills by the minute. ${RUBY()} lists 24/7 live answering, including nights, weekends and holidays, and says optional AI features (transcripts, sentiment analysis) come at no extra cost.</p>
+<p>Both are general answering services. They serve law firms, clinics and agencies as well as contractors, so neither is set up for trade calls out of the box. You'll write the call script yourself.</p>
+
+<h2>Smith.ai vs Ruby side by side (pricing pages, December 5, 2026)</h2>
+<table>
+<thead><tr><th></th><th>Smith.ai</th><th>Ruby</th></tr></thead>
+<tbody>
+<tr><td>Who answers</td><td>Live people, AI first, or a hybrid</td><td>Live people</td></tr>
+<tr><td>How it bills</td><td>Per call, however long it lasts</td><td>Per minute of receptionist time</td></tr>
+<tr><td>Live plans</td><td>$300 for 30 calls, $810 for 90, $2,100 for 300</td><td>$250 for 50 minutes, $395 for 100, $720 for 200, $1,725 for 500 (a second set on the page reads $255, $405, $740 and $1,770)</td></tr>
+<tr><td>AI plans</td><td>$50 for 25 calls, $150 for 75, $270 for 150, $500 for 300 (about $1.67 to $2.00 a call)</td><td>No AI-only plan listed</td></tr>
+<tr><td>Going over</td><td>Live: $11.50, $10.50 or $8.50 a call by plan. AI: $2.17 to $3.00 a call</td><td>Extra-minute rate not listed on the page</td></tr>
+<tr><td>Setup fee</td><td>None listed</td><td>"No additional or hidden fees" for setup or onboarding</td></tr>
+<tr><td>Booking appointments</td><td>Live: $1.50 a call add-on. AI: included</td><td>Scheduling listed as a feature</td></tr>
+<tr><td>Spanish</td><td>Dedicated Spanish line, $1.00 a call add-on</td><td>Spanish and bilingual answering available</td></tr>
+<tr><td>Spam calls</td><td>Live plans: says spam isn't charged</td><td>Not covered on the pricing page</td></tr>
+<tr><td>Contract</td><td>Month to month. Live plans: 10% off for 12 months. AI: 30 days' notice to cancel</td><td>Not stated on the pricing page: ask</td></tr>
+<tr><td>Guarantee</td><td>30-day money-back guarantee</td><td>Not stated on the pricing page</td></tr>
+<tr><td>Integrations named</td><td>HubSpot, Salesforce, Clio and Zapier; first CRM free, $0.50 a call for each extra CRM</td><td>"5000+ integrations", none named on the pricing page</td></tr>
+</tbody>
+</table>
+<p>Prices change. Check ${SMITH_HUMAN("Smith.ai's live plans")}, ${SMITH_AI("Smith.ai's AI plans")} and ${RUBY("Ruby's plans")} before you buy. Ruby's page shows two prices for each minute tier without saying which billing option each one is, so ask which applies to you.</p>
+
+<h2>Per call vs per minute: why it matters on trade calls</h2>
+<p>Trade calls aren't all the same length. A "can you come Tuesday?" call takes two minutes. A homeowner with water coming through the ceiling, or a roofing customer asking how the insurance claim works, can take ten. Here's what the same two calls cost on each billing model, using each company's mid-size live plan.</p>
+<div class="svr-meter" role="img" aria-label="Two example calls priced two ways, from pricing pages read December 5, 2026. A 2-minute booking call costs about $9.00 on Smith.ai's 90-call live plan ($810 divided by 90 calls) and about $7.20 on Ruby's 200-minute plan ($720 divided by 200 minutes). A 9-minute emergency call still costs about $9.00 on Smith.ai, but about $32.40 on Ruby.">
+<p class="svr-title">Same calls, two billing meters</p>
+<div class="svr-grid">
+<div class="svr-call"><p class="svr-label">2-minute booking call</p>
+<div class="svr-line"><span>Smith.ai (per call)</span><b class="svr-tag">$9.00</b></div>
+<div class="svr-line"><span>Ruby (per minute)</span><b class="svr-tag svr-low">$7.20</b></div></div>
+<div class="svr-call"><p class="svr-label">9-minute emergency call</p>
+<div class="svr-line"><span>Smith.ai (per call)</span><b class="svr-tag svr-low">$9.00</b></div>
+<div class="svr-line"><span>Ruby (per minute)</span><b class="svr-tag svr-high">$32.40</b></div></div>
+</div>
+<p class="svr-note">Effective rates: Smith.ai $810 ÷ 90 calls = $9.00 a call. Ruby $720 ÷ 200 minutes = $3.60 a minute. Green = cheaper for that call.</p>
+</div>
+<p>The rule of thumb: if most of your calls are quick booking calls, per-minute billing wins. If your calls are emergencies, estimates explained over the phone, or worried homeowners, per-call billing wins. Look at a month of call lengths in your phone bill before you choose.</p>
+
+<h2>What a contractor's month costs on each (worked out)</h2>
+<p>These months use assumptions, not results: swap in your own numbers.</p>
+<table>
+<thead><tr><th></th><th>Normal month: 60 calls, about 200 minutes</th><th>Storm or peak month: 150 calls, about 600 minutes</th></tr></thead>
+<tbody>
+<tr><td>Smith.ai live</td><td>$645 ($300 plan + 30 extra calls at $11.50), or $735 if every call books a job ($1.50 each)</td><td>$1,440 ($810 plan + 60 extra calls at $10.50), plus $225 if every call books</td></tr>
+<tr><td>Ruby live</td><td>$720 (200-minute plan)</td><td>Over $1,725 (500-minute plan, plus 100 minutes at a rate the page doesn't list)</td></tr>
+<tr><td>Smith.ai AI</td><td>$150 (75-call level, booking included)</td><td>$270 (150-call level)</td></tr>
+</tbody>
+</table>
+<p>Two things stand out. First, the storm month is where the bill jumps, and it's also the month you can least afford to miss a call. Ask each company what happens when you blow past your plan. Second, AI answering costs a fraction of live answering at both volumes. Whether that's right for you depends on your callers, which is the next question.</p>
+
+<h2>Which one fits which contractor?</h2>
+<table>
+<thead><tr><th>Your situation</th><th>Better fit</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Older customers who hang up on anything that sounds automated</td><td>Ruby, or Smith.ai live</td><td>A person on every call</td></tr>
+<tr><td>Long calls: emergencies, insurance, detailed estimates</td><td>Smith.ai</td><td>A 10-minute call costs the same as a 1-minute call</td></tr>
+<tr><td>Many short calls: "when can you come?", "are you open?"</td><td>Ruby</td><td>You only pay for the minutes used</td></tr>
+<tr><td>Lots of spam and robocalls</td><td>Smith.ai</td><td>Says spam isn't charged</td></tr>
+<tr><td>Tight budget, want 24/7 coverage</td><td>An AI plan (Smith.ai's, or another AI receptionist)</td><td>Roughly $2 a call instead of $9 to $11</td></tr>
+<tr><td>Spanish-speaking customers</td><td>Either</td><td>Both offer Spanish; Smith.ai charges $1.00 a call for a dedicated Spanish line</td></tr>
+</tbody>
+</table>
+
+<h2>The question neither pricing page answers: does it book into my job software?</h2>
+<p>This matters more than the price. A message in your inbox at 9pm isn't a booked job. Neither pricing page names Jobber, Housecall Pro or ServiceTitan. Smith.ai sends call details to your CRM or Zapier and names HubSpot, Salesforce and Clio. Ruby says it has more than 5,000 integrations but doesn't list them on the pricing page. Ask both, in the demo:</p>
+<ol>
+<li>Can you create the customer and the job (or request) in my software, or only send me an email?</li>
+<li>Can you book straight onto my calendar, and does that cost extra per call?</li>
+<li>How do you reach my on-call tech for a real emergency at 2am? How many transfer numbers are included?</li>
+<li>What counts as a billable call or minute? Are wrong numbers, spam and hang-ups charged?</li>
+<li>What's the rate once I go over my plan in a storm week?</li>
+<li>Is there a contract, and how much notice do I give to cancel?</li>
+<li>Can I hear recordings of real calls you've taken for another contractor?</li>
+</ol>
+<p>For a wider look at what answering costs across services, see our ${A("/guides/answering-service-cost", "answering service cost guide")}, and for live vs AI, read ${A("/guides/missed-call-text-back-vs-ai-receptionist", "missed-call text-back vs an AI receptionist")}.</p>
+
+<h2>A third option: AI answering built around your jobs</h2>
+<p>TableTurnerr is a small, owner-run marketing company for home-service businesses. We're not a general answering service, and we won't pretend a live receptionist is never the right call: if your customers need a person on every call, Ruby or Smith.ai's live plans are built for that.</p>
+<p>What we offer is AI answering made for contractors. It answers 24/7, takes several calls at once, and picks up when you're already on another call. On its own it costs {{PRICE:ai}}. For the normal month above, about 200 minutes, that's {{PRICE:aiAt200}}; for the 600-minute storm month, {{PRICE:aiAt600}}. For customers who'd rather not talk to an AI, we can set up a texting AI instead: when a call is missed, it texts the caller back, holds the conversation and tries to book a time.</p>
+<p>It connects to ${A("/integrations/jobber", "Jobber")} as an official integration, to ${A("/integrations/housecall-pro", "Housecall Pro")} on its plan that allows integrations, and to ServiceTitan, Workiz and others through Zapier or Make. Hear it answer on our demo line, (270) 207-9006, or call (332) 333-1008 and talk to an owner. See ${A("/services/ai-answering-service", "how our AI answering works")} or ${A("/pricing", "all our packages")}.</p>
+`,
+    faq: [
+      ["What is the main difference between Smith.ai and Ruby?", "How they bill. Smith.ai charges per call, whatever the length. Ruby charges per minute of receptionist time. Smith.ai also sells AI-first plans; Ruby's plans are live receptionists."],
+      ["Is Smith.ai or Ruby cheaper for a contractor?", "It depends on call length. On December 5, 2026 pricing, about 60 calls and 200 minutes a month came to about $645 on Smith.ai's live plan and $720 on Ruby. Long emergency calls favor Smith.ai; lots of short calls favor Ruby. Smith.ai's AI plan for 75 calls was $150."],
+      ["Does Ruby or Smith.ai work with Jobber or Housecall Pro?", "Neither pricing page names Jobber, Housecall Pro or ServiceTitan. Smith.ai sends call details to a CRM or Zapier; Ruby says it has more than 5,000 integrations. Ask each one to show you a call landing in your software before you sign."],
+      ["Do Smith.ai and Ruby answer 24/7?", "Yes. Smith.ai lists 24/7 live staffing and 24/7 AI call handling. Ruby lists 24/7 live answering, including nights, weekends and holidays."],
+      ["Do Smith.ai or Ruby have contracts?", "Smith.ai says its plans are month to month, with 10% off live plans for 12 months and 30 days' notice to cancel the AI plan. Ruby's pricing page doesn't state its terms, so ask."],
+      ["What does TableTurnerr's AI answering cost?", "On its own it costs {{PRICE:ai}}. It answers 24/7, takes several calls at once and connects to Jobber officially. Hear it on the demo line, (270) 207-9006."],
     ],
   },
 ];
