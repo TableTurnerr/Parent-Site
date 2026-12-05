@@ -62,6 +62,7 @@ export const guides15 = [
 <tr><td>${JOBBER("Jobber Receptionist")}</td><td>AI add-on</td><td>$99/mo on top of a Jobber plan</td><td>Only if you run on Jobber.</td></tr>
 <tr><td>TableTurnerr (us)</td><td>AI, set up for you</td><td>{{PRICE:aiShort}}</td><td>Emergencies forwarded to your on-call tech by your rules.</td></tr>
 </table>
+<p>Smith.ai and Ruby are the two names most HVAC owners get quoted first. See how they compare head to head in ${A("/guides/smith-ai-vs-ruby-answering-service", "Smith.ai vs Ruby for contractors")}.</p>
 <h2>Why HVAC call math is different</h2>
 <p>Most trades have a steady phone. HVAC has seasons inside seasons. Spring and fall are tune-ups, maintenance-plan renewals and replacement estimates. Then the first real heat wave or the first hard freeze hits, and every homeowner whose system quit calls the same week, often the same afternoon.</p>
 <p>Two things follow. First, a per-minute plan sized for April will run deep into overage in July, and a plan sized for July wastes money in April. Second, HVAC calls run longer than a simple booking, because a good dispatcher asks: is the system running at all, is the outdoor unit on, furnace or heat pump, how old is it, is anyone at home at risk from the heat or cold. That's useful on the call and expensive on a meter.</p>
@@ -180,6 +181,7 @@ export const guides15 = [
 <li><strong>Per call</strong> (Smith.ai): the flood call and the "what are your hours?" call cost the same $7 to $11.50. Smith.ai says it doesn't charge for spam.</li>
 <li><strong>AI bundles</strong> (Rosie, ours): minutes still count, but at cents instead of dollars. Ours past the included 150 is {{PRICE:minute}} a minute.</li>
 </ul>
+<p>Choosing between the two best-known live services? Our ${A("/guides/smith-ai-vs-ruby-answering-service", "Smith.ai vs Ruby comparison")} works out a normal month and a storm month on each.</p>
 <h2>What missed calls cost a plumber: a worked example</h2>
 <p>Fixr's emergency plumbing guide (October 2026) puts ${FIXR_EPLUMB("emergency rates at $100 to $500 an hour, about $170 on average")}, with a standard burst-pipe repair at $600 to $800 for most homeowners and sewer backups from $500 to $3,800. A failed water heater often turns into a replacement: Fixr puts ${FIXR_GAS_WH("a gas water heater replacement")} at about $1,900 on average (January 2026).</p>
 <div class="callout"><p><strong>Example, not data.</strong> These are the plumbing starting numbers in our missed call calculator. Swap in yours:</p>
