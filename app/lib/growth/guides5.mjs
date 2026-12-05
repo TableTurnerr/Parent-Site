@@ -276,7 +276,7 @@ ${PLUMBING_TOOLS.map((t) => `<tr><td><a href="${t.url}" rel="noopener">${t.name}
     description: "How contractors should pick invoicing software: a simple app, accounting software or field-service software, plus how to get paid faster with any of them.",
     h1: "Best invoicing software for contractors: how to choose",
     lede: "The best invoicing software is the one that sends the invoice before you leave the driveway. Here are the three types, who each one suits, and six habits that get you paid faster whichever you use.",
-    eyebrow: "Invoicing", readMinutes: 3, article: { date: DATE },
+    eyebrow: "Invoicing", readMinutes: 4, article: { date: DATE },
     ctaTitle: "Want every paid invoice to bring you a review?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> solo and paid on the spot: a simple estimate-and-invoice app. Books matter most: accounting software. Several jobs a day with a crew: field-service software. Whatever you pick, send the invoice on site, take cards and let it send the reminders.</p></div>
@@ -290,12 +290,21 @@ ${PLUMBING_TOOLS.map((t) => `<tr><td><a href="${t.url}" rel="noopener">${t.name}
 <h2>What it costs</h2>
 <p>Examples from the vendors' own pages on November 24, 2026:</p>
 <ul>
-<li><strong>Joist:</strong> ${JOIST} listed Basics at $10, Pro at $17 and Elite at $32 a month. Basics is limited to 5 documents a month.</li>
+<li><strong>Joist:</strong> ${JOIST} listed Basics at $10, Pro at $17, Elite at $32 and a new Run plan with scheduling at $100 a month billed monthly (December 4, 2026). Basics is limited to 5 documents a month, and the free plan is gone. Card payments through Joist cost 3.49% + 49¢; US bank transfers 1%, capped at $15. Full breakdown in our <a href="/guides/joist-reviews">Joist review</a>.</li>
 <li><strong>Jobber:</strong> ${JOBBER} listed one-user plans at $49, $139 and $199 a month before annual discounts. Invoices and online payments are in all three. Automatic invoice follow-ups and QuickBooks sync start at the $139 plan.</li>
 <li><strong>Square Invoices:</strong> a free plan, then $49 and $149 a month per location. Cards cost 3.3% + 30¢ online on the free plan, so compare fees as well as plan prices.</li>
 <li><strong>QuickBooks Online:</strong> a free plan limited to 2 invoices a month, then list prices from $38 to $340 a month.</li>
 </ul>
 <p>Prices and promotions change, so check before you buy.</p>
+<h2>Card fees cost more than the software</h2>
+<p>A $10 or $49 plan is the small number. The card fee on every payment is the big one. Take a contractor billing $15,000 a month:</p>
+<table>
+<tr><th>How customers pay</th><th>Example rate</th><th>Fees on $15,000 a month</th></tr>
+<tr><td>Card online through Joist</td><td>3.49% + 49¢ (Joist, Dec 2026)</td><td>About $525, plus 49¢ per payment</td></tr>
+<tr><td>Card online on Square's free invoice plan</td><td>3.3% + 30¢ (Square, Nov 2026)</td><td>About $495, plus 30¢ per payment</td></tr>
+<tr><td>Bank transfer through Joist</td><td>1%, capped at $15 a payment</td><td>$15 or less per payment</td></tr>
+</table>
+<p>Three ways to keep more of it: offer bank transfer on every invoice and ask for it on large deposits, compare the processor's rate as well as the plan price, and check your state's rules before you pass card fees on to customers.</p>
 <h2>What to look for</h2>
 <ol>
 <li>Turn an approved estimate into an invoice in one tap.</li>

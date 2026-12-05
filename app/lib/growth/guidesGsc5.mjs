@@ -588,9 +588,9 @@ export const guidesGsc5 = [
   {
     slug: "best-plumbing-websites",
     path: "/guides/best-plumbing-websites",
-    title: "Best Plumbing Websites: What Gets Plumbers More Calls",
+    title: "Best Plumbing Websites: 6 Things That Make the Phone Ring",
     description: "What the best plumbing websites have: click-to-call, separate emergency and estimate paths, service and town pages, speed, reviews and booking. A checklist.",
-    h1: "What the best plumbing websites have in common",
+    h1: "The best plumbing websites: 6 things they all have in common",
     lede: "The best plumbing websites get the phone to ring. They put a tap-to-call number at the top of every page, split emergencies from scheduled work, have a page for each service and main town, load fast on a phone, show real Google reviews and make booking easy. Looks matter far less than those six things.",
     eyebrow: "Plumbing websites", readMinutes: 8, article: { date: DATE },
     ctaTitle: "Want a plumbing website built to get calls?",

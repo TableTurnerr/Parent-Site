@@ -1002,3 +1002,23 @@
 @media (prefers-reduced-motion: reduce) {
   .tt-seq > li, .tt-grow-x { animation: none; }
 }
+
+/* ServiceM8 cost-per-job ladder on /guides/servicem8-reviews (.sm8-*). */
+.growth-prose .sm8-ladder, .growth-prose .jst-fees { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .sm8-title, .growth-prose .jst-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose ul.sm8-rows { display: grid; gap: 0.55rem; margin: 0; padding: 0; list-style: none; }
+.growth-prose .sm8-row { display: grid; grid-template-columns: 7.5rem 1fr; align-items: center; gap: 0.25rem 0.75rem; margin: 0; padding: 0; }
+.growth-prose .sm8-plan { color: var(--color-ink); font-size: 0.85rem; font-weight: 600; }
+.growth-prose .sm8-bar { display: flex; align-items: center; width: var(--w, 50%); min-width: 3.5rem; height: 1.9rem; padding: 0 0.6rem; border-radius: 0.4rem; background: linear-gradient(90deg, #0ea5e9, #6366f1); color: #fff; }
+.growth-prose .sm8-bar b { font-variant-numeric: tabular-nums; }
+.growth-prose .sm8-cap { grid-column: 2; color: var(--color-muted); font-size: 0.75rem; }
+.growth-prose .sm8-note, .growth-prose .jst-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+
+/* Joist fee comparison on /guides/joist-reviews (.jst-*). */
+.growth-prose .jst-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 0.6rem; }
+.growth-prose .jst-col { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.8rem; border: 1px solid var(--color-line); border-top: 4px solid #f97316; border-radius: 0.6rem; }
+.growth-prose .jst-col.is-best { border-top-color: #22c55e; background: color-mix(in oklab, #22c55e 8%, var(--color-surface)); }
+.growth-prose .jst-way { color: var(--color-ink-soft); font-size: 0.8rem; font-weight: 600; }
+.growth-prose .jst-fee { color: var(--color-ink); font-size: 1.45rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.growth-prose .jst-keep { color: var(--color-ink-soft); font-size: 0.82rem; }
+.growth-prose .jst-rule { color: var(--color-muted); font-size: 0.72rem; }
