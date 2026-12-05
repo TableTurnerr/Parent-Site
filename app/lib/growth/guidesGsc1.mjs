@@ -349,7 +349,7 @@ export const guidesGsc1 = [
     description: "Review management for roofing companies: when to ask on long and insurance jobs, storm-season timing, replying to reviews, and software vs done-for-you.",
     h1: "Roofing review management: how roofers get more Google reviews",
     lede: "Review management for roofers comes down to asking at the right moment: at the final walkthrough, when the yard is clean and the new roof is up, not weeks later when the insurance money finally clears. Then reply to every review and keep asking past customers. Roofers do fewer, bigger jobs than most trades, so every missed request costs more. Here's the system.",
-    eyebrow: "Roofing reviews", readMinutes: 10, article: { date: DATE },
+    eyebrow: "Roofing reviews", readMinutes: 11, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want your roofing reviews handled for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> ask every customer for a Google review at the final walkthrough, with before-and-after photos in hand. Don't wait for the last insurance payment. Ask repair and inspection customers the same day. Text your past customers once. Reply to every review, and never discuss claim details in public.</p></div>
@@ -374,6 +374,18 @@ export const guidesGsc1 = [
 </tbody>
 </table>
 <p>That inspection line matters. Telling a homeowner "your roof has years left" earns trust, and they'll often say so in a review if you ask.</p>
+
+<h2>How many reviews can a roofing company expect? A worked example</h2>
+<p>Roofers finish fewer jobs than most trades, so the small jobs matter more than they look. Here's the math with assumptions you can swap for your own: 12 full roofs and 20 repairs, inspections and gutter jobs a month, with 1 in 4 asked customers leaving a review.</p>
+<table>
+<thead><tr><th>Who you ask</th><th>Requests a month</th><th>Reviews a month</th><th>Reviews a year</th></tr></thead>
+<tbody>
+<tr><td>Full replacements only</td><td>12</td><td>3</td><td>36</td></tr>
+<tr><td>Replacements plus repairs and inspections</td><td>32</td><td>8</td><td>96</td></tr>
+<tr><td>Same, but storm-season requests slip for two months</td><td>32, then 0 for 2 months</td><td>8, then 0</td><td>80</td></tr>
+</tbody>
+</table>
+<p>The rates are planning assumptions, not a promise. The lesson: most of a roofer's reviews can come from the small jobs, and the months you're busiest are the ones where requests stop. Asking every repair and inspection customer the same day more than doubles the flow in this example.</p>
 <div class="callout"><p>"Hi Karen, thanks for trusting us with your new roof. Here are your before-and-after photos. If you're happy with how it turned out, a Google review would mean a lot to our crew and help your neighbors find a local roofer: [link]. – Dave, Summit Roofing"</p></div>
 <p>Grab your link from your Google Business Profile (<em>Ask for reviews</em>) or our ${A("/tools/google-review-link-generator", "Google review link generator")}.</p>
 
@@ -398,7 +410,7 @@ export const guidesGsc1 = [
 <tr><td>Done-for-you review management</td><td>Monthly fee</td><td>You want requests, reminders and replies off your plate</td><td>Less hands-on control than a dashboard</td></tr>
 </tbody>
 </table>
-<p>For a wider look at tools, see ${A("/guides/best-review-management-software-for-contractors", "the best review management software for contractors")}.</p>
+<p>For a wider look at tools, see ${A("/guides/best-review-management-software-for-contractors", "the best review management software for contractors")}. For setup fees, annual contracts and cost per review, see ${A("/guides/review-management-cost", "what review management costs")}.</p>
 
 <h2>Online reputation management for roofers: replying to reviews</h2>
 <p>Reply to every review. ${REPLY()} notes the reviewer is notified of your reply and can still edit their review.</p>
@@ -433,6 +445,8 @@ export const guidesGsc1 = [
       ["How do I handle a bad review about an insurance claim?", "Reply calmly, show you're still helping, and offer to talk by phone. Never post claim amounts, policy details or blame the insurer in public."],
       ["How many Google reviews does a roofing company need?", "Enough to match or beat the top three roofers near you, with new ones coming in every month. Recent reviews matter, not just the total."],
       ["Can I offer a discount for a review?", "No. Google bans incentives for reviews, and the FTC has rules against buying reviews. Ask every customer the same way."],
+      ["How much does review management cost for a roofing company?", "From $0 if your project manager texts the link, to about $95 to $124 a month for self-serve review tools with published prices (checked November 27, 2026), with Birdeye and Podium quote-based. Ask about setup fees and annual contracts, and compare cost per review."],
+      ["Should roofers ask repair and inspection customers for reviews?", "Yes. Roofers finish fewer full replacements than most trades finish jobs, so repairs, inspections and gutter jobs can bring in more than half of your reviews. Ask them the same day."],
     ],
   },
 
@@ -444,7 +458,7 @@ export const guidesGsc1 = [
     description: "Review management for tree service companies: when to ask after removals, trimming and storm work, photo tricks, replies, and DIY vs a done-for-you service.",
     h1: "Tree service review management: getting more Google reviews",
     lede: "Review management for a tree service means asking every customer for a Google review once the cleanup is done and the yard looks better than before, replying to every review, and keeping an eye on new ones. Tree work is loud, risky and often done while the homeowner is away, so send before-and-after photos with the request. Here's when to ask for each job, how storm work changes things, and which option fits your company.",
-    eyebrow: "Tree service reviews", readMinutes: 9, article: { date: DATE },
+    eyebrow: "Tree service reviews", readMinutes: 10, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want your tree service reviews handled for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> text a direct Google review link the evening the job is finished, with a before-and-after photo, send one reminder, ask past customers once, and reply to every review. For emergency storm work, ask a day later, once the stress has passed. Ask everyone the same way and offer nothing in return.</p></div>
@@ -478,6 +492,17 @@ export const guidesGsc1 = [
 <li><strong>Spring and summer:</strong> estimates pile up. Customers who were quoted weeks before the job may need a reminder of who you are, which is another reason to send the photo.</li>
 </ul>
 
+<h2>What a storm does to your review count: a worked example</h2>
+<p>Tree companies get their most grateful customers in the weeks they're least likely to ask. Here's the math with assumptions you can swap: 40 jobs in a normal month, 90 in a storm month, and 1 in 5 asked customers leaving a review.</p>
+<table>
+<thead><tr><th></th><th>Normal month (40 jobs)</th><th>Storm month (90 jobs)</th></tr></thead>
+<tbody>
+<tr><td>Every customer gets a request with a photo</td><td>8 reviews</td><td>18 reviews</td></tr>
+<tr><td>Requests only when someone remembers (half the jobs)</td><td>4 reviews</td><td>Often 0 to 4: nobody remembers in a storm</td></tr>
+</tbody>
+</table>
+<p>These rates are planning assumptions, not results. The point is the storm column: it's the month you could add the most reviews, and the month a hand-sent system falls apart. A request that goes out automatically when the job is closed, or a set time each evening to send them, keeps it going.</p>
+
 <h2>Tree service software and review requests</h2>
 <p>Tree companies commonly run ArboStar, SingleOps or Jobber. Check whether yours can send a Google review request when a job is marked complete, and whether it goes by text. ${JOBBER_REVIEWS()} describes requests after a visit, job or paid invoice (Reviews was listed as an add-on when checked on November 27, 2026). For other systems, ask their support. Our ${A("/guides/best-crm-for-tree-service", "best CRM for tree service")} guide explains how job software and a marketing CRM fit together.</p>
 
@@ -491,7 +516,7 @@ export const guidesGsc1 = [
 <tr><td>Done-for-you review management service</td><td>Monthly fee</td><td>Almost none</td><td>Owners who are in the bucket truck all day</td></tr>
 </tbody>
 </table>
-<p>For a full list of tools and prices, see ${A("/guides/best-review-management-software-for-contractors", "review management software for contractors")}.</p>
+<p>For a full list of tools and prices, see ${A("/guides/best-review-management-software-for-contractors", "review management software for contractors")}, and for setup fees, contracts and cost per review, ${A("/guides/review-management-cost", "what review management costs")}.</p>
 
 <h2>Is Google the right review platform for a local tree service?</h2>
 <p>For calls, yes. When someone searches "tree removal near me" or "tree service near me", the Google Maps results come first, with your stars right beside your name. Facebook groups and neighborhood apps help with word of mouth, but Google is where most people compare companies before they call. That's why we send every review request to Google.</p>
@@ -529,6 +554,8 @@ export const guidesGsc1 = [
       ["Why send photos with the review request?", "Many homeowners aren't home while you work. A before-and-after photo reminds them what you did and gives them something to write about."],
       ["How should I reply to a review about property damage?", "Apologize, say you'll make it right, and take the details to a phone call. Don't argue in public. The next customer is reading how you handle it."],
       ["Can I offer free stump grinding for a review?", "No. Google bans incentives for reviews. Ask every customer the same way and offer nothing in return."],
+      ["How much does review management cost for a tree service?", "From $0 if the crew lead texts the link, to about $95 to $124 a month for self-serve review tools with published prices (checked November 27, 2026). Done-for-you services charge a monthly fee. Ask about setup fees and contracts, and compare cost per review."],
+      ["Why do tree companies lose reviews during storm season?", "Crews work long days and nobody sends requests, even though storm customers are often the most grateful. Send requests automatically when a job is closed, or at a set time every evening."],
     ],
   },
 
@@ -540,7 +567,7 @@ export const guidesGsc1 = [
     description: "Review management for pest control companies: when to ask recurring customers, Google review monitoring, privacy in replies, and DIY vs a review service.",
     h1: "Pest control review management: asking, monitoring and replying",
     lede: "Review management for a pest control company means asking each customer for a Google review once the treatment has worked, not at the first spray, then asking recurring customers again no more than about once a year. Turn on Google's review notifications so you see every new review, and reply without naming the pest. Here's how to set it up and whether a Google review service is worth it.",
-    eyebrow: "Pest control reviews", readMinutes: 9, article: { date: DATE },
+    eyebrow: "Pest control reviews", readMinutes: 10, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want your pest control reviews handled for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> ask after the visit where the problem is clearly solved (often the second service), cap requests to one per customer per year on recurring plans, ask one-time jobs the day the follow-up confirms success, turn on review notifications in your Google Business Profile, and reply to every review without mentioning bed bugs, rodents or roaches by name.</p></div>
@@ -564,6 +591,18 @@ export const guidesGsc1 = [
 </tbody>
 </table>
 <p>Most routing software can flag a visit or tag a customer. Use that so a request goes out on the second service, not every service.</p>
+
+<h2>How many reviews can a recurring route bring in? A worked example</h2>
+<p>A recurring customer base is a steady review source if you spread the asks across the year. Assumptions you can swap: 400 customers on recurring plans, 30 new one-time jobs a month, each recurring customer asked once a year (about 33 a month), and 1 in 5 asked customers leaving a review.</p>
+<table>
+<thead><tr><th>Approach</th><th>Requests a month</th><th>Reviews a month</th><th>What customers feel</th></tr></thead>
+<tbody>
+<tr><td>One-time jobs only</td><td>30</td><td>6</td><td>Fine</td></tr>
+<tr><td>One-time jobs plus recurring customers once a year</td><td>63</td><td>About 12</td><td>Fine: one ask a year</td></tr>
+<tr><td>Ask at every recurring visit</td><td>Hundreds</td><td>A spike, then requests get ignored</td><td>Annoyed, and less likely to review</td></tr>
+</tbody>
+</table>
+<p>The rates are assumptions, not results. Spreading the asks gives you new reviews every month, and recent reviews are what the next customer looks at first.</p>
 <div class="callout"><p>"Hi Maria, it's Jake from Shield Pest. Glad the ants have settled down since the last visit. If you have a minute, a Google review helps neighbors find a pest company they can trust: [link]. Thanks! – Jake"</p></div>
 <p>Find your direct link under <em>Ask for reviews</em> in your Google Business Profile, or use our ${A("/tools/google-review-link-generator", "review link generator")}.</p>
 
@@ -593,7 +632,7 @@ export const guidesGsc1 = [
 <tr><td>Done-for-you review service</td><td>Monthly fee</td><td>Yes, the service sets the rule for you</td><td>Owners who want it handled</td></tr>
 </tbody>
 </table>
-<p>More options in ${A("/guides/best-review-management-software-for-contractors", "the best review management software for contractors")}.</p>
+<p>More options in ${A("/guides/best-review-management-software-for-contractors", "the best review management software for contractors")}. For setup fees, per-location pricing and cost per review, see ${A("/guides/review-management-cost", "what review management costs")}.</p>
 
 <h2>How to reply to pest control reviews</h2>
 <p>Reply to every review. ${REPLY()} says the reviewer is notified and can still update their review after you reply.</p>
@@ -628,6 +667,8 @@ export const guidesGsc1 = [
       ["What does a Google review service for pest control do?", "It sends review requests at the right visit, follows up once, replies to every review and watches for new ones, so your techs and office don't have to."],
       ["Should I mention bed bugs or mice in my reply?", "No. Keep replies general so you don't reveal what the customer was dealing with. Thank them and say you're glad things are back to normal."],
       ["Can I give a free month of service for a review?", "No. Google's policy bans incentives for reviews. Ask every customer the same way."],
+      ["How much does review management cost for a pest control company?", "From $0 if techs text the link, to about $95 to $124 a month for self-serve review tools with published prices (checked November 27, 2026), with per-location pricing on some. Done-for-you services charge a monthly fee. Compare cost per review, not price per month."],
+      ["How many reviews can a pest control company get from recurring customers?", "Asking each recurring customer once a year spreads requests across every month. With 400 recurring customers that's about 33 asks a month on top of one-time jobs; at 1 in 5, about 6 or 7 extra reviews a month (a planning assumption, not a promise)."],
     ],
   },
 
