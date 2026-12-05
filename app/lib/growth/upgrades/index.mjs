@@ -3,8 +3,9 @@ import { applyGuideUpgrade, applyComboUpgrade } from "./apply.mjs";
 import * as aeo from "./aeo-chatgpt.mjs";
 import * as gbp from "./gbp-suspended.mjs";
 import * as ai from "./ai-answering.mjs";
+import * as revive from "./revive-estimates.mjs";
 
-const files = [ai, aeo, gbp];
+const files = [ai, aeo, gbp, revive];
 const merge = (key) => {
   const out = {};
   for (const f of files) for (const [k, v] of Object.entries(f[key] ?? {})) {
