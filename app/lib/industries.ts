@@ -1,6 +1,7 @@
 import type { ProductFeature } from "./features";
 import { softLower } from "@/app/lib/text";
-import { PRICE_TEXT } from "./pricing";
+import { PLANS, PRICE_TEXT, usd } from "./pricing";
+import { OTHER_OPTIONS } from "./alternatives-others";
 
 export interface Industry {
   slug: string;
@@ -345,13 +346,33 @@ const gatingFaq = (trade: string) => ({
   a: "No. Asking only the customers you expect to be happy is review gating, and Google's policy does not allow it. We ask every customer, which keeps your profile safe and makes your reviews more believable.",
 });
 
+// Search Console (Dec 2026): these pages sit at positions 15-25 for "hvac review software", "plumber review management",
+// "electrician review management" with 0 clicks. Rivals that win the click show a price, name the other options honestly
+// and answer "what does it cost". Competitor prices come only from OTHER_OPTIONS (read on each vendor's own pricing page).
+const FROM = usd(PLANS[0].price);
+const TITLE_OFFER = `${FROM}/mo, No Contract`;
+const PRICE_TOOLS = ["Jobber Reviews", "Housecall Pro", "ServiceTitan Reputation", "NiceJob", "GatherUp", "PulseM", "Birdeye", "Podium"];
+const priceSection = (trade: string, who: string) => ({
+  h: `${trade} review software prices compared`,
+  html: `<p>Here is what the usual options cost. Each price was read on the vendor's own pricing page; "quote-based" means the vendor doesn't publish one and you have to book a demo to find out.</p>
+<table><thead><tr><th>Tool</th><th>Best for</th><th>Price</th></tr></thead><tbody>${PRICE_TOOLS.map((n) => OTHER_OPTIONS.find((o) => o.name === n))
+    .filter((o): o is (typeof OTHER_OPTIONS)[number] => Boolean(o))
+    .map((o) => `<tr><td><a href="${o.url}" rel="noopener nofollow">${o.name}</a></td><td>${o.bestFor}</td><td>${o.pricing}</td></tr>`)
+    .join("")}<tr><td><strong>TableTurnerr</strong></td><td>${who}</td><td>${FROM}/mo (Reviews package), month to month, no contract</td></tr></tbody></table>
+<p>Price is only half of it. The other half is who runs the tool: with most software, someone on your team still sends the lists and writes the replies. We set it up, send the requests and reply to every review for you. For the full list, read <a href="/guides/best-review-management-software-for-contractors">the best review management software for contractors</a>, or <a href="/free-google-maps-audit">get a free audit</a> to see how your reviews stack up against the shops around you.</p>`,
+});
+const bestFaq = (q: string, trade: string, techLine: string) => ({
+  q,
+  a: `It depends on your setup. If you already pay for ServiceTitan, Housecall Pro or Jobber, try their built-in review requests first. ${techLine} NiceJob or GatherUp suit owners who will run a tool themselves, and Birdeye or Podium fit bigger multi-location teams. If nobody on your ${trade} team has time to run it, a done-for-you service fits better: TableTurnerr sends a request after every job and replies to every review for ${FROM} a month, month to month.`,
+});
+
 type TradeContent = Pick<Industry, "seoTitle" | "metaDescription" | "faqs" | "shortAnswer" | "sections">;
 
 const TRADE_CONTENT: Record<string, TradeContent> = {
   plumbing: {
-    seoTitle: "Plumber Review Management Software: More Google Reviews",
-    metaDescription: "Plumber review management platform: a Google review request after every job, follow-ups and replies. Connects to Jobber, Housecall Pro, ServiceTitan and Workiz.",
-    shortAnswer: "Plumber review management means every finished job gets a review request by text and email, one follow-up, and a reply to every review. TableTurnerr connects to Jobber (official integration), to Housecall Pro on its plan that allows integrations, and to ServiceTitan, Workiz and others through Zapier or Make, then runs it for you.",
+    seoTitle: `Plumber Review Management Software | ${TITLE_OFFER}`,
+    metaDescription: "A Google review request after every plumbing job, a follow-up and a reply to every review, done for you. Clients added 16 to 30 reviews in under a month.",
+    shortAnswer: `Plumber review management means every finished job gets a review request by text and email, one follow-up, and a reply to every review. TableTurnerr connects to Jobber (official integration), to Housecall Pro on its plan that allows integrations, and to ServiceTitan, Workiz and others through Zapier or Make, then runs it for you. It costs ${PRICE_TEXT.reviews}, month to month.`,
     sections: [
       {
         h: "When to ask a plumbing customer for a review",
@@ -390,6 +411,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
 </ul>
 <p>In our Reviews package, replies are drafted with AI in your voice, so no review sits unanswered. When AI should reply and when a person should: <a href="/features/ai-review-requests-and-replies">AI review replies for home services</a>.</p>`,
       },
+      priceSection("Plumbing", "Plumbing owners with nobody free to run reviews: we set it up and run it"),
       {
         h: "What to look for in plumber review software",
         html: `<ul>
@@ -406,7 +428,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
       },
     ],
     faqs: [
-      { q: "What is the best review management platform for plumbers?", a: "The best one sends a request after every job without your team having to remember. Look for a connection to your job software, text requests, one follow-up and help with replies. TableTurnerr does all of that and runs it for you." },
+      bestFaq("What is the best review management platform for plumbers?", "plumbing", "pulseM suits shops that want technician bios in front of customers."),
       { q: "When should a plumber ask for a review?", a: "Same day for service and emergency calls, an hour or two after the job is closed. For repipes and sewer work, ask after the final walkthrough or once the invoice is paid. Hold after-hours jobs until the next morning." },
       { q: "What review software integrates with Workiz?", a: "TableTurnerr connects to Workiz through Zapier, using Workiz's Job Is Done trigger, so each finished job sends a review request. We set up the connection for you." },
       { q: "Does it work with ServiceTitan, Housecall Pro or Jobber?", a: "Yes. Jobber is an official integration. Housecall Pro connects on its plan that allows integrations, and ServiceTitan connects through Zapier. If you don't use job software, we import your customer list." },
@@ -416,9 +438,9 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
   },
 
   hvac: {
-    seoTitle: "HVAC Review Management Software & Automation",
-    metaDescription: "HVAC review software that automates a Google review request after every tune-up, repair and install. Works with Jobber, Housecall Pro, ServiceTitan and Workiz.",
-    shortAnswer: "HVAC review software sends a review request after every tune-up, repair and install, follows up once and helps you reply. TableTurnerr connects to Jobber (official integration), to Housecall Pro on its plan that allows integrations, and to ServiceTitan, Workiz and others through Zapier or Make, and runs the whole thing for you.",
+    seoTitle: `HVAC Review Management Software | ${TITLE_OFFER}`,
+    metaDescription: "An HVAC client got 30 Google reviews in 25 days. Review requests after every tune-up, repair and install, AI replies, done for you. Works with ServiceTitan.",
+    shortAnswer: `HVAC review software sends a review request after every tune-up, repair and install, follows up once and helps you reply. TableTurnerr connects to Jobber (official integration), to Housecall Pro on its plan that allows integrations, and to ServiceTitan, Workiz and others through Zapier or Make, and runs the whole thing for you. It costs ${PRICE_TEXT.reviews}, month to month.`,
     sections: [
       {
         h: "When to ask HVAC customers for a review",
@@ -463,6 +485,7 @@ ${table([ROW.servicetitan, ROW.hcp, ROW.jobber, ROW.workiz, other("FieldEdge, Su
 </ul>
 <p>Keep private details out of every reply. Our Reviews package drafts replies with AI in your voice, so nothing sits unanswered for weeks.</p>`,
       },
+      priceSection("HVAC", "HVAC owners with nobody free to run reviews: we set it up and run it"),
       {
         h: "What to look for in HVAC review software",
         html: `<ul>
@@ -477,7 +500,7 @@ ${table([ROW.servicetitan, ROW.hcp, ROW.jobber, ROW.workiz, other("FieldEdge, Su
       },
     ],
     faqs: [
-      { q: "What is the best HVAC review software?", a: "The best HVAC review software sends a request automatically after every completed job, follows up once and helps you reply. It should connect to the job software you already use, such as ServiceTitan, Housecall Pro, Jobber or Workiz." },
+      bestFaq("What is the best HVAC review software?", "HVAC", "pulseM suits shops that want technician bios in front of customers."),
       { q: "What do I need to set up HVAC review automation?", a: "Your Google review link and access to your job software. With Jobber it's an official integration. Housecall Pro connects on its plan that allows integrations, and ServiceTitan and Workiz connect through Zapier. Without job software, we import your customer list and start from there." },
       { q: "How does HVAC review automation work?", a: "When a tech closes a job in your software, a text and email go out asking for a Google review, usually the same day. If the customer doesn't respond, one reminder follows a few days later. We set it up and run it for you." },
       { q: "When should I ask for a review after an HVAC install?", a: "After the system is running and the walkthrough is done, or when the final invoice is paid if you bill later. For repairs, ask the same day the job is closed." },
@@ -488,9 +511,9 @@ ${table([ROW.servicetitan, ROW.hcp, ROW.jobber, ROW.workiz, other("FieldEdge, Su
   },
 
   electrical: {
-    seoTitle: "Electrician Review Management Software & Monitoring",
-    metaDescription: "Review management for local electricians: a Google review request after every job, alerts the day a new review lands, and a reply to every one. Done for you, month to month.",
-    shortAnswer: "Electrician review management means four jobs: ask every customer for a Google review after the work, follow up once, reply to every review, and catch unhappy customers fast. Review software does the asking; someone still has to reply and watch. TableTurnerr connects to Jobber (official integration), to Housecall Pro on its plan that allows integrations, and to ServiceTitan, Workiz and others through Zapier or Make, and runs it for you.",
+    seoTitle: `Electrician Review Management | ${TITLE_OFFER}`,
+    metaDescription: "Review requests after every electrical job and a reply to every review, done for you, month to month. Clients added 16 to 30 Google reviews in under a month.",
+    shortAnswer: `Electrician review management means four jobs: ask every customer for a Google review after the work, follow up once, reply to every review, and catch unhappy customers fast. Review software does the asking; someone still has to reply and watch. TableTurnerr connects to Jobber (official integration), to Housecall Pro on its plan that allows integrations, and to ServiceTitan, Workiz and others through Zapier or Make, and runs it for you. It costs ${PRICE_TEXT.reviews}, month to month.`,
     sections: [
       {
         h: "When to ask electrical customers for a review",
@@ -558,6 +581,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
 </ol>
 <p>Google encourages businesses to reply to reviews (<a href="https://support.google.com/business/answer/3474122" rel="noopener">Google's help page on reading and replying to reviews</a>). Want to know where you stand today? Get a <a href="/free-google-maps-audit">free Google Maps audit</a>.</p>`,
       },
+      priceSection("Electrician", "Electrical contractors with nobody free to run reviews: we set it up and run it"),
       {
         h: "What to look for in electrician review software",
         html: `<ul>
@@ -572,7 +596,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
       },
     ],
     faqs: [
-      { q: "What is the best review software for electricians?", a: "Look for software that sends a request automatically when a job is closed, names the electrician, follows up once and helps with replies. It should connect to your job software. TableTurnerr does this and runs it for you." },
+      bestFaq("What is the best review software for electricians?", "electrical", "ServiceTitan Reputation links each review to the technician who did the job."),
       { q: "When should an electrician ask for a review after a panel upgrade?", a: "After power is restored and the work passes inspection, or once the invoice is paid. For service calls, ask the same day." },
       { q: "Does it work with ServiceTitan, Housecall Pro, Jobber and Workiz?", a: "Yes. Jobber is an official integration and Housecall Pro connects on its plan that allows integrations. ServiceTitan and Workiz connect through Zapier." },
       { q: "Can the review request name the electrician?", a: "Yes, when your job software shares who did the job. Customers often mention the tech by name, which makes reviews more believable to the next homeowner." },

@@ -51,7 +51,7 @@ export const OTHER_OPTIONS: OtherOption[] = [
     url: "https://gatherup.com/pricing/",
     bestFor: "Owners who want surveys and review monitoring and don't mind some setup",
     note: "Review requests, AI-drafted replies, NPS surveys and monitoring across 100+ sites. Job-software links run mainly through Zapier.",
-    pricing: "Published: from $99/mo for one location, billed annually (checked Nov 2026)",
+    pricing: "Published: $99/mo billed annually or $124/mo month to month, for one location; more locations priced per location (checked Dec 2026)",
   },
   {
     name: "Grade.us",
@@ -183,9 +183,9 @@ export const ALT_META: Record<string, { metaTitle: string; metaDescription: stri
     metaDescription: "Thryv alternatives for home-service businesses: prices, renewal terms and what each includes, plus how to move your number, site and reviews.",
   },
   "gatherup-alternative": {
-    metaTitle: "13 GatherUp Alternatives (2026): Prices From $59/mo",
+    metaTitle: "13 GatherUp Alternatives (2026): Prices Compared",
     metaDescription:
-      "Comparing GatherUp alternatives? 13 review tools for contractors, published prices side by side: Jobber's built-in tools, NiceJob, Birdeye, done-for-you.",
+      "GatherUp costs $99/mo billed yearly or $124 month to month. 13 alternatives for contractors, from cheaper DIY tools to done-for-you, prices side by side.",
   },
   "nicejob-alternative": {
     metaTitle: "13 NiceJob Alternatives for Home Services (2026)",
@@ -193,9 +193,9 @@ export const ALT_META: Record<string, { metaTitle: string; metaDescription: stri
       "13 NiceJob alternatives for contractors, compared on trade fit, job-software triggers, pricing model and DIY vs done-for-you. Prices checked Nov 2026.",
   },
   "birdeye-alternative": {
-    metaTitle: "13 Birdeye Alternatives for Home Services (2026)",
+    metaTitle: "13 Birdeye Alternatives for Contractors (2026)",
     metaDescription:
-      "13 Birdeye alternatives for home-service shops: flat-priced and done-for-you options, built-in job-software tools and DIY apps. Prices checked Nov 2026.",
+      "Birdeye is quote-based and priced per location. 13 alternatives for home-service shops with published prices, from built-in job-software tools to done-for-you.",
   },
   "podium-alternative": {
     metaTitle: "13 Podium Alternatives (2026): Prices From $59/mo",
@@ -203,8 +203,8 @@ export const ALT_META: Record<string, { metaTitle: string; metaDescription: stri
       "Comparing Podium alternatives? 13 review tools for contractors with published prices side by side, from Jobber's built-in tools to NiceJob and done-for-you.",
   },
   "pulsem-alternative": {
-    metaTitle: "13 PulseM Alternatives for Home Services (2026)",
+    metaTitle: "13 PulseM Alternatives (2026): No Per-Tech Pricing",
     metaDescription:
-      "13 PulseM alternatives for HVAC, plumbing and other trades, compared on job-software triggers, pricing and DIY vs done-for-you. Prices checked Nov 2026.",
+      "pulseM is quote-based and generally priced per technician. 13 alternatives for HVAC, plumbing and other trades, with published prices and flat-priced options.",
   },
 };
