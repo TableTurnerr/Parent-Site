@@ -219,11 +219,11 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     intro:
       "GatherUp is a general-purpose reputation tool that works for all kinds of small and multi-location businesses. TableTurnerr is built around one buyer, the home-service shop, so the features, timing, and reporting all fit how the trades actually win work.",
     fairTake:
-      "GatherUp is a feature-rich, month-to-month reputation platform that sets a high table-stakes bar across many industries. For a generalist agency or a mixed portfolio of businesses, it's a strong option.",
+      "GatherUp is a feature-rich reputation platform used across many industries, with surveys and review monitoring across 100+ sites. For one location its own pricing page lists $99/mo billed annually or $124/mo month to month, with a 14-day free trial (checked December 2026). For a generalist agency or an owner who wants to run surveys themselves, it's a strong option.",
     ourAngle:
       "TableTurnerr trades breadth for fit. You get review requests timed to the end of each job, AI replies, missed-call text-back, NFC review cards and a no-gating policy, set up and run for you, in five fixed packages.",
     termsNote:
-      "Both are month-to-month with no contract. TableTurnerr's edge is vertical fit: everything is tuned for home-service trades rather than spread across every industry.",
+      `GatherUp is $99/mo for one location if you pay for a year, or $124/mo month to month, and you run it yourself; extra locations are priced per location. TableTurnerr's Reviews package is ${PRICE_TEXT.reviews}, month to month, and we set it up and run it for you.`,
     compare: [
       { f: "Built specifically for home-service trades", us: true, them: false },
       { f: "Done for you: we set it up and run it", us: true, them: false },
@@ -259,6 +259,22 @@ export const ALTERNATIVES: Record<string, Alternative> = {
         q: "Is there a contract?",
         a: "No. TableTurnerr is month-to-month and you can cancel anytime.",
       },
+      {
+        q: "How much does GatherUp cost?",
+        a: "GatherUp's pricing page lists $99/mo for one location billed annually, or $124/mo month to month. Multiple locations are $60 per location billed annually or $75 month to month, and Listings Management is $40 per location on top (checked December 2026).",
+      },
+      {
+        q: "Can I switch from GatherUp easily?",
+        a: "Yes. We connect your job software (Jobber officially, Housecall Pro on its plan that allows integrations, others through Zapier or Make) or import your customer list, so requests start after your next finished jobs. Your existing Google reviews stay on your Google profile; they don't belong to the review tool.",
+      },
+    ],
+    sources: [
+      { label: "GatherUp pricing page", url: "https://gatherup.com/pricing/", checked: "December 4, 2026" },
+    ],
+    related: [
+      { href: "/guides/best-review-management-software-for-contractors", label: "Best review management software for contractors" },
+      { href: "/results/cooling-comfort-google-reviews", label: "Case study: 30 Google reviews in 25 days" },
+      { href: "/pricing", label: "Our pricing" },
     ],
   },
 
@@ -305,6 +321,10 @@ export const ALTERNATIVES: Record<string, Alternative> = {
       {
         q: "How is TableTurnerr different from PulseM?",
         a: "Both use technicians to drive reviews, but PulseM is generally priced per technician, so your cost grows as you hire. TableTurnerr is five fixed packages, month to month, run for you. We don't offer technician bios or leaderboards; PulseM does.",
+      },
+      {
+        q: "How much does pulseM cost?",
+        a: `pulseM doesn't publish prices on its website; you book a demo to get a quote, and it's generally priced per technician, so the bill grows as you hire (checked November 2026). TableTurnerr's Reviews package is ${PRICE_TEXT.reviews}, month to month, whatever the size of your crew.`,
       },
       {
         q: "Does TableTurnerr have technician leaderboards?",

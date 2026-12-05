@@ -281,9 +281,9 @@ export function NextSteps({ items }: { items: Link3[] }) {
 /** Owner-confirmed case studies by trade slug (OWNER-FACTS.md). Only real results; add a trade only with a real client. */
 const TRADE_PROOF: Record<string, { href: string; who: string; where: string; result: string; detail: string }> = {
   hvac: {
-    href: "/results/cooling-comfort", who: "Cooling Comfort Inc.", where: "HVAC company · Inglewood, CA",
-    result: "Google profile verified 3 days after one free call",
-    detail: "Their Google Business Profile had been stuck unverified for months. We went through the name, address, category and verification steps on one free consultation call. Three days later it was verified.",
+    href: "/results/cooling-comfort-google-reviews", who: "Cooling Comfort Inc.", where: "HVAC company · Inglewood, CA",
+    result: "30 Google reviews in 25 days",
+    detail: "Their newly verified Google profile got 30 reviews in 25 days, from a list of fewer than 100 past customers. Every request went to their Google review page.",
   },
   roofing: {
     href: "/results/presidential-roofing", who: "Presidential Roofing", where: "Roofing contractor · Syracuse, UT",
@@ -292,10 +292,35 @@ const TRADE_PROOF: Record<string, { href: string; who: string; where: string; re
   },
 };
 
-/** A real client result for this trade, if we have one. Renders nothing for trades without a case study. */
-export function TradeProof({ trade, tradeName }: { trade: string; tradeName?: string }) {
+/** Real review results from other home-service clients, for trades without their own case study yet. */
+function HomeServiceProof() {
+  const items = [TRADE_PROOF.hvac, TRADE_PROOF.roofing];
+  return (
+    <section className="section pt-0" data-analytics-section="trade_proof">
+      <div className="container-tt">
+        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Real results from our home-service clients</p>
+        <div className="mt-4 grid gap-4 md:grid-cols-2">
+          {items.map((p) => (
+            <Link key={p.href} href={p.href} className="card card-hover group flex flex-col p-7">
+              <span className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">{p.where}</span>
+              <span className="mt-2 block text-xl font-bold text-ink">{p.who}: {p.result}</span>
+              <span className="mt-2 block flex-1 text-sm leading-relaxed text-ink-soft">{p.detail}</span>
+              <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary">Read the case study <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/**
+ * A real client result for this trade, if we have one. Trades without a case study render nothing, or, with
+ * `fallback`, the review results from our other home-service clients (clearly labelled as other trades).
+ */
+export function TradeProof({ trade, tradeName, fallback }: { trade: string; tradeName?: string; fallback?: boolean }) {
   const p = TRADE_PROOF[trade];
-  if (!p) return null;
+  if (!p) return fallback ? <HomeServiceProof /> : null;
   return (
     <section className="section pt-0" data-analytics-section="trade_proof">
       <div className="container-tt">
