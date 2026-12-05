@@ -88,6 +88,7 @@ import { reviewTextUpgrades1 } from "./reviewTextUpgrades1.mjs";
 import { reviewTextUpgrades2 } from "./reviewTextUpgrades2.mjs";
 import { reviewTextUpgrades3 } from "./reviewTextUpgrades3.mjs";
 import { applyReviewTextUpgrade } from "./reviewTextKit.mjs";
+import { withGuideUpgrades, withComboUpgrades } from "./upgrades/index.mjs";
 import { guides14 } from "./guides14.mjs";
 import { guides15 } from "./guides15.mjs";
 import { guides12 } from "./guides12.mjs";
@@ -173,10 +174,11 @@ const BLUEPRINT_META = blueprintMeta as Record<string, { topics: string[]; trade
 const AI_GUIDE_TOPICS: Record<string, string[]> = Object.fromEntries(
   (guidesAi as { slug: string }[]).map((g) => [g.slug, g.slug.startsWith("best-") ? ["calls", "trades"] : ["calls"]]),
 );
+// Page upgrades (2026-12-05, ./upgrades): per-page rewrites of the copied trade-series pages, applied after the review-text sections.
 // "Your software already sends a stock review text" sections (2026-12-04), dropped into the existing review guides by slug.
 const REVIEW_TEXT_UPGRADES = { ...reviewTextUpgrades1, ...reviewTextUpgrades2, ...reviewTextUpgrades3, ...reviewTextUpgradesFsm } as Record<string, unknown>;
 const withReviewText = <T extends { slug: string }>(list: T[]): T[] => list.map((g) => applyReviewTextUpgrade(g, REVIEW_TEXT_UPGRADES[g.slug]) as T);
-export const guides: Guide[] = (withPrices(toGuides(withReviewText([...guidesReviewsHub, ...guidesReviewsNew1, ...guidesReviewsNew2, ...guidesPlatforms1, ...guidesPlatforms2, ...guidesPlatforms3, ...guidesPlatforms4, ...guidesTr1, ...guidesTr2, ...guidesTr3, ...guidesTr4, ...guidesTr5, ...guidesTr6, ...guidesTr7, ...guidesTr8, ...guidesTr9, ...guidesTr10, ...guidesTr11, ...guidesTr12, ...guidesTr13, ...guidesTr14, ...guidesTr15, ...guidesTr16, ...guidesTr17, ...guidesTr18, ...guidesTr19, ...guidesSw1, ...guidesSw2, ...guidesSw3, ...guidesSw4, ...guidesSw5, ...guidesSw6, ...guidesSw7, ...guidesSw8, ...guidesSw9, ...guidesSw10, ...guidesSw11, ...guidesSw12, ...guidesSw13, ...guidesSw14, ...guidesSw15, ...guidesCost1, ...guidesWeb1, ...guidesGsc1, ...guidesGsc2, ...guidesGsc3, ...guidesGsc4, ...guidesGsc5, ...guidesGsc6, ...guidesGsc7, ...guidesGsc8, ...guidesGsc9, ...guidesGsc10, ...guidesGsc11, ...guidesGsc12, ...guidesGsc13, ...guidesGsc14, ...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi, ...batchGuides, ...blueprintGuides]))) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
+export const guides: Guide[] = (withPrices(toGuides(withGuideUpgrades(withReviewText([...guidesReviewsHub, ...guidesReviewsNew1, ...guidesReviewsNew2, ...guidesPlatforms1, ...guidesPlatforms2, ...guidesPlatforms3, ...guidesPlatforms4, ...guidesTr1, ...guidesTr2, ...guidesTr3, ...guidesTr4, ...guidesTr5, ...guidesTr6, ...guidesTr7, ...guidesTr8, ...guidesTr9, ...guidesTr10, ...guidesTr11, ...guidesTr12, ...guidesTr13, ...guidesTr14, ...guidesTr15, ...guidesTr16, ...guidesTr17, ...guidesTr18, ...guidesTr19, ...guidesSw1, ...guidesSw2, ...guidesSw3, ...guidesSw4, ...guidesSw5, ...guidesSw6, ...guidesSw7, ...guidesSw8, ...guidesSw9, ...guidesSw10, ...guidesSw11, ...guidesSw12, ...guidesSw13, ...guidesSw14, ...guidesSw15, ...guidesCost1, ...guidesWeb1, ...guidesGsc1, ...guidesGsc2, ...guidesGsc3, ...guidesGsc4, ...guidesGsc5, ...guidesGsc6, ...guidesGsc7, ...guidesGsc8, ...guidesGsc9, ...guidesGsc10, ...guidesGsc11, ...guidesGsc12, ...guidesGsc13, ...guidesGsc14, ...guidesCrm, ...guides21, ...guides20, ...guides19, ...guides17, ...guides18, ...guides12, ...guides13, ...guides15, ...guides14, ...guides16, ...guides9, ...guides10, ...guides8, ...guides11, ...guides7, ...guides6, ...guides4, ...guides5, ...guides1, ...guides2, ...guides3, ...guidesAi, ...batchGuides, ...blueprintGuides])))) as Omit<Guide, "topics">[]).map((g: Omit<Guide, "topics">) => ({
   ...g,
   topics: (guideTopics as Record<string, string[]>)[g.slug] ?? AI_GUIDE_TOPICS[g.slug] ?? BATCH_META[g.slug]?.topics ?? BLUEPRINT_META[g.slug]?.topics ?? ["trades"],
 })) as Guide[];
@@ -265,7 +267,7 @@ export interface Combo {
   trade: string; service: string; path: string; title: string; description: string; h1: string; lede: string;
   why: string; tactics: Pair[]; faq: Pair[];
 }
-export const combos = withPrices([...combos1, ...combos2, ...combos3, ...batchCombos]) as Combo[];
+export const combos = withPrices(withComboUpgrades([...combos1, ...combos2, ...combos3, ...batchCombos])) as Combo[];
 export const getCombo = (trade: string, service: string) => combos.find((c) => c.trade === trade && c.service === service);
 export const combosForTrade = (trade: string) => combos.filter((c) => c.trade === trade);
 export const combosForService = (service: string) => combos.filter((c) => c.service === service);
