@@ -117,7 +117,7 @@ const RULES: [OfferKind, RegExp][] = [
   ["audit", /^\/guides\/[^/]*(best-crm|crm-for|crm-software)[^/]*$/],
   // Job-software reviews and alternatives ("plumbing software reviews", "jobber reviews"): these readers are shopping for
   // software, not for Google reviews, so they get the free audit. Must sit above the reviews rule.
-  ["audit", /^\/guides\/[^/]*(software-reviews|(jobber|housecall-pro|servicetitan|workiz|fieldedge|fieldpulse|kickserv|gorilladesk|servicem8|joist|service-fusion|gohighlevel)-reviews|fieldtask|field-service-software|reminder-software|leave-jobber|alternatives)[^/]*$/],
+  ["audit", /^\/guides\/[^/]*(software-reviews|(jobber|housecall-pro|servicetitan|workiz|fieldedge|fieldpulse|kickserv|gorilladesk|servicem8|joist|servicetrade|service-fusion|gohighlevel)-reviews|fieldtask|field-service-software|reminder-software|leave-jobber|alternatives)[^/]*$/],
   // Reviews and reputation.
   ["reviews", /^\/(guides\/[^/]*(review|reputation)[^/]*|services\/review-generation|marketing\/[^/]+\/review-generation|features\/(review-reactivation|why-reviews-matter|ai-review-requests-and-replies|review-widgets-and-social-posts)|tools\/(google-review-calculator|google-review-link-generator|review-request-templates|review-response-templates)|alternatives\/[^/]+|results\/(cooling-comfort-google-reviews|presidential-roofing))$/],
   // Ranking, SEO, marketing plans, leads and ads: the free audit is the natural next step.

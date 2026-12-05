@@ -25,8 +25,8 @@ export const guides16 = [
     path: "/guides/garage-door-answering-service-cost",
     title: "Garage Door Answering Service: Cost, Live vs AI (2026)",
     description: "Garage door answering service prices, checked November 2026: live per-minute and per-call plans vs AI, the math at 200 minutes, and stuck-door triage rules.",
-    h1: "How much does an answering service cost a garage door company?",
-    lede: "Garage door calls are short, urgent and easy to lose to the next listing. Here's what live and AI answering cost for that kind of call, with prices checked in November 2026 and the math for a typical shop.",
+    h1: "Garage door answering service: what it costs, live vs AI",
+    lede: "A garage door answering service costs about $1.40 to $5 a minute, or $7 to $11.50 a call, for live operators, and $49 to $299 a month for self-serve AI tools (prices checked November 2026). Garage door calls are short, urgent and easy to lose to the next listing, so what matters most is that every stuck-door call gets answered and booked. Here's the math for a typical shop and the triage rules a good service should follow.",
     eyebrow: "Garage door answering costs", readMinutes: 6, article: { date: DATE },
     ctaTitle: "Call our demo with a stuck-door problem.",
     content: `

@@ -134,10 +134,10 @@ export const guides19 = [
   {
     slug: "home-service-marketing-companies-compared",
     path: "/guides/home-service-marketing-companies-compared",
-    title: "Home Services Marketing Agencies: Prices and Contracts",
+    title: "Home Services Marketing Agencies Compared: 9 Prices & Contracts",
     description: "Scorpion, Hibu, Thryv, Footbridge, Hook, WebFX, Blue Corona and others compared on published price, contract length, auto-renewal and public complaints.",
     h1: "Home services marketing agencies: prices and contracts compared",
-    lede: "Nine options side by side, with only the prices and terms each company publishes and the complaint themes on public review sites (checked November 2026). No winner crowned.",
+    lede: "A home services marketing agency gets a trade business more calls from Google (its Business Profile, reviews, SEO and ads) and a website that turns visits into calls. Of the agencies that publish prices, we found plans from $99 to $10,000 a month, and contracts that range from month to month to 12-month terms that renew on their own. Below: nine options side by side, with only the prices and terms each company publishes and the complaint themes on public review sites (checked November 2026). No winner crowned.",
     eyebrow: "Choosing a marketing company", readMinutes: 8, article: { date: DATE },
     ctaTitle: "Not sure which way to go? Ask us straight.",
     content: `
