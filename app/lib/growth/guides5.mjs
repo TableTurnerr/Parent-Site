@@ -9,6 +9,7 @@
 // trade links. Prices: Jobber and Housecall Pro pricing pages read 2026-12-05; ServiceTitan quote-based 2026-12-05;
 // FieldEdge, Service Fusion and Workiz as read 2026-12-01 (see guidesSw1.mjs).
 import { PLUMBING_TOOLS } from "./tradeProof.mjs";
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-11-24";
 const A_JCMP = `<a href="https://www.getjobber.com/comparison/jobber-vs-housecall-pro/" rel="noopener">Jobber's comparison page</a>`;
 const A_HCMP = `<a href="https://www.housecallpro.com/housecall-pro-vs-jobber/" rel="noopener">Housecall Pro's comparison page</a>`;
@@ -34,11 +35,11 @@ export const guides5 = [
     title: "Best CRM for Home Service Businesses: 8 Compared (2026)",
     description: "8 CRMs for home service businesses compared without a vendor ranking itself first: Jobber, Housecall Pro, ServiceTitan, Workiz and more, with real prices.",
     h1: "Best CRM for home service businesses: 8 options compared",
-    lede: "The best CRM for a home service business is the one that fixes your biggest leak: Jobber or Housecall Pro if jobs and invoices are the mess, ServiceTitan or FieldEdge for a large dispatch team, and a marketing CRM if leads and callbacks are slipping. Below are eight options side by side, with the prices each vendor publishes and who each one actually fits.",
+    lede: "The best CRM for a home service business is the one that fixes your biggest leak: Jobber or Housecall Pro if jobs and invoices are the mess, ServiceTitan or FieldEdge for a large dispatch team, and a marketing CRM if leads and callbacks are slipping. Below are eight options side by side, plus our own (marked), with the prices each vendor publishes and who each one actually fits.",
     eyebrow: "CRM for home services", readMinutes: 9, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Not sure what you need? We'll tell you honestly.",
     content: `
-<div class="callout"><p><strong>Short version:</strong> for a solo owner or small crew, start with Jobber or Housecall Pro. For a bigger HVAC, plumbing or electrical shop with dispatchers, look at ServiceTitan or FieldEdge. If you want unlimited users at a flat price, Service Fusion. If your real problem is missed calls, cold estimates and no reviews, add a marketing CRM on top of whatever runs your jobs. Under about 10 customers a month, a spreadsheet is fine. <strong>Our bias:</strong> we sell a marketing CRM, so we've kept ourselves out of the ranking and marked where we fit.</p></div>
+<div class="callout"><p><strong>Short version:</strong> for a solo owner or small crew, start with Jobber or Housecall Pro. For a bigger HVAC, plumbing or electrical shop with dispatchers, look at ServiceTitan or FieldEdge. If you want unlimited users at a flat price, Service Fusion. If your real problem is missed calls, cold estimates and no reviews, add a marketing CRM on top of whatever runs your jobs. Under about 10 customers a month, a spreadsheet is fine. <strong>Our bias:</strong> we sell a done-for-you marketing CRM, so our row is marked. For small to mid-size shops whose problem is leads, not scheduling, it's our pick; it isn't job software and doesn't replace it.</p></div>
 
 <h2>The best CRMs for home service businesses at a glance</h2>
 <p>Most "best CRM" lists you'll find are written by one of the vendors, and that vendor comes first. This one isn't. Prices were read on each vendor's own pricing page on the date shown. "Quote-based" means the page shows no price.</p>
@@ -52,7 +53,8 @@ export const guides5 = [
 <tr><td>${SF_P("Service Fusion")}</td><td>Field service software</td><td>Growing shops adding office staff, since every plan has unlimited users</td><td>Starter $259/mo month to month, about 15% less paid yearly (Dec 1, 2026)</td></tr>
 <tr><td>${WORKIZ_P("Workiz")}</td><td>Field service software with phones built in</td><td>Garage door, locksmith, appliance and other call-heavy repair shops</td><td>Request pricing; phone and AI tools sold separately (Dec 1, 2026)</td></tr>
 <tr><td>HubSpot or Pipedrive</td><td>General sales CRM</td><td>Commercial contractors with long bids and several salespeople</td><td>HubSpot offers free CRM tools; paid plans by seat</td></tr>
-<tr><td>HighLevel (GoHighLevel)</td><td>Marketing CRM</td><td>Catching every lead: missed-call text-back, follow-up, reviews and campaigns</td><td>${HL_P("Self-serve plans")}, or done for you (ours: {{PRICE:crm}})</td></tr>
+<tr><td>HighLevel (GoHighLevel)</td><td>Marketing CRM</td><td>Catching every lead, if you or someone on staff will set it up and run it</td><td>${HL_P("Self-serve plans")}</td></tr>
+<tr><td><strong>TableTurnerr (us)</strong>: HighLevel set up and run for you</td><td>Done-for-you marketing CRM</td><td><strong>Our pick for small to mid-size shops</strong> losing jobs to missed calls, cold quotes and thin reviews. Connects to your job software</td><td>{{PRICE:crm}}. New businesses can start on the <a href="/signup">free trial</a> and the {{PRICE:from}} Reviews package</td></tr>
 </tbody>
 </table>
 
@@ -575,3 +577,6 @@ ${PLUMBING_TOOLS.map((t) => `<tr><td><a href="${t.url}" rel="noopener">${t.name}
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guides5);

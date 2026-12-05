@@ -12,6 +12,7 @@
 // All but holiday lighting now have a <trade>-answering-service-cost guide (guidesTr1-3); `cost` stays optional and falls back to /guides/answering-service-cost.
 import { CRM_TRADE_TOOLS, JOB_SOFTWARE } from "./guidesCrm.mjs";
 import { PLUMBING_TOOLS as PLUMBING_SOFTWARE } from "./tradeProof.mjs";
+import { addTableTurnerr } from "./ttFit.mjs";
 
 const DATE = "2026-11-30";
 // 2026-12-05 upgrade (Search Console: pest control 23 impressions @23.8, electricians 22 @26.5, garage door 18 @25.5,
@@ -712,3 +713,6 @@ ${TRADES.map((t) => `<li><a href="/guides/best-ai-answering-service-for-${t.key}
 export const guidesAi = [pillar, ...tradePages];
 /** trade slug (/marketing/<trade>) -> its "best AI answering service" guide slug. */
 export const AI_TRADE_GUIDES = Object.fromEntries(TRADES.map((t) => [t.trade, `best-ai-answering-service-for-${t.key}`]));
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesAi);

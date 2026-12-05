@@ -10,6 +10,7 @@
 // prices already in this file; NiceJob re-checked on get.nicejob.com/pricing per the 2026-12-05 research: Starter $95,
 // Pro $135, month to month), a 2026 rule check (Google policy 7400114 staff quota and staff-name lines, re-read
 // 2026-12-05) and 3 FAQs. Same day: review-software-by-trade no longer tells owners to get customers to name the tech.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-11-27";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -232,3 +233,6 @@ export const guides11 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guides11);

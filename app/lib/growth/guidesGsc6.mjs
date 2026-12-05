@@ -42,6 +42,7 @@
 // 2025-2026 rule changes (Google policy 7400114 staff quota and staff-name lines, re-read 2026-12-05; Google's April 16,
 // 2026 Maps protection post; review restrictions help page 14114287; FTC figure reused from guides8.mjs), Apple Maps and
 // AI assistants as review sources, 3 FAQs.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-11-30";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -602,3 +603,6 @@ export const guidesGsc6 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesGsc6);

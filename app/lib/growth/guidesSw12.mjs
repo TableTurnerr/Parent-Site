@@ -15,6 +15,7 @@
 //    rising with routes and Pro features is the main complaint). Capterra blocked the automated read, so no star
 //    rating is quoted.
 // TableTurnerr prices only via {{PRICE:<key>}} tokens. Product claims limited to OWNER-FACTS.md.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-12-02";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -280,3 +281,6 @@ export const guidesSw12 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesSw12);

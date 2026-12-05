@@ -35,6 +35,7 @@
 // page also shows conflicting tier figures), ResponsiBid (Jobber/HCP/Zapier/API confirmed), Squeegee (UK: GoCardless
 // Direct Debit, HMRC/MTD) and Trustpilot scores. Removed: "Workiz doesn't list junk removal" (page unreadable) and a
 // single-reviewer Jobber chemical-tracking claim.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-12-01";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -540,3 +541,6 @@ export const guidesSw6 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesSw6);

@@ -36,6 +36,7 @@
 // Trustpilot scores for HCP/Jobber/ServiceTitan and Jobber review themes, Google help 7091. HCP's reviews page says it
 // collects feedback on "sites like Facebook and Google" (it doesn't say where requests send people). FieldTask: only
 // fieldtask.io/features capabilities, linked; no FieldTask price; no claims about what it lacks.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-12-01";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -609,3 +610,6 @@ export const guidesSw5 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesSw5);

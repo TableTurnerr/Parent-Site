@@ -11,6 +11,7 @@
 // answering services charge 5, ... per call 4, rates 3, pricing comparison 3, average cost 3. Added a glance table, the
 // average math, per call vs per minute at 100/200/400 calls and a named-vendor comparison. PATLive's per-plan extra-minute
 // rates were re-read on patlive.com/pricing on 2026-12-03; other vendor prices are the dated figures already in this file.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-11-25";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 const ROSIE = (t = "Rosie") => A("https://heyrosie.com/pricing", t);
@@ -607,3 +608,6 @@ export const guides7 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guides7);

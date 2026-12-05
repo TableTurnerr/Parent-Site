@@ -9,6 +9,7 @@
 // Owner-confirmed 2026-11-28: a client who cancels can buy their website for a one-time fee (amount not published,
 // say "ask us"); the CRM, backend and automations stay with TableTurnerr. Never state the fee amount.
 // TableTurnerr prices are never typed here: {{PRICE:<key>}} tokens are filled from app/lib/pricing.ts.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-11-27";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 const CHK = "checked November 2026";
@@ -444,3 +445,6 @@ export const guides19 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guides19);

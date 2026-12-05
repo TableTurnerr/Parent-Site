@@ -22,6 +22,7 @@
 //    cents, ACH 1% capped at $15, Pay Later 4.99% + 49 cents); joist.com (part of EverPro; "over 1.3M contractors";
 //    its own claim of 4.9 from 12k App Store ratings). Capterra and the App Store listing blocked the automated read.
 // TableTurnerr prices only via {{PRICE:<key>}} tokens. Product claims limited to OWNER-FACTS.md.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-12-04";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -310,3 +311,6 @@ export const guidesSw14 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesSw14);

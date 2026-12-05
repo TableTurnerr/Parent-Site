@@ -14,6 +14,7 @@
 // 2026-12-05 upgrade (avg position 66.8 from Search Console): small-business title, WP Engine's 2026 ranges as a
 // cross-check (read 2026-12-05), "Is a $500 website worth it?" and "Do I need a website if I have a Google Business
 // Profile?" sections, 3 FAQs. Other figures reused from above.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-11-27";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 const WIX = (t = "Wix") => A("https://www.wix.com/blog/how-much-is-a-wix-website", t);
@@ -524,3 +525,6 @@ export const guides12 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guides12);

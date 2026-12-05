@@ -8,6 +8,7 @@
 // Tone: teach first; TableTurnerr appears as the layer that catches calls and follows up, not as a pitch. TableTurnerr prices only via {{PRICE:<key>}}.
 // Integration facts (owner, 2026-11-26): Jobber official; Housecall Pro on its plan that allows integrations; anything
 // else through Zapier or Make; no software at all = we import the contact list. Review requests go to Google only.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-11-30";
 const UPDATED = "2026-12-05";
 // 2026-12-05 SEO upgrade (Search Console: cleaning 36 impressions @27.9, hvac 22 @22.5, handyman 22 @25.9, garage door 24
@@ -53,9 +54,9 @@ const page = (t) => ({
 <h2>The best CRM for ${t.plural} at a glance</h2>
 <ol>
 ${picks(t).map(([n, , f]) => `<li><strong>${n.replace(/ \(.*\)$/, "")}:</strong> best for ${f.charAt(0).toLowerCase() + f.slice(1)}.</li>`).join("\n")}
-<li><strong>A marketing CRM such as HighLevel:</strong> best for answering every lead, chasing quotes and asking for reviews, connected to any of the above.</li>
+<li><strong>TableTurnerr (us), a done-for-you marketing CRM:</strong> our pick for small to mid-size ${t.plural} who want every lead answered, quotes chased and reviews asked for without running another app. It connects to any of the above. Built on HighLevel, which you can also set up yourself.</li>
 </ol>
-<p><strong>How we picked:</strong> we listed software built for ${t.what} or widely used in it, and matched each to the size of business it fits. We don't earn anything from these vendors, and we left our own service out of the ranking. Published prices by team size for Jobber, Housecall Pro, Service Fusion and others are in <a href="/guides/best-crm-for-home-service-business">our comparison of home service CRMs</a>.</p>
+<p><strong>How we picked:</strong> we listed software built for ${t.what} or widely used in it, and matched each to the size of business it fits. We don't earn anything from these vendors. TableTurnerr is ours, so it's listed last and marked, and it doesn't replace the job software above. Published prices by team size for Jobber, Housecall Pro, Service Fusion and others are in <a href="/guides/best-crm-for-home-service-business">our comparison of home service CRMs</a>.</p>
 <h2>What makes ${t.what} different</h2>
 <ul>
 ${t.pains.map(([h, p]) => `<li><strong>${h}</strong> ${p}</li>`).join("\n")}
@@ -1165,3 +1166,6 @@ export const guidesCrm = [hub, ...tradePages];
 export const CRM_TRADE_GUIDES = Object.fromEntries(TRADES.map((t) => [t.key, `best-crm-for-${t.key}`]));
 /** Software each trade runs (researched 2026-12-04), keyed by CRM guide key: [name, what it does, best fit, url]. */
 export const CRM_TRADE_TOOLS = Object.fromEntries(TRADES.map((t) => [t.key, t.tools]));
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesCrm);
