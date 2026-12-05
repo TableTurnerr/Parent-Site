@@ -233,7 +233,7 @@ export const guides7 = [
 <tr><td>Rosie</td><td>Scale (1,000 minutes), the first plan that books and transfers</td><td>$149</td></tr>
 <tr><td>Smith.ai AI Receptionist</td><td>Pro (75 calls) plus 25 extra calls</td><td>$150 plus overage; ask the per-call rate on Pro</td></tr>
 <tr><td>Jobber Receptionist</td><td>Add-on plus a Jobber plan</td><td>$99 plus $29 to $199 for Jobber, if you're not already on it</td></tr>
-<tr><td>TableTurnerr</td><td>100 minutes included, extra minutes $0.40</td><td>{{PRICE:aiAt300}}, CRM included</td></tr>
+<tr><td>TableTurnerr</td><td>100 minutes included, extra minutes {{PRICE:minute}}</td><td>{{PRICE:aiAt300}}, CRM included</td></tr>
 <tr><td>Sameday</td><td>Launch (500 minutes)</td><td>$449</td></tr>
 <tr><td>Ruby</td><td>200-minute plan plus overage, or the 500-minute plan</td><td>About $720 plus overage, up to about $1,725</td></tr>
 <tr><td>Smith.ai staffed</td><td>Basic (90 calls) plus overage</td><td>$810 plus overage</td></tr>
@@ -302,19 +302,21 @@ export const guides7 = [
     title: "Answering Service Cost: How Much Per Minute, Call & Month",
     description: "Answering service cost in 2026: live plans run about $190 to $730 a month, or $1.40 to $5 a minute. Per-call rates, hidden fees, and what AI answering costs.",
     h1: "How much does an answering service cost? Prices per month, per minute and per call",
-    lede: "An answering service costs most small businesses about $190 to $730 a month for 100 to 200 minutes of calls, or $1.40 to $5 a minute, based on PATLive, Ruby and Smith.ai's own pricing pages (checked November 30, 2026). Per-call services charge about $7 to $11.50 a call, and AI answering costs a fraction of that per minute. Below: real plans re-checked on November 30, 2026, what you'd pay at your call volume, what a storm week does to the bill, and when a person is worth it.",
-    eyebrow: "Answering service costs", readMinutes: 11, article: { date: DATE, updated: "2026-12-03" },
+    lede: "An answering service costs most small businesses about $190 to $730 a month for 100 to 200 minutes of calls, or $1.40 to $5 a minute, based on PATLive, Ruby and Smith.ai's own pricing pages (checked November 30, 2026). Per-call services charge about $7 to $11.50 a call, and AI answering costs a fraction of that per minute. TableTurnerr's AI answering is {{PRICE:aiShort}}, so 200 minutes comes to {{PRICE:aiAt200}}. Below: real plans re-checked on November 30, 2026, what you'd pay at your call volume, what a storm week does to the bill, and when a person is worth it.",
+    eyebrow: "Answering service costs", readMinutes: 11, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Compare a person with our AI on one call.",
     content: `
-<div class="callout"><p><strong>Short version:</strong> the live answering services we checked cost about $1.40 to $5 a minute, or $7 to $11.50 a call. At 200 minutes a month (about 67 three-minute calls) that's $349 to $726. A busy storm month can double the bill because extra minutes cost more than plan minutes. Self-serve AI plans worked out to about 15 to 20 cents a minute when fully used. Use people for emergencies and big-ticket calls, and AI or text-back for the rest.</p></div>
+<div class="callout"><p><strong>Short version:</strong> the live answering services we checked cost about $1.40 to $5 a minute, or $7 to $11.50 a call. At 200 minutes a month (about 67 three-minute calls) that's $349 to $726. A busy storm month can double the bill because extra minutes cost more than plan minutes. Self-serve AI plans worked out to about 15 to 20 cents a minute when fully used. Ours is {{PRICE:aiAt100}} a month with 100 minutes, then {{PRICE:minute}} a minute, so 200 minutes costs {{PRICE:aiAt200}} with the CRM, missed-call text-back and review requests included, and we set it up for you. Use people for emergencies and big-ticket calls, and AI or text-back for the rest.</p></div>
 <h2>Answering service cost at a glance</h2>
 <table>
 <tr><th>How you're billed</th><th>What it costs</th><th>Example from a pricing page</th><th>Good fit when</th></tr>
 <tr><td>Per minute</td><td>About $1.38 to $5 per included minute. Extra minutes $1.49 to $2.99.</td><td>${PATLIVE()}: $349 for 200 minutes, then $1.99 a minute</td><td>Calls are short and steady</td></tr>
 <tr><td>Per call</td><td>About $7 to $10 per included call. Extra calls $8.50 to $11.50.</td><td>${SMITH()}: $300 for 30 calls, then $11.50 a call</td><td>Calls run long, like estimates or insurance questions</td></tr>
 <tr><td>Monthly plan (what most small businesses pay)</td><td>About $189 to $726 a month for 100 to 200 minutes</td><td>${RUBY()}: $395 for 100 minutes, $720 for 200</td><td>You know your rough monthly volume</td></tr>
-<tr><td>AI answering</td><td>About $49 to $299 a month for self-serve plans, about 15 to 20 cents a minute fully used</td><td>${ROSIE()}: $49 for 250 minutes. Ours: {{PRICE:aiShort}}</td><td>Routine booking, after hours and overflow</td></tr>
+<tr><td>AI answering</td><td>About $49 to $299 a month for self-serve plans, about 15 to 20 cents a minute fully used</td><td>${ROSIE()}: $49 for 250 minutes</td><td>Routine booking, after hours and overflow</td></tr>
+<tr><td><strong>TableTurnerr AI answering (ours)</strong></td><td>{{PRICE:aiAt100}} a month with 100 minutes, then {{PRICE:minute}} a minute</td><td>200 minutes: {{PRICE:aiAt200}}. 300 minutes: {{PRICE:aiAt300}}. CRM, missed-call text-back and review requests included</td><td>You want it set up and run for you, not another tool to build</td></tr>
 </table>
+<div class="callout"><p><strong>What TableTurnerr's AI answering costs:</strong> {{PRICE:ai}}. At 200 minutes a month (about 67 three-minute calls) that's {{PRICE:aiAt200}}, against $349 on PATLive's 200-minute plan and $720 on Ruby's. At 300 minutes it's {{PRICE:aiAt300}}, against $479 on PATLive. It answers several calls at once, day and night, books or texts you the job, and forwards urgent calls to you or your on-call tech. There's no contract. Hear it first on our demo line at {{DEMO}}.</p></div>
 <p>PATLive's minute rates and per-plan extra-minute rates were re-checked on December 3, 2026. Ruby and Smith.ai were checked on November 30, 2026, and Rosie on November 25, 2026. Pay-as-you-go also exists: PATLive charges $49 a month plus $2.99 a minute, which only makes sense if you need cover a few times a month.</p>
 <h2>What is the average cost of an answering service?</h2>
 <p>Across the three live services we checked, the average is about <strong>$306 a month at 100 minutes</strong> (about 33 three-minute calls) and about <strong>$598 a month at 200 minutes</strong> (about 67 calls). That's our math from their published plans, not a figure any provider publishes:</p>
