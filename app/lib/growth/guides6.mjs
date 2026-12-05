@@ -1,6 +1,7 @@
 // Software, booking, payment and compliance guides (added 2026-11-25). Topics from Google autosuggest and from what Jobber,
 // Housecall Pro, ServiceTitan and Workiz publish. HighLevel facts: its help center, read 2026-11-24/25. Jobber and Housecall
 // Pro prices: see guides5 (read 2026-11-24). Re-check dated figures when updating.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-11-25";
 const HL = (id, text) => `<a href="https://help.gohighlevel.com/support/solutions/articles/${id}" rel="noopener">${text}</a>`;
 const GOOGLE_REVIEWS = `<a href="https://support.google.com/contributionpolicy/answer/7400114" rel="noopener">Google's review policy</a>`;
@@ -939,3 +940,6 @@ export const guides6 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guides6);

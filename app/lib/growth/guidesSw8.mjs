@@ -27,6 +27,7 @@
 // Albi; DASH; Encircle; Builder Prime; Projul; EPA; CSIA; Jobber/HCP/ServiceTitan trade pages). ServiceCore's page would
 // not render for us, so only features its site states in search snippets are kept (tank records, auto pump-out reminders,
 // QuickBooks Online sync). FieldTask features per https://fieldtask.io/features; no FieldTask price, no negative claims.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-12-01";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -550,3 +551,6 @@ export const guidesSw8 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesSw8);

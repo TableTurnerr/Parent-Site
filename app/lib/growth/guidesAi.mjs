@@ -10,14 +10,20 @@
 // or feature claims here. TableTurnerr prices only via {{PRICE:<key>}}.
 // 2026-12-01: eight more trades (fence, tree, remodeling, pressure washing, holiday lighting, painting, decks, concrete).
 // All but holiday lighting now have a <trade>-answering-service-cost guide (guidesTr1-3); `cost` stays optional and falls back to /guides/answering-service-cost.
-import { CRM_TRADE_TOOLS } from "./guidesCrm.mjs";
+import { CRM_TRADE_TOOLS, JOB_SOFTWARE } from "./guidesCrm.mjs";
 import { PLUMBING_TOOLS as PLUMBING_SOFTWARE } from "./tradeProof.mjs";
+import { addTableTurnerr } from "./ttFit.mjs";
 
 const DATE = "2026-11-30";
+// 2026-12-05 upgrade (Search Console: pest control 23 impressions @23.8, electricians 22 @26.5, garage door 18 @25.5,
+// 0 clicks). SERP study that day: every ranking page is a named-vendor listicle, so each trade page now leads with the
+// five kinds of AI answering (named examples, no competitor prices: prices live on /guides/best-ai-receptionist-for-
+// contractors, linked), Invoca's 2026 home services benchmark (invoca.com report, July 2026, 70M+ calls) and new FAQs.
+// Garage door adds Workiz's own ADM Garage Doors case study (workiz.com blog, updated 2026-06-24), attributed to Workiz.
+const UPDATED = "2026-12-05";
+const INVOCA = `<a href="https://invoca.com/reports/the-invoca-home-services-lead-conversion-benchmarks-report-2026" rel="noopener">Invoca's 2026 home services benchmark report</a>`;
 // 2026-12-04 (owner: pages must be genuinely trade-specific): each page now names the job software its trade runs,
 // from the researched lists in guidesCrm.mjs, and explains how answered calls should land in it.
-/** Job, dispatch and CRM software (not drawing or measuring tools) worth asking an answering service about. */
-const JOB_SOFTWARE = new Set(["Jobber", "Housecall Pro", "ServiceTitan", "Workiz", "Service Fusion", "FieldEdge", "Successware", "FieldPulse", "JobNimbus", "AccuLynx", "Roofr", "Leap", "Buildertrend", "JobTread", "Projul", "Houzz Pro", "ArboStar", "SingleOps", "Arborgold", "LMN", "Aspire", "RealGreen (by WorkWave)", "RealGreen", "Service Autopilot", "FieldRoutes", "PestPac by WorkWave", "PestPac", "GorillaDesk", "Briostack", "Pocomos", "ZenMaid", "Launch27", "BookingKoala", "Swept (janitorial)", "Swept", "ResponsiBid", "QuoteIQ", "DripJobs", "PaintScout", "Markate", "Joist"]);
 /** Answering-guide key -> CRM guide key, plus plumbing (its CRM guide lives in guides5.mjs). */
 const CRM_KEY = { "cleaning-businesses": "cleaning-business" };
 const PLUMBING_TOOLS = PLUMBING_SOFTWARE.filter((t) => t.name !== "The New Flat Rate").map((t) => [t.name, "", "", t.url]);
@@ -42,6 +48,25 @@ const SOFTWARE = (t) => {
 <p>Ours connects to <a href="/integrations/jobber">Jobber</a> directly and to <a href="/integrations/housecall-pro">Housecall Pro</a> on its plan that allows integrations${others.length ? `. Tools like ${list(others)} connect through Zapier or Make where the software allows it` : ", and to most other job software through Zapier or Make"}. If you run none of them, the CRM we set up keeps the customer list for you. Which software fits which size of ${t.single}: <a href="/guides/best-crm-for-${crmPage}">the best CRM for ${t.plural}</a>.</p>`;
 };
 const PILLAR = "how-to-test-an-ai-answering-service-free";
+
+const WHY = (t) => `
+<h2>Why ${t.plural} lose calls in the first place</h2>
+<p>${INVOCA}, built on more than 70 million calls, found that only 52% of home service callers reach a person, and that 55% of businesses don't ask the caller to book when they do answer. Those are the two gaps an AI answering service is meant to close: every call answered, and every caller asked for the job. Keep both in mind when you run the test calls below.</p>`;
+
+const OPTIONS = (t) => `
+<h2>Your options: five kinds of AI answering for ${t.plural}</h2>
+<p>"AI answering service" covers very different products. Most ${t.plural} end up choosing between these five:</p>
+<table>
+<thead><tr><th>Kind</th><th>Examples</th><th>Fits</th><th>Ask before you buy</th></tr></thead>
+<tbody>
+<tr><td>AI built into your job software</td><td>Jobber's Receptionist, Housecall Pro's AI CSR, Workiz's Genius AI Answering</td><td>Shops already on that software that want bookings to land in it</td><td>What it costs on top of your plan, and whether it follows your urgent-call rules</td></tr>
+<tr><td>Self-serve AI receptionist apps</td><td>Rosie, Goodcall, Smith.ai's AI Receptionist</td><td>Owners who will write and tune the script themselves</td><td>Which plan books and transfers calls, and what an extra minute or call costs</td></tr>
+<tr><td>${t.specialistsKind ?? "Home service AI specialists"}</td><td>${t.specialists ?? "Sameday, Avoca"}</td><td>${t.specialistsFit ?? "Larger shops with steady call volume and a budget for setup"}</td><td>Whether pricing is published, contract length, and which job software it books into</td></tr>
+<tr><td>Live answering with people</td><td>Ruby, Smith.ai's staffed plans, PATLive, AnswerConnect</td><td>Fewer, high-value calls where a human voice matters most</td><td>Per-minute or per-call overage fees, and after-hours coverage</td></tr>
+<tr><td>Done-for-you AI answering</td><td>TableTurnerr (us)</td><td>Owners who want it written, set up and adjusted for them</td><td>Who updates the script, and whether missed-call text-back and follow-up are included</td></tr>
+</tbody>
+</table>
+<p>Published prices for Rosie, Goodcall, Smith.ai, Ruby, Jobber's Receptionist and ours are side by side in <a href="/guides/best-ai-receptionist-for-contractors">AI receptionists for contractors compared</a>. Whichever kind you lean toward, the test below works on all of them.</p>`;
 
 const CHOICE = (t) => `
 <h2>A talking AI or a texting AI?</h2>
@@ -75,14 +100,17 @@ const page = (t) => ({
   path: `/guides/best-ai-answering-service-for-${t.key}`,
   title: t.title,
   description: t.description,
-  h1: `Best AI answering service for ${t.plural}: what to look for, and how to test it free`,
+  h1: t.h1 ?? `Best AI answering service for ${t.plural}: what to look for, and how to test it free`,
   lede: t.lede,
   eyebrow: `AI answering for ${t.plural}`,
-  readMinutes: 6,
-  article: { date: t.date ?? DATE },
+  readMinutes: 8,
+  article: { date: t.date ?? DATE, updated: UPDATED },
   ctaTitle: `Want AI answering set up for your ${t.single}?`,
   content: `
-<div class="callout"><p><strong>Short version:</strong> ${t.short} Test it before you pay anything: call our demo line at {{DEMO}} and run the test calls below.</p></div>
+<div class="callout"><p><strong>Short version:</strong> ${t.short} Test it before you pay anything: call our demo line at {{DEMO}} and run the test calls below. <strong>Our bias:</strong> we sell AI answering, so we've named the other kinds of service too.</p></div>
+${OPTIONS(t)}
+${WHY(t)}
+${t.proof ?? ""}
 <h2>The calls ${t.plural} get, and what the AI should do</h2>
 <table>
 <thead><tr><th>The call</th><th>What a good AI answering service does</th></tr></thead>
@@ -108,12 +136,15 @@ ${CHOICE(t)}
 <li>It answers in a generic name instead of yours.</li>
 <li>Nobody will change the script for you after setup, so mistakes keep repeating.</li>
 <li>You only find out what was said by logging in, instead of getting a summary by text.</li>
+<li>Nobody can tell you whether calls are recorded, or whether the greeting tells callers. Some states require everyone on a call to agree to recording, so ask.</li>
 </ul>
 ${OURS(t)}
 ${LINKS(t)}`,
   faq: [
     [`What is the best AI answering service for ${t.plural}?`, `The one that handles your calls well when you test it. For ${t.plural} that means ${t.faqBest} Call our demo line at {{DEMO}} with your own test calls and compare.`],
     [`Can I test an AI answering service for my ${t.single} for free?`, `Yes. Call our demo line at {{DEMO}} any time and ask it what your customers ask. If you're comparing other services, ask each one for a demo line and use the same test calls.`],
+    ["Will callers know they're talking to an AI?", "Many will, and most don't mind if it answers in your business name, sounds natural, gets their details right and books them or gets them to you fast. What callers hate is voicemail. For customers who'd rather not talk to an AI, use the texting option instead."],
+    [`Does an AI answering service work with the software ${t.plural} use?`, `It depends on the service. Some only send you a text summary; others create the customer and job in your software. Ours connects to Jobber directly, to Housecall Pro on its plan that allows integrations, and to most other job software through Zapier or Make. Ask any service you test to show you a booked test call landing in your software.`],
     ["What if my customers don't want to talk to an AI?", "Then use the texting option. With missed-call text-back, the AI texts the caller when you miss a call, keeps the conversation going by text, and tries to book a time or holds them until you call back. Some customers, often older ones, prefer it."],
     [`How much does an AI answering service cost for ${t.plural}?`, t.cost
       ? `Ours is {{PRICE:ai}}. Our guide on what an answering service costs for ${t.plural} compares live answering services and other AI options.`
@@ -181,8 +212,9 @@ const TRADES = [
   {
     key: "electricians", trade: "electricians", combo: true, cost: "electrician-answering-service-cost",
     plural: "electricians", single: "electrical company", shop: "electrical business",
-    title: "Best AI Answering Service for Electricians (Test It Free)",
-    description: "What the best AI answering service for electricians does with safety calls and quote requests for panels, EV chargers and generators, plus a free demo line.",
+    title: "Best AI Answering Service for Electricians: 2026 Guide",
+    description: "Five kinds of AI answering for electricians compared, a safety-call and EV charger test script, what to ask about booking and recording, and a free demo line.",
+    h1: "Best AI answering service for electricians: your options, and how to test them free",
     lede: "Most electrical calls are quote requests, and the first electrician to offer a time usually wins them. A few are safety calls. Here's how to pick an AI answering service that handles both, and test it free.",
     short: "the best AI answering service for electricians spots the few safety calls and sends them to you by your rules, and books the many quote calls for panels, EV chargers, generators and lighting while the caller is still on the line.",
     calls: [
@@ -265,8 +297,12 @@ const TRADES = [
   {
     key: "garage-door-companies", trade: "garage-door-repair", combo: true, cost: "garage-door-answering-service-cost",
     plural: "garage door companies", single: "garage door company", shop: "garage door company",
-    title: "Best AI Answering Service for Garage Door Pros (Free Test)",
-    description: "What the best AI answering service for garage door companies does with stuck doors, broken springs and quotes, plus a test-call script and free demo line.",
+    title: "Best AI Answering Service for Garage Door Companies (2026)",
+    description: "Five kinds of AI answering for garage door companies compared, a stuck-door and broken-spring test script, a published case study and a free demo line.",
+    h1: "Best AI answering service for garage door companies: your options, and how to test them free",
+    proof: `
+<h2>What happened when one garage door company let AI answer</h2>
+<p>Workiz published a case study (updated June 24, 2026) about ${'<a href="https://www.workiz.com/blog/case-study/how-a-small-garage-door-company-uses-ai-to-outperform-industry-giants/" rel="noopener">ADM Garage Doors</a>'}, a small garage door company using Workiz's AI answering. Per Workiz, the AI answered more than 500 calls that led to about $7,600 in revenue. About 13% of callers first asked for a human, and only about 1.7% insisted on one. It's a vendor writing about its own product, so treat the numbers as a claim. The useful part is the last one: very few stuck-door callers refuse to deal with an AI if it gets them a time.</p>`,
     lede: "A homeowner with a car stuck in the garage calls the first listing that answers. Here's how to choose an AI answering service that answers every time in your name, and how to test it free first.",
     short: "the best AI answering service for garage door companies answers the urgent stuck-door calls at any hour, follows your safety script for broken springs, books repairs and quotes, and always answers in your business name.",
     calls: [
@@ -293,8 +329,12 @@ const TRADES = [
   {
     key: "pest-control", trade: "pest-control", combo: true, cost: "pest-control-answering-service-cost",
     plural: "pest control companies", single: "pest control company", shop: "pest control company",
-    title: "Best AI Answering Service for Pest Control (Test It Free)",
-    description: "What the best AI answering service for pest control does with rodent, wasp and recurring-plan calls, a pest control test-call script, and a free demo line.",
+    title: "Best AI Answering Service for Pest Control: 2026 Guide",
+    description: "Five kinds of AI answering for pest control compared: built-in, self-serve, pest specialists, live and done for you. Test-call script, booking tips, free demo.",
+    h1: "Best AI answering service for pest control companies: your options, and how to test them free",
+    specialistsKind: "Pest control answering specialists",
+    specialists: "Voice for Pest, Pest SOS, Avoca",
+    specialistsFit: "Pest companies that want a vendor already trained on pest calls",
     lede: "Pest calls feel urgent to the caller, and they try the next company if nobody answers. Here's how to pick an AI answering service that books the first treatment for you, and how to test it free.",
     short: "the best AI answering service for pest control asks what pest and where, books the first treatment, gives priority to the calls you decide are urgent (like stinging insects at the door of a home with an allergic child) and answers questions about your recurring plans.",
     calls: [
@@ -673,3 +713,6 @@ ${TRADES.map((t) => `<li><a href="/guides/best-ai-answering-service-for-${t.key}
 export const guidesAi = [pillar, ...tradePages];
 /** trade slug (/marketing/<trade>) -> its "best AI answering service" guide slug. */
 export const AI_TRADE_GUIDES = Object.fromEntries(TRADES.map((t) => [t.trade, `best-ai-answering-service-for-${t.key}`]));
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesAi);

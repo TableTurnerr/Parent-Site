@@ -9,6 +9,7 @@
 // Owner-confirmed 2026-11-28: a client who cancels can buy their website for a one-time fee (amount not published,
 // say "ask us"); the CRM, backend and automations stay with TableTurnerr. Never state the fee amount.
 // TableTurnerr prices are never typed here: {{PRICE:<key>}} tokens are filled from app/lib/pricing.ts.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-11-27";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 const CHK = "checked November 2026";
@@ -48,6 +49,12 @@ const G_LSA = (t = "Google's Local Services Ads help") => A("https://support.goo
 const G_REVIEWS = (t = "Google's review policy") => A("https://support.google.com/business/answer/3474122?hl=en", t);
 const G_REPLY = (t = "Google's review reply help") => A("https://support.google.com/business/answer/3474050?hl=en", t);
 const ICANN_LOOKUP = (t = "ICANN Lookup") => A("https://lookup.icann.org/", t);
+// home-service-marketing-companies-compared, 2026-12-05 upgrade (Search Console: 19 impressions, avg position 20.8): title
+// matched to "home service marketing companies compared"; added agency vs lead vendor vs in-house, fit by revenue (our
+// read, labeled), time to results (Google's "Do you need an SEO?" page, read 2026-12-05), what a monthly report should
+// show, and FAQs. Blue Corona/RYNO merger per Hook Agency's agency roundup (read 2026-12-05), attributed.
+const G_NEED_SEO = (t = "Google's own guide to hiring an SEO") => A("https://developers.google.com/search/docs/fundamentals/do-i-need-seo", t);
+const HOOK_LIST = (t = "Hook Agency's agency roundup") => A("https://hookagency.com/blog/home-services-marketing-agencies/", t);
 const ICANN_BLOG = (t = "ICANN's guide for domain owners") => A("https://www.icann.org/en/blogs/details/do-you-have-a-domain-name-heres-what-you-need-to-know-19-12-2017-en", t);
 const FCC_PORT = (t = "the FCC's porting guide") => A("https://www.fcc.gov/consumers/guides/porting-keeping-your-phone-number-when-you-change-providers", t);
 
@@ -134,11 +141,11 @@ export const guides19 = [
   {
     slug: "home-service-marketing-companies-compared",
     path: "/guides/home-service-marketing-companies-compared",
-    title: "Home Services Marketing Agencies Compared: 9 Prices & Contracts",
-    description: "Scorpion, Hibu, Thryv, Footbridge, Hook, WebFX, Blue Corona and others compared on published price, contract length, auto-renewal and public complaints.",
-    h1: "Home services marketing agencies: prices and contracts compared",
+    title: "Home Service Marketing Companies Compared: 2026 Prices",
+    description: "Scorpion, Hibu, Thryv, Footbridge, Hook, WebFX, Blue Corona and more compared on published price, contract, auto-renewal, ownership and public complaints.",
+    h1: "Home service marketing companies compared: prices, contracts and who fits",
     lede: "A home services marketing agency gets a trade business more calls from Google (its Business Profile, reviews, SEO and ads) and a website that turns visits into calls. Of the agencies that publish prices, we found plans from $99 to $10,000 a month, and contracts that range from month to month to 12-month terms that renew on their own. Below: nine options side by side, with only the prices and terms each company publishes and the complaint themes on public review sites (checked November 2026). No winner crowned.",
-    eyebrow: "Choosing a marketing company", readMinutes: 8, article: { date: DATE },
+    eyebrow: "Choosing a marketing company", readMinutes: 11, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Not sure which way to go? Ask us straight.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> most home-service marketing companies don't publish prices. Of those that do, we found $249 a month (Footbridge Media), $99 to $399 (Thryv's plans), $3,500 to $10,000 (Blue Corona) and $3,750 for local SEO plus AEO (Hook Agency), checked November 2026. Contract terms differ more than prices: from month to month to 12-month starts and automatic renewals. Read the term, renewal and ownership lines before you look at anything else.</p></div>
@@ -185,6 +192,44 @@ export const guides19 = [
 <li><strong>A freelancer:</strong> owners who know what they need and will check the work.</li>
 <li><strong>TableTurnerr:</strong> owners who want reviews, Google profile, AI answering and marketing in fixed packages, with Jobber as an official integration and other software through Zapier or Make. Not a fit if you want one service on its own.</li>
 </ul>
+<h2>Agency, lead vendor or in-house?</h2>
+<p>Before comparing agencies, check that an agency is the right kind of help. There are three ways to pay for new customers:</p>
+<table>
+<thead><tr><th></th><th>Marketing company</th><th>Lead vendor (Angi, Thumbtack and similar)</th><th>In-house marketer</th></tr></thead>
+<tbody>
+<tr><td>How you pay</td><td>A monthly fee, plus ad spend if they run ads</td><td>Per lead or per booked job</td><td>A salary, plus tools and ad spend</td></tr>
+<tr><td>What you own afterward</td><td>Your website, Google profile, reviews and ad accounts, if the contract says so</td><td>Nothing: the leads stop when you stop paying</td><td>Everything, as long as accounts are in the company's name</td></tr>
+<tr><td>Speed</td><td>Ads in weeks; SEO and reviews in months</td><td>Leads this week</td><td>Months to hire and ramp up</td></tr>
+<tr><td>Fits</td><td>Owners who want a steady flow of their own calls</td><td>Filling a gap fast, or testing a new service or town</td><td>Larger companies with enough work for a full-time person</td></tr>
+</tbody>
+</table>
+<p>Many owners use a mix: a lead vendor to fill slow weeks while their own Google profile, reviews and website take over. More on lead prices in <a href="/guides/why-angi-thumbtack-leads-only-want-cheap-prices">why Angi and Thumbtack leads only want cheap prices</a>.</p>
+
+<h2>Which type of company fits your size</h2>
+<p>Our read, based on the published prices above, not a rule:</p>
+<table>
+<thead><tr><th>Your business</th><th>What usually makes sense</th></tr></thead>
+<tbody>
+<tr><td>Owner-operator, under about $500K a year</td><td>A low-cost package or DIY: Google Business Profile, a review request after every job, a simple website that gets calls. Agencies at $3,000 a month and up rarely pay back at this size.</td></tr>
+<tr><td>Growing shop, about $500K to $2M</td><td>A package that covers reviews, profile, call answering and follow-up, plus ads in season. Month-to-month terms keep you in control.</td></tr>
+<tr><td>Established company, $2M to $5M and up</td><td>A full-service agency or a marketing team: SEO across towns, ads on several channels and detailed reporting. Longer terms can be fine here if the deliverables are written down.</td></tr>
+<tr><td>Multi-location or franchise</td><td>Large agencies with their own platforms, or an in-house team.</td></tr>
+</tbody>
+</table>
+
+<h2>How long until you see results?</h2>
+<p>It depends on what you buy. Ads can bring calls in the first weeks, because you pay for the top spots. SEO and Google Maps work take longer: ${G_NEED_SEO()} says that in most cases it takes four months to a year to make the improvements and start seeing the benefit. Review growth sits in between: a request to every past customer can add reviews within weeks. Be wary of any company that promises page-one rankings in 30 days, and of a 12-month contract sold as the only way to "give SEO time".</p>
+
+<h2>What a good monthly report shows</h2>
+<ul>
+<li><strong>Calls and form fills</strong>, with how many became booked jobs.</li>
+<li><strong>Where they came from:</strong> Google Business Profile, website, ads, Local Services Ads.</li>
+<li><strong>Cost per booked job</strong> for anything paid, so you can compare channels.</li>
+<li><strong>Reviews:</strong> new this month, average rating and how fast they were answered.</li>
+<li><strong>What was done:</strong> pages added, posts, fixes, ad changes, in plain words.</li>
+</ul>
+<p>Rankings, impressions and "visibility scores" are fine as extras. If they're the whole report, ask for the list above.</p>
+
 <h2>How to compare two quotes fairly</h2>
 <p>A $249 plan and a $3,750 plan aren't the same product, so line them up on the work, not the price.</p>
 <ul>
@@ -206,6 +251,11 @@ export const guides19 = [
 <h2>How we built this</h2>
 <p>We read each company's pricing, FAQ and terms pages and their BBB and Trustpilot pages in November 2026. Scorpion's and Hibu's websites blocked our reader, so their rows use only Scorpion's FAQ text and Hibu's own written reply on BBB, and show "Not published" for price. We didn't hire any company here. Prices and terms change; confirm them in writing.</p>`,
     faq: [
+      ["How much does a home services marketing company cost?", "Of the companies that publish prices, we found $99 to $399 a month for software-led plans, about $249 for a basic website and marketing program, and $2,900 to $10,000 a month for full-service agencies, checked November 2026. Ad spend is usually on top."],
+      ["How long does it take a marketing company to get results?", "Ads can bring calls within weeks. SEO and Google Maps take longer: Google's own guide to hiring an SEO says it usually takes four months to a year. Reviews can grow within weeks if every customer is asked."],
+      ["Should I hire an agency or buy leads?", "Leads are faster but you own nothing when you stop paying. An agency builds your own Google profile, reviews and website, which keep working. Many owners use leads to fill gaps while their own channels grow."],
+      ["Should I own my website if an agency builds it?", "Yes, ideally. Ask in writing who owns the domain, the website files, your Google Business Profile and your ad accounts, and what happens to each if you leave."],
+      ["What happened to Blue Corona?", `According to ${HOOK_LIST()}, Blue Corona merged with RYNO Strategic Solutions on October 1, 2024. Blue Corona's own site still listed its packages when we checked in November 2026.`],
       ["Which home service marketing company is best?", "There isn't one best for everyone. The right pick depends on your budget, how long a contract you'll accept and who owns your website and accounts. Compare those three before anything else."],
       ["Does Scorpion require a contract?", "Scorpion's FAQ says it typically requires a 12-month contract for its marketing technology and SEO, while Google Ads, LSA and Meta ads are typically month to month. Check your own agreement for the exact terms."],
       ["How much does Thryv cost?", "Thryv's pricing page listed plans at $99 and $399 a month in November 2026, with custom pricing above that. Its terms say plans renew automatically unless you cancel at least 30 days before the next period."],
@@ -395,3 +445,6 @@ export const guides19 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guides19);

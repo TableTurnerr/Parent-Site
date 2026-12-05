@@ -17,6 +17,7 @@
 // 4.5, customer service 4.6, "last updated November 27th, 2026"); Trustpilot fieldpulse.com (3 reviews, 2.8); Zapier's
 // FieldPulse app page. G2 and Software Advice blocked automated reads, so no ratings from them are quoted.
 // TableTurnerr prices only via {{PRICE:<key>}} tokens. FieldTask claims limited to OWNER-FACTS.md and fieldtask.io/features.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-12-01";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -156,3 +157,6 @@ export const guidesSw10 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesSw10);

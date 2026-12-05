@@ -10,6 +10,8 @@
 // 3. painting-contractor-seo: "painting contractor seo pricing" 7, "seo house painter" 1, "painting contractor
 //    marketing agency pricing" 8, "painting contractors marketing services" 9, "painter marketing services" 6,
 //    "professional services for painters" 3. Intent: pricing and what a painter should buy.
+//    2026-12-05 upgrade (avg position 32.3 from Search Console): map-pack section with WebFX's 488/500 local pack
+//    stat (read 2026-12-05), storm-season keyword calendar, certified/insured trust signals, how-long table, 3 FAQs.
 // 4. construction-company-seo-cost: "seo construction rates" 9, "seo rates construction" 6, "seo price construction
 //    company" 3, "how much does seo cost for a construction company" 2, "how much does seo cost for contractors" 3,
 //    "how much does seo cost for tradesmen" 2, "concrete contractor seo pricing" 3, "remodeling ppc pricing" 3.
@@ -34,6 +36,10 @@ const PHONE = `<a href="tel:+13323331008">(332) 333-1008</a>`;
 
 // SEO pricing sources (read 2026-11-30)
 const AHREFS = (t = "Ahrefs' survey of 439 SEO providers") => A("https://ahrefs.com/blog/seo-pricing/", t);
+// construction-company-seo-cost, 2026-12-05 upgrade (avg position 23.7): HomeShowOff (updated 2026-11-10) and HawkSEM
+// (2025-09-03) price ranges read 2026-12-05 by type of company; agency figures, so attributed and linked.
+const HOMESHOWOFF = (t = "HomeShowOff's contractor SEO pricing guide") => A("https://homeshowoff.com/how-much-does-seo-cost", t);
+const HAWKSEM = (t = "HawkSEM's construction SEO guide") => A("https://hawksem.com/blog/seo-for-construction/", t);
 const WEBFX_COST = (t = "WebFX's SEO pricing guide") => A("https://www.webfx.com/seo/pricing/how-much-does-seo-cost/", t);
 const WEBFX_PLANS = (t = "WebFX's SEO pricing page") => A("https://www.webfx.com/SEO-Pricing.html", t);
 const HOOK = (t = "Hook Agency's 2026 cost guide") => A("https://hookagency.com/blog/digital-marketing-costs-for-home-service-businesses-in-2026/", t);
@@ -70,6 +76,7 @@ const FTC_HIRE = (t = "the FTC's advice on hiring a contractor") => A("https://c
 const TREX_HIRE = (t = "Trex's guide to hiring a deck builder") => A("https://www.trex.com/build-your-deck/hiring-contractors", t);
 const TREX_FIND = (t = "Trex's Find a Builder tool") => A("https://trex.com/find-a-builder", t);
 const ISA_FIND = (t = "ISA's Find an Arborist directory") => A("https://www.treesaregood.org/Find-an-Arborist", t);
+const WEBFX_TREE = (t = "WebFX's tree care SEO guide") => A("https://www.webfx.com/blog/home-services/tree-care-services-seo-guide/", t);
 
 // Market price table shared by the SEO-agency guides (figures as published by each source, read 2026-11-30)
 const MARKET_ROWS = `
@@ -83,11 +90,11 @@ export const guidesGsc4 = [
   {
     slug: "tree-service-seo",
     path: "/guides/tree-service-seo",
-    title: "Tree Service SEO: What a Good SEO Company Does and Costs",
-    description: "What a tree service SEO company should do: storm and removal pages, town pages, photos and reviews. Real agency prices, red flags and DIY steps.",
-    h1: "Tree service SEO: what a good SEO company does, and what it costs",
-    lede: "A tree service SEO company should get you into the Google Maps results for tree removal, trimming and emergency storm work in the towns you serve, and make sure those searches turn into answered calls. Home-service SEO usually runs $1,000 to $3,500 a month at an agency, per Hook Agency's 2026 guide. Here's the work that matters, what prices look like, the red flags, and what you can do yourself.",
-    eyebrow: "Tree service marketing", readMinutes: 9, article: { date: DATE },
+    title: "Tree Service SEO: Rank in the Map Pack, Plus Agency Costs",
+    description: "Tree service SEO step by step: the map pack, storm-season keywords, removal and town pages, trust signals and reviews, what agencies charge and red flags.",
+    h1: "Tree service SEO: how to rank in the map pack, and what an SEO company should cost",
+    lede: "Tree service SEO means getting into the Google Maps results (the map pack) for tree removal, trimming and emergency storm work in the towns you serve, then making sure those searches turn into answered calls. The work is a strong Google Business Profile, a page for each service, honest town pages, real photos, proof you're certified and insured, and a steady flow of reviews. Home-service SEO usually runs $1,000 to $3,500 a month at an agency, per Hook Agency's 2026 guide. Here's how each piece works, a storm-season keyword calendar, what prices look like, the red flags and what you can do yourself.",
+    eyebrow: "Tree service marketing", readMinutes: 12, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "See how you rank for tree removal in your area",
     content: `
 <div class="callout"><p><strong>Short version:</strong> good tree service SEO is your Google Business Profile, a page for each main service (removal, crane work, trimming, stump grinding, emergency storm work), honest pages for the towns you really work in, lots of real photos, and a steady flow of Google reviews. Agency prices for this kind of work commonly run $1,000 to $3,500 a month. Avoid anyone who promises #1 rankings, stuffs your business name or wants a year-long contract with no way out.</p></div>
@@ -107,6 +114,16 @@ export const guidesGsc4 = [
 </table>
 <p>Our <a href="/marketing/tree-service">tree service marketing page</a> has the checklist of what an agency should cover. This guide goes into the parts tree companies most often get wrong, then prices.</p>
 
+<h2>The map pack is where tree jobs are won</h2>
+<p>The map pack is the box of three businesses with a map that sits above the plain links. For local service searches it's almost always there: in ${WEBFX_TREE()} (read December 5, 2026), WebFX says the local pack showed up in 488 of 500 home-services searches it checked, about 98%. If you're not in those three spots for "tree removal" in your town, most callers never scroll far enough to find you.</p>
+<p>Three things move you into it, in this order:</p>
+<ol>
+<li><strong>Relevance:</strong> "Tree service" as your primary category, each service listed on your profile, and a website page for each one, so Google knows you do crane removals and stump grinding, not just "tree work".</li>
+<li><strong>Prominence:</strong> more real reviews than the companies around you, recent ones, with replies, plus mentions on local sites (your chamber, local news after a storm, suppliers you work with).</li>
+<li><strong>Distance:</strong> you can't change where the searcher is. You can set your service areas honestly and build town pages where you really work, which helps you show for searches that name a town.</li>
+</ol>
+<p>Check where you stand by searching "tree removal [town]" on your phone in each town you serve. Our <a href="/free-google-maps-audit">free Google Maps audit</a> does it across a grid of points and shows who beats you and why.</p>
+
 <h2>Why emergency and storm searches need their own plan</h2>
 <p>Tree work is the one home-service trade where demand can jump overnight. After a windstorm, everyone with a limb on the roof searches at once, and the companies that show up and answer get booked for weeks. You can't build a page the morning after a storm and expect it to rank that day. Get ready before:</p>
 <ul>
@@ -116,6 +133,31 @@ export const guidesGsc4 = [
 <li><strong>A plan for the phone.</strong> When 30 people call in a morning, most go to voicemail. <a href="/services/missed-call-text-back">Missed-call text-back</a> replies to every one in seconds so they wait for you instead of calling the next company.</li>
 <li><strong>A Google profile post ready to go.</strong> "Storm cleanup crews available in [area] this week" with a photo from a real job, posted as soon as you can take work.</li>
 </ul>
+
+<h2>A storm-season keyword calendar for tree companies</h2>
+<p>Tree searches move with the weather and the season. Have the page ready before the searches start, because a new page takes weeks to rank.</p>
+<table>
+<thead><tr><th>When</th><th>What people search</th><th>What to have live</th></tr></thead>
+<tbody>
+<tr><td>Late winter</td><td>tree pruning, dormant pruning, tree trimming cost</td><td>A trimming page that explains why winter pruning is good for many trees, and a Google post offering winter slots</td></tr>
+<tr><td>Spring</td><td>tree removal near me, dead tree removal, stump grinding</td><td>Removal and stump grinding pages with this year's job photos</td></tr>
+<tr><td>Summer storm season</td><td>emergency tree removal, tree fell on house, storm damage tree removal</td><td>Your all-year emergency page, accurate hours, and a phone that gets answered</td></tr>
+<tr><td>Fall</td><td>tree trimming before winter, hazard tree removal, branches over roof</td><td>A hazard-tree page and a "before the winter storms" Google post</td></tr>
+<tr><td>Winter storms and ice</td><td>ice damage tree removal, fallen tree removal, 24 hour tree service</td><td>The same emergency page, updated with winter examples, and storm crews posted on your profile</td></tr>
+</tbody>
+</table>
+<p>Hurricane, wildfire and ice-storm areas shift this calendar, so swap in your own local season. The rule doesn't change: the page goes up before the demand, and the photos go up the week of the job.</p>
+
+<h2>Trust signals: show you're certified and insured</h2>
+<p>A homeowner hiring someone to drop a tree near their house wants to know two things before price: will they do it safely, and who pays if it goes wrong. Put the answers on your service pages and your Google profile, not buried on an About page:</p>
+<ul>
+<li><strong>ISA Certified Arborists by name,</strong> with their certification. Homeowners can look them up in ${ISA_FIND()}.</li>
+<li><strong>Proof of liability insurance and workers' comp,</strong> with a line saying you'll send the certificate on request. Many homeowners and every property manager will ask.</li>
+<li><strong>Your state license,</strong> if your state or city requires one for tree work.</li>
+<li><strong>Equipment you own:</strong> crane, bucket truck, stump grinder. It explains why you can take jobs others can't.</li>
+<li><strong>Real reviews that mention the scary part:</strong> "they took down the oak next to our roof and didn't touch a shingle."</li>
+</ul>
+<p>These also help you rank in a quieter way: they make your pages more useful than a competitor's, and they give reviewers specific things to mention.</p>
 
 <h2>Removal, crane work and trimming: why each needs its own page</h2>
 <p>A homeowner with a 70-foot oak leaning toward the house and a homeowner who wants the maples shaped are different buyers. One cares about safety, equipment and insurance. The other cares about tree health, price and a tidy yard. One page called "Services" can't speak to both, and Google can't tell which job you want.</p>
@@ -150,6 +192,19 @@ export const guidesGsc4 = [
 </table>
 <p>For a tree company in one metro or a handful of towns, that's the realistic range: a few hundred dollars a month buys basic profile upkeep, while $1,000 to $3,500 a month should buy profile management, new pages, reviews and reporting. Prices rise with competition and the number of towns. For the general picture, see <a href="/guides/contractor-seo-cost">how much SEO costs for contractors</a>.</p>
 
+<h2>How long does tree service SEO take?</h2>
+<table>
+<thead><tr><th>Work</th><th>When you usually see it</th></tr></thead>
+<tbody>
+<tr><td>Fixing your Google profile (category, services, hours, photos)</td><td>Weeks</td></tr>
+<tr><td>Answering or texting back every call</td><td>Right away: you stop losing callers you already have</td></tr>
+<tr><td>New service pages ranking</td><td>A few months</td></tr>
+<tr><td>Town pages and wider map-pack reach</td><td>Several months, depending on competition</td></tr>
+<tr><td>Reviews</td><td>They add up for as long as you keep asking</td></tr>
+</tbody>
+</table>
+<p>That's why the storm calendar above matters: work you start in spring is what ranks in the summer storm season.</p>
+
 <h2>Red flags when you hire a tree service SEO company</h2>
 <ul>
 <li><strong>"Guaranteed #1 on Google."</strong> Nobody controls Google's rankings, and distance from the searcher alone changes who shows first.</li>
@@ -182,6 +237,9 @@ export const guidesGsc4 = [
       ["How do I show up for emergency tree removal after a storm?", "Have an emergency page live all year, keep your hours accurate, post on your Google profile as soon as you can take storm work, and make sure every call gets answered or texted back. A page built the morning after a storm won't rank in time."],
       ["How many towns can I add to my Google Business Profile?", "Google allows up to 20 service areas, set by city or ZIP code, and says the overall area shouldn't be more than about 2 hours' drive from your base. A radius isn't allowed."],
       ["How long does tree service SEO take to work?", "Fixing your profile, photos and missed calls can help within weeks. New pages and town rankings usually take a few months, and reviews keep compounding as long as you keep asking."],
+      ["How do I get my tree business in the Google map pack?", "Set \"Tree service\" as your primary category, list every service on your Google Business Profile, build a website page for each one, add real job photos every week, and get more recent Google reviews than the companies around you. You can't control distance, so set honest service areas and build town pages where you really work."],
+      ["What keywords should a tree service target?", "Start with the jobs you want most: tree removal, emergency tree removal, crane tree removal, tree trimming, stump grinding and arborist, each with \"near me\" and your towns. Add cost searches like \"tree removal cost\" with a page that explains what changes the price, and storm searches before storm season."],
+      ["Is Google Local Services Ads worth it for tree companies?", "Often, yes. Google lists tree services as a Local Services Ads category, so you pay per lead and show above the map pack. It works best alongside SEO, because the same reviews and profile help both. See our guide to Local Services Ads for contractors."],
     ],
   },
 
@@ -410,11 +468,11 @@ export const guidesGsc4 = [
   {
     slug: "construction-company-seo-cost",
     path: "/guides/construction-company-seo-cost",
-    title: "How Much Does SEO Cost for a Construction Company?",
-    description: "SEO rates for construction companies, remodelers and concrete contractors: retainer, project and hourly prices, what each tier buys, plus remodeling PPC.",
-    h1: "How much does SEO cost for a construction company?",
+    title: "Construction Company SEO Cost: 2026 Rates and Pricing Models",
+    description: "SEO rates for construction companies, usually $1,000 to $5,000 a month: prices by type of builder, retainer vs project vs hourly, payback math and red flags.",
+    h1: "How much does SEO cost for a construction company? 2026 rates",
     lede: "SEO for a construction company usually costs $1,000 to $5,000 a month on retainer, $75 to $200 an hour, or $500 to $5,000 for a one-off project, based on agency guides and a survey of SEO providers. Where you land depends on how many towns and project types you target and how competitive your market is. Here are the rates, the pricing models and what each budget should buy.",
-    eyebrow: "Construction SEO", readMinutes: 9, article: { date: DATE },
+    eyebrow: "Construction SEO", readMinutes: 11, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want a straight answer on what your construction company needs?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> monthly retainers are the norm, commonly $1,000 to $5,000 a month (WebFX, October 2026). Hourly SEO help usually costs $75 to $200 an hour, and one-off projects $500 to $5,000. In the US and Canada, 79.1% of SEO providers charge at least $1,001 a month (Ahrefs survey). General contractors, remodelers and concrete companies need fewer, deeper pages than service trades: project pages, cost guides and reviews from every client.</p></div>
@@ -432,6 +490,36 @@ export const guidesGsc4 = [
 </tbody>
 </table>
 <p>The same answer holds for "how much does SEO cost for tradesmen": the price is driven by competition, the number of towns and services, and how much custom work is done each month, more than by the trade itself.</p>
+
+<h2>Construction SEO cost by type of company</h2>
+<p>Agencies that publish ranges by trade put construction businesses here (agency figures, read December 5, 2026):</p>
+<table>
+<thead><tr><th>Type of company</th><th>Monthly range quoted</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Custom home builders</td><td>$2,000 to $5,000</td><td>${HOMESHOWOFF()} (updated Nov 10, 2026)</td></tr>
+<tr><td>Remodelers</td><td>$1,500 to $3,500</td><td>${HOMESHOWOFF("HomeShowOff")}</td></tr>
+<tr><td>Roofing contractors</td><td>$1,500 to $4,000</td><td>${HOMESHOWOFF("HomeShowOff")}</td></tr>
+<tr><td>Single-trade, local (one service, one area)</td><td>$1,500 to $2,500</td><td>${HOMESHOWOFF("HomeShowOff")}</td></tr>
+<tr><td>Multi-service, metro-wide</td><td>$2,500 to $4,000</td><td>${HOMESHOWOFF("HomeShowOff")}</td></tr>
+<tr><td>Multi-location or commercial general contractor</td><td>$4,000 to $5,000 and up</td><td>${HOMESHOWOFF("HomeShowOff")}</td></tr>
+<tr><td>Local SEO only (profile, citations, reviews)</td><td>$500 to $1,000</td><td>${HAWKSEM()} (Sept 2025)</td></tr>
+<tr><td>One-off SEO audit</td><td>$1,500 to $3,500 once</td><td>${HOMESHOWOFF("HomeShowOff")}</td></tr>
+</tbody>
+</table>
+<p>Both are agencies that sell SEO, so read these as the asking prices of the market, not a neutral survey. They line up with the broader figures above: most small and mid-sized construction companies are quoted somewhere between $1,500 and $5,000 a month.</p>
+
+<h2>Residential vs commercial general contractors</h2>
+<p>The same "general contractor" label hides two very different SEO jobs, and the price follows the job:</p>
+<table>
+<thead><tr><th></th><th>Residential GC or remodeler</th><th>Commercial GC</th></tr></thead>
+<tbody>
+<tr><td>Who searches</td><td>Homeowners, on their phone, often months before the project</td><td>Owners, developers and facility managers, often on a desktop, often via a bid list</td></tr>
+<tr><td>What ranks</td><td>Google Business Profile, reviews, project pages, cost guides for your area</td><td>Project portfolio pages by sector, capability pages, safety and bonding information</td></tr>
+<tr><td>Reviews</td><td>Decide who gets the call</td><td>Matter less than references and past projects</td></tr>
+<tr><td>Where the money goes</td><td>Local SEO, content and reviews in the $1,000 to $3,500 range</td><td>Fewer, deeper pages and outreach; often the higher tiers</td></tr>
+</tbody>
+</table>
+<p>If a quote doesn't say which buyer it's built for, ask. A residential plan sold to a commercial GC, or the other way around, spends your money on the wrong pages.</p>
 
 <h2>Monthly retainer, project or hourly: which pricing model fits?</h2>
 <table>
@@ -481,6 +569,21 @@ export const guidesGsc4 = [
 <h2>Is the price worth it? Do the math</h2>
 <p>Take your average gross profit per job. If a bathroom remodel leaves you $8,000 and SEO costs $2,000 a month, one extra job every four months pays for it. A driveway that leaves $2,500 needs more jobs to cover the same fee. Plug your own numbers into the <a href="/tools/marketing-roi-calculator">marketing ROI calculator</a>, and judge any agency on booked jobs, not traffic. For the bigger budget picture, see <a href="/guides/home-service-marketing-agency-cost">what a home-service marketing agency costs</a>.</p>
 
+<h2>How long until construction SEO pays off?</h2>
+<p>${HOMESHOWOFF("HomeShowOff")} tells contractors to expect returns in 6 to 12 months. Google's own ${A("https://developers.google.com/search/docs/fundamentals/do-i-need-seo", "guide to hiring an SEO")} says that in most cases it takes four months to a year to make the improvements and start seeing the benefit. So the honest way to judge a fee is how many extra jobs you need, over a year, to cover it:</p>
+<table>
+<thead><tr><th>Monthly SEO fee</th><th>Yearly cost</th><th>Jobs to break even at $3,000 profit each</th><th>At $10,000 profit each</th></tr></thead>
+<tbody>
+<tr><td>$1,000</td><td>$12,000</td><td>4</td><td>1.2</td></tr>
+<tr><td>$2,500</td><td>$30,000</td><td>10</td><td>3</td></tr>
+<tr><td>$5,000</td><td>$60,000</td><td>20</td><td>6</td></tr>
+</tbody>
+</table>
+<p>For a remodeler or custom builder with big jobs, a few extra projects a year covers even the upper tier. For a concrete or handyman-style business with small tickets, the lower tiers and a strong review system usually make more sense.</p>
+
+<h2>Why is some SEO only $300 a month?</h2>
+<p>${HOMESHOWOFF("HomeShowOff")} puts cheap, automated SEO at $300 to $500 a month. At that price there's no time for anyone to write project pages, manage your Google profile or build local links. What you usually get is a report, some automated listings and a few generic blog posts. It isn't always a scam, but it rarely moves a construction company. If the budget is tight, spend it on your Google Business Profile and on asking every client for a review, which you can do yourself for free.</p>
+
 <h2>Red flags</h2>
 <ul>
 <li>Guaranteed rankings, or rankings for phrases nobody searches</li>
@@ -506,7 +609,9 @@ export const guidesGsc4 = [
 <p>TableTurnerr is a small, owner-run marketing company for home-service businesses, and our prices are published: {{PRICE:plans}}. Our local SEO is {{PRICE:seo}}. Google Ads and Local Services Ads are {{PRICE:ads}}. Need something different? Call us at ${PHONE} for custom pricing. See our <a href="/services/local-seo">local SEO service</a> and <a href="/pricing">pricing</a>, or start with a <a href="/free-google-maps-audit">free Google Maps audit</a>.</p>
 `,
     faq: [
-      ["How much does SEO cost for a construction company?", "Most retainers run $1,000 to $5,000 a month, per WebFX's October 2026 guide. Hourly help usually costs $75 to $200 an hour and one-off projects $500 to $5,000. In Ahrefs' survey, 79.1% of US and Canadian SEO providers charge at least $1,001 a month."],
+      ["How much does SEO cost for a construction company?", "Most retainers run $1,000 to $5,000 a month, and most small and mid-sized construction companies are quoted $1,500 to $5,000 in 2026. Agency guides put remodelers at about $1,500 to $3,500, custom builders at $2,000 to $5,000, and multi-location or commercial GCs at $4,000 and up."],
+      ["How long does SEO take for a construction company?", "Plan on months, not weeks. Google's guide to hiring an SEO says it usually takes four months to a year to make improvements and see the benefit, and agency guides for contractors say 6 to 12 months."],
+      ["Why do some SEO companies charge only $300 a month?", "At that price there's little or no human work: usually automated listings, a report and a few generic posts. It rarely moves a construction company. A strong Google profile and a review from every client often do more for free."],
       ["What are typical SEO rates for construction companies?", "Monthly retainer: $1,000 to $5,000. Hourly: $75 to $200. Per project: $500 to $5,000, with $2,501 to $5,000 the most common project fee in Ahrefs' survey. Price rises with competition and the number of towns and services."],
       ["How much does SEO cost for contractors and tradesmen?", "About the same ranges. Hook Agency's 2026 guide puts home-service SEO at $1,000 to $3,500 a month. The trade matters less than how competitive your market is and how much work is done each month."],
       ["What does concrete contractor SEO cost?", "No published price list exists for concrete alone, so expect general local SEO rates. A one-metro concrete company usually needs a strong Google profile, a page per project type, photos and reviews from every homeowner job, which fits the lower-middle of the market range."],

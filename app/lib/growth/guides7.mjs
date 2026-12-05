@@ -11,12 +11,20 @@
 // answering services charge 5, ... per call 4, rates 3, pricing comparison 3, average cost 3. Added a glance table, the
 // average math, per call vs per minute at 100/200/400 calls and a named-vendor comparison. PATLive's per-plan extra-minute
 // rates were re-read on patlive.com/pricing on 2026-12-03; other vendor prices are the dated figures already in this file.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-11-25";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 const ROSIE = (t = "Rosie") => A("https://heyrosie.com/pricing", t);
 const GOODCALL = (t = "Goodcall") => A("https://www.goodcall.com/pricing.md", t);
 const SMITH = (t = "Smith.ai") => A("https://smith.ai/pricing", t);
 const RUBY = (t = "Ruby") => A("https://www.ruby.com/pricing/", t);
+// best-ai-receptionist-for-contractors, 2026-12-05 upgrade (Search Console: 21 impressions, avg position 27.0): prices
+// re-read on Rosie, Goodcall, Smith.ai (staffed and AI Receptionist), Ruby, Sameday and Jobber pricing pages on
+// 2026-12-05; Avoca publishes none. Added Smith.ai AI, Sameday and Avoca, a cost-at-100-calls table (stated assumptions),
+// a trade fit table, Invoca's 2026 benchmark and FAQs.
+const SMITH_AI = (t = "Smith.ai AI Receptionist") => A("https://smith.ai/pricing/ai-receptionist", t);
+const SAMEDAY = (t = "Sameday") => A("https://sameday.ai/pricing", t);
+const INVOCA = (t = "Invoca's 2026 home services benchmark report") => A("https://invoca.com/reports/the-invoca-home-services-lead-conversion-benchmarks-report-2026", t);
 const JOBBER = (t = "Jobber") => A("https://www.getjobber.com/pricing/", t);
 const PATLIVE = (t = "PATLive") => A("https://www.patlive.com/pricing/", t);
 const TWILIO = (t = "Twilio's US SMS pricing page") => A("https://www.twilio.com/en-us/sms/pricing/us", t);
@@ -187,54 +195,105 @@ export const guides7 = [
   {
     slug: "best-ai-receptionist-for-contractors",
     path: "/guides/best-ai-receptionist-for-contractors",
-    title: "Best AI Receptionist for Contractors: 6 Compared (2026)",
-    description: "Rosie, Goodcall, Smith.ai, Ruby, Jobber Receptionist and TableTurnerr compared for contractors: price, minutes, booking, human backup and Jobber support.",
-    h1: "Best AI receptionist for contractors: six options compared",
-    lede: "Six ways to get your phone answered, from a $49 self-serve tool to a staffed service. We read each pricing page on November 25, 2026 and put the facts side by side. We sell one of them, so we've marked where that matters.",
-    eyebrow: "AI answering compared", readMinutes: 6, article: { date: DATE },
+    title: "Best AI Receptionist for Contractors: 8 Compared (2026)",
+    description: "Rosie, Goodcall, Smith.ai, Ruby, Sameday, Avoca, Jobber Receptionist and TableTurnerr compared for contractors: Dec 2026 prices, cost at 100 calls, booking.",
+    h1: "Best AI receptionist for contractors: eight options compared",
+    lede: "The best AI receptionist for a contractor depends on three things: whether you run Jobber or other job software, whether you'll set it up yourself, and how many calls you get. Below are eight options from a $49 self-serve app to a staffed service, with the prices each vendor published on December 5, 2026, what they'd cost at 100 calls a month, and which fits which trade. We sell one of them, so we've marked where that matters.",
+    eyebrow: "AI answering compared", readMinutes: 10, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Call our demo, then decide.",
     content: `
-<div class="callout"><p><strong>Short version:</strong> for the lowest price and doing it yourself, look at Rosie or Goodcall. If you run on Jobber and want bookings in your Jobber calendar, try Jobber's Receptionist. If you want people on the line, Smith.ai and Ruby are staffed services and cost much more. If you want it set up and run for you along with text-back and follow-up, that's what we do. <strong>Our bias:</strong> TableTurnerr is on this list, and we earn money when you pick us.</p></div>
+<div class="callout"><p><strong>Short version:</strong> for the lowest price and doing it yourself, look at Rosie, Goodcall or Smith.ai's AI Receptionist. If you run on Jobber and want bookings in your Jobber calendar, try Jobber's Receptionist. If you want people on the line, Smith.ai's staffed plans and Ruby cost much more. Bigger shops with steady call volume can look at Sameday or Avoca. If you want it set up and run for you along with text-back and follow-up, that's what we do. <strong>Our bias:</strong> TableTurnerr is on this list, and we earn money when you pick us.</p></div>
+
+<h2>Why contractors are buying AI receptionists</h2>
+<p>${INVOCA()}, built on more than 70 million calls, found that only 52% of home service callers reach a person, and that 55% of businesses don't ask the caller to book even when they answer. A contractor on a roof or under a sink can't fix the first number alone. An AI receptionist answers every call, and a good one asks for the job every time.</p>
+
 <h2>Side by side</h2>
-<p>From each vendor's own pricing page, read on November 25, 2026. "Not listed" means the pricing page didn't say, not that the feature is missing. Ask them.</p>
+<p>From each vendor's own pricing page, read on December 5, 2026. "Not listed" means the pricing page didn't say, not that the feature is missing. Ask them.</p>
 <table>
-<tr><th></th><th>Price</th><th>Minutes</th><th>Books jobs?</th><th>Human backup?</th><th>Jobber or Housecall Pro?</th></tr>
-<tr><td>${ROSIE()}</td><td>$49 to $299/mo</td><td>250 to 2,000 a month</td><td>Into your calendar from $149. The $49 plan texts a link.</td><td>Transfers to your team from $149</td><td>Not listed. Zapier connection.</td></tr>
-<tr><td>${GOODCALL()}</td><td>$79 to $299/mo</td><td>Not metered. Priced by unique callers (100 to 2,000).</td><td>Not listed. Connects to outside tools by API.</td><td>Transfers mentioned, details not listed</td><td>Not listed</td></tr>
-<tr><td>${SMITH()}</td><td>$300 to $2,100/mo</td><td>Priced per call (30 to 300)</td><td>Yes, through Calendly, Acuity and similar</td><td>Yes. Plans described as live-staffed 24/7.</td><td>Not listed. HubSpot, Salesforce, Clio, Zapier named.</td></tr>
-<tr><td>${RUBY()}</td><td>$250 to $1,725/mo</td><td>50 to 500 a month</td><td>Not listed on pricing page</td><td>Yes. It's a human service, with optional AI.</td><td>Not listed</td></tr>
+<thead><tr><th></th><th>Price</th><th>What's included</th><th>Books jobs?</th><th>Human backup?</th><th>Jobber or Housecall Pro?</th></tr></thead>
+<tbody>
+<tr><td>${ROSIE()}</td><td>$49 to $299/mo</td><td>250 to 2,000 minutes a month</td><td>Into your calendar from $149. The $49 plan texts a link.</td><td>Transfers to your team from $149</td><td>Not listed. Zapier connection.</td></tr>
+<tr><td>${GOODCALL()}</td><td>$79 to $299/mo</td><td>Not metered by minute. Priced by unique callers (100 to 2,000).</td><td>Not listed. Connects to outside tools by API.</td><td>Transfers mentioned, details not listed</td><td>Not listed</td></tr>
+<tr><td>${SMITH_AI("Smith.ai AI Receptionist")}</td><td>$50 to $150/mo</td><td>25 to 75 calls, then $3 a call on the Basic plan</td><td>Not listed on pricing page</td><td>Smith.ai sells staffed plans separately</td><td>Not listed</td></tr>
+<tr><td>${SMITH("Smith.ai staffed")}</td><td>$300 to $2,100/mo</td><td>30 to 300 calls, then $11.50 a call on Starter</td><td>Yes, through Calendly, Acuity and similar</td><td>Yes. Plans described as live-staffed 24/7.</td><td>Not listed. HubSpot, Salesforce, Clio, Zapier named.</td></tr>
+<tr><td>${RUBY()}</td><td>About $250 to $1,770/mo</td><td>50 to 500 minutes</td><td>Not listed on pricing page</td><td>Yes. It's a human service, with optional AI.</td><td>Not listed</td></tr>
+<tr><td>${SAMEDAY()}</td><td>$449 to $789/mo</td><td>500 to 1,000 minutes</td><td>Built for home service booking; ask which software</td><td>Not listed</td><td>Ask</td></tr>
+<tr><td>Avoca</td><td>Not published</td><td>Quote only</td><td>Ask</td><td>Ask</td><td>Ask</td></tr>
 <tr><td>${JOBBER("Jobber Receptionist")}</td><td>$99/mo add-on plus a Jobber plan</td><td>No limit shown</td><td>Yes, into your Jobber calendar</td><td>Not listed</td><td>Built into Jobber. Not for Housecall Pro.</td></tr>
-<tr><td>TableTurnerr (us)</td><td>{{PRICE:aiShort}}</td><td>100 included</td><td>Yes, or texts you the job details</td><td>Urgent calls forwarded to you or your on-call tech. No staffed answering.</td><td>Yes, the CRM is included</td></tr>
+<tr><td>TableTurnerr (us)</td><td>{{PRICE:aiShort}}</td><td>100 minutes, the CRM, text-back and review requests</td><td>Yes, or texts you the job details</td><td>Urgent calls forwarded to you or your on-call tech. No staffed answering.</td><td>Yes, the CRM connects to both</td></tr>
+</tbody>
 </table>
+
+<h2>What each would cost at 100 calls a month</h2>
+<p>Monthly price is only half the story: what you pay depends on how each one counts. Here's a busy small contractor, 100 calls a month from about 100 different people, averaging 3 minutes (300 minutes). Prices as published on December 5, 2026.</p>
+<table>
+<thead><tr><th>Option</th><th>Plan that covers it</th><th>About</th></tr></thead>
+<tbody>
+<tr><td>Goodcall</td><td>Starter (100 unique callers)</td><td>$79, or $129 if you get more than 100 different callers</td></tr>
+<tr><td>Rosie</td><td>Scale (1,000 minutes), the first plan that books and transfers</td><td>$149</td></tr>
+<tr><td>Smith.ai AI Receptionist</td><td>Pro (75 calls) plus 25 extra calls</td><td>$150 plus overage; ask the per-call rate on Pro</td></tr>
+<tr><td>Jobber Receptionist</td><td>Add-on plus a Jobber plan</td><td>$99 plus $29 to $199 for Jobber, if you're not already on it</td></tr>
+<tr><td>TableTurnerr</td><td>100 minutes included, extra minutes {{PRICE:minute}}</td><td>{{PRICE:aiAt300}}, CRM included</td></tr>
+<tr><td>Sameday</td><td>Launch (500 minutes)</td><td>$449</td></tr>
+<tr><td>Ruby</td><td>200-minute plan plus overage, or the 500-minute plan</td><td>About $720 plus overage, up to about $1,725</td></tr>
+<tr><td>Smith.ai staffed</td><td>Basic (90 calls) plus overage</td><td>$810 plus overage</td></tr>
+</tbody>
+</table>
+<p>Swap in your own numbers. Short calls favor per-minute plans; long calls favor Goodcall's per-caller pricing; a few big-ticket calls can justify a staffed service. Run the math with your own minutes in <a href="/guides/ai-receptionist-cost">how much an AI receptionist costs</a>.</p>
+
+<h2>Which one fits your trade</h2>
+<table>
+<thead><tr><th>Your business</th><th>Calls look like</th><th>Usually fits</th></tr></thead>
+<tbody>
+<tr><td>Plumbing, HVAC, garage doors, electrical</td><td>Urgent repairs at all hours, plus routine bookings</td><td>An AI that sorts emergencies by your rules and gets them to your on-call tech: Jobber Receptionist if you're on Jobber, Sameday or a done-for-you setup otherwise</td></tr>
+<tr><td>Roofing, tree service</td><td>Storm surges: dozens of calls in a day</td><td>Anything that takes several calls at once and books inspections; avoid one-call-at-a-time human services on storm days</td></tr>
+<tr><td>Remodeling, custom building, decks</td><td>Fewer, high-value calls with long sales cycles</td><td>An AI that qualifies (scope, timeline, budget) and books consultations, or a staffed service like Smith.ai if every caller is worth a person</td></tr>
+<tr><td>Handyman, cleaning, pressure washing</td><td>Lots of small quote calls and reschedules</td><td>A low-cost self-serve app like Rosie or Goodcall, or text-back, if you'll keep the script updated</td></tr>
+</tbody>
+</table>
+<p>Trade-specific test scripts: <a href="/guides/best-ai-answering-service-for-plumbers">plumbers</a>, <a href="/guides/best-ai-answering-service-for-hvac">HVAC</a>, <a href="/guides/best-ai-answering-service-for-electricians">electricians</a>, <a href="/guides/best-ai-answering-service-for-garage-door-companies">garage doors</a>, <a href="/guides/best-ai-answering-service-for-roofers">roofers</a>, <a href="/guides/best-ai-answering-service-for-pest-control">pest control</a> and <a href="/guides/best-ai-answering-service-for-remodelers">remodelers</a>.</p>
+
 <h2>Who each one fits</h2>
 <h3>Rosie</h3>
 <p>Good for a solo owner or small shop that wants a low price and doesn't mind setting it up. Plan on the $149 plan if you want it to book and transfer, since the $49 plan sends a booking link instead. The page didn't show the price of extra minutes.</p>
 <h3>Goodcall</h3>
 <p>Interesting if your calls run long, because you pay per caller and minutes aren't counted. Repeat callers count once. It's built for people who will connect their own tools, and the pricing page doesn't mention Jobber or Housecall Pro.</p>
-<h3>Smith.ai</h3>
-<p>For owners who want trained people available and will pay per call for it. At $7 to $11.50 a call, it suits fewer, higher-value calls such as remodels or commercial work. Its page offers AI-first, hybrid and human-first modes, but doesn't say which mode the listed prices are for.</p>
+<h3>Smith.ai AI Receptionist</h3>
+<p>Smith.ai's AI-only plans start at $50 a month for 25 calls and $150 for 75, with extra calls at $3 on the Basic plan. It's cheap to try for a low-volume business. For contractors, ask how it handles urgent calls and whether it can book into your schedule, since the pricing page didn't say.</p>
+<h3>Smith.ai staffed plans</h3>
+<p>For owners who want trained people available and will pay per call for it. At $300 for 30 calls and $11.50 for each extra, it suits fewer, higher-value calls such as remodels or commercial work.</p>
 <h3>Ruby</h3>
-<p>The most expensive per minute here, from $3.45 to $5.00. You're paying for live receptionists who sound like your front desk. Fits businesses where every caller is a big ticket and a person matters more than price.</p>
+<p>Live receptionists who sound like your front desk, priced by the minute: about $250 for 50 minutes up to about $1,725 for 500. Fits businesses where every caller is a big ticket and a person matters more than price.</p>
+<h3>Sameday</h3>
+<p>An AI built for home service companies, priced for steady volume: $449 a month for 500 minutes and $789 for 1,000. More than most one-truck shops need, and worth a look for multi-truck shops that want a home service vendor.</p>
+<h3>Avoca</h3>
+<p>An AI for home service companies that doesn't publish prices; you get a quote. Ask about contract length and setup fees before a demo.</p>
 <h3>Jobber Receptionist</h3>
-<p>The easy choice if you already run on Jobber, because it can book straight into your Jobber calendar. Owner opinions are mixed: on Jobber's community forum, ${A("https://community.getjobber.com/discussions/operations-forum/i-love-the-ai-receptionist-even-though-it-isnt-quite-what-i-really-need-yet-/7720", "one owner calls it far better than voicemail")}, while ${A("https://community.getjobber.com/discussions/operations-forum/ai-receptionist-vs-outsourced-vs-owners/7842", "another found it average")}. You need a Jobber plan, and Core was $49 a month.</p>
+<p>The easy choice if you already run on Jobber, because it can book straight into your Jobber calendar. Owner opinions are mixed: on Jobber's community forum, ${A("https://community.getjobber.com/discussions/operations-forum/i-love-the-ai-receptionist-even-though-it-isnt-quite-what-i-really-need-yet-/7720", "one owner calls it far better than voicemail")}, while ${A("https://community.getjobber.com/discussions/operations-forum/ai-receptionist-vs-outsourced-vs-owners/7842", "another found it average")}. You need a Jobber plan; Core was $29 a month billed yearly or $49 month to month.</p>
 <h3>TableTurnerr</h3>
-<p>For owners who don't want to build or babysit a phone system. Ours is {{PRICE:ai}}. We write the script, set the emergency rules and connect it to your existing number. On plans that include our CRM, leads also get follow-up, text-back and review requests, and the CRM connects to <a href="/integrations/jobber">Jobber</a> and <a href="/integrations/housecall-pro">Housecall Pro</a>. It costs more than a self-serve tool, and there's no staffed person behind it: urgent calls come to you. Call our demo line at {{DEMO}} to hear it.</p>
+<p>For owners who don't want to build or babysit a phone system. Ours is {{PRICE:ai}}. We write the script, set the emergency rules and connect it to your existing number. Leads also get missed-call text-back, follow-up and review requests, and the CRM connects to <a href="/integrations/jobber">Jobber</a> and <a href="/integrations/housecall-pro">Housecall Pro</a>. It costs more than a self-serve tool, and there's no staffed person behind it: urgent calls come to you. Call our demo line at {{DEMO}} to hear it.</p>
+
 <h2>Not on the list</h2>
-<p>Housecall Pro sells AI call answering but doesn't publish the price. ServiceTitan's AI voice agent was reported by ${A("https://www.usecarly.com/blog/servicetitan-ai-voice-agent/", "a third party")} at about $2.75 a call, for ServiceTitan customers. If you use either, ask them before adding another tool.</p>
+<p>Housecall Pro sells an AI CSR add-on but doesn't publish the price. Workiz sells Genius AI Answering separately from its plans. ServiceTitan's AI voice agent was reported by ${A("https://www.usecarly.com/blog/servicetitan-ai-voice-agent/", "a third party")} at about $2.75 a call, for ServiceTitan customers. If you use one of those, ask them before adding another tool.</p>
+
 <h2>How to test any of them</h2>
 <ol>
 <li>Call it five times: a booking, a price question, an emergency, a wrong number and an upset customer.</li>
+<li>Call from two phones at once. Both should be answered.</li>
 <li>Check where the details land. A message you have to copy by hand will get lost.</li>
 <li>Ask what an extra minute or call costs, and whether spam counts.</li>
+<li>Ask whether calls are recorded and whether the greeting says so. Some states require everyone on a call to agree.</li>
 <li>Read the transcripts every week for the first month.</li>
 </ol>
-<p>For the full price math at 100, 300 and 600 minutes, read <a href="/guides/ai-receptionist-cost">how much an AI receptionist costs</a>. To weigh it against people, see <a href="/guides/answering-service-cost">answering service costs</a>. More on our setup: <a href="/services/ai-answering-service">AI answering service</a>.</p>`,
+<p>The full checklist is in <a href="/guides/how-to-test-an-ai-answering-service-free">how to test an AI answering service for free</a>. To weigh AI against people, see <a href="/guides/answering-service-cost">answering service costs</a>. More on our setup: <a href="/services/ai-answering-service">AI answering service</a>.</p>`,
     faq: [
-      ["What is the best AI receptionist for contractors?", "It depends on what you need. Rosie and Goodcall are cheapest if you set them up yourself. Jobber Receptionist fits Jobber users. Smith.ai and Ruby add people. Done-for-you services cost more and handle setup."],
-      ["Does Jobber have an AI receptionist?", "Yes. In November 2026 Jobber listed its Receptionist as a $99 a month add-on for Core, Connect and Grow, included in Plus. It can book jobs in your Jobber calendar."],
-      ["Which AI receptionist works with Housecall Pro?", "Housecall Pro sells its own AI answering but doesn't publish the price. Rosie, Goodcall, Smith.ai and Ruby didn't list Housecall Pro on their pricing pages, so ask them directly."],
-      ["Is Smith.ai AI or human?", "Both. Its pricing page offers AI-first, hybrid and human-first modes and describes plans as live-staffed. The listed per-call prices don't say which mode they cover."],
-      ["Is Rosie good for contractors?", "It's low-cost and built for small service businesses. Direct booking and call transfers start on the $149 plan, and the pricing page didn't list Jobber or Housecall Pro."],
+      ["What is the best AI receptionist for contractors?", "It depends on what you need. Rosie, Goodcall and Smith.ai's AI Receptionist are cheapest if you set them up yourself. Jobber Receptionist fits Jobber users. Smith.ai's staffed plans and Ruby add people. Sameday and Avoca target bigger home service shops. Done-for-you services cost more and handle setup."],
+      ["How much does an AI receptionist cost for a contractor?", "In December 2026, self-serve AI receptionists started at $49 to $79 a month, Jobber's Receptionist was a $99 add-on, home service AI tools like Sameday started at $449, and staffed services ran from $250 to over $2,000. At 100 calls a month, most self-serve tools land between about $79 and $150."],
+      ["Can an AI receptionist book estimates into Jobber or ServiceTitan?", "Jobber's own Receptionist books into your Jobber calendar. ServiceTitan and Housecall Pro sell their own AI answering for their customers. Most standalone tools connect through Zapier or an API, or text you the details. Ask for a test booking that lands in your software."],
+      ["Will an AI receptionist scare off customers?", "Rarely, if it answers in your name, sounds natural and gets them booked or to you fast. Voicemail loses more callers. For customers who won't talk to an AI, missed-call text-back is a gentler option."],
+      ["Does Jobber have an AI receptionist?", "Yes. In December 2026 Jobber listed its Receptionist as a $99 a month add-on. It can book jobs in your Jobber calendar."],
+      ["Which AI receptionist works with Housecall Pro?", "Housecall Pro sells its own AI CSR but doesn't publish the price. Rosie, Goodcall, Smith.ai and Ruby didn't list Housecall Pro on their pricing pages, so ask them directly. Our CRM connects to Housecall Pro on its plan that allows integrations."],
+      ["Is Smith.ai AI or human?", "Both, sold as separate plans. Its AI Receptionist started at $50 a month for 25 calls in December 2026, and its staffed plans at $300 for 30 calls."],
     ],
   },
   {
@@ -243,19 +302,21 @@ export const guides7 = [
     title: "Answering Service Cost: How Much Per Minute, Call & Month",
     description: "Answering service cost in 2026: live plans run about $190 to $730 a month, or $1.40 to $5 a minute. Per-call rates, hidden fees, and what AI answering costs.",
     h1: "How much does an answering service cost? Prices per month, per minute and per call",
-    lede: "An answering service costs most small businesses about $190 to $730 a month for 100 to 200 minutes of calls, or $1.40 to $5 a minute, based on PATLive, Ruby and Smith.ai's own pricing pages (checked November 30, 2026). Per-call services charge about $7 to $11.50 a call, and AI answering costs a fraction of that per minute. Below: real plans re-checked on November 30, 2026, what you'd pay at your call volume, what a storm week does to the bill, and when a person is worth it.",
-    eyebrow: "Answering service costs", readMinutes: 11, article: { date: DATE, updated: "2026-12-03" },
+    lede: "An answering service costs most small businesses about $190 to $730 a month for 100 to 200 minutes of calls, or $1.40 to $5 a minute, based on PATLive, Ruby and Smith.ai's own pricing pages (checked November 30, 2026). Per-call services charge about $7 to $11.50 a call, and AI answering costs a fraction of that per minute. TableTurnerr's AI answering is {{PRICE:aiShort}}, so 200 minutes comes to {{PRICE:aiAt200}}. Below: real plans re-checked on November 30, 2026, what you'd pay at your call volume, what a storm week does to the bill, and when a person is worth it.",
+    eyebrow: "Answering service costs", readMinutes: 11, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Compare a person with our AI on one call.",
     content: `
-<div class="callout"><p><strong>Short version:</strong> the live answering services we checked cost about $1.40 to $5 a minute, or $7 to $11.50 a call. At 200 minutes a month (about 67 three-minute calls) that's $349 to $726. A busy storm month can double the bill because extra minutes cost more than plan minutes. Self-serve AI plans worked out to about 15 to 20 cents a minute when fully used. Use people for emergencies and big-ticket calls, and AI or text-back for the rest.</p></div>
+<div class="callout"><p><strong>Short version:</strong> the live answering services we checked cost about $1.40 to $5 a minute, or $7 to $11.50 a call. At 200 minutes a month (about 67 three-minute calls) that's $349 to $726. A busy storm month can double the bill because extra minutes cost more than plan minutes. Self-serve AI plans worked out to about 15 to 20 cents a minute when fully used. Ours is {{PRICE:aiAt100}} a month with 100 minutes, then {{PRICE:minute}} a minute, so 200 minutes costs {{PRICE:aiAt200}} with the CRM, missed-call text-back and review requests included, and we set it up for you. Use people for emergencies and big-ticket calls, and AI or text-back for the rest.</p></div>
 <h2>Answering service cost at a glance</h2>
 <table>
 <tr><th>How you're billed</th><th>What it costs</th><th>Example from a pricing page</th><th>Good fit when</th></tr>
 <tr><td>Per minute</td><td>About $1.38 to $5 per included minute. Extra minutes $1.49 to $2.99.</td><td>${PATLIVE()}: $349 for 200 minutes, then $1.99 a minute</td><td>Calls are short and steady</td></tr>
 <tr><td>Per call</td><td>About $7 to $10 per included call. Extra calls $8.50 to $11.50.</td><td>${SMITH()}: $300 for 30 calls, then $11.50 a call</td><td>Calls run long, like estimates or insurance questions</td></tr>
 <tr><td>Monthly plan (what most small businesses pay)</td><td>About $189 to $726 a month for 100 to 200 minutes</td><td>${RUBY()}: $395 for 100 minutes, $720 for 200</td><td>You know your rough monthly volume</td></tr>
-<tr><td>AI answering</td><td>About $49 to $299 a month for self-serve plans, about 15 to 20 cents a minute fully used</td><td>${ROSIE()}: $49 for 250 minutes. Ours: {{PRICE:aiShort}}</td><td>Routine booking, after hours and overflow</td></tr>
+<tr><td>AI answering</td><td>About $49 to $299 a month for self-serve plans, about 15 to 20 cents a minute fully used</td><td>${ROSIE()}: $49 for 250 minutes</td><td>Routine booking, after hours and overflow</td></tr>
+<tr><td><strong>TableTurnerr AI answering (ours)</strong></td><td>{{PRICE:aiAt100}} a month with 100 minutes, then {{PRICE:minute}} a minute</td><td>200 minutes: {{PRICE:aiAt200}}. 300 minutes: {{PRICE:aiAt300}}. CRM, missed-call text-back and review requests included</td><td>You want it set up and run for you, not another tool to build</td></tr>
 </table>
+<div class="callout"><p><strong>What TableTurnerr's AI answering costs:</strong> {{PRICE:ai}}. At 200 minutes a month (about 67 three-minute calls) that's {{PRICE:aiAt200}}, against $349 on PATLive's 200-minute plan and $720 on Ruby's. At 300 minutes it's {{PRICE:aiAt300}}, against $479 on PATLive. It answers several calls at once, day and night, books or texts you the job, and forwards urgent calls to you or your on-call tech. There's no contract. Hear it first on our demo line at {{DEMO}}.</p></div>
 <p>PATLive's minute rates and per-plan extra-minute rates were re-checked on December 3, 2026. Ruby and Smith.ai were checked on November 30, 2026, and Rosie on November 25, 2026. Pay-as-you-go also exists: PATLive charges $49 a month plus $2.99 a minute, which only makes sense if you need cover a few times a month.</p>
 <h2>What is the average cost of an answering service?</h2>
 <p>Across the three live services we checked, the average is about <strong>$306 a month at 100 minutes</strong> (about 33 three-minute calls) and about <strong>$598 a month at 200 minutes</strong> (about 67 calls). That's our math from their published plans, not a figure any provider publishes:</p>
@@ -549,3 +610,6 @@ export const guides7 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guides7);

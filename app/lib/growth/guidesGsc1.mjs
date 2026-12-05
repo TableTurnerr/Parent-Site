@@ -37,6 +37,11 @@
 // summary of the Wall Street Journal's fake-listings investigation. Vendor features/prices (Jobber, Housecall Pro,
 // ServiceTitan, NiceJob, GatherUp, Birdeye, Podium, pulseM) come from guides11.mjs, read on vendor sites 2026-11-27,
 // and are dated as such in the copy. TableTurnerr prices only via {{PRICE:<key>}} tokens.
+// 2026-12-05 upgrade of plumbing-review-management (avg position 23.4 from Search Console): replies to water-damage and
+// insurance reviews, a reviews-per-100-jobs worked example with stated assumptions, BrightLocal 2026 benchmarks, Google's
+// staff quota and staff-name rules (policy 7400114, re-read 2026-12-05), tech bonus guidance, 3 FAQs. Same day for
+// garage-door-reputation-management (avg position 11.7): replies to "upsell" spring and opener complaints and to reviews
+// meant for a similar-named company. Sources: BrightLocal Local Consumer Review Survey 2026 (published Feb 11, 2026).
 const DATE = "2026-11-30";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -51,6 +56,7 @@ const ADV_VERIFY = (t = "Advanced Verification") => A("https://support.google.co
 const LSA_SCREEN = (t = "Local Services screening rules") => A("https://support.google.com/localservices/answer/12174778", t);
 const G_TRUST = (t = "Google reported") => A("https://blog.google/products/maps/google-business-profiles-ai-fake-reviews/", t);
 const CBS = (t = "CBS News") => A("https://www.cbsnews.com/news/google-maps-fake-listings-lawsuit-scams/", t);
+const BL_SURVEY = (t = "BrightLocal's 2026 consumer review survey") => A("https://www.brightlocal.com/research/local-consumer-review-survey/", t);
 const WSJ = (t = "a 2019 Wall Street Journal investigation") => A("https://www.thestar.com.my/tech/tech-news/2019/06/21/google-maps-allegedly-hosts-11-million-fake-businesses-on-its-platform-report", t);
 
 // Vendor pages (features/prices read 2026-11-27, see guides11.mjs)
@@ -79,7 +85,7 @@ export const guidesGsc1 = [
     eyebrow: "HVAC reviews", readMinutes: 12, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want your HVAC reviews handled for you?",
     content: `
-<div class="callout"><p><strong>Short version:</strong> trigger a text with your direct Google review link when each job is marked complete, name the tech, send one reminder, ask your past customers once, and reply to every review within a few days. Ask maintenance-plan members once a year, not every tune-up. Do it the same way for every customer: no gating, no rewards.</p></div>
+<div class="callout"><p><strong>Short version:</strong> trigger a text with your direct Google review link when each job is marked complete, thank the customer by the tech's name, send one reminder, ask your past customers once, and reply to every review within a few days. Ask maintenance-plan members once a year, not every tune-up. Do it the same way for every customer: no gating, no rewards.</p></div>
 
 <p>An HVAC review management system has three jobs: <strong>ask</strong> (every customer, right after the work), <strong>reply</strong> (to every review, good or bad) and <strong>watch</strong> (know the day a new review lands). Most HVAC companies only fail at the first one, and they fail at it in July, when they're busiest and need reviews most.</p>
 
@@ -192,14 +198,14 @@ export const guidesGsc1 = [
   {
     slug: "plumbing-review-management",
     path: "/guides/plumbing-review-management",
-    title: "Plumbing Review Management: Platforms, Timing and Replies",
-    description: "Plumbing review management: when to ask after 2am emergencies, rentals and home warranty jobs, 7 questions to pick a review platform, and price-complaint replies.",
+    title: "Plumbing Review Management: Software, Timing and Replies",
+    description: "Plumbing review management: when to ask after 2am emergencies, review software compared, 2026 Google rules, and replies to price and water-damage complaints.",
     h1: "Plumbing review management: a Google review system for plumbers",
     lede: "Plumber review management means asking every customer for a Google review soon after the fix, replying to every review, and knowing when a new one comes in. For most plumbers, the best review platform is Google itself, fed by automatic text requests from the job software you already use. Plumbing adds problems other trades don't have: 2am emergencies, tenants who aren't the ones paying, home warranty jobs and price-shock reviews. Here's how to handle each one.",
-    eyebrow: "Plumbing reviews", readMinutes: 13, article: { date: DATE, updated: "2026-12-05" },
+    eyebrow: "Plumbing reviews", readMinutes: 15, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want your plumbing reviews handled for you?",
     content: `
-<div class="callout"><p><strong>Short version:</strong> send a text with your direct Google review link within an hour or two of closing each job, name the plumber, send one reminder, ask past customers once, and reply to every review. Emergencies are your best review moments: the customer is never happier than when the water stops.</p></div>
+<div class="callout"><p><strong>Short version:</strong> send a text with your direct Google review link within an hour or two of closing each job, thank the customer by the plumber's name, send one reminder, ask past customers once, and reply to every review. Emergencies are your best review moments: the customer is never happier than when the water stops.</p></div>
 
 <p>A plumbing review management system does three things: it <strong>asks</strong> every customer right after the job, it <strong>replies</strong> to every review, and it <strong>watches</strong> for new ones so a bad review never sits unanswered for weeks. Whether you do that by hand, with review software or with a review management service, the steps are the same.</p>
 
@@ -295,6 +301,30 @@ export const guidesGsc1 = [
 <div class="callout"><p>"Thanks for the feedback, Mark. We quote a flat price before we start any work, so you know the cost before you say yes. In your case the clog was in the main line, not the toilet, which is why we ran the camera. I'd be glad to go over the invoice with you: call me directly at the shop. – Joe, owner"</p></div>
 <p>Flat-rate pricing makes these replies easy because there's a quote to point to. If you're still billing by the hour, our ${A("/guides/flat-rate-pricing-for-plumbers", "flat-rate pricing guide for plumbers")} shows how to build a price book.</p>
 
+<h2>Water damage and insurance reviews: reply without making it worse</h2>
+<p>Plumbing is one of the few trades where a review can land in the middle of an insurance claim. "The leak ruined our floor and they won't pay" is a different kind of complaint from a price gripe, and the public reply is not the place to settle it.</p>
+<ul>
+<li><strong>Don't discuss fault or coverage in public.</strong> Whether a leak was there before you arrived, or whether a policy covers it, is for the customer, their insurer and you to sort out privately.</li>
+<li><strong>Don't share details of the job or the claim.</strong> No addresses, no amounts, no "our tech's notes say".</li>
+<li><strong>Show you're taking it seriously.</strong> Say you've seen it, that you want to look into it, and how to reach you directly.</li>
+<li><strong>Keep your own records.</strong> Before-and-after photos and notes on what you found are what help you later, not a public argument.</li>
+</ul>
+<div class="callout"><p>"Hi Laura, I'm sorry about the damage to your kitchen. That's stressful, and I want to look into it properly. I'd rather not go through the details here, so please call me directly at the shop and I'll make sure we sort out the next steps together. – Joe, owner"</p></div>
+<p>If the customer is upset about something their insurer or home warranty company decided, say plainly that coverage is their decision, not yours, and offer to send them what they need from you, such as photos or an invoice.</p>
+
+<h2>How many reviews should a plumbing company expect? A worked example</h2>
+<p>There's no official benchmark, so here's the math with assumptions you can swap for your own. Say you finish <strong>100 jobs a month</strong> and ask every customer by text.</p>
+<table>
+<thead><tr><th>Share of asked customers who leave a review</th><th>New reviews a month</th><th>Over a year</th></tr></thead>
+<tbody>
+<tr><td>1 in 10 (a generic email, no reminder)</td><td>10</td><td>120</td></tr>
+<tr><td>1 in 5 (a personal text, one reminder)</td><td>20</td><td>240</td></tr>
+<tr><td>1 in 4 (a personal text at the right moment, one reminder, a review card on site)</td><td>25</td><td>300</td></tr>
+</tbody>
+</table>
+<p>Those rates are our planning assumptions, not a promise. For context, in ${BL_SURVEY()} 78% of people said a business had asked them for a review, and 83% of those said they left one. Real rates are lower than people report, but the lesson holds: most plumbers short on reviews simply aren't asking every customer.</p>
+<p>Why the monthly number matters more than the total: the same survey found 74% of people only consider reviews from the last 3 months, and 47% won't use a business with fewer than 20 reviews. A shop with 400 reviews and nothing since spring looks worse than one with 120 and three this week. To set a target against the plumbers near you, see ${A("/guides/how-many-google-reviews-to-rank", "how many Google reviews you need to rank")}.</p>
+
 <h2>Plumbing seasons and review timing</h2>
 <ul>
 <li><strong>Winter freezes:</strong> frozen and burst pipes bring a wave of grateful customers. Make sure requests go out even when the office is swamped.</li>
@@ -322,7 +352,12 @@ export const guidesGsc1 = [
 </ol>
 
 <h2>Stay inside Google's rules</h2>
-<p>${POLICY()} bans review gating (asking only happy customers), offering anything in return, and reviewing yourself. Read ${A("/guides/is-review-gating-allowed", "is review gating allowed?")} before you set up any "rate us first" screen.</p>
+<p>${POLICY()} bans review gating (asking only happy customers), offering anything in return, and reviewing yourself. Read ${A("/guides/is-review-gating-allowed", "is review gating allowed?")} before you set up any "rate us first" screen. Two more lines in the same policy catch plumbing shops that reward their techs:</p>
+<ul>
+<li><strong>No review quotas.</strong> Google lists asking staff to get "a certain number of reviews" as rating manipulation. "Every plumber needs ten reviews this month" is a quota.</li>
+<li><strong>Don't ask customers to name the plumber.</strong> The policy also lists asking staff to get reviews with specific content, including content that identifies a staff member. Thanking the customer by the plumber's name in your text is fine; "please mention Rosa in your review" is not.</li>
+</ul>
+<p>Want to reward techs who earn great reviews? Reward the work instead: callbacks, on-time arrival or your own customer survey, and a shout-out when a customer praises someone on their own. More in ${A("/guides/can-you-incentivize-google-reviews", "can you incentivize Google reviews?")}.</p>
 
 <h2>What we do for plumbers</h2>
 <p>TableTurnerr is a small, owner-run marketing company for home-service businesses. When you call, you talk to an owner. ${OURS} ${CONNECT}</p>
@@ -338,6 +373,9 @@ export const guidesGsc1 = [
       ["Should I send a review request right after a 2am emergency call?", "No. Hold it and send it between 8 and 9am. The customer is rested, the problem is fixed, and a text at 2am wakes the family and reads like a machine sent it."],
       ["Who should I ask for a review on a rental property job?", "The person who saw the work. If the tenant was home, ask the tenant; if the landlord met you, ask the landlord. For property managers with many units, ask about once a year, not after every work order."],
       ["Should I skip home warranty customers when asking for reviews?", "No. Choosing who to ask based on how happy you think they'll be is review gating, which Google bans. Ask everyone the same way and reply calmly to any coverage complaints."],
+      ["Can I pay my plumbers a bonus for Google reviews?", "It's risky. Google's policy bans asking staff to get a certain number of reviews and asking for reviews that name a staff member, and a per-review bonus pushes techs toward both. Reward job quality instead, like callbacks and on-time arrival."],
+      ["How many Google reviews does a plumber need?", "At least 20 to start: in BrightLocal's 2026 survey, 47% of people won't use a business with fewer. After that, keep new reviews coming every month, because 74% only consider reviews from the last 3 months. Check the top three plumbers near you to set your target."],
+      ["How should a plumber reply to a review about water damage or insurance?", "Briefly and privately. Say you're sorry and want to look into it, give your direct number, and don't discuss fault, coverage or job details in public. Keep your photos and notes for the private conversation."],
     ],
   },
 
@@ -635,16 +673,32 @@ export const guidesGsc1 = [
   {
     slug: "garage-door-reputation-management",
     path: "/guides/garage-door-reputation-management",
-    title: "Garage Door Reputation Management: Beat the Fake Listings",
-    description: "Online reputation management for garage door services: why fake Google Maps listings hurt your trade, how real reviews win trust, and a weekly routine.",
-    h1: "Garage door reputation management: standing out from fake listings",
+    title: "Garage Door Reputation Management: Reviews & Fake Listings",
+    description: "Online reputation management for garage door services: real Google reviews, replies, copycat listings, what it costs and a 10-minute self-check.",
+    h1: "Garage door reputation management: online reviews, replies and fake listings",
     lede: "Reputation management for garage door services means building a Google profile homeowners can trust: a steady stream of real reviews from every job, replies to all of them, accurate details and an eye out for anyone using your name. It matters more in garage doors than most trades, because the category has a long history of fake and hijacked Google Maps listings. Here's what's going on and how real reviews help you win the call.",
-    eyebrow: "Garage door reputation", readMinutes: 10, article: { date: DATE },
+    eyebrow: "Garage door reputation", readMinutes: 12, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want your garage door reputation handled for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> ask every customer for a Google review before the tech leaves the driveway, using your direct review link so it lands on your real profile. Reply to every review, keep your name, phone and hours identical everywhere, search your own business name each month for copycats, and report fake listings to Google. Never fight spam with spam.</p></div>
 
 <p>Online reputation management for a garage door company comes down to four jobs: <strong>get real reviews</strong> from every job, <strong>reply</strong> to all of them, <strong>keep your profile accurate</strong>, and <strong>watch for fakes</strong> that use your name or steal your calls. The first two build trust. The last two protect it.</p>
+
+<h2>A 10-minute garage door reputation check</h2>
+<p>Before you buy software or hire anyone, look at your business the way a homeowner with a stuck door does. Open Google Maps on your phone, search "garage door repair" plus your town, then search your own business name. Score yourself:</p>
+<table>
+<thead><tr><th>Check</th><th>Good sign</th><th>Warning sign</th></tr></thead>
+<tbody>
+<tr><td>Newest review</td><td>This week or last</td><td>Older than a month. Homeowners read that as "slow" or "closed".</td></tr>
+<tr><td>Review count vs the top 3 near you</td><td>Within reach of the third one</td><td>Less than half of the third one</td></tr>
+<tr><td>What reviews mention</td><td>Tech names, the job, "price matched the quote"</td><td>Only "great service", or nothing about price</td></tr>
+<tr><td>Owner replies</td><td>Every review, including the bad ones</td><td>No replies, or the same copy-pasted line</td></tr>
+<tr><td>Searching your own name</td><td>Only your listing shows</td><td>A second listing with a similar name, your photos or your reviews</td></tr>
+<tr><td>Name, phone and hours</td><td>The same on Google, your website, trucks and invoices</td><td>An old number or a different name anywhere</td></tr>
+<tr><td>Photos</td><td>Branded trucks, uniforms, finished doors in local neighborhoods</td><td>Stock photos or none at all</td></tr>
+</tbody>
+</table>
+<p>Two or more warning signs is normal for a busy shop. Fix the copycat and name problems first, because they cost you calls today, then build the review flow below. Want an outside view? Our ${A("/free-google-maps-audit", "free Google Maps audit")} compares you with the companies that show up above you.</p>
 
 <h2>Why garage door companies have a fake-listing problem</h2>
 <p>Garage door repair is an urgent job. A broken spring traps the car, the homeowner needs someone today, and they call whoever looks right on Google Maps. That urgency makes the trade a target for scammers.</p>
@@ -694,6 +748,17 @@ export const guidesGsc1 = [
 <li><strong>Watch for fake reviews on your own profile</strong> and report any that break the rules. Our ${A("/guides/how-to-remove-fake-google-reviews", "guide to removing fake Google reviews")} walks through it.</li>
 </ol>
 
+<h2>When a copycat uses your name or your reviews</h2>
+<p>A homeowner leaves a one-star review saying your tech never showed, and you have no record of them. A listing with almost your name appears a mile away. Here's the order to work in:</p>
+<ol>
+<li><strong>Collect proof first.</strong> Screenshot the copycat listing, its phone number, its address and the link. Call the number and note how they answer. Save any invoice or text a confused customer sends you.</li>
+<li><strong>Report the listing.</strong> On Google Maps, open the listing and ${MAPS_REPORT("suggest an edit or report it as fake or spam")}. Do it from your own Google account and stick to facts you can show.</li>
+<li><strong>Report reviews that aren't your customers.</strong> If a review describes a job you didn't do, ${REPORT()} as off-topic or conflict of interest, and reply calmly with your real phone number so the next reader knows who you are.</li>
+<li><strong>Tell your customers how to find you.</strong> Put your exact Google profile link on invoices, review cards and your website, so people stop landing on the copycat.</li>
+<li><strong>Escalate if it keeps happening.</strong> If a listing keeps coming back, or someone has taken over your own profile, use the ${A("https://support.google.com/business/gethelp", "Business Profile help center")} to contact Google support with your proof.</li>
+</ol>
+<p>What not to do: don't post fake reviews on the copycat, don't add "Garage Door Repair" to your business name to outrank it, and don't create a second listing "just in case". Each of those breaks Google's rules and puts your real profile at risk.</p>
+
 <h2>Garage door software and review requests</h2>
 <p>Garage door companies commonly run Housecall Pro, ServiceTitan or Workiz. Volume is high and jobs are fast, so the request should fire automatically when the tech closes the job. ${HCP()} listed review management on all plans, and ${ST_REP()} was part of the quote-based Marketing Pro (both as listed on November 27, 2026). For Workiz, see ${A("/guides/workiz-google-reviews", "Workiz Google reviews")}. Our ${A("/guides/best-crm-for-garage-door-companies", "best CRM for garage door companies")} guide covers the wider setup.</p>
 
@@ -708,13 +773,29 @@ export const guidesGsc1 = [
 </tbody>
 </table>
 
+<h2>What garage door reputation management costs</h2>
+<p>There are four ways to pay for it. Figures below were read on each vendor's own pricing page on November 27, 2026.</p>
+<table>
+<thead><tr><th>Option</th><th>What you pay</th><th>Your time each week</th></tr></thead>
+<tbody>
+<tr><td>Do it yourself</td><td>Free</td><td>1 to 3 hours, if you keep it up</td></tr>
+<tr><td>Review tools inside your job software</td><td>Included or an add-on, depending on your plan</td><td>About an hour for replies and copycat checks</td></tr>
+<tr><td>Self-serve review software</td><td>About $95 to $124 a month for the tools that publish prices; ${BIRDEYE()}, ${PODIUM()} and ${PULSEM()} were quote-based</td><td>30 to 60 minutes for replies</td></tr>
+<tr><td>Done-for-you review management</td><td>Ours is {{PRICE:reviews}}</td><td>A few minutes to read the monthly report</td></tr>
+</tbody>
+</table>
+<p>Judge it by cost per review, not monthly price. A garage door shop doing 80 jobs a month that turns 1 in 4 into a Google review gets about 20 reviews a month. The full breakdown, with setup fees and annual contracts, is in ${A("/guides/review-management-cost", "what review management costs")}.</p>
+
 <h2>Replying to garage door reviews</h2>
 <p>Reply to every review. ${REPLY()} says the reviewer is notified and can update their review afterwards.</p>
 <ul>
 <li><strong>Good reviews:</strong> thank them and name the tech and job. "Thanks, Janet. Glad Marcus got the door running before your morning commute."</li>
 <li><strong>"The price went up":</strong> explain briefly how you quote (for example, by phone, then confirmed on site before work starts) and offer to go through the invoice by phone.</li>
 <li><strong>"You never came" from someone not in your records:</strong> they may have called a fake listing using a similar name. Say politely that you can't find their job, give your real phone number, and ${REPORT()} if it's not your customer.</li>
+<li><strong>"They tried to upsell me":</strong> a common garage door complaint, often about replacing both springs when one broke, or a new opener instead of a repair. Explain the reason in one plain sentence, show it was the customer's choice, and offer to talk. Never argue in public.</li>
+<li><strong>A review clearly meant for another company:</strong> if it names a tech, a truck or a price you don't recognize, reply that you think they may be describing a different company with a similar name, give your exact business name and number, and report it as off-topic. Readers comparing you will see you handled it calmly.</li>
 </ul>
+<div class="callout"><p>"Thanks for the honest feedback, Greg. When one torsion spring breaks, the other is usually the same age and close behind, so we offer to replace both and save you a second visit. That's always your choice, and we're happy to replace just the broken one. If anything felt pushy, I want to hear about it: please call me at the shop. – Steve, owner"</p></div>
 <p>More wording in our ${A("/tools/review-response-templates", "review response templates")}.</p>
 
 <h2>A 15-minute weekly reputation routine</h2>
@@ -740,6 +821,9 @@ export const guidesGsc1 = [
       ["How do I report a fake garage door listing?", "Use Google Maps' option to report a place as fake or spam, and keep screenshots and the listing link. Only report listings you know are fake."],
       ["When should a garage door company ask for a review?", "Before the tech leaves the driveway, while the customer is testing the fixed door. Use your direct review link so the review lands on your real profile."],
       ["Should I add keywords to my business name to compete?", "No. Google's guidelines require your real business name, and keyword-stuffed names can get your profile suspended."],
+      ["How much does reputation management cost for a garage door company?", "Doing it yourself is free but takes 1 to 3 hours a week. Self-serve review software that publishes prices listed about $95 to $124 a month in November 2026, and some platforms are quote-based. Done-for-you services charge a monthly fee and do the asking and replying for you."],
+      ["How should a garage door company reply to an \"upsell\" complaint?", "Calmly and briefly. Explain the reason for the recommendation in one plain sentence, such as replacing both springs because they wear out together, make clear it was the customer's choice, and invite them to call you. Don't argue the details in public."],
+      ["What do I do if a fake listing is stealing my reviews or calls?", "Screenshot the listing, its number and link, report it on Google Maps as fake or spam, report any reviews from people who weren't your customers, and put your exact Google profile link on invoices and review cards so customers land on the real you."],
     ],
   },
 ];

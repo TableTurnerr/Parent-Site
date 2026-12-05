@@ -18,6 +18,7 @@
 // apply"). Its "#1 choice" line is its own marketing and is not repeated as fact.
 // TableTurnerr prices only via {{PRICE:<key>}} tokens. Product claims limited to OWNER-FACTS.md. ServiceTrade is NOT one
 // of our named integrations: the page says so and offers Zapier/Make or a list import only as "ask us".
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-12-05";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -138,3 +139,6 @@ export const guidesSw15 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesSw15);

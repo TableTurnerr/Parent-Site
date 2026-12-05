@@ -5,12 +5,16 @@
 // Google's help pages (verify 7107242, video 14271705, guidelines 3038177, edits 3038311). Google decides the methods
 // and the outcome: never promise either. Case study facts (Cooling Comfort Inc.) are owner-confirmed and limited to:
 // months stuck unverified, one free call, verified 3 days later. TableTurnerr prices only via {{PRICE:<key>}} tokens.
+// 2026-12-05 upgrade of verify-new-business-google-business-profile (avg position 52.0 from Search Console): answer-
+// first lede, methods table, service-area video shot list and rejection-fix table, 3 FAQs. Facts read 2026-12-05 on
+// support.google.com/business answers 7107242, 14271705 and 16058887.
 const DATE = "2026-12-01";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 const G_VERIFY = (t = "Google's verification help page") => A("https://support.google.com/business/answer/7107242", t);
 const G_VIDEO = (t = "Google's video verification page") => A("https://support.google.com/business/answer/14271705", t);
 const G_GUIDELINES = (t = "Google's guidelines for representing your business") => A("https://support.google.com/business/answer/3038177", t);
 const G_EDITS = (t = "Google's page on edit reviews") => A("https://support.google.com/business/answer/3038311", t);
+const G_VIDEO_TIPS = (t = "Google's March 2025 update on video feedback") => A("https://support.google.com/business/answer/16058887", t);
 const G_HELP = (t = "Business Profile support") => A("https://support.google.com/business/gethelp", t);
 const PHONE = `<a href="tel:+13323331008">(332) 333-1008</a>`;
 const OFFER = `<div class="callout"><p><strong>Get verified for free in under 3 days: call ${PHONE}.</strong> We go through your profile and the verification steps with you on one free call. Cooling Comfort, an HVAC company in Inglewood, California, had been stuck unverified for months and was verified 3 days after that call (<a href="/results/cooling-comfort">read the case study</a>). Google makes the final decision, so nobody can promise an outcome, but most stuck profiles have a fixable cause.</p></div>`;
@@ -283,11 +287,11 @@ ${OFFER}
   {
     slug: "verify-new-business-google-business-profile",
     path: "/guides/verify-new-business-google-business-profile",
-    title: "How to Verify a New Business on Google (No Website Yet)",
-    description: "Just started your trade business? How to verify it on Google Business Profile with no website and no reviews: what to set up first and what proof to have ready.",
+    title: "Verify a New Business on Google: No Website Needed (2026)",
+    description: "How to verify a brand-new business on Google Business Profile with no website or reviews: the methods Google assigns, a video shot list and rejection fixes.",
     h1: "How to verify a brand-new business on Google, with no website or reviews yet",
-    lede: "You've left the company you worked for, got your license and lettered the truck. Now you want to show up on Google Maps. You don't need a website or reviews to verify a Google Business Profile, but a new business has less public information behind it, so your own proof matters more. Here's what to set up first.",
-    eyebrow: "Google Business Profile", readMinutes: 7, article: { date: DATE },
+    lede: "You can verify a brand-new business on Google Business Profile with no website and no reviews: create the profile under your final business name, then complete whichever method Google assigns you (video, live video call, phone or text, email or postcard). You can't pick the method. A new business has little public information behind it, so your own proof, like a license, a lettered truck or a first invoice, matters more. Here's what to set up first, a video shot list and what to do if Google says no.",
+    eyebrow: "Google Business Profile", readMinutes: 10, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Just starting out? Get your profile verified with us, free.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> you can verify a brand-new business with no website and no reviews. Google needs a real business name, a real place you work from and proof that you serve customers in person. Pick your final name before you start, use a phone number and Google Account the business will keep, and have a license, permit or invoice in the business name ready. Then verify with the method Google offers you.</p></div>
@@ -317,6 +321,45 @@ ${OFFER}
 <li><strong>Select Get verified</strong> and use one of the methods Google shows: video recording, live video call, phone or text, email or postcard.</li>
 <li><strong>Leave the name, address and category alone</strong> until Google confirms. It says reviews take up to 5 business days.</li>
 </ol>
+<h2>The verification methods Google may give you</h2>
+<p>${G_VERIFY()} says you can't choose your method. Google assigns it based on things like your business type, public information, region and business hours, and it recommends video recording when you're eligible. Here's what each one means for a new business (as listed on Google's help pages, read December 5, 2026):</p>
+<table>
+<thead><tr><th>Method</th><th>What happens</th><th>Tip for a new business</th></tr></thead>
+<tbody>
+<tr><td>Video recording</td><td>You record a short video in the Business Profile app and upload it. Google reviews it.</td><td>Use the shot list below. It's often the best way to prove a business with no history.</td></tr>
+<tr><td>Live video call</td><td>You show the same things to a Google support agent on a call.</td><td>Only offered during your business hours, so set hours you can actually be on the call.</td></tr>
+<tr><td>Phone or text</td><td>Google sends a code to your business number.</td><td>Answer it yourself. A code that goes to voicemail is wasted.</td></tr>
+<tr><td>Email</td><td>Google sends a code to an email address.</td><td>Use an inbox the business keeps.</td></tr>
+<tr><td>Postcard</td><td>A 5-digit code mailed to your address.</td><td>Google says most arrive within 14 days and codes expire after 30 days. Don't request a new one while you wait.</td></tr>
+<tr><td>Instant</td><td>Already verified through Google Search Console, or bulk verification.</td><td>Rare for a brand-new business with no website.</td></tr>
+</tbody>
+</table>
+<p>Postcard verification isn't offered to every business, so don't count on it. While Google reviews your verification, which it says can take up to 5 business days, don't change the business name, address or category.</p>
+
+<h2>Video shot list for a new service-area business</h2>
+<p>${G_VIDEO()} says the video must be at least 30 seconds long, one continuous take with no editing, recorded live and uploaded from a mobile device. For a business that goes to customers (no storefront), Google wants to see three things: where you are, what you do and that you run it.</p>
+<ol>
+<li><strong>Where you are:</strong> start at a street sign or a local landmark near the address you entered, then walk to your base without cutting.</li>
+<li><strong>What you do:</strong> show your tools and equipment. Branded equipment is best: a lettered truck, a trailer, logo shirts or business cards in the name on your profile.</li>
+<li><strong>That you run it:</strong> show proof of management, such as unlocking your branded vehicle, a permit or license, an invoice in the business name or a utility bill for the address.</li>
+</ol>
+<p>Never show bank account numbers, tax ID numbers, ID card numbers or other people's faces. Cover them with your thumb or keep them out of the frame. Practice the route once with the camera off, then record in one go.</p>
+
+<h2>Google said no? Common fixes</h2>
+<p>Since March 2025, ${G_VIDEO_TIPS()} says Google emails personalized insights when a video submission needs adjustments. Read that email first. These are the fixes that usually apply to a new business:</p>
+<table>
+<thead><tr><th>What went wrong</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>The video didn't show where you are</td><td>Start at a readable street sign or landmark near your address and walk there in one take.</td></tr>
+<tr><td>Nothing tied the business name to you</td><td>Show the name on your truck, card, shirt or paperwork, matching the profile name exactly.</td></tr>
+<tr><td>No proof of management</td><td>Unlock your vehicle or work area on camera, or show a license, permit, invoice or utility bill.</td></tr>
+<tr><td>The video was cut or edited</td><td>Record again in one continuous take, live in the app, at least 30 seconds.</td></tr>
+<tr><td>The name has extra words in it</td><td>Use the name on your license or DBA only. Remove the town or trade you added.</td></tr>
+<tr><td>You changed details while waiting</td><td>Change nothing until Google answers, then fix one thing at a time.</td></tr>
+</tbody>
+</table>
+<p>If the same problem repeats, our <a href="/guides/google-business-profile-verification-problems">verification problems guide</a> goes deeper, and you can contact ${G_HELP()} with your proof.</p>
+
 <h2>Left a company, or bought one?</h2>
 <p>Two common starts for a new contractor need extra care:</p>
 <ul>
@@ -324,7 +367,7 @@ ${OFFER}
 <li><strong>You bought an existing business.</strong> Don't start a new profile. Claim the existing one so the reviews come with it. If the seller still controls it, ask them to add you as an owner, or use the steps in <a href="/guides/request-ownership-google-business-profile">how to request ownership of a Google Business Profile</a>. If you rename the business after buying it, expect Google to ask you to verify again.</li>
 </ul>
 <h2>If Google offers a video</h2>
-<p>For a new business, the video is often the easiest way to show you're real, because you're proving it with what you already have. Start at a readable street sign near your base, walk to the address, unlock the truck, show your tools and hold up your license or first invoice. It must be one live, unbroken take in the Business Profile app. A new company with an unlettered truck should lean on business cards, a logo shirt and paperwork. Our <a href="/guides/google-business-profile-video-verification">video verification guide</a> has the full shot list.</p>
+<p>For a new business, the video is often the easiest way to show you're real, because you're proving it with what you already have: the street, your tools, a lettered truck or business cards, and paperwork such as a first invoice with any account or ID numbers covered. Use the shot list above, record it in one live, unbroken take, and never show bank, tax or ID numbers. Our <a href="/guides/google-business-profile-video-verification">video verification guide</a> goes deeper.</p>
 <h2>Mistakes new owners make</h2>
 <ul>
 <li><strong>Creating the profile before the name is final,</strong> then renaming it a month later and landing back in review.</li>
@@ -344,6 +387,9 @@ ${OFFER}
       [`How do I verify a brand-new business with no history?`, `Use your final business name, a phone that rings you directly and an account the business will keep. Have a license, permit or first invoice in the business name ready, then use the method Google offers you.`],
       [`Can I verify before I have a lettered truck?`, `Yes. If Google offers a video, show business cards, a logo shirt and paperwork in the business name instead. Phone, text, email and postcard methods don't need lettering at all.`],
       [`Should I wait to set up the profile until my name is final?`, `Yes. Changing the business name after you verify can send the profile back through verification. Decide the name first.`],
+      [`Can I choose how Google verifies my business?`, `No. Google assigns the method based on your business type, public information, region and business hours. It may offer video recording, a live video call, phone or text, email, a postcard or instant verification.`],
+      [`How long does it take to verify a new Google Business Profile?`, `Google says it can take up to 5 business days to review your verification. A postcard code usually arrives within 14 days and expires after 30 days. Don't edit your name, address or category while you wait.`],
+      [`Can I verify a home-based business on Google?`, `Yes. Enter the address you work from, hide it if customers don't visit, and add your service areas. In a video, show a nearby street sign, your tools or branded vehicle, and proof you run the business.`],
     ],
   },
 ];

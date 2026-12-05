@@ -11,8 +11,11 @@
 // in-house marketing department for businesses doing $500K+ a year. It keeps the internal id "partner" so existing
 // {{PRICE:pkgPartner}} / {{PRICE:planPartner}} tokens keep working.
 
-export const AI_MINUTE_RATE = 0.4;
-/** AI answering on its own (owner, 2026-12-03): $197/mo with 100 minutes and the CRM included, then $0.40 a minute.
+// Extra AI answering minutes: $0.50 (owner, 2026-12-05; was $0.40 from 2026-12-03).
+export const AI_MINUTE_RATE = 0.5;
+/** "$0.50": the extra-minute price as shown on the site. Every price string below uses it, so the rate lives in one place. */
+export const AI_MINUTE_TEXT = `$${AI_MINUTE_RATE.toFixed(2)}`;
+/** AI answering on its own (owner, 2026-12-03; minute rate 2026-12-05): $197/mo with 100 minutes and the CRM included, then $0.50 a minute.
  *  The one individual price we quote. Packages from Growth up still include AI answering with their own minutes. */
 export const ANSWERING = { price: 197, minutes: 100 };
 /** Monthly cost of AI answering on its own at a given number of minutes. */
@@ -143,8 +146,8 @@ const CUSTOM = "Need something different? Call us for custom pricing";
  * different is custom pricing on a call.
  */
 export const PRICE_TEXT: Record<string, string> = {
-  ai: `$${ANSWERING.price} a month, with ${ANSWERING.minutes} minutes, our CRM, missed-call text-back and Google review requests included, then $0.40 for each extra minute`,
-  aiShort: `$${ANSWERING.price}/mo with ${ANSWERING.minutes} min and the CRM incl., then $0.40/min`,
+  ai: `$${ANSWERING.price} a month, with ${ANSWERING.minutes} minutes, our CRM, missed-call text-back and Google review requests included, then ${AI_MINUTE_TEXT} for each extra minute`,
+  aiShort: `$${ANSWERING.price}/mo with ${ANSWERING.minutes} min and the CRM incl., then ${AI_MINUTE_TEXT}/min`,
   // AI answering inside the Growth package, for pages that talk about the bundle.
   aiGrowth: `${costs("growth")}, with 150 AI answering minutes included alongside reviews, your website, Google profile and CRM`,
   textback: `${costs("reviews")}, which also includes review automation, and it's in every package`,
@@ -162,7 +165,7 @@ export const PRICE_TEXT: Record<string, string> = {
   topFull: `${pkg("partner")}, our all-inclusive in-house marketing department`,
   list: PLANS_LIST,
   range: PRICE_RANGE,
-  minute: "$0.40",
+  minute: AI_MINUTE_TEXT,
   // AI answering on its own at a given number of minutes, e.g. {{PRICE:aiAt300}} -> "$277".
   ...Object.fromEntries([100, 200, 300, 600, 1000].map((m) => [`aiAt${m}`, usd(answeringAt(m))])),
   plans: `five packages from ${usd(PLANS[0].price)} to ${usd(PLANS[PLANS.length - 1].price)} a month, month to month`,
@@ -184,7 +187,7 @@ export function fillPriceTokens(s: string, html = true): string {
 
 /** Price line shown on each service page, by service slug. */
 export const SERVICE_PRICE: Record<string, string> = {
-  "ai-answering-service": `$${ANSWERING.price} a month on its own, with ${ANSWERING.minutes} minutes and the CRM included, then $0.40 a minute. Also included in ${pkg("growth")} and up, with 150 minutes`,
+  "ai-answering-service": `$${ANSWERING.price} a month on its own, with ${ANSWERING.minutes} minutes and the CRM included, then ${AI_MINUTE_TEXT} a minute. Also included in ${pkg("growth")} and up, with 150 minutes`,
   "missed-call-text-back": `Included in every package, from ${pkg("reviews")}`,
   "review-generation": `Included in every package, from ${pkg("reviews")}`,
   "google-business-profile": `Included from ${pkg("starter")}`,
@@ -211,7 +214,7 @@ export const PRICING_FAQS = [
   },
   {
     q: "How much does the AI answering service cost?",
-    a: `On its own it's $${ANSWERING.price} a month with ${ANSWERING.minutes} minutes included, plus our CRM and missed-call text-back, then $0.40 for each extra minute. It's also included in the Growth (${usd(planById("growth").price)}) and Complete (${usd(planById("complete").price)}) packages with 150 minutes a month, and in ${TOP_PLAN.name} (${usd(TOP_PLAN.price)}) with 400 minutes. Hear it on our demo line, ${DEMO_PHONE_DISPLAY}.`,
+    a: `On its own it's $${ANSWERING.price} a month with ${ANSWERING.minutes} minutes included, plus our CRM and missed-call text-back, then ${AI_MINUTE_TEXT} for each extra minute. It's also included in the Growth (${usd(planById("growth").price)}) and Complete (${usd(planById("complete").price)}) packages with 150 minutes a month, and in ${TOP_PLAN.name} (${usd(TOP_PLAN.price)}) with 400 minutes. Hear it on our demo line, ${DEMO_PHONE_DISPLAY}.`,
   },
   {
     q: "Can I pick and choose services?",

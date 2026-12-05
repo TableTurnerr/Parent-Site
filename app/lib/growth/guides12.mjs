@@ -11,6 +11,10 @@
 // 7, website pricing 7, ... per year 4, roofing/contractor/plumber website cost 5/3/3. Added the average-cost table,
 // per-year and small-business answers, and a by-trade block. No new outside figures: the yearly math reuses the
 // figures above (Squarespace, Durable, Hostinger, Google Workspace, Domain Name Wire, Clutch, Hook, NiceJob, WebFX).
+// 2026-12-05 upgrade (avg position 66.8 from Search Console): small-business title, WP Engine's 2026 ranges as a
+// cross-check (read 2026-12-05), "Is a $500 website worth it?" and "Do I need a website if I have a Google Business
+// Profile?" sections, 3 FAQs. Other figures reused from above.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-11-27";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 const WIX = (t = "Wix") => A("https://www.wix.com/blog/how-much-is-a-wix-website", t);
@@ -37,17 +41,18 @@ const GBP_PERF = (t = "Business Profile performance report") => A("https://suppo
 const HBR = (t = "Harvard Business Review") => A("https://hbr.org/2011/03/the-short-life-of-online-sales-leads", t);
 const HBR_SUMMARY = (t = "SmartCompany's summary") => A("https://www.smartcompany.com.au/marketing/20110704-are-you-letting-online-leads-go-cold/", t);
 const LRM = (t = "Lead Response Management summary") => A("https://mit.icagency.com/", t);
+const WPENGINE = (t = "WP Engine's 2026 small-business website cost guide") => A("https://wpengine.com/blog/how-much-does-a-small-business-website-cost-in-2026/", t);
 const CPIL = (t = "the University of San Diego's Center for Public Interest Law") => A("https://sites.sandiego.edu/cpil-blog/2024/10/09/governor-signs-bill-increasing-minor-work-exemption-for-unlicensed-contracting-from-500-to-1000/", t);
 
 export const guides12 = [
   {
     slug: "how-much-does-a-website-cost",
     path: "/guides/how-much-does-a-website-cost",
-    title: "How Much Does a Website Cost? 2026 Prices Per Month & Year",
-    description: "How much does a website cost? Builders run $12 to $49 a month, freelancers a few hundred dollars, agencies $3,000+. Average costs per month and per year.",
-    h1: "How much does a website cost? 2026 prices per month, per year and by package",
+    title: "How Much Does a Website Cost? Small Business Prices 2026",
+    description: "How much does a website cost? Builders $12 to $49 a month, freelancers a few hundred dollars, agencies $3,000+. Per month, per year, and is $500 enough?",
+    h1: "How much does a website cost? 2026 small-business prices per month, per year and by package",
     lede: "A small-business website costs about $12 to $49 a month on an AI or DIY builder, a few hundred dollars one time from a marketplace freelancer, usually $3,000 and up from an agency, or about $99 to several hundred dollars a month for a done-for-you package with hosting and edits included. Those are real prices checked in November 2026. Here's what each route includes, what it costs per month after launch, and which one fits a local service business.",
-    eyebrow: "Website costs", readMinutes: 11, article: { date: DATE, updated: "2026-12-03" },
+    eyebrow: "Website costs", readMinutes: 13, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want a website that brings in customers?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> an AI or DIY builder plan costs about $12 to $50 a month. A basic freelancer site from a marketplace is usually a few hundred dollars one time, and an agency build is a few thousand dollars and up. Done-for-you monthly plans that include hosting and edits started around $99 a month in our checks. The cheapest site isn't the best deal if nobody finds it, so price the work that brings customers, not just the pages.</p></div>
@@ -64,6 +69,7 @@ export const guides12 = [
 </tbody>
 </table>
 <p>So how much is a website for most local service businesses? Usually somewhere between a few hundred dollars a year (a builder you run yourself) and $3,000 to $5,000 up front plus about $1,000 a year (a small agency). Custom builds over $10,000 are mostly for larger companies: ${CLUTCH()} says agencies charge $2,000 to $100,000, and most projects reviewed on its site cost under $10,000.</p>
+<p>Other price guides land in the same place. ${WPENGINE()} (read December 5, 2026) puts a freelancer build at $500 to $5,000 and up, an agency build at $5,000 to $15,000 and up, managed hosting at $15 to $40 a month and a domain at about $10 to $20 a year. WP Engine sells hosting, and its freelancer range starts higher than marketplace prices because it counts established freelancers, not $300 gigs.</p>
 <h2>Website pricing: the four ways to get a site, with real prices</h2>
 <p>All prices below were read on the source pages in November 2026. Vendors change prices often, so check before you buy.</p>
 <table>
@@ -157,6 +163,24 @@ export const guides12 = [
 <li><strong>Turning visitors into booked jobs.</strong> A tap-to-call button, real reviews and a quote form that gets an answer in minutes, not tomorrow.</li>
 </ol>
 <p>None of that is a one-time build. Rankings come from months of steady pages, photos and reviews, and they compound. That's why the build price is the smaller part of the decision.</p>
+<h2>Is a $500 website worth it?</h2>
+<p>It can be, if you know what $500 buys. At that price you're usually getting a marketplace freelancer's template site, or a year of a builder plan with your own time on top. That buys:</p>
+<ul>
+<li><strong>Yes:</strong> a clean, mobile-friendly site with your name, phone number, services and a contact form. Enough to prove you're a real business when someone checks you out after a referral.</li>
+<li><strong>Usually not:</strong> written service pages for each job you do, town pages, local SEO setup, real photos, edits after launch, or anyone checking that form leads get answered.</li>
+</ul>
+<p>So a $500 site is worth it for a new or referral-only business. It's rarely enough to bring new customers from Google on its own, because that takes pages and upkeep a one-time $500 doesn't cover. Before you pay, ask three questions: who owns the domain, what does a change cost after launch, and what renews each year.</p>
+
+<h2>Do I need a website if I have a Google Business Profile?</h2>
+<p>For a local service business, your Google Business Profile does more of the early work: it's what shows in the map results, with your reviews and phone number. But most businesses still need a website too:</p>
+<ul>
+<li><strong>Your profile links to it.</strong> A profile with a website gives Google, and the customer, more to go on about what you do.</li>
+<li><strong>It answers the questions a profile can't:</strong> a page per service, what's included, the towns you cover, financing, photos of real jobs.</li>
+<li><strong>AI answers read it.</strong> ${BRIGHTLOCAL_AI()} found 42% of citations in local AI answers came from business websites.</li>
+<li><strong>It's yours.</strong> You don't control how Google shows your profile, or if it gets suspended. Your site and domain stay put.</li>
+</ul>
+<p>If money is tight, set up the Google profile first and a simple site second. See <a href="/guides/google-business-profile-checklist">the Google Business Profile checklist</a>.</p>
+
 <h2>When the cheap option is the right one</h2>
 <p>Be honest about where you are. A $12 to $49 builder plan or a $300 freelancer site is a fine choice if:</p>
 <ul>
@@ -177,7 +201,11 @@ export const guides12 = [
       ["What are the hidden costs of a website?", "Domain renewals, email at your domain, paid apps and plugins, edits after launch and renewal prices that are higher than the intro rate. A basic SSL certificate should be free."],
       ["Should I pay monthly or one time for a website?", "One time is cheaper if you'll maintain it yourself and don't need it to bring new customers. Monthly makes sense when someone else keeps it updated and adds pages that help you rank."],
       ["Do I own my website if I pay monthly?", "It depends on the company, so ask before you sign. At minimum you should own your domain. With us: if you cancel, you can buy your website for a one-time fee. Our CRM, backend and automations stay with us."],
-      ["How much does a website cost per month?", "About $12 to $49 a month on a builder plan, or about $99 to several hundred dollars a month for a done-for-you package with hosting and edits, based on prices checked in November 2026. Add a domain and email at your domain on any route."],    ],
+      ["How much does a website cost per month?", "About $12 to $49 a month on a builder plan, or about $99 to several hundred dollars a month for a done-for-you package with hosting and edits, based on prices checked in November 2026. Add a domain and email at your domain on any route."],
+      ["Is a $500 website worth it?", "For a new or referral-only business, often yes: it gets a clean site with your services and phone number live. It rarely includes service and town pages, local SEO or edits after launch, so it won't bring many new customers from Google on its own."],
+      ["Do I need a website if I have a Google Business Profile?", "Usually yes. Your profile wins the map results, but a website explains each service, the towns you cover and real jobs, gets read by AI answers, and stays yours if your profile is ever suspended. Set up the profile first if money is tight."],
+      ["Is it cheaper to build a website yourself?", "In cash, yes: a builder plan is about $12 to $49 a month. You pay in time instead, writing pages, adding photos and keeping it updated. If your evenings are worth more than the difference, paying someone is cheaper."],
+    ],
   },
 
   {
@@ -497,3 +525,6 @@ export const guides12 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guides12);

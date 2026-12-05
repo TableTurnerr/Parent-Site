@@ -1,3 +1,5 @@
+// 2026-12-05: /marketing/plumbing/ai-answering-service upgraded (Search Console: 53 impressions, avg position 37.4):
+// title, Invoca 2026 benchmark, rush-day section, cost vs live answering at 300 minutes (prices read 2026-12-05), FAQs.
 // Trade + service pages for call answering (added 2026-11-25): /marketing/<trade>/ai-answering-service and
 // /marketing/<trade>/missed-call-text-back. Same shape and rules as combos.mjs: each page written for its trade, no
 // invented stats or clients, titles under ~50 characters (the site adds " | TableTurnerr").
@@ -55,11 +57,27 @@ export const combos2 = [
   // ------------------------------------------------------------------ PLUMBING
   {
     trade: 'plumbing', service: 'ai-answering-service',
-    title: 'AI Answering Service for Plumbers',
-    description: `A 24/7 AI answering service for plumbers: answers burst-pipe and backed-up drain calls, books routine work and forwards emergencies to your on-call.`,
-    h1: 'AI answering for plumbers: someone picks up while the water is running',
+    title: 'AI Answering Service for Plumbers: 24/7 Emergency Booking',
+    description: `A 24/7 AI answering service for plumbers: sorts burst pipes from running toilets, books routine work, forwards emergencies to your on-call. Prices vs live.`,
+    h1: 'AI answering service for plumbers: someone picks up while the water is running',
     lede: `A homeowner with water coming through the ceiling calls once, maybe twice. If they get voicemail, they call the next plumber. The assistant answers in your name, asks the right questions and gets the emergency to whoever's on call.`,
-    why: `<p>For a plumbing company, an AI answering service makes sure the 2 a.m. burst pipe and the Saturday sewer backup get answered, while routine calls like a running toilet or a water heater quote get booked for business hours. It costs {{PRICE:ai}}.</p><p>Plumbing has more true emergencies than most trades, and they don't keep office hours. A plumber under a sink can't answer either, and a caller with water on the floor won't leave a message. The assistant asks whether water is still running, whether they've found the main shut-off, and whether it's one fixture or the whole house, then routes the call by your rules.</p><p>Want to hear it? Call our demo line at {{DEMO}} and ask it anything.</p>`,
+    why: `<p>For a plumbing company, an AI answering service makes sure the 2 a.m. burst pipe and the Saturday sewer backup get answered, while routine calls like a running toilet or a water heater quote get booked for business hours. It costs {{PRICE:ai}}.</p><p>Plumbing has more true emergencies than most trades, and they don't keep office hours. A plumber under a sink can't answer either, and a caller with water on the floor won't leave a message. The assistant asks whether water is still running, whether they've found the main shut-off, and whether it's one fixture or the whole house, then routes the call by your rules.</p><p>Want to hear it? Call our demo line at {{DEMO}} and ask it anything.</p>
+<h3>Why plumbers lose calls</h3>
+<p><a href="https://invoca.com/reports/the-invoca-home-services-lead-conversion-benchmarks-report-2026" rel="noopener">Invoca's 2026 home services benchmark report</a>, built on more than 70 million calls, found that only 52% of home service callers reach a person, and that 55% of businesses don't ask the caller to book even when they do answer. For a plumber, the missed half is often the most urgent half: the calls that come in while you're on a job, after hours, or all at once.</p>
+<h3>Freeze week and other rush days</h3>
+<p>The first hard freeze, a holiday weekend of clogged drains, a storm that floods basements: plumbing calls arrive in waves. A person, or a live answering service, takes one call at a time. The AI answers several at once, so the fifth caller with a burst pipe gets the same questions and the same fast hand-off to your on-call plumber as the first.</p>
+<h3>What it costs next to live answering</h3>
+<p>For a busy shop with about 100 calls a month at around 3 minutes each (300 minutes), here's what published prices came to on December 5, 2026:</p>
+<table>
+<thead><tr><th>Option</th><th>About</th></tr></thead>
+<tbody>
+<tr><td>Our AI answering, with the CRM, text-back and review requests</td><td>{{PRICE:aiAt300}} a month</td></tr>
+<tr><td>Jobber's AI Receptionist (Jobber users only)</td><td>$99 a month, plus your Jobber plan</td></tr>
+<tr><td><a href="https://www.ruby.com/pricing/" rel="noopener">Ruby</a> live receptionists</td><td>About $720 for 200 minutes plus overage, or about $1,725 for 500</td></tr>
+<tr><td><a href="https://smith.ai/pricing" rel="noopener">Smith.ai</a> staffed plans</td><td>$810 for 90 calls, plus overage</td></tr>
+</tbody>
+</table>
+<p>Live people still handle a very upset caller best. Many plumbers use AI for nights, weekends and overflow, and keep their own phone for regulars. More options side by side: <a href="/guides/best-ai-receptionist-for-contractors">AI receptionists for contractors compared</a> and <a href="/guides/plumbing-answering-service-cost">what a plumbing answering service costs</a>. Test-call script for plumbers: <a href="/guides/best-ai-answering-service-for-plumbers">the best AI answering service for plumbers</a>.</p>`,
     tactics: [
       ['Emergency vs. next-day, sorted', `Active leak, no water, sewage coming up: forwarded to your on-call plumber. Dripping faucet or slow drain: booked, or texted to you for the morning.`],
       ['The details your plumber needs', `Address, which fixture, how long it's been happening, whether the water is off, house or business, and the best callback number.`],
@@ -68,7 +86,9 @@ export const combos2 = [
     ],
     faq: [
       ['What is the best answering service for a small plumbing company?', `One that answers every call, sorts emergencies the way you would and reaches your on-call plumber fast. Live services handle upset callers best but cost more. AI costs less and never puts anyone on hold. Many plumbers use AI for nights and overflow.`],
-      ['How much does a plumbing answering service cost?', `Ours costs {{PRICE:ai}}. For comparison, in November 2026 Ruby listed live receptionists from $250 for 50 minutes, and Jobber listed its AI Receptionist add-on at $99 a month.`],
+      ['How much does a plumbing answering service cost?', `Ours costs {{PRICE:ai}}. For comparison, in December 2026 Ruby listed live receptionists from about $250 for 50 minutes, Smith.ai's staffed plans started at $300 for 30 calls, and Jobber listed its AI Receptionist add-on at $99 a month.`],
+      ['Will callers know they are talking to an AI?', `Many will, and most don't mind when it answers in your company's name, sounds natural and gets their emergency to your on-call plumber fast. What a caller with water on the floor hates is voicemail.`],
+      ['Does it work with ServiceTitan, Housecall Pro or Jobber?', `The CRM we set up connects to Jobber directly, to Housecall Pro on its plan that allows integrations, and to ServiceTitan and other plumbing software through Zapier or Make, so call details land where you already work.`],
       ['Can it tell a caller how to shut off their water?', `Only if you want it to. Many plumbers approve one line, like "if you can, turn off the main valve," and nothing more. It won't diagnose or give other repair advice.`],
       ['Does it work for a one-truck plumber?', `Yes, and that's where it helps most: you keep working while it answers, and you call back from the summary in the app.`],
     ],
