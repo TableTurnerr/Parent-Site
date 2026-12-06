@@ -1078,3 +1078,16 @@
 .growth-prose .svr-tag.svr-low { background: #16a34a; color: #fff; }
 .growth-prose .svr-tag.svr-high { background: #dc2626; color: #fff; }
 .growth-prose .svr-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+
+/* Podium vs Birdeye coverage map on /guides/podium-vs-birdeye-review-software (.pvb-*). */
+.growth-prose .pvb-map { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .pvb-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .pvb-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0.7rem; }
+.growth-prose .pvb-col { padding: 0.75rem 0.85rem; border-radius: 0.7rem; border: 1px solid var(--color-line); border-top-width: 5px; }
+.growth-prose .pvb-be { border-top-color: #6366f1; }
+.growth-prose .pvb-both { border-top-color: #14b8a6; background: color-mix(in oklab, #14b8a6 7%, var(--color-surface)); }
+.growth-prose .pvb-po { border-top-color: #f97316; }
+.growth-prose .pvb-head { margin: 0 0 0.4rem; color: var(--color-ink); font-size: 0.9rem; font-weight: 700; }
+.growth-prose .pvb-col ul { margin: 0; padding-left: 1.05rem; }
+.growth-prose .pvb-col li { margin: 0.2rem 0; color: var(--color-ink-soft); font-size: 0.84rem; line-height: 1.35; }
+.growth-prose .pvb-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }

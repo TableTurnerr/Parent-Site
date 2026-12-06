@@ -2,7 +2,7 @@
 // Every guide belongs to at least one topic. Each topic has a pillar (a service page) that the guides link up to,
 // and the pillar links back down to its guides. Trade pages link to the guides most useful to that trade.
 
-export const SITE_UPDATED = '2026-12-05';
+export const SITE_UPDATED = '2026-12-06';
 
 export const topics = {
   maps: { name: 'Google Maps & Business Profile', pillar: '/services/google-business-profile',
@@ -104,6 +104,7 @@ export const guideTopics = {
   // Added 2026-11-27 (content expansion).
   'best-review-management-software-for-contractors': ['reviews'],
   'review-management-cost': ['reviews'],
+  'podium-vs-birdeye-review-software': ['reviews'],
   'smith-ai-vs-ruby-answering-service': ['calls'],
   'review-software-by-trade': ['reviews', 'trades'],
   'how-to-respond-to-negative-google-reviews': ['reviews'],

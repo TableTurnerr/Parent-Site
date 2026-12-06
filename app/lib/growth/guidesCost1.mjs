@@ -39,6 +39,28 @@ const SMITH_HUMAN = (t = "Smith.ai's pricing page") => A("https://smith.ai/prici
 const SMITH_AI = (t = "Smith.ai's AI Receptionist pricing page") => A("https://smith.ai/pricing/ai-receptionist", t);
 const RUBY = (t = "Ruby's pricing page") => A("https://www.ruby.com/pricing/", t);
 
+// podium-vs-birdeye-review-software (added 2026-12-06 early run): "Podium vs Birdeye" is a classic AI-answer comparison and
+// we already get impressions for podium/birdeye alternatives (podium alternatives 317 impressions, "best birdeye
+// alternatives for plumbing companies" @ 7.2). Page 1 (G2, Capterra, TrustRadius, SocialPilot, Signpost, Birdeye's own
+// compare page, a dev.to post) is generic SaaS: none is written for a contractor, none says Podium now sells its own
+// scheduling and dispatch to home services (which changes the question for a shop already on ServiceTitan, Jobber or
+// Housecall Pro), and none lays out which job software each one actually connects to. Facts read 2026-12-06 on
+// podium.com/pricing (no prices; "Add on AI Employee to any plan"), homeservices.podium.com (HVAC, plumbing, electrical,
+// garage door; AI answering, scheduling and dispatch board, tech app, estimates, invoicing, payments, memberships,
+// reviews), birdeye.com/pricing (Starter, Growth, Dominate, quote per location per month), birdeye.com/integration/
+// housecallpro, Birdeye's ServiceTitan support article, Housecall Pro's Podium integration help article. The ServiceTitan-
+// Podium shutdown is only reported by a competitor's article (Thrive, 2026-08-25) and the Birdeye contract terms only by
+// SocialPilot: the copy attributes both and tells the reader to confirm. No vendor prices are guessed. Safety brake on:
+// the run's single new page. Review offer by URL (slug contains "review").
+const PODIUM_HS = (t = "Podium's home services page") => A("https://homeservices.podium.com/", t);
+const BE_HCP = (t = "Birdeye's Housecall Pro integration page") => A("https://birdeye.com/integration/housecallpro/", t);
+const BE_ST = (t = "Birdeye's ServiceTitan setup article") => A("https://support.birdeye.com/1205046-integrating-birdeye-with-servicetitan", t);
+const BE_SOFT = (t = "Birdeye's list of business software integrations") => A("https://support.birdeye.com/en/articles/12653692-how-do-i-integrate-my-business-software-with-birdeye", t);
+const HCP_PODIUM = (t = "Housecall Pro's Podium integration article") => A("https://help.housecallpro.com/en/articles/5455939-podium-integration-overview", t);
+const THRIVE_ST = (t = "an August 25, 2026 article from Thrive, which sells a competing review tool") => A("https://thriveagency.com/news/servicetitan-podium-integration-ending-keep-your-online-reviews-flowing/", t);
+const SOCIALPILOT = (t = "SocialPilot's Birdeye vs Podium comparison") => A("https://www.socialpilot.co/reviews/comparison/birdeye-vs-podium", t);
+const FTC_RULE = (t = "the FTC's rule on fake reviews") => A("https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers", t);
+
 export const guidesCost1 = [
   {
     slug: "review-management-cost",
@@ -83,6 +105,7 @@ export const guidesCost1 = [
 <div class="rmc-row"><span>GatherUp (monthly)</span><span class="rmc-bar" style="width:41%">$124</span></div>
 <div class="rmc-row"><span>Broadly (12 months)</span><span class="rmc-bar" style="width:100%">$299 + $250 setup</span></div>
 <p class="rmc-note">*The Housecall Pro price is the whole job software plan, with review management included. Birdeye, Podium and pulseM don't publish prices, so they aren't shown.</p>
+<p>Weighing the two big quote-based names? Our ${A("/guides/podium-vs-birdeye-review-software", "Podium vs Birdeye comparison")} covers what each one sells, which job software each connects to, and the contract terms to check.</p>
 </div>
 
 <h2>The costs that aren't on the pricing page</h2>
@@ -235,6 +258,126 @@ export const guidesCost1 = [
       ["Do Smith.ai and Ruby answer 24/7?", "Yes. Smith.ai lists 24/7 live staffing and 24/7 AI call handling. Ruby lists 24/7 live answering, including nights, weekends and holidays."],
       ["Do Smith.ai or Ruby have contracts?", "Smith.ai says its plans are month to month, with 10% off live plans for 12 months and 30 days' notice to cancel the AI plan. Ruby's pricing page doesn't state its terms, so ask."],
       ["What does TableTurnerr's AI answering cost?", "On its own it costs {{PRICE:ai}}. It answers 24/7, takes several calls at once and connects to Jobber officially. Hear it on the demo line, (270) 207-9006."],
+    ],
+  },
+  {
+    slug: "podium-vs-birdeye-review-software",
+    path: "/guides/podium-vs-birdeye-review-software",
+    title: "Podium vs Birdeye for Contractors: Reviews, Software Fit (2026)",
+    description: "Podium vs Birdeye for home-service contractors: what each one really sells, which job software each connects to, contract traps, and cheaper options.",
+    h1: "Podium vs Birdeye: which review platform fits a contractor?",
+    lede: "Podium and Birdeye both send review requests by text and reply to reviews, but they sell different things. Birdeye is a reputation and listings platform priced per location; Podium now sells home-service companies a full system with AI call answering, its own scheduling and dispatch board, payments and reviews. Neither shows a price on its pricing page (checked December 6, 2026), so you'll get a quote either way. For a contractor, the real question is what you already run your jobs on, and which one connects to it.",
+    eyebrow: "Review software comparison", readMinutes: 10, article: { date: "2026-12-06" },
+    ctaTitle: "Want Google reviews coming in without a big platform?",
+    content: `
+<div class="callout"><p><strong>Short version:</strong> pick <strong>Birdeye</strong> if you have several locations, care about listings and reviews on many sites, and want the review tool to plug into ServiceTitan or Housecall Pro. Look at <strong>Podium</strong> if you want one vendor for calls, texting, payments and reviews, and you're open to its own scheduling and dispatch. If you already run Jobber, Housecall Pro or ServiceTitan and only need more Google reviews, you may not need either: start with the review feature in your job software or a cheaper review tool, and compare by cost per review.</p></div>
+
+<h2>What do Podium and Birdeye actually sell?</h2>
+<p><strong>Birdeye</strong> sells a reputation platform. Its ${BIRDEYE("pricing page")} lists three plans, Starter, Growth and Dominate, each priced "per location per month" by quote. All three include reviews, listings, messaging, a website chatbot and what Birdeye calls AI Search; Dominate adds social posting. Marketing automation, referrals, surveys, mass texting, payments and more are add-ons.</p>
+<p><strong>Podium</strong> started as a review and texting tool and has grown well past that. Its ${PODIUM("pricing page")} shows no plans or prices and says you can "add on AI Employee to any plan". ${PODIUM_HS()} pitches HVAC, plumbing, electrical and garage door companies an "AI operating system": AI that answers calls and books them onto a dispatch board, a scheduling and dispatch board, a technician app, estimates, invoices, payments, membership renewals, campaigns and reviews.</p>
+<p>So this isn't two review tools side by side. One is a review and listings platform you add to the software you have. The other increasingly wants to <em>be</em> the software you have.</p>
+
+<h2>Podium vs Birdeye side by side (vendor pages, December 6, 2026)</h2>
+<table>
+<thead><tr><th></th><th>Podium</th><th>Birdeye</th></tr></thead>
+<tbody>
+<tr><td>Main job</td><td>Calls, texting, payments and reviews in one inbox; now scheduling and dispatch for home services</td><td>Reviews, listings and messaging across locations</td></tr>
+<tr><td>Prices on the pricing page</td><td>None: "talk to our sales team"</td><td>None shown: quote per location per month</td></tr>
+<tr><td>Plans</td><td>Not named on the page; AI Employee is an add-on to any plan</td><td>Starter, Growth, Dominate</td></tr>
+<tr><td>Review requests</td><td>By text</td><td>By text and email</td></tr>
+<tr><td>AI answering phone calls</td><td>Yes, pitched to home services (AI Employee)</td><td>Website chatbot listed; phone answering not listed on the pricing page</td></tr>
+<tr><td>Its own scheduling and dispatch</td><td>Yes, on its home services page</td><td>No</td></tr>
+<tr><td>Listings management</td><td>Not a headline feature</td><td>In every plan</td></tr>
+<tr><td>Review sites watched</td><td>Not stated on the pricing page</td><td>Says it pulls reviews from 150+ sites</td></tr>
+<tr><td>Payments</td><td>Included in its feature list (text-to-pay, tap-to-pay)</td><td>Add-on</td></tr>
+<tr><td>Texting fees</td><td>Its pricing FAQ mentions a base 10DLC fee: ask what it covers</td><td>Mass texting is an add-on</td></tr>
+</tbody>
+</table>
+<p>Both pages change often and neither publishes numbers, so treat this as a checklist for the demo, not a price sheet.</p>
+
+<div class="pvb-map" role="img" aria-label="What each platform covers, from vendor pages read December 6, 2026. Both: review requests by text, review replies, two-way texting and website chat. Birdeye only: listings on many directories, reviews pulled from 150 plus sites, pricing per location, surveys and referrals as add-ons. Podium only: AI answering phone calls, its own scheduling and dispatch board, technician app, estimates and invoices, payments, membership renewals. Neither: answering every customer the way you would, or deciding who gets asked for a review.">
+<p class="pvb-title">Where they overlap, and where they don't</p>
+<div class="pvb-cols">
+<div class="pvb-col pvb-be"><p class="pvb-head">Birdeye only</p><ul><li>Listings on many directories</li><li>Reviews pulled from 150+ sites</li><li>Priced per location</li><li>Surveys and referrals (add-ons)</li></ul></div>
+<div class="pvb-col pvb-both"><p class="pvb-head">Both</p><ul><li>Review requests by text</li><li>Review replies and alerts</li><li>Two-way texting inbox</li><li>Website chat</li></ul></div>
+<div class="pvb-col pvb-po"><p class="pvb-head">Podium only</p><ul><li>AI answering phone calls</li><li>Own scheduling and dispatch board</li><li>Technician app, estimates, invoices</li><li>Payments and membership renewals</li></ul></div>
+</div>
+<p class="pvb-note">If your job software already does what's in the "Podium only" column, you'd be paying for it twice.</p>
+</div>
+
+<h2>Which job software does each one connect to?</h2>
+<p>This decides more than any feature list. A review request only goes out by itself if the platform knows the job is done, and it only knows that if it's connected to the software your techs close jobs in.</p>
+<table>
+<thead><tr><th>Your job software</th><th>Birdeye</th><th>Podium</th></tr></thead>
+<tbody>
+<tr><td>ServiceTitan</td><td>Yes: ${BE_ST()} covers the setup, and it syncs appointments both ways</td><td>Unclear. Podium had a ServiceTitan connection, but ${THRIVE_ST()} says ServiceTitan is ending it. We couldn't confirm that from ServiceTitan or Podium, so ask both</td></tr>
+<tr><td>Housecall Pro</td><td>Yes: ${BE_HCP()} says it sends review and survey requests after a completed job</td><td>Yes: ${HCP_PODIUM()} says it syncs customers and sends messages based on the job flow</td></tr>
+<tr><td>Jobber</td><td>Listed in ${BE_SOFT()}</td><td>We found no Jobber connector named on Podium's pages; Podium says it hooks up to 200+ integrations, so ask whether Jobber is native or through Zapier</td></tr>
+<tr><td>Workiz, FieldEdge, others</td><td>Ask, or connect through Zapier</td><td>Ask, or connect through Zapier</td></tr>
+</tbody>
+</table>
+<p>There's a pattern worth noticing. Now that Podium sells its own scheduling and dispatch to home-service companies, it competes with ServiceTitan, Jobber and Housecall Pro. If you plan to keep your job software for years, ask Podium in writing how the connection to it works today and what happens if it changes.</p>
+
+<h2>Contracts, renewals and the real cost</h2>
+<p>Neither company publishes prices, so you can't compare sticker prices. Compare the terms instead:</p>
+<ul>
+<li><strong>Term and renewal.</strong> ${SOCIALPILOT()} says Birdeye's terms auto-renew unless you give written notice 90 days before the end, and that renewals add 8%. That's a third party's reading: ask for the actual contract and find the renewal and notice clauses before you sign. Ask Podium the same questions.</li>
+<li><strong>Per location.</strong> Birdeye prices per location. A two-shop HVAC company pays for two.</li>
+<li><strong>Texting fees.</strong> US business texting has to be registered (10DLC). Ask whether registration and message fees are in the price.</li>
+<li><strong>Add-ons.</strong> On Birdeye, payments, surveys, referrals and mass texting are add-ons. On Podium, the AI Employee is an add-on. Price the bundle you'd actually use.</li>
+<li><strong>Your time.</strong> Someone has to reply to reviews and keep the connection to your job software working.</li>
+</ul>
+<p>Then work out cost per review: the monthly price divided by the extra Google reviews it brings in. Our ${A("/guides/review-management-cost", "review management cost guide")} walks through that maths and lists the tools that do publish prices.</p>
+
+<h2>Which one fits which contractor?</h2>
+<table>
+<thead><tr><th>Your situation</th><th>Better fit</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Several locations, you care about listings everywhere</td><td>Birdeye</td><td>Listings and reviews per location are its core</td></tr>
+<tr><td>On ServiceTitan and staying there</td><td>Birdeye (check Podium's status)</td><td>Birdeye documents the ServiceTitan setup; the Podium connection is reported as ending</td></tr>
+<tr><td>On Housecall Pro</td><td>Either; or HCP's own review feature</td><td>Both connect; Housecall Pro includes review requests on its plans</td></tr>
+<tr><td>No job software yet, want one vendor for calls, texts, payments and scheduling</td><td>Podium</td><td>It now sells that whole bundle to home services</td></tr>
+<tr><td>Small shop, 1 to 5 trucks, only need more Google reviews</td><td>Probably neither</td><td>A simpler tool or a done-for-you service usually costs less per review</td></tr>
+<tr><td>Want AI to answer missed calls</td><td>Podium, or a separate AI receptionist</td><td>Birdeye's pricing page lists a website chatbot, not phone answering</td></tr>
+</tbody>
+</table>
+
+<h2>Eight questions to ask in both demos</h2>
+<ol>
+<li>What exactly does my price include, per location, per month, and for how long?</li>
+<li>Is it a 12-month term? How much notice do I give to cancel, and does it auto-renew at a higher price?</li>
+<li>Show me a review request going out by itself when a job closes in my software. Native connection or Zapier?</li>
+<li>Are 10DLC registration and texting fees in the price?</li>
+<li>Where does the review link send the customer? (It should be your Google review page.)</li>
+<li>Does the platform screen unhappy customers before they reach Google? (If yes, don't turn that on. See below.)</li>
+<li>Who writes the review replies: you, the software, or a person?</li>
+<li>If I leave, can I export my contacts, reviews and message history?</li>
+</ol>
+
+<h2>The rules both have to follow (and so do you)</h2>
+<p>Whatever you buy, ask every customer the same way. Sending only happy customers to Google ("review gating") breaks ${POLICY()}, and ${FTC_RULE()} bans fake reviews, buying reviews and suppressing negative ones. Some platforms can route customers to a private feedback form first. Leave that switched off for Google requests: a few honest 4-star reviews do far less harm than a removed profile.</p>
+
+<h2>Cheaper ways to get the same Google reviews</h2>
+<ul>
+<li><strong>The review feature in your job software.</strong> Jobber and Housecall Pro both offer automatic review requests (see ${JOBBER()} and ${HCP()} for which plans).</li>
+<li><strong>A self-serve review tool with published prices.</strong> ${NICEJOB("NiceJob")} and ${GATHERUP("GatherUp")} published prices around $95 to $124 a month when we checked on November 27, 2026.</li>
+<li><strong>Do it by hand.</strong> Text your Google review link after every job. Free, but it only works if someone does it every day. Our ${A("/tools/google-review-link-generator", "review link generator")} makes the link.</li>
+</ul>
+<p>For a wider list, see ${A("/alternatives/podium-alternative", "Podium alternatives")}, ${A("/alternatives/birdeye-alternative", "Birdeye alternatives")} and ${A("/guides/best-review-management-software-for-contractors", "the best review management software for contractors")}.</p>
+
+<h2>Where TableTurnerr fits</h2>
+<p>We're a small, owner-run marketing company for home-service businesses, not a software vendor, so we won't tell you Podium or Birdeye is wrong for everyone. If you run several locations and want listings managed everywhere, Birdeye is built for that.</p>
+<p>What we do is narrower and done for you: we ask your past and new customers for an honest Google review by text, in your name, every request goes to your Google review page only, and nobody gets screened out. It costs {{PRICE:reviews}}, month to month with no contract. It connects to ${A("/integrations/jobber", "Jobber")} as an official integration, to ${A("/integrations/housecall-pro", "Housecall Pro")} on its plan that allows integrations, and to ServiceTitan, Workiz and others through Zapier or Make. No software? We import your customer list.</p>
+<p>Two real results: ${A("/results/presidential-roofing", "Presidential Roofing went from 27 to 43 Google reviews in 20 days")}, and ${A("/results/cooling-comfort-google-reviews", "Cooling Comfort got 30 Google reviews in 25 days")} from a list of fewer than 100 past customers. Call (332) 333-1008 to talk to an owner, or see ${A("/services/review-generation", "how our review service works")}.</p>
+`,
+    faq: [
+      ["What is the difference between Podium and Birdeye?", "Birdeye is a reputation and listings platform priced per location, with reviews, listings, messaging and a chatbot in every plan. Podium combines calls, texting, payments and reviews, and now sells home-service companies its own AI call answering, scheduling and dispatch. Both send review requests by text."],
+      ["Is Podium or Birdeye cheaper?", "Neither publishes prices. Both pricing pages ask you to talk to sales (checked December 6, 2026). Birdeye prices per location per month. Compare the full quote, the contract term, renewal terms and add-ons, then work out cost per extra Google review."],
+      ["Does Birdeye or Podium work with ServiceTitan?", "Birdeye documents a ServiceTitan integration that syncs appointments. Podium had one, but an August 2026 article from a competing vendor says ServiceTitan is ending it. Confirm with both companies before you sign."],
+      ["Does Podium or Birdeye integrate with Jobber or Housecall Pro?", "Both connect to Housecall Pro. Birdeye lists Jobber among its integrations. We found no Jobber connector named on Podium's pages, so ask whether it's native or through Zapier."],
+      ["Do Podium and Birdeye have contracts?", "Neither pricing page states terms. SocialPilot's comparison says Birdeye's terms auto-renew unless you give 90 days' written notice and that renewals add 8%. Ask both for the contract and read the renewal clause."],
+      ["Do I need Podium or Birdeye to get more Google reviews?", "Not always. A small contractor can get the same Google reviews from the review feature in Jobber or Housecall Pro, a cheaper review tool, or a done-for-you service. What matters is asking every customer, every time."],
+      ["What does TableTurnerr's review service cost?", "It costs {{PRICE:reviews}}, month to month. Every request goes to your Google review page only, and we never screen customers out."],
     ],
   },
 ];
