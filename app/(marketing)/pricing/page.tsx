@@ -18,7 +18,7 @@ const OFFERS = {
   "@context": "https://schema.org",
   "@type": "OfferCatalog",
   name: "TableTurnerr pricing",
-  url: "https://www.tableturnerr.com/pricing",
+  url: "https://tableturnerr.com/pricing",
   itemListElement: [
     ...PLANS.map((p) => ({ "@type": "Offer", name: `${p.name} package`, description: p.adds.join("; "), price: p.price, priceCurrency: "USD",
       priceSpecification: { "@type": "UnitPriceSpecification", price: p.price, priceCurrency: "USD", unitCode: "MON", referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" } } })),
@@ -34,11 +34,11 @@ export const metadata: Metadata = {
   title: pageTitle(`Pricing: 5 Simple Packages from ${priceOf("reviews")}/mo`),
   description:
     `Five simple packages for home-service businesses, from ${priceOf("reviews")}/mo for reviews to ${priceOf("partner")}/mo for an all-inclusive in-house marketing department. AI answering included from ${priceOf("growth")}/mo. Need something different? Call us for custom pricing. No contracts.`,
-  alternates: { canonical: "https://www.tableturnerr.com/pricing" },
+  alternates: { canonical: "https://tableturnerr.com/pricing" },
 };
 
 export default function PricingPage() {
-  const base = "https://www.tableturnerr.com";
+  const base = "https://tableturnerr.com";
   const pr = getResult("presidential-roofing");
   return (
     <>

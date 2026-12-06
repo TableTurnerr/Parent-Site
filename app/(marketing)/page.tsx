@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   title: { absolute: "Home-Service Marketing Agency, SEO & Reviews | TableTurnerr" },
   description:
     "Done-for-you marketing for home-service businesses: websites and SEO, Google profile, reviews, CRM, automations and seasonal campaigns. Get a free Maps audit.",
-  alternates: { canonical: "https://www.tableturnerr.com" },
+  alternates: { canonical: "https://tableturnerr.com" },
 };
 
 /* ── Hero ───────────────────────────────────────────────── */
@@ -187,13 +187,13 @@ export default function HomePage() {
             name: "Done-for-you marketing for home-service businesses",
             description:
               "Websites and local SEO, Google Business Profile management, Google review generation, CRM and automations, seasonal campaigns and missed-call text-back, run for you on TableTurnerr's own software. Month to month.",
-            url: "https://www.tableturnerr.com",
+            url: "https://tableturnerr.com",
           }),
           generateServiceSchema({
             name: "Review Automation for Home Services",
             description:
               "Ask every customer for a Google review after every finished job, with follow-ups, replies and NFC review cards. Built for HVAC, roofing, plumbing and electrical pros.",
-            url: "https://www.tableturnerr.com/features",
+            url: "https://tableturnerr.com/features",
           }),
           generateFAQSchema(FAQS.map((f) => ({ question: f.q, answer: f.a }))),
         ]}

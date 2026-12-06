@@ -112,7 +112,7 @@ function IndustryGuide({ industry, comboPath, tradeLabel }: { industry: Industry
 export default function IndustryPage({ industry }: { industry: Industry }) {
   const doneTrade = tradeForIndustry(industry.slug);
   const reviewCombo = doneTrade ? getCombo(doneTrade.slug, "review-generation") : undefined;
-  const base = "https://www.tableturnerr.com";
+  const base = "https://tableturnerr.com";
   const features = industry.featureSlugs
     .map(getFeature)
     .filter((feature): feature is ProductFeature => Boolean(feature));
