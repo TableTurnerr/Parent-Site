@@ -158,8 +158,8 @@ export const guides17 = [
   {
     slug: "google-business-profile-video-verification",
     path: "/guides/google-business-profile-video-verification",
-    title: "Google Business Profile Video Verification: What to Film",
-    description: "Google Business Profile video verification: what to film from home or a truck, Google's rules, why videos get rejected, and free help to get verified fast.",
+    title: "Google Business Profile Video Verification: What to Film, Shot by Shot",
+    description: "What to film for Google Business Profile video verification from your truck or home: one unbroken clip of at least 30 seconds, the shots Google wants, why videos get rejected and what to do next.",
     h1: "Google Business Profile video verification: what to film, shot by shot",
     lede: "For Google Business Profile video verification, record one live, unbroken video of at least 30 seconds in the Business Profile app that shows your location, your tools and proof you run the business, like unlocking your work van. Video is the method Google recommends when you're eligible, and many contractors without a storefront get it. Here's what Google asks for, checked on Google's help pages in November 2026, turned into a shot-by-shot plan.",
     eyebrow: "Google Business Profile", readMinutes: 7, article: { date: DATE, updated: "2026-11-30" },

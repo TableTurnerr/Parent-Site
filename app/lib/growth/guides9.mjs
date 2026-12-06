@@ -207,8 +207,8 @@ export const guides9 = [
   {
     slug: "angi-vs-thumbtack-vs-homeadvisor",
     path: "/guides/angi-vs-thumbtack-vs-homeadvisor",
-    title: "HomeAdvisor vs Angi vs Thumbtack: What Contractors Pay (2026)",
-    description: "HomeAdvisor vs Angi: now one company and one lead network. How Angi, HomeAdvisor and Thumbtack charge contractors, shared vs exclusive leads, refunds, and when each makes sense.",
+    title: "HomeAdvisor vs Angi: Now One Company. What Pros Pay vs Thumbtack (2026)",
+    description: "HomeAdvisor and Angi are now one lead network for pros, so the real choice is Angi or Thumbtack. How each charges per lead, how many pros share a lead, refunds, and which to test first.",
     h1: "HomeAdvisor vs Angi vs Thumbtack: what contractors actually pay",
     lede: "HomeAdvisor and Angi are now one lead network for pros, so the real choice is Angi or Thumbtack, with Google Local Services Ads as the yardstick. Here's how each one charges, checked November 2026.",
     eyebrow: "Lead sources", readMinutes: 7, article: { date: DATE },
