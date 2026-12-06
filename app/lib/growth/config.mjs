@@ -1,7 +1,7 @@
 // Site-wide settings. Fill in the TODO values before publishing.
 export const site = {
   name: 'TableTurnerr',
-  origin: 'https://www.tableturnerr.com',
+  origin: 'https://tableturnerr.com',
   email: 'contact@tableturnerr.com',
 
   // Main business line (confirmed by the owner 2026-11-20).

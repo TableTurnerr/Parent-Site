@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Integrations: Connect Your CRM",
   description:
     "TableTurnerr connects to the tools you already run on: Jobber (official integration), Housecall Pro, and ServiceTitan, Workiz, QuickBooks and more through Zapier or Make, to turn completed jobs into review requests.",
-  alternates: { canonical: "https://www.tableturnerr.com/integrations" },
+  alternates: { canonical: "https://tableturnerr.com/integrations" },
 };
 
 const ITEMS = Object.values(INTEGRATIONS);

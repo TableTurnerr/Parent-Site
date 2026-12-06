@@ -60,7 +60,14 @@ const nextConfig: NextConfig = {
         destination: "/marketing/:slug",
         permanent: true,
       },
-      { source: "/trades/:slug", destination: "/industries/:slug", permanent: true },
+      // Industries with no trade plan keep their software page. Any other old /trades/ URL goes to the hub:
+      // a blanket /trades/:slug -> /industries/:slug sent unknown slugs into a 404 (Search Console "Not found").
+      {
+        source: "/trades/:slug(window-cleaning|pool-service|appliance-repair|junk-removal|property-maintenance)",
+        destination: "/industries/:slug",
+        permanent: true,
+      },
+      { source: "/trades/:path+", destination: "/industries", permanent: true },
       { source: "/medspa", destination: "/", permanent: true },
       { source: "/case-studies", destination: "/results", permanent: true },
       { source: "/locations/restaurants/:path*", destination: "/restaurants", permanent: true },
