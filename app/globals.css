@@ -1043,6 +1043,19 @@
 .growth-prose .rmc-bar { display: flex; align-items: center; height: 1.6rem; padding: 0 0.5rem; border-radius: 0.4rem; background: #0ea5e9; color: #fff; font-size: 0.78rem; font-weight: 700; white-space: nowrap; min-width: 3.2rem; }
 .growth-prose .rmc-bar.rmc-alt { background: #f59e0b; }
 .growth-prose .rmc-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+/* Markate cost stack on /guides/markate-reviews (.mkt-*). */
+.growth-prose .mkt-chart { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .mkt-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .mkt-row { display: grid; grid-template-columns: minmax(9rem, 15rem) 1fr; align-items: center; gap: 0.7rem; margin: 0.55rem 0; font-size: 0.84rem; color: var(--color-ink-soft); }
+.growth-prose .mkt-track { display: flex; height: 1.7rem; border-radius: 0.4rem; overflow: hidden; background: color-mix(in oklab, var(--color-line) 40%, transparent); }
+.growth-prose .mkt-seg { display: flex; align-items: center; justify-content: flex-end; padding: 0 0.4rem; color: #fff; font-size: 0.74rem; font-weight: 700; white-space: nowrap; overflow: hidden; }
+.growth-prose .mkt-base { background: #7c3aed; }
+.growth-prose .mkt-emp { background: #2563eb; }
+.growth-prose .mkt-add { background: #d97706; }
+.growth-prose .mkt-key { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.6rem; margin: 0.8rem 0 0; color: var(--color-ink-soft); font-size: 0.8rem; }
+.growth-prose .mkt-dot { display: inline-block; width: 0.75rem; height: 0.75rem; border-radius: 0.2rem; }
+.growth-prose .mkt-note { margin: 0.5rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+@media (max-width: 640px) { .growth-prose .mkt-row { grid-template-columns: 1fr; gap: 0.3rem; } }
 
 /* ServiceTrade money loop on /guides/servicetrade-reviews (.stx-*). */
 .growth-prose .stx-loop { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }

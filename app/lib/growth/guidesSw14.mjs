@@ -28,6 +28,8 @@ const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 const SM8_PRICE = (t = "ServiceM8's US pricing page") => A("https://www.servicem8.com/us/pricing", t);
 const JOIST_PRICE = (t = "Joist's pricing page") => A("https://www.joist.com/pricing/", t);
 const JOIST_PAY = (t = "Joist's payments page") => A("https://www.joist.com/features/payments/", t);
+const MK_PRICE = (t = "Markate's pricing page") => A("https://www.markate.com/pricing", t);
+const MK_INT = (t = "its integrations page") => A("https://www.markate.com/integrations", t);
 const JOIST_HOME = (t = "Joist's home page") => A("https://www.joist.com/", t);
 
 const WHO = `TableTurnerr is a small, owner-run marketing company for home-service businesses. When you call (332) 333-1008, you talk to an owner.`;
@@ -297,7 +299,7 @@ export const guidesSw14 = [
 <h2>How TableTurnerr fits</h2>
 <p>${WHO} We don't sell estimate or job software. We run the part that brings in the people who ask for quotes: your Google Business Profile (you own it, we manage it), a Google review request after every job, missed-call text-back, estimate follow-up, and on higher packages AI answering, your website and campaigns to past customers. ${CONNECT}</p>
 <p>${PROOF} We sell {{PRICE:plans}}. Start with a ${A("/free-google-maps-audit", "free Google Maps audit")} or call us.</p>
-<p>More software reviews: ${A("/guides/best-invoicing-software-for-contractors", "best invoicing software for contractors")}, ${A("/guides/servicem8-reviews", "ServiceM8 review")}, ${A("/guides/remodeling-software-reviews", "remodeling software reviews")}, ${A("/guides/handyman-software-reviews", "handyman software reviews")} and ${A("/guides/field-service-software-for-one-person-business", "field service software for a one-person business")}.</p>
+<p>More software reviews: ${A("/guides/best-invoicing-software-for-contractors", "best invoicing software for contractors")}, ${A("/guides/markate-reviews", "Markate review")}, ${A("/guides/servicem8-reviews", "ServiceM8 review")}, ${A("/guides/remodeling-software-reviews", "remodeling software reviews")}, ${A("/guides/handyman-software-reviews", "handyman software reviews")} and ${A("/guides/field-service-software-for-one-person-business", "field service software for a one-person business")}.</p>
 `,
     faq: [
       ["How much does Joist cost?", "Joist's pricing page lists Basics $10, Pro $17, Elite $32 and Run $100 a month billed monthly, or $7.50, $12.75, $24 and $70 a month billed yearly (December 2026). Basics is limited to 5 documents a month."],
@@ -307,6 +309,140 @@ export const guidesSw14 = [
       ["Does Joist have an AI receptionist?", "Joist lists an AI Receptionist add-on from $49 a month, billed monthly, on top of a plan."],
       ["Is Joist good for remodelers?", "For a solo remodeler or a small project contractor, yes: fast estimates, change orders on Elite, deposits, milestone payments and homeowner financing. With several crews on different jobs every day, compare it with full field service software."],
       ["Will Joist get me more customers?", "Not on its own. It helps you quote and get paid. New customers mostly come from your Google Business Profile, Google reviews, answering every call and following up on estimates."],
+    ],
+  },
+  // ---------------------------------------------------------------- 3. Markate reviews (added 2026-12-05 evening)
+  // From the next-ideas list ("more product reviews: ... Markate"). Page 1 for "markate reviews / pricing": Capterra,
+  // G2, Software Advice, pricing aggregators that disagree ($25.95, $39.95, $49.95, "$1"). None adds up what Markate
+  // costs once the $10 add-ons stack on a real crew. That's the gap.
+  // Sources read 2026-12-05: markate.com/pricing (Owner Operator $49.95/mo monthly or $45.95/mo billed yearly,
+  // $551.40/yr; $5 per additional employee a month; 14-day trial, no card; no contract; no refunds within a billing
+  // period; add-ons: online booking, lead capture form, proposal templates, CompanyCam, branded portal, Zapier, business
+  // phone number, call forwarding, own number, deals, Automated Ask for Review (Google, Facebook, Nextdoor), NiceJob,
+  // ResponsiBid at $10/mo each; API $50/mo; Kate-AI Receptionist $1 per call; SMS drip 10 cents a text; SMS blast $10
+  // setup + 5 cents a segment; email blast $10 per 2,000; postcards $1.10; ringless voicemail $10 setup + 20 cents;
+  // support Mon-Fri 9-5 MST) and markate.com/integrations (QuickBooks Online, QuickBooks Payroll, Square, PayPal,
+  // Wisetack, CompanyCam, NiceJob, ResponsiBid, Google Calendar and Contacts, Twilio, Zapier). Capterra 4.2 from about
+  // 10 reviews and G2 4.8 from 3 reviews per their listings in search results (small samples, said so on the page).
+  {
+    slug: "markate-reviews",
+    path: "/guides/markate-reviews",
+    title: "Markate Reviews 2026: $49.95 Plan, Add-On Costs & Who It Fits",
+    description: "Markate reviewed for small trade shops: the $49.95 Owner Operator plan, $5 per employee, the $10 add-ons that stack up, what it costs a 1, 3 and 6-person crew, and where it falls short.",
+    h1: "Markate reviews: what Markate really costs a small home-service crew",
+    lede: "Markate is job software for small service businesses: quotes, scheduling, invoices and payments in one app. Its pricing page lists one plan, Owner Operator, at $49.95 a month (or $45.95 a month billed yearly), plus $5 a month for each extra employee. Most of what makes it more than an invoicing app, like online booking, review requests, Zapier and a business phone number, is a $10-a-month add-on each. For a solo owner it's cheap. For a 6-person crew that wants the extras, it's closer to $135 a month.",
+    eyebrow: "Software reviews", readMinutes: 9, article: { date: "2026-12-05" },
+    ctaTitle: "Jobs and invoices sorted? Let's get more people calling.",
+    content: `
+<div class="callout"><p><strong>Short version:</strong> Markate's base plan covers customers, estimates, scheduling, invoices, online payments, time tracking and job costing for $49.95 a month. Extra employees are $5 a month each. Online booking, automated review requests, Zapier, a business number, CompanyCam and a branded customer portal are $10 a month each. Its AI receptionist is $1 a call. There's no contract and a 14-day free trial with no card. It suits a 1 to 6-person shop that wants a simple app. Check the add-on total before you compare it with Jobber or Housecall Pro.</p></div>
+
+<p>This Markate review is written for owners who want to know what they'd really pay and whether it's enough to run the business. We don't sell Markate and don't get paid if you buy it. Prices are from ${MK_PRICE()} and ${MK_INT()}, read December 5, 2026. Software prices change, so check them again before you buy.</p>
+
+<h2>What is Markate?</h2>
+<p>Markate is field service and CRM software for small service businesses: handymen, cleaners, landscapers, pool, HVAC and similar trades. It runs on the web and on phones. The base plan covers the everyday office work: a customer list, estimates and quotes, scheduling and dispatch on a drag-and-drop calendar, work orders, invoices (including recurring and progress invoices), online card payments, time tracking, GPS, job costing, a mileage log and payroll reports.</p>
+<p>What makes Markate different is how it's priced. Instead of three or four tiers like most job software, it has one base plan and a menu of small paid add-ons. You only pay for the extras you switch on. That's good if you need few of them. It's easy to lose track of if you need many.</p>
+
+<h2>How much does Markate cost?</h2>
+<table>
+<thead><tr><th>Item</th><th>Price</th><th>Worth knowing</th></tr></thead>
+<tbody>
+<tr><td>Owner Operator plan</td><td>$49.95 a month, or $45.95 a month billed yearly ($551.40)</td><td>Yearly saves about 8%. No contract on monthly.</td></tr>
+<tr><td>Each extra employee</td><td>$5 a month</td><td>Only active employees are billed</td></tr>
+<tr><td>Online booking</td><td>$10 a month</td><td>ResponsiBid booking is a separate $10 add-on</td></tr>
+<tr><td>Automated Ask for Review</td><td>$10 a month</td><td>Asks for reviews on Google, Facebook or Nextdoor. NiceJob link is another $10.</td></tr>
+<tr><td>Zapier integration</td><td>$10 a month</td><td>Plus your own Zapier plan</td></tr>
+<tr><td>Business phone number</td><td>$10 a month</td><td>Call forwarding and bring-your-own-number are $10 each</td></tr>
+<tr><td>CompanyCam, branded portal, lead capture form, proposal templates, deals</td><td>$10 a month each</td><td></td></tr>
+<tr><td>Kate-AI Receptionist</td><td>$1 a call</td><td>Markate says spam calls are deducted</td></tr>
+<tr><td>Texting and mail</td><td>SMS drip 10 cents a text; SMS blast $10 setup + 5 cents a segment; email blast $10 per 2,000; postcards $1.10 each</td><td>Usage-based, so it moves with how much you send</td></tr>
+<tr><td>API access</td><td>$50 a month</td><td>Only if you build your own connections</td></tr>
+</tbody>
+</table>
+<p>Card processing runs through Square. Markate's pricing page doesn't list the processing rate, so ask for it in writing during the trial.</p>
+
+<h2>What Markate costs a real crew</h2>
+<p>Here's the monthly bill on monthly billing for three typical shops, using only the prices on Markate's page. Pick the row closest to yours and swap in the add-ons you'd actually use.</p>
+<div class="mkt-chart" role="img" aria-label="Bar chart of Markate monthly cost: solo owner $49.95, 3-person shop with four add-ons $99.95, 6-person shop with six add-ons $134.95, split into base plan, employees and add-ons">
+<p class="mkt-title">Markate monthly cost by shop size (monthly billing, Dec 2026 prices)</p>
+<div class="mkt-row"><span class="mkt-label">Solo owner, base plan only</span><div class="mkt-track"><span class="mkt-seg mkt-base" style="width:37%">$49.95</span></div></div>
+<div class="mkt-row"><span class="mkt-label">3 people + booking, reviews, Zapier, phone number</span><div class="mkt-track"><span class="mkt-seg mkt-base" style="width:37%">$49.95</span><span class="mkt-seg mkt-emp" style="width:7.4%"></span><span class="mkt-seg mkt-add" style="width:29.6%">$99.95</span></div></div>
+<div class="mkt-row"><span class="mkt-label">6 people + those four, CompanyCam, branded portal</span><div class="mkt-track"><span class="mkt-seg mkt-base" style="width:37%">$49.95</span><span class="mkt-seg mkt-emp" style="width:18.5%">+$25</span><span class="mkt-seg mkt-add" style="width:44.5%">$134.95</span></div></div>
+<p class="mkt-key"><span class="mkt-dot mkt-base"></span> Base plan <span class="mkt-dot mkt-emp"></span> Extra employees ($5 each) <span class="mkt-dot mkt-add"></span> $10 add-ons</p>
+<p class="mkt-note">Doesn't include Zapier's own plan, card processing, texting, postcards or AI receptionist calls. A shop that sends 150 calls a month to Kate-AI adds about $150.</p>
+</div>
+<ul>
+<li><strong>Solo owner:</strong> $49.95 a month, or $45.95 billed yearly. Hard to beat for quotes, invoices and payments in one app.</li>
+<li><strong>3-person shop:</strong> $49.95 + $10 for two employees + $40 for four add-ons = $99.95 a month.</li>
+<li><strong>6-person shop:</strong> $49.95 + $25 for five employees + $60 for six add-ons = $134.95 a month.</li>
+</ul>
+<p>So Markate stays cheap as you add people, because each person is only $5. What raises the bill is the extras. Before you compare it with other job software, list the add-ons you'd switch on and add them up.</p>
+
+<h2>What reviewers like</h2>
+<p>Markate has few public reviews, so treat any star rating with care. Its Capterra listing shows about 4.2 stars from around 10 reviews, and G2 shows 4.8 from 3, per their listings in December 2026. That's too small a sample to judge quality. The themes that come up:</p>
+<ul>
+<li><strong>Easy invoicing and getting paid.</strong> Reviewers mention quick invoices and collecting card payments.</li>
+<li><strong>Personal, US-based support.</strong> Markate lists phone, chat and email support Monday to Friday, 9am to 5pm Mountain time.</li>
+<li><strong>A fair price for a small shop.</strong> One plan and $5 employees keep the base cost low.</li>
+</ul>
+
+<h2>Where it falls short</h2>
+<ul>
+<li><strong>Not fully all-in-one.</strong> At least one reviewer said it wasn't as complete as their company needed. Bigger crews with dispatchers, service agreements and inventory usually look at bigger software.</li>
+<li><strong>The add-on math.</strong> Each extra is small, but six of them is $60 a month. Write your list down before the trial ends.</li>
+<li><strong>Weekday-only support.</strong> If your crew works Saturdays, plan for that.</li>
+<li><strong>Thin integration list.</strong> QuickBooks Online and Payroll, Square, PayPal, Wisetack financing, CompanyCam, NiceJob, ResponsiBid, Google Calendar and Zapier. Markate says some integrations cost extra and doesn't say which on that page.</li>
+<li><strong>No refunds mid-billing period.</strong> Its FAQ says cancelling early in a period doesn't get you money back. Monthly billing keeps that risk small.</li>
+</ul>
+
+<h2>Who Markate fits</h2>
+<table>
+<thead><tr><th>Your shop</th><th>Markate?</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Solo owner, quotes and invoices from the truck</td><td>Good fit</td><td>$49.95 covers it, and nothing else to buy</td></tr>
+<tr><td>2 to 6 people, simple scheduling</td><td>Good fit if you count add-ons</td><td>$5 employees keep it cheap; extras add up</td></tr>
+<tr><td>Recurring routes (cleaning, pool, lawn)</td><td>Worth a trial</td><td>Recurring invoices are in the base plan</td></tr>
+<tr><td>8+ techs with a dispatcher and service agreements</td><td>Probably not</td><td>Compare ${A("/guides/jobber-reviews", "Jobber")}, ${A("/guides/housecall-pro-reviews", "Housecall Pro")} or ${A("/guides/servicetitan-reviews", "ServiceTitan")}</td></tr>
+<tr><td>Need it to connect to your CRM or marketing tools</td><td>Check first</td><td>Zapier is a $10 add-on; ask which triggers it supports</td></tr>
+</tbody>
+</table>
+
+<h2>Markate vs Joist vs Jobber at a glance</h2>
+<p>Owners comparing Markate usually also look at Joist (estimates and invoices) and Jobber (bigger field service software). Joist's pricing page lists plans from $10 to $100 a month; see our ${A("/guides/joist-reviews", "Joist review")} for what each includes. Jobber prices by plan and user count; see our ${A("/guides/jobber-reviews", "Jobber review")}. In short: Joist is the lightest, Markate sits in the middle with one plan and add-ons, and Jobber is built for growing crews with more office work.</p>
+
+<h2>What Markate doesn't do: fill your schedule</h2>
+<p>Markate has marketing extras: review requests, texting and email blasts, postcards and an AI receptionist. They help you work the customers you already have. They don't make you show up when a new customer searches Google. For that you need:</p>
+<ul>
+<li>A Google Business Profile that's verified, complete and active.</li>
+<li>A steady flow of new Google reviews after every job.</li>
+<li>Every call answered, or texted back within a minute when you can't pick up.</li>
+<li>Follow-up on every estimate you send.</li>
+<li>A website that shows your work and turns visitors into calls.</li>
+</ul>
+<p>See ${A("/guides/field-service-software-doesnt-get-you-customers", "why job software doesn't get you customers")}.</p>
+
+<h2>Questions to ask in your Markate trial</h2>
+<ol>
+<li>Which add-ons will I actually switch on, and what's the total a month?</li>
+<li>What's the card processing rate through Square?</li>
+<li>Which integrations are included and which cost extra?</li>
+<li>Does the review request go straight to my Google review link?</li>
+<li>Can my techs do everything they need on the phone app?</li>
+<li>Can I export my customers, jobs and invoices if I leave?</li>
+</ol>
+
+<h2>How TableTurnerr fits</h2>
+<p>${WHO} We don't sell job software. We run the part that brings in new customers: your Google Business Profile (you own it, we manage it), a Google review request after every job, missed-call text-back, estimate follow-up, and on higher packages AI answering, your website and campaigns to past customers. Markate isn't one of our direct integrations; we can connect through Zapier where Markate's Zapier add-on supports it, or import your customer list. ${CONNECT}</p>
+<p>${PROOF} We sell {{PRICE:plans}}. Start with a ${A("/free-google-maps-audit", "free Google Maps audit")} or call us.</p>
+<p>More software reviews: ${A("/guides/joist-reviews", "Joist review")}, ${A("/guides/kickserv-reviews", "Kickserv review")}, ${A("/guides/handyman-software-reviews", "handyman software reviews")}, ${A("/guides/cleaning-business-software-reviews", "cleaning business software reviews")} and ${A("/guides/field-service-software-for-one-person-business", "field service software for a one-person business")}.</p>
+`,
+    faq: [
+      ["How much does Markate cost?", "Markate's pricing page lists the Owner Operator plan at $49.95 a month, or $45.95 a month billed yearly ($551.40 a year), plus $5 a month for each extra employee (December 2026). Most extras, like online booking and review requests, are $10 a month each."],
+      ["Does Markate have a free plan?", "No free plan is listed. Markate offers a 14-day free trial with full access and no credit card."],
+      ["Is there a Markate contract?", "No. Markate says you can pay month to month or yearly. It doesn't refund early cancellations within a billing period."],
+      ["Does Markate integrate with QuickBooks?", "Yes. Markate lists QuickBooks Online and QuickBooks Payroll, plus Square, PayPal, Wisetack, CompanyCam, NiceJob, ResponsiBid, Google Calendar and Zapier (a $10 add-on)."],
+      ["Does Markate have an AI receptionist?", "Yes. Kate-AI Receptionist is listed at $1 a call, with spam calls deducted."],
+      ["Is Markate good for a small cleaning or handyman business?", "Often, yes. One plan, $5 employees and recurring invoices in the base plan suit a 1 to 6-person shop. Add up the add-ons you need before you decide."],
+      ["Will Markate get me more customers?", "Not on its own. It helps you run jobs and market to past customers. New customers mostly come from your Google Business Profile, Google reviews, answering every call and following up on estimates."],
     ],
   },
 ];
