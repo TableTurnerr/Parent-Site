@@ -353,7 +353,7 @@ export const guides15 = [
   {
     slug: "roofing-answering-service-cost",
     path: "/guides/roofing-answering-service-cost",
-    title: "How Much Does a Roofing Answering Service Cost? (2026)",
+    title: "Answering Service for Roofing Contractors: Cost, Live vs AI (2026)",
     description: "Roofing answering service costs in 2026: what live and AI answering cost in a quiet month vs a storm month, what a storm lead is worth, and what to ask.",
     h1: "How much does a roofing answering service cost?",
     lede: `A roofing answering service costs about $159 to $300 in a quiet month and about $1,199 to $2,100 in a storm month on the live plans we checked, going by the ${SAS("Specialty Answering Service")}, ${PATLIVE()} and ${SMITH()} pricing pages (read November 27, 2026). Self-serve AI tools stayed between $49 and $149. A roofer's phone is quiet for weeks, then a hailstorm rolls through and it rings all day, so pricing that looks fine in March can explode in May.`,

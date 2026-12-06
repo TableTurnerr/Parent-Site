@@ -282,7 +282,7 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     slug: "pulsem-alternative",
     competitor: "PulseM",
     category: "Technician-centric reviews",
-    metaTitle: "PulseM Alternatives for Home Services (2026) | TableTurnerr",
+    metaTitle: "PulseM Alternative Not Priced Per Technician (2026) | TableTurnerr",
     metaDescription:
       "A PulseM alternative priced by package, not per technician: Google review requests run for you, AI replies, missed-call text-back and NFC review cards.",
     tagline: "A PulseM alternative that doesn't charge per technician",
