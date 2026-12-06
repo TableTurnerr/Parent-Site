@@ -185,6 +185,20 @@ export const guides19 = [
 <li><strong>A freelancer:</strong> owners who know what they need and will check the work.</li>
 <li><strong>TableTurnerr:</strong> owners who want reviews, Google profile, AI answering and marketing in fixed packages, with Jobber as an official integration and other software through Zapier or Make. Not a fit if you want one service on its own.</li>
 </ul>
+<h2>Home services specialist or general agency?</h2>
+<p>A home services marketing agency only works with trades like HVAC, plumbing, roofing and electrical. A general agency works with any business. Neither is better by default, but a few things in home services are easy to get wrong if an agency hasn't done them before:</p>
+<table>
+<thead><tr><th>Ask about</th><th>Why it matters in home services</th><th>A good answer sounds like</th></tr></thead>
+<tbody>
+<tr><td>Your busy season</td><td>An HVAC or roofing shop's calls jump in a heat wave or after a storm; ad budgets and call handling should follow</td><td>"We raise or pause spend by season and when your schedule is full"</td></tr>
+<tr><td>Missed calls</td><td>Every unanswered call in an urgent trade is a job going to the next listing</td><td>A plan for after-hours and busy-hour calls, not just more leads</td></tr>
+<tr><td>Google Business Profile rules</td><td>Service-area businesses must hide their address, and keyword-stuffed names get profiles suspended</td><td>"Your real name, a service area, no virtual offices"</td></tr>
+<tr><td>Reviews</td><td>Reviews drive map ranking and calls; screening out unhappy customers breaks Google's rules</td><td>"We ask every customer, and every request goes to Google"</td></tr>
+<tr><td>Your job software</td><td>Review requests and follow-ups should fire when a job closes in Jobber, Housecall Pro or ServiceTitan</td><td>A named integration, or Zapier/Make, explained plainly</td></tr>
+<tr><td>What they report</td><td>Calls and booked jobs pay the bills; impressions don't</td><td>Calls, booked jobs and reviews each month</td></tr>
+</tbody>
+</table>
+<p>A general agency that answers all six well can do the job. A specialist that can't answer them isn't really one.</p>
 <h2>How to compare two quotes fairly</h2>
 <p>A $249 plan and a $3,750 plan aren't the same product, so line them up on the work, not the price.</p>
 <ul>
