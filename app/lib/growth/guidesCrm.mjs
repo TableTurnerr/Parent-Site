@@ -336,10 +336,10 @@ const TRADES = [
     shop: "landscaping or lawn care business",
     what: "landscaping and lawn care",
     marketing: "/marketing/landscaping",
-    title: "Best CRM for Landscapers and Lawn Care Companies (2026)",
-    description: "Landscaping software in plain words: LMN, Aspire, RealGreen, Service Autopilot and Jobber, and how to keep renewals, add-ons and bids from slipping.",
+    title: "Best CRM for Landscape Companies: LMN, Aspire, Jobber & More (2026)",
+    description: "The best CRM for a landscape company depends on how you make money: routes (Jobber, RealGreen, Service Autopilot) or bids (LMN, Aspire). Plus the follow-up gap.",
     "h1": "Best CRM for landscaping and lawn care businesses",
-    lede: "Lawn care runs on routes and renewals. Design-build runs on bids. Most landscaping software is built for one of those jobs. Here's how the main tools differ and where a follow-up system fits.",
+    lede: "The best CRM for a landscape company depends on how it makes money. Route-based lawn and fertilization companies usually run Jobber, RealGreen or Service Autopilot; maintenance and design-build companies that live on bids and job costing usually run LMN or Aspire. Whichever one runs your crews, renewals, add-on offers and bid follow-up are where most landscapers lose money. Here's how the main tools differ and where a follow-up system fits.",
     short: "it depends on how you make money. Route-based lawn and fertilization companies lean on RealGreen, Service Autopilot or Jobber, while maintenance and design-build companies that live on bids and job costing lean on LMN or Aspire. Whichever runs your crews, the usual gap is renewals, enhancement offers and bid follow-up that nobody has time to send.",
     pains: [
       ["Your price lives or dies on the takeoff.","Square footage of turf, beds and hardscape decides the bid. Measuring from aerial imagery saves trips, but a wrong measurement eats the margin all season."],

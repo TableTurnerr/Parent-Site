@@ -97,6 +97,11 @@ export const ALTERNATIVES: Record<string, Alternative> = {
         a: "No. TableTurnerr is month-to-month and you can cancel anytime.",
       },
     ],
+    related: [
+      { href: "/guides/podium-vs-birdeye-review-software", label: "Podium vs Birdeye for contractors" },
+      { href: "/guides/review-management-cost", label: "What review management really costs" },
+      { href: "/results/presidential-roofing", label: "Case study: 27 to 43 Google reviews in 20 days" },
+    ],
   },
 
   "nicejob-alternative": {
@@ -205,6 +210,11 @@ export const ALTERNATIVES: Record<string, Alternative> = {
         q: "How quickly can I get started?",
         a: "We do the setup: connect your job software or import your customer list, then requests go out after your next completed jobs. Month to month.",
       },
+    ],
+    related: [
+      { href: "/guides/podium-vs-birdeye-review-software", label: "Podium vs Birdeye for contractors" },
+      { href: "/guides/review-management-cost", label: "What review management really costs" },
+      { href: "/results/cooling-comfort-google-reviews", label: "Case study: 30 Google reviews in 25 days" },
     ],
   },
 
