@@ -899,43 +899,84 @@ export const guides6 = [
     title: "How to Get More Roofing Customers Without Shared Leads",
     description: "How roofers get more customers without buying shared leads: inspections, storm response, photos, reviews, estimate follow-up and neighbors of finished jobs.",
     h1: "How to get more roofing customers without buying shared leads",
-    lede: "A roof is a big, rare purchase, so homeowners look hard before they choose. You win by being easy to check out, quick to inspect and good at following up.",
-    eyebrow: "Roofing marketing", readMinutes: 4, article: { date: DATE },
+    lede: "A roof is a big, rare purchase, so homeowners look hard before they choose and most never call a roofer they can't check out first. You win more roofing customers by being easy to find and easy to trust, quick to inspect, impossible to miss on the phone, and better at following up than the roofers you're up against. Here's how, step by step, without paying for leads that go to four other roofers at the same time.",
+    eyebrow: "Roofing marketing", readMinutes: 9, article: { date: DATE, updated: "2026-12-06" },
     ctaTitle: "Want this done for your roofing company?",
     content: `
-<div class="callout"><p><strong>Short version:</strong> make inspections easy to book, send the report the same day with photos, follow up for at least a month, collect reviews with photos, and work the streets where you've just finished a job.</p></div>
+<div class="callout"><p><strong>Short version:</strong> make inspections easy to book and send the report the same day with photos. Answer or text back every call, especially the week after a storm. Follow up on every estimate for at least a month. Ask every customer for a Google review, ask past customers and local partners for referrals, and work the streets around every job you finish. Then track which of those brings signed roofs, and spend more there.</p></div>
+
+<h2>Where roofing customers actually come from</h2>
+<table>
+<thead><tr><th>Source</th><th>How fast it works</th><th>What it takes</th></tr></thead>
+<tbody>
+<tr><td>Google Maps and your website</td><td>Weeks to months to build, then steady</td><td>A complete Google profile, recent reviews, real photos and a page per service</td></tr>
+<tr><td>Past customers and referrals</td><td>Fast, if you've kept in touch</td><td>A customer list, a reason to reach out and a simple way to refer</td></tr>
+<tr><td>Neighbors of finished jobs</td><td>Every job you finish</td><td>Notes, a yard sign, a knock on the neighbors' doors</td></tr>
+<tr><td>Storm response</td><td>Days after an event</td><td>A storm page already ranking, a phone that gets answered, past customers to check on first</td></tr>
+<tr><td>Local partners</td><td>Months to build</td><td>Real relationships with people who see roofs every week</td></tr>
+<tr><td>Shared lead sites</td><td>Immediate</td><td>A budget, fast response and a cap on what you'll pay per signed roof</td></tr>
+</tbody>
+</table>
+<p>The first five are the ones that bring customers who called you and only you. The steps below build them.</p>
+
 <h2>1. Make the inspection the product</h2>
+<p>Homeowners aren't buying a roof on the first call. They're deciding whether to let you look at it. Make that decision easy:</p>
 <ul>
-<li>Online booking with the address, roof age and a photo from the ground.</li>
-<li>Same-day report: photos, what's wrong, what can wait, and what it would cost.</li>
-<li>Say "you don't need a roof yet" when that's true. It brings more work than you'd expect.</li>
+<li>Online booking that asks for the address, roof age and a photo from the ground, with tap-to-call on every page for people who'd rather talk.</li>
+<li>A same-day report: photos from the roof, what's wrong, what can wait, and roughly what it would cost. Homeowners forward it to their spouse, their parents and their insurance company.</li>
+<li>Say "you don't need a roof yet" when that's true. Those homeowners come back when they do, and they tell their neighbors you were honest.</li>
 </ul>
+
 <h2>2. Be ready for storms before they come</h2>
 <ul>
-<li>A page about storm inspections in your towns, with your real process.</li>
-<li>A missed-call text for storm days (<a href="/tools/missed-call-text-templates">copy one</a>).</li>
-<li>A list of past customers to check on first.</li>
-<li>Stay inside the rules: many states limit what roofers can say about insurance claims and deductibles.</li>
+<li>A storm inspection page about your towns, with your real process, live all year so it's already ranking when the hail hits.</li>
+<li>A missed-call text for storm days (<a href="/tools/missed-call-text-templates">copy one</a>), because no office can answer 60 calls in a morning.</li>
+<li>A list of past customers to check on first. They already trust you, and their neighbors took the same storm.</li>
+<li>Stay inside the rules: many states limit what roofers can say about insurance claims and deductibles, so check yours before you advertise anything about them.</li>
 </ul>
+<p>Our <a href="/guides/roofing-storm-season-playbook">roofing storm season playbook</a> covers the first 72 hours after an event.</p>
+
 <h2>3. Win the map</h2>
-<p>Roofers compete on reviews and photos. Ask every customer the day you finish. Our roofing client <a href="/results/presidential-roofing">Presidential Roofing</a> went from 27 to 43 Google reviews in 20 days by asking past customers. Then follow the <a href="/guides/how-to-rank-higher-on-google-maps">Google Maps guide</a>.</p>
-<h2>4. Follow up longer than others</h2>
-<p>Roof decisions take weeks. Plan messages at day 2, 7, 14 and 30. Add something each time: a similar roof you did, a warranty answer, a financing option. <a href="/guides/how-to-follow-up-on-an-estimate">Wording here</a>.</p>
-<h2>5. Work the block</h2>
+<p>Most repair and leak calls start on the Google map, and roofers compete there on reviews and photos. Ask every customer the day you finish, the same way for everyone, without offering anything in exchange. Our roofing client <a href="/results/presidential-roofing">Presidential Roofing</a> went from 27 to 43 Google reviews in 20 days by asking past customers. Add real project photos every month, list every service on your profile, and follow the steps in <a href="/guides/how-to-rank-higher-on-google-maps-for-roofers">how to rank higher on Google Maps as a roofer</a>.</p>
+
+<h2>4. Answer every call</h2>
+<p>A homeowner with water coming through the ceiling calls the first roofer on the map. If that's you and it goes to voicemail, they call the next one, and you paid for that call with every review and photo that got you there. Two simple fixes: a <a href="/marketing/roofing/missed-call-text-back">missed-call text-back</a> that replies in seconds while your crew is on a roof, and <a href="/marketing/roofing/ai-answering-service">AI answering</a> for nights, weekends and the week after a storm. See <a href="/guides/missed-call-cost-for-roofers">what a missed call costs a roofer</a>.</p>
+
+<h2>5. Follow up longer than others</h2>
+<p>Roof decisions take weeks: insurance, a second opinion, a spouse who wasn't home for the inspection. Plan messages at day 2, 7, 14 and 30, and add something each time: a similar roof you did nearby, a warranty answer, a financing option if you offer one. Stop the moment they reply. Wording is in <a href="/guides/roofing-estimate-follow-up">roofing estimate follow-up</a>, and for quotes that went cold months ago, <a href="/guides/revive-old-roofing-estimates">how to revive old roofing estimates</a>.</p>
+
+<h2>6. Work the block</h2>
 <ul>
 <li>A yard sign with a QR code to your reviews, with the owner's OK.</li>
 <li>Five notes to the nearest houses before you start: dates, noise, your number.</li>
 <li>A finished photo with the street or neighborhood, never the house number.</li>
+<li>Knock the same doors once the roof is done. What to capture and how to follow up is in <a href="/guides/roofing-canvassing-follow-up">roofing canvassing follow-up</a>.</li>
 </ul>
-<h2>6. Show proof on your site</h2>
-<p>One page per service (repair, replacement, metal, flat) and real projects by town. Answer price honestly: what changes it and a range you stand behind. License and insurance easy to find.</p>
+
+<h2>7. Ask for referrals, from customers and partners</h2>
+<p>A roof lasts decades, so past customers won't hire you again soon, but they will tell a neighbor or a coworker. Make it easy:</p>
+<ul>
+<li><strong>Ask at the walkthrough,</strong> when the homeowner is happiest: "If anyone on your street asks about their roof, we'd love to take a look."</li>
+<li><strong>Check in after big storms</strong> with past customers who agreed to hear from you. Some will need you, and the rest know someone who does.</li>
+<li><strong>Build partner relationships</strong> with people who see roofs every week: home inspectors, real estate agents, property managers, insurance agents, gutter and siding companies that don't do roofs. Fast, honest inspections for their clients are what earn the next referral. If you want to pay a referral fee, check first: some states and licenses restrict it.</li>
+</ul>
+<p>More on setting up a program in <a href="/guides/contractor-referral-program">how to run a contractor referral program</a>.</p>
+
+<h2>8. Show proof on your site</h2>
+<p>One page per service (repair, replacement, metal, flat) and real projects by town. Answer price honestly: what changes it and a range you stand behind. License and insurance easy to find. Every page you need is laid out in <a href="/guides/roofing-seo">roofing SEO</a>. If you want commercial work too, the buyer and the pages are different: see <a href="/guides/commercial-roofing-marketing">commercial roofing marketing</a>.</p>
+
+<h2>Track cost per signed roof</h2>
+<p>Ask every new customer how they found you, write it on the job, and once a month divide what each source cost by the roofs it signed. It's the only number that tells you where to spend more. We walk through the math in <a href="/guides/roofing-leads-without-angi">roofing leads without Angi or HomeAdvisor</a> and <a href="/guides/roofing-marketing-budget">how much a roofing company should spend on marketing</a>.</p>
+
 <h2>What about lead sites?</h2>
-<p>Test them, track cost per job and cap it. <a href="/guides/angi-vs-thumbtack-vs-local-services-ads">How each one charges</a>. Done for you: <a href="/marketing/roofing">roofing marketing</a>.</p>`,
+<p>Test them, track cost per signed roof and cap it. Shared leads go to several roofers at once, so speed matters: the first to call usually gets the inspection. <a href="/guides/angi-vs-thumbtack-vs-local-services-ads">How each one charges</a>, and <a href="/guides/local-services-ads-for-roofers">whether Local Services Ads are worth it for roofers</a>. Done for you: <a href="/marketing/roofing">roofing marketing</a>.</p>`,
     faq: [
-      ["How do roofers get customers?", "Google Maps and reviews, referrals, neighbors of finished jobs, storm response and steady follow-up on inspections."],
-      ["How can I get roofing leads without buying them?", "Make inspections easy to book, ask every customer for a review, work the streets around each job and follow up on every estimate for at least a month."],
-      ["How long should a roofer follow up?", "At least 30 days. Many homeowners are still comparing or waiting on insurance."],
-      ["Is door knocking worth it?", "It can be after a storm where it's allowed. Check local permit rules and no-soliciting signs, and lead with help."],
+      ["How do roofers get customers?", "Mostly from Google Maps and reviews, their website, referrals from past customers and local partners, neighbors of finished jobs and storm response. The roofers who grow fastest also answer every call and follow up on every estimate for weeks."],
+      ["How can I get roofing leads without buying them?", "Make inspections easy to book, answer or text back every call, ask every customer for a Google review, ask past customers and partners for referrals, work the streets around each job and follow up on every estimate for at least a month."],
+      ["How long should a roofer follow up?", "At least 30 days, and check in again after the next storm. Many homeowners are still comparing, waiting on insurance or deciding with someone who wasn't at the inspection."],
+      ["Is door knocking worth it?", "It can be after a storm and around jobs you just finished, where it's allowed. Check local permit rules and no-soliciting signs, lead with help, and make sure every lead gets followed up."],
+      ["Who refers roofing customers besides past customers?", "Home inspectors, real estate agents, property managers, insurance agents, and gutter or siding companies that don't do roofs. They see roofs every week, and a fast, honest inspection for their clients earns the next referral."],
+      ["What's the cheapest way to get roofing customers?", "Usually the neighbors of jobs you just finished and referrals from past customers, because you've already paid to win the job next door. Track cost per signed roof by source to see what's cheapest for you."],
     ],
   },
 ];
