@@ -72,7 +72,8 @@ const TREX_FIND = (t = "Trex's Find a Builder tool") => A("https://trex.com/find
 const ISA_FIND = (t = "ISA's Find an Arborist directory") => A("https://www.treesaregood.org/Find-an-Arborist", t);
 
 // Market price table shared by the SEO-agency guides (figures as published by each source, read 2026-11-30)
-const MARKET_ROWS = `
+// Exported for guidesRoof1.mjs (roofing-seo), so the market figures live in one place.
+export const MARKET_ROWS = `
 <tr><td>${AHREFS()} (updated Aug 15, 2024)</td><td>Most common retainer $501 to $1,000 a month (20.4% of providers). In the US and Canada, 79.1% charge at least $1,001 a month.</td><td>Survey of providers, all industries</td></tr>
 <tr><td>${WEBFX_COST()} (Oct 2026)</td><td>$1,000 to $5,000 a month on retainer. $1,500 to $3,500 a month for small businesses.</td><td>Agency guide, all industries</td></tr>
 <tr><td>${HOOK()} (edited Nov 5, 2026)</td><td>$1,000 to $3,500 a month for a home-service business</td><td>Agency guide, home services</td></tr>
