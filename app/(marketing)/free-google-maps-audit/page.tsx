@@ -6,7 +6,7 @@ import { CardGrid, Crumbs, FaqSection, GuideCards, NextSteps, SectionHead, Video
 import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
 import { AUDIT_PATH, getGuide, growthSite, type Guide, type Pair } from "@/app/lib/growth";
 
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 const description =
   "Free Google Maps audit for home-service businesses: see where you rank across your service area and how your reviews compare to the top competitors near you.";
 

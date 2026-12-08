@@ -15,7 +15,7 @@ import { EstimateFollowUpTexts, UnsoldEstimateCalculator } from "@/app/component
 import { generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
 import { getTool, tools, type ToolSlug } from "@/app/lib/growth/tools";
 
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 
 const COMPONENTS: Record<ToolSlug, () => React.JSX.Element> = {
   "google-review-calculator": () => (

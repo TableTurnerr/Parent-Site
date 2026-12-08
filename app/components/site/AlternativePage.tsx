@@ -26,7 +26,7 @@ function CompareCell({ v }: { v: Cell }) {
 }
 
 export default function AlternativePage({ alt }: { alt: Alternative }) {
-  const base = "https://tableturnerr.com";
+  const base = "https://www.tableturnerr.com";
   // Marketing-company pages (Scorpion, Hibu, Thryv) compare agencies, not review tools.
   const agency = alt.kind === "marketing-agency";
   const others = (agency ? AGENCY_OPTIONS : OTHER_OPTIONS).filter((o) => o.name.toLowerCase() !== alt.competitor.toLowerCase());

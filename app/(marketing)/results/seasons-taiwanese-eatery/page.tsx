@@ -11,7 +11,7 @@ import { AuditBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
 import { generateArticleSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
 import { SEASONS_SHORTS, clientShortSchema } from "@/app/lib/growth/video";
 
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 const path = "/results/seasons-taiwanese-eatery";
 const h1 = "How a family-run Honolulu restaurant brought in 500+ customers";
 const description =

@@ -23,7 +23,7 @@ import {
 
 // Trade + service pages, e.g. /marketing/hvac/google-business-profile. Content is hand-written per pair in combos.mjs;
 // only pairs listed there exist (everything else 404s), so there's no thin, templated page.
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 type Params = { params: Promise<{ slug: string; service: string }> };
 
 export const dynamicParams = false;

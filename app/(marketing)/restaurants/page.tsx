@@ -12,7 +12,7 @@ import { TEXAS_CLIENTS } from "@/app/lib/growth/clients";
 // One honest page for restaurant owners. TableTurnerr started in restaurant marketing and still works with a few
 // independent restaurants (see clients.ts); the old restaurant-era URLs (/services/restaurant-*, /restaurants,
 // /locations/restaurants/*) 301 here instead of to the homepage, so those searchers land on something relevant.
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 const path = "/restaurants";
 const title = "Restaurant Marketing: Websites, Google Profile & Reviews";
 const description =

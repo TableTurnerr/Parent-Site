@@ -9,7 +9,7 @@ import { CAPABILITIES, NOT_FOR } from "@/app/lib/growth/capabilities";
 import { pageTitle } from "@/app/lib/metadata";
 import { TOP_PLAN, priceOf } from "@/app/lib/pricing";
 
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 const path = "/services/everything-we-set-up";
 const total = CAPABILITIES.reduce((n, g) => n + g.items.length, 0);
 const description =
