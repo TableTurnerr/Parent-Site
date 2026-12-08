@@ -13,6 +13,10 @@
 // 6. landscaping-software-reviews: landscaping software reviews, lawn care software reviews (Jobber, LMN, Aspire,
 //    Service Autopilot).
 //
+// 2026-12-09 (hvac-software-reviews): added price/size table and "how each tool asks for Google reviews" table from
+// vendor help pages (ServiceTitan Reputation FAQ + setup guide, HCP Reviews FAQ, Jobber Reviews help, FieldEdge pricing +
+// 2018 Customer Lobby news, Service Fusion reputation page, FieldPulse help, ServiceM8 support, Workiz Genius page).
+// Workiz help center returned 403, so no Workiz trigger is stated. No G2/Capterra star ratings (not fetchable).
 // Fact-checked 2026-12-01 (second pass): HCP, Jobber, LMN/Granum, Service Autopilot/Xplor, Service Fusion, Roofr, Joist,
 // Aspire, Workiz, FieldEdge, ServiceTitan, HighLevel pricing pages and the Trustpilot scores quoted below re-read.
 // Housecall Pro's electrical page showed different (higher) plan prices than its main pricing page, so the electrical
@@ -48,6 +52,20 @@ const LMN = (t = "LMN's pricing page") => A("https://granum.com/lmn/pricing/", t
 const ASPIRE = (t = "Aspire's plans page") => A("https://www.youraspire.com/aspire-plans", t);
 const SA = (t = "Service Autopilot's pricing page") => A("https://www.serviceautopilot.com/pricing/", t);
 
+// Review-request and pricing pages for the HVAC guide (read 2026-12-09)
+const ST_REP = (t = "ServiceTitan's Reputation FAQ") => A("https://help.servicetitan.com/docs/reputation-faq", t);
+const ST_REP_SETUP = (t = "ServiceTitan's reputation setup guide") => A("https://help.servicetitan.com/docs/reputation-management-setup-and-best-practices-in-servicetitan-max", t);
+const HCP_REV = (t = "Housecall Pro's Reviews FAQ") => A("https://help.housecallpro.com/en/articles/11481139-reviews-faqs", t);
+const JOBBER_REV = (t = "Jobber's Reviews help article") => A("https://help.getjobber.com/en/articles/reviews-marketing-tools/", t);
+const FE_CL = (t = "FieldEdge's 2018 Customer Lobby announcement") => A("https://fieldedge.com/news/customer-lobby-partnership/", t);
+const SF_REV = (t = "Service Fusion's reputation page") => A("https://www.servicefusion.com/online-reputation-management-software", t);
+const FP_REV = (t = "FieldPulse's review management help article") => A("https://help.fieldpulse.com/customers/reviews-referrals/management", t);
+const FP_PRICE = (t = "FieldPulse's pricing page") => A("https://www.fieldpulse.com/pricing", t);
+const SM8_REV = (t = "ServiceM8's Customer Feedback Automation article") => A("https://support.servicem8.com/hc/en-us/articles/360002067236-Customer-Feedback-Automation", t);
+const SM8_PRICE = (t = "ServiceM8's US pricing page") => A("https://www.servicem8.com/us/pricing", t);
+const WORKIZ_REP = (t = "Workiz's reputation management page") => A("https://www.workiz.com/features/genius-marketing/reputation-management/", t);
+const G_POLICY = (t = "Google's review policy") => A("https://support.google.com/contributionpolicy/answer/7400114", t);
+
 // Trustpilot (scores read 2026-12-01)
 const TP = (domain, t) => A(`https://www.trustpilot.com/review/${domain}`, t);
 
@@ -65,16 +83,16 @@ export const guidesSw1 = [
   {
     slug: "hvac-software-reviews",
     path: "/guides/hvac-software-reviews",
-    title: "HVAC Software Reviews (2026): Honest Pros, Cons & Prices",
-    description: "Honest HVAC software reviews: ServiceTitan, Housecall Pro, Jobber, FieldEdge, Service Fusion and Workiz. What owners like, common complaints, who each fits.",
+    title: "HVAC Software Reviews (2026): Prices, Pros & Cons, No Affiliates",
+    description: "Neutral HVAC software reviews: ServiceTitan, Housecall Pro, Jobber, FieldEdge and more. Prices, size fit, complaints and how each asks for Google reviews.",
     h1: "HVAC software reviews: what owners like, what they complain about, and who each tool fits",
     lede: "HVAC software reviews, boiled down: ServiceTitan fits bigger shops with an office team, Housecall Pro and Jobber fit most 2 to 10 tech shops, and FieldEdge, Service Fusion and Workiz each suit a specific kind of shop in between. If you run 1 to 3 trucks, you may not need any of them yet. All six run the jobs you already have; none of them, on its own, is built to bring in new customers. Below: what owners praise, what they complain about, and how each one prices.",
-    eyebrow: "HVAC software", readMinutes: 11, article: { date: DATE },
+    eyebrow: "HVAC software", readMinutes: 13, article: { date: DATE, updated: "2026-12-09" },
     ctaTitle: "Not sure which HVAC software fits your shop?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> if you have 5 to 10+ techs and an office, buy real field service software (Housecall Pro, Jobber, FieldEdge, Service Fusion or, for larger shops, ServiceTitan) and keep it. If you're 1 to 3 techs, you may not need it yet: a good CRM that answers calls, follows up and books jobs often does more for you. The most common complaints across HVAC software reviews are price going up as you add users or tiers, features locked behind higher plans, contracts that auto-renew, and support that's hard to reach. Almost none of the complaints are "the scheduling didn't work".</p></div>
 
-<p>Most HVAC service software reviews compare the same handful of tools, and most of them are written by the vendors themselves. This page is different: we don't sell any of these products, we read their pricing pages and their public reviews in December 2026, and we're telling you who each one fits. If the right answer for you is "just buy Housecall Pro", you should leave knowing that.</p>
+<p>Most HVAC service software reviews compare the same handful of tools, and most of them are written by the vendors themselves. This page is different: we don't sell any of these products, we have no affiliate deals with any of them (we earn nothing if you pick one), we read their pricing pages and their public reviews in December 2026, and we're telling you who each one fits. If the right answer for you is "just buy Housecall Pro", you should leave knowing that.</p>
 
 <p>One thing to know first. There are two kinds of software HVAC owners mix up:</p>
 <ul>
@@ -96,6 +114,39 @@ export const guidesSw1 = [
 <tr><td>GoHighLevel (CRM)</td><td>Getting more jobs: calls, follow-up, reviews, campaigns</td><td>Automation, flat price with unlimited users</td><td>Learning curve; built for agencies, so most owners have someone set it up</td><td>Flat monthly plans plus usage for texts, calls and AI (${HL()})</td></tr>
 </tbody>
 </table>
+
+<h2>HVAC software prices and size fit at a glance</h2>
+<p>Starting prices as listed on each vendor's own pricing page, checked December 2026. "Not published" means the vendor only gives prices after a demo or quote. The size fit is our reading of the page and the reviews, except where a vendor says it in its own words.</p>
+<table>
+<thead><tr><th>Software</th><th>Starting price</th><th>How it's priced</th><th>Size fit</th></tr></thead>
+<tbody>
+<tr><td>ServiceTitan</td><td>Not published (${ST()})</td><td>Quote; Core, Demand AI, Field AI and MAX packages</td><td>ServiceTitan's page says it covers contractors from four trucks in a single shop up to thousands across locations</td></tr>
+<tr><td>Housecall Pro</td><td>$79 a month, or $59 a month paid yearly (${HCP()})</td><td>Basic 1 user, Essentials 5, Max 8; extra users $35 on Max</td><td>2 to 10 techs</td></tr>
+<tr><td>Jobber</td><td>$49 a month, or $29 a month paid yearly (${JOBBER()})</td><td>Per-user tiers plus paid add-ons</td><td>Solo to small crews</td></tr>
+<tr><td>FieldEdge</td><td>Not published (${FE()})</td><td>Quote; Select, Premier, Elite with 2, 4 or 6 mobile licenses</td><td>Multi-truck HVAC, plumbing and electrical</td></tr>
+<tr><td>Service Fusion</td><td>$259 a month, or $220 a month paid yearly (${SF()})</td><td>Flat tiers, unlimited users</td><td>Shops adding office staff and techs</td></tr>
+<tr><td>FieldPulse</td><td>Not published (${FP_PRICE()})</td><td>Seat-based quote</td><td>Growing crews selling maintenance agreements</td></tr>
+<tr><td>Workiz</td><td>Not published (${WORKIZ()})</td><td>Quote; Genius tools sold separately</td><td>Phone-heavy service shops</td></tr>
+<tr><td>ServiceM8</td><td>$29 a month for 50 jobs (${SM8_PRICE()})</td><td>By jobs a month, unlimited users on paid plans</td><td>Small crews with a steady job count</td></tr>
+</tbody>
+</table>
+
+<h2>How each HVAC software asks for Google reviews</h2>
+<p>Almost every vendor says its software "gets you more reviews". What matters is when the request goes out, how, and whether it sends everyone to Google. This is what each vendor's own help or feature pages say, checked December 2026. Where a page didn't say, we say so.</p>
+<table>
+<thead><tr><th>Software</th><th>Automatic request after the job?</th><th>What triggers it</th><th>How it's sent</th><th>Worth knowing</th></tr></thead>
+<tbody>
+<tr><td>ServiceTitan</td><td>Yes, in Marketing Pro, which ${ST_REP()} says is sold as one package</td><td>Job completion, or sent by hand</td><td>Text or email, one channel per business unit</td><td>${ST_REP_SETUP()} says to send after the final walkthrough, not when the tech leaves</td></tr>
+<tr><td>Housecall Pro</td><td>Yes; review management is on every plan (${HCP()})</td><td>Job marked finished by default, or switch to job paid (fully paid if it has several invoices)</td><td>Email and text</td><td>${HCP_REV()}, in its Premium Reviews section, says customers with an @gmail.com address go straight to Google; others go to a Housecall review unless you change the settings</td></tr>
+<tr><td>Jobber</td><td>Yes, with the Marketing Suite add-on, or on Plus (${JOBBER_REV()})</td><td>You choose: job closed, visit completed or invoice paid (fully paid)</td><td>Email, text or both</td><td>Up to two reminders, 3 and 5 days later, if the customer doesn't click</td></tr>
+<tr><td>FieldEdge</td><td>Not shown: its ${FE("pricing page")} feature table has no review-request row</td><td>Through partners. ${FE_CL()} says Customer Lobby asks for Google reviews once service is complete</td><td>Set by the partner tool</td><td>Ask the rep which review tool they integrate with today</td></tr>
+<tr><td>Service Fusion</td><td>Yes (${SF_REV()})</td><td>Invoice marked paid</td><td>Email</td><td>The page says happy customers go to Google and unhappy ones are asked for private feedback. ${G_POLICY()} doesn't let businesses selectively ask happy customers for reviews, so ask how to send everyone the same link</td></tr>
+<tr><td>FieldPulse</td><td>Yes, included in the subscription (${FP_REV()})</td><td>A job status change you pick; "Completed" is the suggested one</td><td>Email, plus text if turned on</td><td>Separate links for Google, Yelp and Facebook, each switched on or off</td></tr>
+<tr><td>ServiceM8</td><td>Yes (${SM8_REV()})</td><td>Invoice paid; no request on $0 invoices</td><td>Email and/or text</td><td>With the Customer Feedback add-on and a Google link set, the feedback link goes straight to Google</td></tr>
+<tr><td>Workiz</td><td>${WORKIZ_REP()} mentions a "Review Nudge" that reminds clients until they review</td><td>Not stated on its public pages</td><td>Not stated</td><td>Part of Genius Marketing, which ${WORKIZ()} lists as sold separately</td></tr>
+</tbody>
+</table>
+<p><strong>Job closed or invoice paid: which trigger is better for HVAC?</strong> For a service call paid on the spot, it barely matters. It matters for installs and anything on terms. An "invoice paid" trigger waits for financing to fund or a commercial customer to pay, which can be weeks after the homeowner was happiest. A "job closed" trigger can fire before the final walkthrough on a multi-visit install. A common setup: job closed for service calls, and a request after the final walkthrough for installs. Whatever tool you use, send the same request to every customer, with nothing offered in return; Google's policy rules out incentives and selectively asking for positive reviews.</p>
 
 <h2>What do the public reviews say? (Trustpilot, December 2026)</h2>
 <p>G2, Capterra and Software Advice all have their own scores, worth reading alongside these. Here's what Trustpilot showed when we checked in December 2026:</p>
@@ -186,6 +237,7 @@ export const guidesSw1 = [
       ["Is Housecall Pro or Jobber better for HVAC?", "Housecall Pro has more HVAC-friendly features such as flat-rate pricing and recurring service plans on its higher plans. Jobber is simpler and its support gets better reviews. Small crews that want easy quotes and invoices often prefer Jobber."],
       ["Does HVAC software bring in new customers?", "Not on its own. Field service software runs the jobs you already have. New customers come from answering every call, your Google Business Profile and reviews, quote follow-up and reminders to past customers. Some tools sell marketing add-ons for this."],
       ["Do I need field service software if I only have 2 techs?", "Often not. Two techs can run from one shared calendar. A CRM that texts back missed calls, follows up on quotes and asks for reviews usually pays off sooner. Add job software when dispatch and invoicing start eating office time."],
+      ["Which HVAC software sends Google review requests automatically?", "Per their own help pages in December 2026: ServiceTitan (Marketing Pro), Housecall Pro, Jobber (Marketing Suite add-on or Plus), Service Fusion, FieldPulse and ServiceM8 can all send a request after a job or payment. FieldEdge points to partner tools. Check what triggers it and whether every customer gets the same Google link."],
       ["Are Trustpilot ratings reliable for HVAC software?", "Use them for themes, not as a final score. Unhappy customers post more, and Trustpilot notes some vendors don't invite customers to review. Compare with G2 and Capterra and ask the vendor for references from shops your size."],
     ],
   },
