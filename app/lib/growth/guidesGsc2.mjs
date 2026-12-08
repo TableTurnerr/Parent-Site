@@ -26,6 +26,13 @@
 //   how to check it. Queries: "google review stars not showing" 4, "google review stars" 4, "google star rating" 6,
 //   "check google rating" 6, "google rating check" 3, "google rating" 2, "google rating tool" 2.
 //
+// 2026-12-09: why-is-my-google-review-not-showing and cant-see-google-reviews sharpened (both ~pos 15, 600+ impressions).
+// why-is-my = one specific review isn't appearing (reviewer, or the owner it was meant for); cant-see = reviews at all
+// (display, app, account, profile level). Added quick triage, Google's own wording/timelines (10313341, re-read
+// 2026-12-09), trade-specific prevention ("while on the premises" and "selectively solicit" from 7400114; the
+// "unusually high number ... over a short period" pattern from Google's 2022 blog post). Not cited: NiceJob's
+// "292M reviews removed" and "API bug" claims (not found on a Google page); anything about Wi-Fi or shared devices is
+// labelled as our practice, since Google doesn't publish it.
 // Sources below were read 2026-11-30. Left out because Google doesn't say it officially: that new accounts or ALL-CAPS
 // reviews get held (forum reports only), any exact hold period for reviewers, how Google rounds the displayed rating,
 // Local Services Ads ranking factors beyond "star ratings and number of reviews", whether Jobber's own plans send
@@ -379,16 +386,28 @@ ${TRADE_CLOSE({ plural: "painting companies", single: "painting", marketing: "/m
   {
     slug: "why-is-my-google-review-not-showing",
     path: "/guides/why-is-my-google-review-not-showing",
-    title: "Why Is My Google Review Not Showing? 9 Reasons and Fixes",
+    title: "Why Is My Google Review Not Showing Up? 9 Reasons + Fixes",
     description: "Left a Google review that isn't showing up? Why Google holds or rejects reviews, how to check its status, how long to wait, and what to do. For reviewers.",
     h1: "Why is my Google review not showing? 9 reasons and what to do",
     lede: "If your Google review isn't showing up, it's usually because Google's checks held or rejected it, or because it's visible to you but not yet to anyone else. Google checks every review before it's published; most go live within seconds, but some are held or marked \"Not posted\" for breaking a rule, like including a link or phone number. Open your contributions in Google Maps to see its status, then edit it or appeal instead of posting it again.",
-    eyebrow: "Google reviews", readMinutes: 8, article: { date: DATE },
+    eyebrow: "Google reviews", readMinutes: 10, article: { date: DATE, updated: "2026-12-09" },
     ctaTitle: "Run a business and missing reviews?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> open Google Maps, go to your profile and look at your reviews. If yours says "Not posted", "Private" or "Not accepted", Google's checks stopped it. Remove anything that breaks the rules (links, phone numbers, insults, personal details) and repost, or appeal once if you think Google got it wrong. If it shows normally for you but not for others, give it a few days. Don't post the same review over and over or from another account.</p></div>
 
-<p>This page is for the person who <em>wrote</em> the review. If you own the business and reviews are missing from your profile, read <a href="/guides/google-reviews-not-showing-up">Google reviews not showing up: 11 reasons, for business owners</a> instead.</p>
+<p>This page is about one review that someone wrote and that isn't appearing. It's for the person who <em>wrote</em> it, and for the business owner whose customer says "I left you a review". If you can't see any Google reviews at all, read <a href="/guides/cant-see-google-reviews">why you can't see Google reviews</a>. If you own the business and lots of reviews are missing from your profile, read <a href="/guides/google-reviews-not-showing-up">Google reviews not showing up: 11 reasons, for business owners</a> instead.</p>
+
+<h2>Quick triage: which problem do you have?</h2>
+<table>
+<thead><tr><th>Question</th><th>If yes</th></tr></thead>
+<tbody>
+<tr><td>Is it only this one review that's missing, while other recent reviews of the business show?</td><td>It's almost always about the review or the account that wrote it. Read on from the next section.</td></tr>
+<tr><td>Are several recent reviews of the business missing at once?</td><td>It's more likely the business's profile or how reviews were requested. Owners should read the owner section below.</td></tr>
+<tr><td>Can the reviewer see it, but the business and other people can't?</td><td>It's still being checked, or it was rejected and only the writer sees it. Check the label (steps below).</td></tr>
+<tr><td>Was the business's profile recently merged, suspended or reinstated?</td><td>Google says reviews can take a few days to show after a merge, and some may be removed after a reinstatement (table below).</td></tr>
+<tr><td>Was the review written on the business's tablet or phone, or on the spot at the job?</td><td>That's a setup we'd avoid. See "For home-service owners" below.</td></tr>
+</tbody>
+</table>
 
 <h2>Why is my review not showing up on Google?</h2>
 <p>Google explains in ${HOW_WORKS()} that every review goes to its moderation system as soon as it's posted. Machines check the content, the account's history and the place being reviewed. If nothing looks wrong, the review can post within seconds. If something does, it's held, rejected or sent to a person to check. Here are the nine reasons we see, in order of how often they come up:</p>
@@ -444,6 +463,22 @@ ${TRADE_CLOSE({ plural: "painting companies", single: "painting", marketing: "/m
 <h2>How long does it take for a Google review to show up?</h2>
 <p>Often seconds. Google says reviews with no problems can post within a matter of seconds. When there's a check, Google tells businesses that it might take a few days (see ${MISSING()}). If it's been more than about five days and your review has no label, it's worth checking the other reasons on this page. If it has a label, waiting won't change it.</p>
 
+<h2>What Google itself says, in its own words</h2>
+<p>These are the reasons and timelines Google gives businesses on its ${MISSING()} page and in ${HOW_WORKS()}, checked December 2026:</p>
+<table>
+<thead><tr><th>Situation</th><th>Google's wording</th><th>What it means for you</th></tr></thead>
+<tbody>
+<tr><td>Review checks</td><td>"this process might take a few days"</td><td>A new review can lag for days without anything being wrong</td></tr>
+<tr><td>No problems found</td><td>the review "can post within a matter of seconds"</td><td>A long wait usually means a check, a rejection or a filter</td></tr>
+<tr><td>Merged profiles</td><td>"it might take a few days" for reviews from both profiles to show</td><td>Wait a few days before worrying</td></tr>
+<tr><td>Old phone or app</td><td>customers with older phones or software "might have trouble"</td><td>Update Google Maps and post again</td></tr>
+<tr><td>Removed for a policy violation</td><td>reviews removed for policy violations "won't be restored"</td><td>Waiting won't bring it back. The writer can still appeal once from their Maps profile, per ${APPEAL()}</td></tr>
+<tr><td>Profile reinstated after a suspension</td><td>"reviews might be removed after a Business Profile is reinstated"</td><td>Google points owners to its support team for this one</td></tr>
+<tr><td>Reviews turned off for a profile</td><td>Google "might temporarily disable" reviews for some profiles or categories</td><td>Nobody can post there until Google turns them back on</td></tr>
+<tr><td>Unusual patterns</td><td>an "unusually high number of 1 or 5-star reviews over a short period"</td><td>A burst of reviews is something Google's systems look for</td></tr>
+</tbody>
+</table>
+
 <h2>What should I do if my Google review isn't showing?</h2>
 <ol>
 <li><strong>Check the status</strong> in your Maps profile, as above.</li>
@@ -458,8 +493,19 @@ ${TRADE_CLOSE({ plural: "painting companies", single: "painting", marketing: "/m
 <h2>Why did my Google review disappear after it was posted?</h2>
 <p>Google keeps checking after a review goes live. Its systems keep watching for questionable patterns, and Google says reviews are taken down if others report them and they break its review policies. A review can also disappear for a while when the business's profile is merged with another one or comes back from a suspension (Google lists both on its ${MISSING("missing reviews page")}). And Google may temporarily turn off reviews for certain profiles or business categories. Check your profile for a label first; if there's none and the whole business is missing reviews, the problem is probably on the business's side.</p>
 
+<h2>For home-service owners: how to stop customers' reviews getting filtered</h2>
+<p>If you run a plumbing, HVAC, roofing or other service business and customers keep saying "I left a review but it's not there", look at how you ask. Google doesn't publish its filter rules, so the list below mixes what ${POLICY("Google's review policy")} says with what we do for our own clients:</p>
+<ul>
+<li><strong>Space out your requests.</strong> Ask after each job, as jobs finish. Google says its systems watch for a place getting an unusually high number of reviews over a short period. Sending a one-time request to your whole past-customer list on one afternoon creates exactly that.</li>
+<li><strong>No bulk text blasts.</strong> If you do ask past customers, send in small batches over a few weeks, not 500 texts at once.</li>
+<li><strong>Don't have customers post on the tech's tablet or phone.</strong> Google's policy says businesses shouldn't pressure customers to review "while on the premises", and for a trade the premises is often the customer's own kitchen with your tech standing in it. Send a link they can open later, on their own phone, with their own account.</li>
+<li><strong>Don't collect reviews on your office Wi-Fi.</strong> Google doesn't say how it treats several reviews from one network, but its checks look at the account and at patterns. A row of reviews posted from your shop's Wi-Fi or one device is a pattern we'd rather not create.</li>
+<li><strong>No incentives, no screening.</strong> Google's policy doesn't allow discounts or anything else for a review, and doesn't allow businesses to "selectively solicit positive reviews". Send the same request to every customer.</li>
+<li><strong>Never have staff or family post.</strong> Current or former employment is a conflict of interest under the same policy, and those reviews get removed.</li>
+</ul>
+
 <h2>If you're the business owner</h2>
-<p>If you run the business and a customer says their review isn't showing, the reasons and fixes are different: how you ask for reviews, sudden bursts of requests, merged profiles and spam filters. Read <a href="/guides/google-reviews-not-showing-up">why Google reviews don't show up, and what to do about each</a>, and if reviews keep vanishing, see <a href="/guides/how-to-get-more-google-reviews">how to get more Google reviews the right way</a>.</p>
+<p>If you run the business and lots of reviews are missing, not just one, the reasons and fixes are different: merged profiles, suspensions and spam filters. Read <a href="/guides/google-reviews-not-showing-up">why Google reviews don't show up, and what to do about each</a>, and if reviews keep vanishing, see <a href="/guides/how-to-get-more-google-reviews">how to get more Google reviews the right way</a>.</p>
 
 <h2>What we do</h2>
 <p>TableTurnerr is a small, owner-run marketing company for home-service businesses. Our <a href="/services/review-generation">review generation service</a> sends every customer the business's direct Google review link after the job, the same way to everyone, with nothing offered in return, so fewer reviews get caught by Google's filters. Business owners can start with a <a href="/free-google-maps-audit">free Google Maps audit</a> or see <a href="/pricing">pricing</a>.</p>`,
@@ -471,6 +517,8 @@ ${TRADE_CLOSE({ plural: "painting companies", single: "painting", marketing: "/m
       ["Can I appeal if Google removed my review?", "For most violations, yes. Google says you can appeal from your Maps profile page and track it there, but removals can only be appealed once."],
       ["Can the business remove or hide my review?", "A business can't publish or hide reviews on its own. It can report a review it thinks breaks Google's policy, and Google decides. If a business offered you something for the review, Google may remove it."],
       ["Why did my review disappear after it was posted?", "Google keeps checking reviews after they go live, removes ones that break its policies, and may temporarily turn off reviews for some businesses. Profile merges and reinstatements can also hide reviews for a while."],
+      ["Will Google put back a review it removed?", "Google's help page for businesses says reviews removed for policy violations won't be restored. The person who wrote it can appeal once from their Google Maps profile, or fix what broke the rules and post again."],
+      ["Should a customer leave a review on the technician's tablet before we leave?", "We'd advise against it. Google's policy says businesses shouldn't pressure customers to review while on the premises. Text the customer your review link after the job so they can post later from their own phone and account."],
     ],
   },
 
@@ -482,7 +530,7 @@ ${TRADE_CLOSE({ plural: "painting companies", single: "painting", marketing: "/m
     description: "Can't see Google reviews, or the newest ones? Why reviews vanish on mobile or in the browser, how to sort by newest, and when it's Google's side, not yours.",
     h1: "Why can't I see Google reviews? Causes and quick fixes",
     lede: "If you can't see Google reviews, the cause is usually on your end: you're signed out, a browser extension or network is triggering a \"limited view\", the app is out of date, or the reviews are sorted by \"Most relevant\" so new ones are buried. Sometimes it's the business: Google can turn off reviews for a profile for a while. Sign in, sort by Newest, and try another device to find out which.",
-    eyebrow: "Google reviews", readMinutes: 7, article: { date: DATE },
+    eyebrow: "Google reviews", readMinutes: 8, article: { date: DATE, updated: "2026-12-09" },
     ctaTitle: "Own the business and reviews are missing?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> sign in to your Google account, update the Google Maps app, turn off browser extensions, and open the business's reviews again. To see new reviews, tap <em>Sort</em> and choose <em>Newest</em>. If one business shows no reviews on every device, Google may have turned them off for that profile for now, or you're looking at a duplicate listing.</p></div>
@@ -544,6 +592,15 @@ ${TRADE_CLOSE({ plural: "painting companies", single: "painting", marketing: "/m
 <h2>Missing Google reviews: is Google having a problem?</h2>
 <p>Sometimes, yes. If reviews disappear for many businesses at once, and other people say the same thing, it's on Google's side and usually clears up without anyone doing anything. Google doesn't publish a status page for Maps reviews, so the quickest check is to look at another business you know has reviews. If those are missing too, wait a few hours and try again.</p>
 
+<h2>Owners: quick triage when you can't see your reviews</h2>
+<p>If it's your own business and reviews you know you had aren't showing, sort it out in this order:</p>
+<ol>
+<li><strong>Check signed out.</strong> Open your profile in a private window. If reviews show there, it's your device, browser or account, and the fixes above apply.</li>
+<li><strong>Is it one review or many?</strong> One missing review is usually about that review or the customer's account; see the guide linked at the top of this page. Many at once points at your profile.</li>
+<li><strong>Did something happen to the profile?</strong> After a merge, Google says reviews from both profiles might take a few days to show. After a suspension, Google says "reviews might be removed after a Business Profile is reinstated" and points owners to its support team (see ${MISSING()}).</li>
+<li><strong>Did the count drop by a few?</strong> Google says reviews removed for policy violations won't be restored. That often follows a burst of requests, reviews posted on a company device, or offers in exchange for reviews. Spreading requests out over time and sending every customer the same link, with nothing offered, keeps that from happening again; ${POLICY("Google's policy")} doesn't allow incentives or selectively asking happy customers.</li>
+</ol>
+
 <h2>Google My Business reviews not showing (for owners)</h2>
 <p>If you own the business and reviews aren't showing on your own profile, the fixes are different: how you ask for reviews, bursts of requests, profile merges and suspensions. Start with <a href="/guides/google-reviews-not-showing-up">why Google reviews aren't showing up on your profile</a>. If your profile itself is missing from Maps, read <a href="/guides/google-business-profile-suspended">what to do about a suspended Google Business Profile</a>. To reply to reviews, Google says you must have a verified profile; if you're stuck there, see <a href="/guides/how-to-verify-google-business-profile">how to verify your Google Business Profile</a>.</p>
 
@@ -572,6 +629,8 @@ ${TRADE_CLOSE({ plural: "painting companies", single: "painting", marketing: "/m
       ["Why can't I see Google reviews on my phone?", "Update the Google Maps app, make sure you're signed in on the phone, try the other Google app or your browser, and switch off any VPN. If reviews show on another device, the problem is your phone or app."],
       ["Why does a business have no Google reviews?", "Google may temporarily turn off reviews for certain profiles or categories, reviews can take a few days to show after a profile merge, and schools for ages 6 to 18 have reviews turned off. Or it may be a duplicate listing."],
       ["How long does it take for new Google reviews to appear?", "Google tells businesses that review checks might take a few days, and that the overall star score can take up to 2 weeks to update after a new review."],
+      ["Why did my business's Google review count go down?", "Google removes reviews that break its policies, and says those won't be restored. Reviews can also be removed after a suspended profile is reinstated, and can take a few days to reappear after a merge. Check signed out first to rule out your own device."],
+      ["Why can I see my business's reviews but my customers can't?", "Check how they're looking. Signed-out visitors can hit a limited view, the default sort buries new reviews, and new reviews can take a few days to clear Google's checks. Open your profile in a private window and sort by Newest to see what they see."],
     ],
   },
 
