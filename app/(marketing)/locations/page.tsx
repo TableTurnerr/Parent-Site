@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: pageTitle("Home-Service Marketing in Texas: Cities We Serve"),
   description:
     "Google reviews, Maps visibility and done-for-you marketing for Texas home-service businesses in Houston, Dallas, San Antonio, Austin and more. Free audit.",
-  alternates: { canonical: "https://www.tableturnerr.com/locations" },
+  alternates: { canonical: "https://tableturnerr.com/locations" },
 };
 
 export default function LocationsIndex() {
