@@ -8,7 +8,7 @@ import { generateBreadcrumbSchema } from "@/app/lib/schema";
 import { AUDIT_PATH } from "@/app/lib/growth";
 import { tools, type ToolSlug } from "@/app/lib/growth/tools";
 
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 
 export const metadata: Metadata = {
   title: pageTitle("Free Tools & Templates for Contractors"),

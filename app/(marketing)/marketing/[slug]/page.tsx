@@ -19,7 +19,7 @@ import {
 import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
 import { AUDIT_PATH, FSM, combosForTrade, getTrade, guidesForTrade, plain, servicesForTrade, trades, withToc } from "@/app/lib/growth";
 
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 
 // Only the slugs built at deploy time exist; anything else is a real 404, not a soft 404.
 export const dynamicParams = false;

@@ -12,7 +12,7 @@ import { CallNowBand } from "@/app/components/growth/ContactCtas";
 import { AuditBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
 import { generateArticleSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
 
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 const path = "/results/cooling-comfort-google-reviews";
 const h1 = "30 Google reviews in 25 days for an Inglewood HVAC company";
 const description =

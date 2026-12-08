@@ -7,7 +7,7 @@ import { slugify } from "@/app/lib/growth";
 import { GLOSSARY } from "@/app/lib/growth/glossary";
 import { pageTitle } from "@/app/lib/metadata";
 
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 const url = `${base}/glossary`;
 const total = GLOSSARY.reduce((n, g) => n + g.terms.length, 0);
 const description =

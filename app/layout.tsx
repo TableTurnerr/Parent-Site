@@ -35,7 +35,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://tableturnerr.com"),
+  metadataBase: new URL("https://www.tableturnerr.com"),
   title: {
     default: "Home-Service Marketing Agency: Websites, SEO & Reviews | TableTurnerr",
     template: "%s | TableTurnerr",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     title: "Home-Service Marketing Agency: Websites, SEO & Reviews | TableTurnerr",
     description:
       "Done-for-you online marketing for home-service businesses, with our own review and call-capture software behind it. Get a free Google Maps audit.",
-    url: "https://tableturnerr.com",
+    url: "https://www.tableturnerr.com",
   },
   twitter: {
     card: "summary_large_image",

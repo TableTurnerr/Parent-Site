@@ -42,7 +42,7 @@ export function vslSchema() {
     duration: VSL.durationIso,
     embedUrl: `https://www.youtube.com/embed/${VSL.id}`,
     url: vslWatchUrl,
-    publisher: { "@type": "Organization", name: "TableTurnerr", url: "https://tableturnerr.com" },
+    publisher: { "@type": "Organization", name: "TableTurnerr", url: "https://www.tableturnerr.com" },
     hasPart: chapters.map(([start, name], i) => ({
       "@type": "Clip",
       name,
@@ -126,7 +126,7 @@ export function clientShortSchema(s: Short = CLIENT_SHORT) {
     duration: s.durationIso,
     embedUrl: `https://www.youtube.com/embed/${s.id}`,
     url: shortWatchFor(s),
-    publisher: { "@type": "Organization", name: "TableTurnerr", url: "https://tableturnerr.com" },
+    publisher: { "@type": "Organization", name: "TableTurnerr", url: "https://www.tableturnerr.com" },
   };
 }
 
