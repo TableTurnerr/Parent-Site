@@ -91,11 +91,11 @@ ${OFFER}
   {
     slug: "google-business-profile-verification-without-postcard",
     path: "/guides/google-business-profile-verification-without-postcard",
-    title: "Google Business Profile Verification Without a Postcard",
-    description: "Can you verify a Google Business Profile without a postcard? What decides the methods you get, what you control, and what to do if mail is the only option.",
+    title: "Verify Google Business Without a Postcard: Video, Phone, Email",
+    description: "Often, yes: Google may offer a video, phone or text code, or email instead of mail. How long each method takes, a video shot list for trades, and fixes.",
     h1: "Google Business Profile verification without a postcard: what you can and can't control",
     lede: "Plenty of contractors search for a way to skip the postcard, because two weeks of waiting on the mail is two weeks off Google Maps. The honest answer: Google decides which methods you see. But you can control a few things that affect the options, and you can make a postcard far less likely to fail.",
-    eyebrow: "Google Business Profile", readMinutes: 7, article: { date: DATE },
+    eyebrow: "Google Business Profile", readMinutes: 10, article: { date: DATE, updated: "2026-12-09" },
     ctaTitle: "Only offered a postcard? We'll go through it with you.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> you can't pick your verification method. ${G_VERIFY("Google's verification page")} says the methods are chosen automatically based on things like your business type, public information about the business, region and hours. Many service-area contractors are offered a video, a phone or text code or email instead of mail. If a postcard is your only option, get the profile right first, request it once, don't edit anything while you wait and enter the code within 30 days.</p></div>
@@ -120,7 +120,40 @@ ${OFFER}
 <tr><td>Email</td><td>Access to one of the addresses shown on the verification screen</td><td>Owners whose business email Google already knows</td></tr>
 </tbody>
 </table>
-<p>If you get video, plan it before you press record. Our <a href="/guides/google-business-profile-video-verification">video verification guide</a> has a shot list for a driveway, a shop or an unmarked truck.</p>
+<h2>How long each verification method takes</h2>
+<p>From ${G_VERIFY()} and ${G_VIDEO()}, checked December 2026. Where Google gives no time, the table says so.</p>
+<table>
+<thead><tr><th>Method</th><th>What Google says about timing</th><th>What slows it down</th></tr></thead>
+<tbody>
+<tr><td>Video recording</td><td>Reviews take up to 5 business days, rarely longer</td><td>A rejected video. You record a new one and the review starts again.</td></tr>
+<tr><td>Live video call</td><td>Only available within the business hours on your profile. No separate review time given.</td><td>Hours on the profile that don't match when you can actually take the call</td></tr>
+<tr><td>Phone or text</td><td>No time given. You answer the call or open the text and enter the code.</td><td>A phone menu (IVR) system, which Google says won't get the code</td></tr>
+<tr><td>Email</td><td>No time given</td><td>No access to the address Google shows on the verification screen</td></tr>
+<tr><td>Postcard</td><td>Most codes arrive within 14 days. Codes expire after 30 days.</td><td>Editing the name, address or category, or requesting a new code. Either makes the mailed code useless.</td></tr>
+<tr><td>Instant (Search Console or bulk)</td><td>Instant for the businesses that qualify</td><td>Most small contractors won't be offered it</td></tr>
+</tbody>
+</table>
+<p>Whatever the method, Google says verification reviews can take up to 5 business days after you submit. Don't edit core details during that time.</p>
+<h2>Video verification shot list for HVAC, plumbing, roofing and electrical businesses</h2>
+<p>For a trade run from home or a truck, video is often the fastest way past the postcard. ${G_VIDEO("Google's video recording rules")} (checked December 2026) ask for three things: where you are, that the business exists, and that you manage it. The video must be at least 30 seconds, one unedited take with no breaks, recorded live and uploaded from your phone through your Business Profile. Pre-recorded clips aren't allowed. Film in this order:</p>
+<ol>
+<li><strong>Location (about 10 seconds).</strong> Start on a street sign or landmark near the address on your profile. Home-based businesses can use signs and landmarks in the immediate neighborhood. Google says to avoid empty land or spots with no clear markers.</li>
+<li><strong>Walk to your base.</strong> Keep recording as you walk to your house number, shop or yard. Don't stop the video to reposition. A break means starting over.</li>
+<li><strong>Proof you manage the business.</strong> Unlock your lettered van or truck, or open the shop or storage you control. Google gives unlocking a branded van as an example of accessing business-only assets.</li>
+<li><strong>Tools and equipment.</strong> Pan slowly across the gear you work with (see the table below), plus any shirt, hat or jacket with your business name.</li>
+<li><strong>A document in the business name.</strong> Hold up a permit, invoice or utility bill whose name matches your profile. Cover bank, tax and ID numbers: Google says not to show them.</li>
+<li><strong>Finish on the business name</strong> if you can, such as the truck door lettering, then stop recording.</li>
+</ol>
+<table>
+<thead><tr><th>Trade</th><th>Equipment to show</th><th>Good management proof</th></tr></thead>
+<tbody>
+<tr><td>HVAC</td><td>Refrigerant gauges, vacuum pump, recovery machine, a stocked parts bin, filters or a condenser on the trailer</td><td>Unlocking the lettered van, a mechanical permit or an invoice in the business name</td></tr>
+<tr><td>Plumbing</td><td>Drain machine, pipe press or crimp tools, a camera inspection unit, pipe and fittings on the van racks</td><td>Unlocking the van, a plumbing permit or a customer invoice with the customer's details covered</td></tr>
+<tr><td>Roofing</td><td>Ladders on the truck rack, nail guns, a harness and safety gear, shingle bundles or a dump trailer</td><td>Unlocking the truck or trailer, a roofing permit or a supplier invoice in the business name</td></tr>
+<tr><td>Electrical</td><td>Meters and testers, wire spools, conduit bender, breakers and panel parts in the van</td><td>Unlocking the van, an electrical permit or an invoice in the business name</td></tr>
+</tbody>
+</table>
+<p>Google also says not to show other people's faces or private information, so film when family, customers and crew are out of the shot. If the video is rejected, Google shows the reasons under "Review issues." Record a new one that includes everything from the first video plus whatever was missing. For a shop, yard or unmarked truck, our <a href="/guides/google-business-profile-video-verification">video verification guide</a> has more setups.</p>
 <h2>If the postcard is your only option</h2>
 <p>A postcard isn't a bad method. It fails mostly because of what owners do while they wait. Per ${G_VERIFY()}, most cards arrive within 14 days and codes expire after 30 days. Here's how to give it the best chance:</p>
 <ol>
@@ -139,6 +172,19 @@ ${OFFER}
 <li><strong>Requesting card after card.</strong> Each new request cancels the last code.</li>
 <li><strong>Editing during the wait</strong> to "help" the review. Edits to core details can send the profile back for another look.</li>
 </ul>
+<h2>Troubleshooting: when verification without a postcard stalls</h2>
+<p>Based on ${G_VERIFY()} and ${G_VIDEO()}, checked December 2026.</p>
+<table>
+<thead><tr><th>What you see</th><th>What it means</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>No video option</td><td>Google picks the methods for each business and doesn't say why video is missing. Online-only businesses aren't eligible at all.</td><td>Open Get verified in the Business Profile on your phone, since video is recorded and uploaded from a mobile device. If it's still not there, use another method Google shows.</td></tr>
+<tr><td>"Review issues" on your video</td><td>The video wasn't accepted. Google lists the reasons.</td><td>Read them, then record a new video with everything from the first one plus what was missing.</td></tr>
+<tr><td>"Get verified" button is back</td><td>Google couldn't completely verify the business</td><td>Try again. If Google now shows other methods, try those.</td></tr>
+<tr><td>You've tried every method shown and still aren't verified</td><td>Google says some methods, including postcard and live video, aren't available to every business</td><td>Contact ${G_HELP()} with your business name, address and account email. Don't create a second profile.</td></tr>
+<tr><td>Code expired or the postcard never came</td><td>Most cards arrive within 14 days, and codes expire after 30 days</td><td>Check the address and unit number. Look under Get verified for another method before asking for a new card, since a new request cancels the old code.</td></tr>
+<tr><td>Asked to verify again after editing the name, address or category</td><td>Google says a request for more information is likely because business details were recently updated</td><td>Re-verify with the method shown, then leave those fields alone. See our <a href="/guides/google-business-profile-reverification">re-verification guide</a>.</td></tr>
+</tbody>
+</table>
 <p>The same habits show up in most stuck profiles. Our <a href="/guides/google-business-profile-verification-problems">verification problems guide</a> covers what each status Google shows actually means.</p>
 <h2>A practical note for busy seasons</h2>
 <p>If you're an HVAC company heading into summer or a roofer heading into storm season, a two-week wait hurts. Start verification in your slower weeks if you can. And when Google does offer a phone code, make sure the call isn't picked up by your answering service, call forwarding or voicemail. Answer it yourself, enter the code, then switch everything back on.</p>
@@ -151,6 +197,9 @@ ${OFFER}
       [`How long does the Google postcard take?`, `Google says most postcards arrive within 14 days, and the code expires after 30 days. Don't request a new one early: that cancels the code already in the mail.`],
       [`Can I pay someone to skip Google verification?`, `No. Google doesn't charge for verification, and nobody outside Google can change the methods you're offered. Be wary of anyone who says otherwise.`],
       [`What if my postcard never arrives?`, `Wait the full 14 days, check the address and unit number, then look under Get verified for another method before requesting a new card. If nothing works, contact Business Profile support.`],
+      [`How long is Google's video verification, and what should a contractor film?`, `At least 30 seconds, in one unedited take recorded live on your phone through your Business Profile. Show a street sign near your base, your tools and equipment, and proof you run the business, such as unlocking your lettered van or a permit or invoice in the business name.`],
+      [`How long does video verification take to approve?`, `Google says reviews take up to 5 business days, and rarely longer. If the video is rejected, you'll see "Review issues" with the reasons, and you can record a new one.`],
+      [`Why don't I see a video verification option?`, `Google decides which methods each business gets and doesn't publish why video is missing. Check on your phone in the Business Profile, since videos are recorded there. If it still isn't offered, use another method Google shows you.`],
     ],
   },
 
