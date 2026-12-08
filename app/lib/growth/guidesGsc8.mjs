@@ -277,11 +277,11 @@ export const guidesGsc8 = [
   {
     slug: "home-services-scheduling-and-dispatch",
     path: "/guides/home-services-scheduling-and-dispatch",
-    title: "Home Services Scheduling and Dispatch: A Practical Setup",
-    description: "Home services scheduling and dispatch planning: arrival windows, zones, emergency slots, buffer time, reminders, online booking rules and software options.",
-    h1: "Home services scheduling and dispatch: a practical setup",
+    title: "Dispatch Planning for Home Services: Daily Setup and KPIs",
+    description: "Dispatch planning for home services, step by step: zones by day, arrival windows, emergency slots, buffer time, a 15-minute daily routine and the 6 KPIs that show it works.",
+    h1: "Dispatch planning for home services: a practical setup",
     lede: "Good home services scheduling comes down to five rules: offer arrival windows instead of exact times, group jobs by area, keep a slot open for emergencies, leave buffer time between jobs, and confirm and remind every customer by text. Online booking works when it follows the same rules. Here's how to set each one up, and which scheduling and dispatch software fits which size of shop.",
-    eyebrow: "Scheduling", readMinutes: 10, article: { date: DATE },
+    eyebrow: "Scheduling", readMinutes: 11, article: { date: DATE, updated: "2026-12-09" },
     ctaTitle: "Want booking and reminders set up for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> sell arrival windows (8 to 11, 11 to 2, 2 to 5), not exact times. Split your service area into zones and work one or two zones per day. Hold one slot a day per tech for emergencies and release it in the afternoon. Put 30 to 45 minutes of drive and overrun time between jobs. Confirm every booking at once, remind the day before and text when the tech leaves. Let customers book online only into slots that follow these rules.</p></div>
@@ -370,6 +370,21 @@ export const guidesGsc8 = [
 </table>
 <p>If you already run a HighLevel-based CRM, our page on ${A("/features/dispatch-scheduling-and-routes", "dispatch, scheduling and routes")} shows how that works with FieldTask inside HighLevel. HighLevel's own Field Services module was still ${HL("155000009368-highlevel-field-services", "in private beta for selected accounts")} on November 30, 2026, so don't buy on it yet.</p>
 
+<h2>Dispatch KPIs: how to know the plan is working</h2>
+<p>You don't need a dashboard to start. Pull these six numbers from your field software once a week, per tech, and watch the trend rather than any single day.</p>
+<table>
+<thead><tr><th>KPI</th><th>How to work it out</th><th>What it tells you</th></tr></thead>
+<tbody>
+<tr><td>Jobs per tech per day</td><td>Completed jobs ÷ tech days worked</td><td>Whether zones and job order are giving techs a full day. Compare like with like: install crews and repair techs run very different numbers.</td></tr>
+<tr><td>Drive time per job</td><td>Total drive minutes ÷ jobs (most GPS or field apps show drive time)</td><td>Whether zone days are working. If it climbs, jobs are being booked outside the day's zone.</td></tr>
+<tr><td>First-time fix rate</td><td>Jobs finished on the first visit ÷ all repair jobs</td><td>Whether skills matching and the evening parts check are working. Every return trip costs a slot.</td></tr>
+<tr><td>On-time arrival</td><td>Arrivals inside the promised window ÷ all visits</td><td>Whether buffer time and job lengths are realistic</td></tr>
+<tr><td>Emergency slot use</td><td>Held slots filled by emergencies ÷ held slots</td><td>Whether you're holding too many slots (released most days) or too few (emergencies pushing other customers)</td></tr>
+<tr><td>Callback rate</td><td>Return visits for the same problem within 30 days ÷ completed jobs</td><td>Rushed days show up here first, and so do the bad reviews that follow</td></tr>
+</tbody>
+</table>
+<p>Pick a target for each from your own last three months, not from a vendor's benchmark. If on-time arrival drops while jobs per tech rises, you've squeezed the buffer too far.</p>
+
 <h2>A 15-minute daily dispatch routine</h2>
 <ol>
 <li>Evening before: check tomorrow's jobs are in the right zones and order, with parts on the truck.</li>
@@ -389,6 +404,7 @@ export const guidesGsc8 = [
       ["How long should arrival windows be?", "Three hours is common for repair calls (8 to 11, 11 to 2, 2 to 5). Estimates can have an exact time or a 1-hour window. An on-my-way text matters more to customers than a narrow window."],
       ["How much buffer time should I leave between jobs?", "Start with 30 to 45 minutes between jobs in the same area, more across town or at rush hour. If techs finish late most days, fix job lengths in your software and then the buffer."],
       ["Should I let customers book online?", "Yes for estimates, inspections, tune-ups and other visits with a known length, using the same windows, buffers and zones as your dispatcher. Keep emergencies and large jobs as requests you confirm by phone."],
+      ["What KPIs should I track for dispatch?", "Six cover most shops: jobs per tech per day, drive time per job, first-time fix rate, on-time arrival inside the promised window, how many held emergency slots get used, and callbacks within 30 days. Track them weekly per tech and compare against your own last three months."],
       ["What is the best scheduling software for home services?", "It depends on size. Jobber and Housecall Pro fit owner-operators to mid-size crews, ServiceTitan fits larger shops with dispatchers, and route-based trades often use software built for routes such as GorillaDesk."],
     ],
   },
