@@ -340,7 +340,7 @@ export const guidesGsc6 = [
 <h2>Part 5: Spam and safety watch</h2>
 <ol start="18">
 <li><strong>Look at your profile weekly.</strong><br><em>Why:</em> anyone can suggest edits, and Google sometimes changes details on its own. A wrong phone number can sit there for weeks. <em>How:</em> check name, phone, hours, category and website, and turn on email notifications.</li>
-<li><strong>Watch for fake competitors.</strong><br><em>Why:</em> locksmith, garage door and some other trades are full of fake listings that steal calls. <em>How:</em> ${MAPS_REPORT()} if a listing near you is fake or uses a keyword name.</li>
+<li><strong>Watch for fake competitors.</strong><br><em>Why:</em> locksmith, garage door and some other trades are full of fake listings that steal calls. <em>How:</em> ${MAPS_REPORT()} if a listing near you is fake or uses a keyword name. Which form to use, and what proof to collect: <a href="/guides/report-fake-listings-on-google-maps">how to report fake listings on Google Maps</a>.</li>
 <li><strong>Don't make risky changes all at once.</strong><br><em>Why:</em> changing name, address and category together can trigger re-verification or a suspension. <em>How:</em> one change at a time. If you're suspended, see ${A("/guides/google-business-profile-suspended", "what to do about a suspended profile")}.</li>
 </ol>
 

@@ -730,7 +730,7 @@ export const guidesGsc1 = [
 <ol>
 <li><strong>Keep your details identical everywhere:</strong> the same business name, phone and website on Google, your trucks, invoices and website.</li>
 <li><strong>Search your own business name every month</strong> on Google Maps. Look for listings using your name, photos or reviews.</li>
-<li><strong>Report fakes:</strong> you can ${MAPS_REPORT()} as fake or spam. Keep screenshots and the listing link. Report only listings you know are fake, not real competitors you dislike.</li>
+<li><strong>Report fakes:</strong> you can ${MAPS_REPORT()} as fake or spam. Keep screenshots and the listing link. Report only listings you know are fake, not real competitors you dislike. Copycats and fraud with a name, phone or website go on Google's Business Redressal Complaint form; our <a href="/guides/report-fake-listings-on-google-maps">guide to reporting fake listings on Google Maps</a> shows which route fits which problem and what proof to send.</li>
 <li><strong>Never fight spam with spam.</strong> Adding keywords to your business name or making a second listing breaks Google's rules and can get your real profile suspended. If that's already happened, read ${A("/guides/google-business-profile-suspended", "what to do if your profile is suspended")}.</li>
 <li><strong>Watch for fake reviews on your own profile</strong> and report any that break the rules. Our ${A("/guides/how-to-remove-fake-google-reviews", "guide to removing fake Google reviews")} walks through it.</li>
 </ol>
@@ -778,7 +778,7 @@ export const guidesGsc1 = [
       ["What is reputation management for garage door services?", "It's getting real Google reviews from every job, replying to all of them, keeping your Google profile accurate and watching for fake listings that use your name. In garage doors, the last part matters more than in most trades."],
       ["Why are there so many fake garage door listings on Google Maps?", "Garage door repair is urgent, so scammers target it with fake or hijacked listings that reroute calls. A 2019 Wall Street Journal investigation led with a garage door example, and Google requires extra verification for garage door services that advertise with it."],
       ["How do real reviews help against fake listings?", "Fake listings can copy a name, but not years of real customers naming your techs and describing fair prices. Wary homeowners look for a steady review history and owner replies."],
-      ["How do I report a fake garage door listing?", "Use Google Maps' option to report a place as fake or spam, and keep screenshots and the listing link. Only report listings you know are fake."],
+      ["How do I report a fake garage door listing?", "Open the listing, tap Suggest an edit, choose Place is closed or not here, then Offensive, harmful, or misleading. If it copies your name or uses a fraudulent phone number or website, or you've found several, use Google's Business Redressal Complaint form with screenshots and the Maps link for each listing. Google won't send status updates, so check back in about two weeks."],
       ["When should a garage door company ask for a review?", "Before the tech leaves the driveway, while the customer is testing the fixed door. Use your direct review link so the review lands on your real profile."],
       ["Should I add keywords to my business name to compete?", "No. Google's guidelines require your real business name, and keyword-stuffed names can get your profile suspended."],
     ],

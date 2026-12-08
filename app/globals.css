@@ -1078,3 +1078,28 @@
 .growth-prose .svr-tag.svr-low { background: #16a34a; color: #fff; }
 .growth-prose .svr-tag.svr-high { background: #dc2626; color: #fff; }
 .growth-prose .svr-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+
+/* Podium vs Birdeye coverage map on /guides/podium-vs-birdeye-review-software (.pvb-*). */
+.growth-prose .pvb-map { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .pvb-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .pvb-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0.7rem; }
+.growth-prose .pvb-col { padding: 0.75rem 0.85rem; border-radius: 0.7rem; border: 1px solid var(--color-line); border-top-width: 5px; }
+.growth-prose .pvb-be { border-top-color: #6366f1; }
+.growth-prose .pvb-both { border-top-color: #14b8a6; background: color-mix(in oklab, #14b8a6 7%, var(--color-surface)); }
+.growth-prose .pvb-po { border-top-color: #f97316; }
+.growth-prose .pvb-head { margin: 0 0 0.4rem; color: var(--color-ink); font-size: 0.9rem; font-weight: 700; }
+.growth-prose .pvb-col ul { margin: 0; padding-left: 1.05rem; }
+.growth-prose .pvb-col li { margin: 0.2rem 0; color: var(--color-ink-soft); font-size: 0.84rem; line-height: 1.35; }
+.growth-prose .pvb-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+
+/* Fake-listing report flow on /guides/report-fake-listings-on-google-maps (.rfl-*). */
+.growth-prose .rfl-flow { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .rfl-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .rfl-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 0.6rem; margin: 0; padding: 0; list-style: none; counter-reset: none; }
+.growth-prose .rfl-step { position: relative; display: flex; flex-direction: column; gap: 0.2rem; margin: 0; padding: 0.7rem 0.75rem 0.75rem; border: 1px solid var(--color-line); border-left: 4px solid #e11d48; border-radius: 0.6rem; background: color-mix(in oklab, #e11d48 4%, var(--color-surface)); }
+.growth-prose .rfl-step:nth-child(3), .growth-prose .rfl-step:nth-child(4) { border-left-color: #d97706; background: color-mix(in oklab, #d97706 5%, var(--color-surface)); }
+.growth-prose .rfl-step:nth-child(5), .growth-prose .rfl-last { border-left-color: #0d9488; background: color-mix(in oklab, #0d9488 5%, var(--color-surface)); }
+.growth-prose .rfl-num { display: inline-flex; width: 1.5rem; height: 1.5rem; align-items: center; justify-content: center; border-radius: 999px; background: var(--color-ink); color: var(--color-surface); font-size: 0.75rem; font-weight: 700; }
+.growth-prose .rfl-name { color: var(--color-ink); font-size: 0.92rem; font-weight: 700; }
+.growth-prose .rfl-what { color: var(--color-ink-soft); font-size: 0.82rem; line-height: 1.35; }
+.growth-prose .rfl-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
