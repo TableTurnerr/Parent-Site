@@ -21,7 +21,7 @@ export async function generateMetadata({
   return {
     title: `Home-Service Marketing in ${c.name}, ${c.stateCode}`,
     description: `More Google reviews and map-pack visibility for ${c.name} home-service businesses, done for you. Get a free Google Maps audit.`,
-    alternates: { canonical: `https://tableturnerr.com/locations/${c.slug}` },
+    alternates: { canonical: `https://www.tableturnerr.com/locations/${c.slug}` },
   };
 }
 

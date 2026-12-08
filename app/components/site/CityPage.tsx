@@ -17,7 +17,7 @@ const STEPS = [
 export default function CityPage({ city }: { city: ReviewCity }) {
   const nearby = REVIEW_CITIES.filter((c) => c.slug !== city.slug).slice(0, 6);
   const industries = Object.values(INDUSTRIES);
-  const base = "https://tableturnerr.com";
+  const base = "https://www.tableturnerr.com";
 
   return (
     <>

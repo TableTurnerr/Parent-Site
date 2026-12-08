@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: pageTitle("Review Management Software by Home-Service Industry"),
   description:
     "See how TableTurnerr review management software fits HVAC, plumbing, roofing, electrical, landscaping, cleaning and more home-service industries.",
-  alternates: { canonical: "https://tableturnerr.com/industries" },
+  alternates: { canonical: "https://www.tableturnerr.com/industries" },
 };
 
 export default function IndustriesPage() {

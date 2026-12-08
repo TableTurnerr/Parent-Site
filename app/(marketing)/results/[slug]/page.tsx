@@ -8,7 +8,7 @@ import { AuditBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
 import { generateArticleSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
 import { getResult, results, trades } from "@/app/lib/growth";
 
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 
 // Only the slugs built at deploy time exist; anything else is a real 404, not a soft 404.
 export const dynamicParams = false;

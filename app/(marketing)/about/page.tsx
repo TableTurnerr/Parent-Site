@@ -13,7 +13,7 @@ import {
 import { FOUNDERS, generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
 import { AUDIT_PATH, FSM, clientStatesText, growthSite, ownersReady, results, services, SITE_UPDATED, trades, type Pair } from "@/app/lib/growth";
 
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 const title = "About TableTurnerr: Owner-Run Home-Service Marketing";
 const description =
   "TableTurnerr is a small, owner-run marketing agency for home-service businesses, with its own software. Meet the team, how we work and our rules.";

@@ -10,7 +10,7 @@ import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } fr
 
 export default function FeaturePage({ feature }: { feature: ProductFeature }) {
   const Icon = feature.icon;
-  const base = "https://tableturnerr.com";
+  const base = "https://www.tableturnerr.com";
   const industries = Object.values(INDUSTRIES).filter((industry) => industry.featureSlugs.includes(feature.slug)).slice(0, 6);
   const guide = feature.guide;
   const faqs = [

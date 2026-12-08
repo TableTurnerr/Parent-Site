@@ -201,7 +201,7 @@ export default function TermsOfServicePage() {
                 <p className="mt-4">
                   For information about how TableTurnerr handles personal
                   information, see our Privacy Policy at {" "}
-                  <Link href="https://tableturnerr.com/privacy" className="text-charcoal underline underline-offset-2 hover:text-accent transition-colors">https://tableturnerr.com/privacy</Link>.
+                  <Link href="https://www.tableturnerr.com/privacy" className="text-charcoal underline underline-offset-2 hover:text-accent transition-colors">https://www.tableturnerr.com/privacy</Link>.
                 </p>
               </section>
 

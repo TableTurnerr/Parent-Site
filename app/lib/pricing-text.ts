@@ -5,7 +5,7 @@ import {
 
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 
-export function pricingMarkdown(base = "https://tableturnerr.com", phone = ""): string {
+export function pricingMarkdown(base = "https://www.tableturnerr.com", phone = ""): string {
   const nm = planById("growth");
   return [
     "# TableTurnerr pricing",
