@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ industry:
   const { industry } = await params;
   const item = getIndustry(industry);
   if (!item) return {};
-  return { title: pageTitle(item.seoTitle), description: item.metaDescription, alternates: { canonical: `https://www.tableturnerr.com/industries/${item.slug}` } };
+  return { title: pageTitle(item.seoTitle), description: item.metaDescription, alternates: { canonical: `https://tableturnerr.com/industries/${item.slug}` } };
 }
 
 export default async function Page({ params }: { params: Promise<{ industry: string }> }) {

@@ -8,7 +8,7 @@ import { generateBreadcrumbSchema } from "@/app/lib/schema";
 import { trades } from "@/app/lib/growth";
 import { INDUSTRIES } from "@/app/lib/industries";
 
-const base = "https://www.tableturnerr.com";
+const base = "https://tableturnerr.com";
 
 export const metadata: Metadata = {
   title: "Home Service Marketing by Trade",
