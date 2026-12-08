@@ -496,7 +496,8 @@ ${table([ROW.servicetitan, ROW.hcp, ROW.jobber, ROW.workiz, other("FieldEdge, Su
 <li>Help with replies, including the unhappy ones.</li>
 <li>A simple monthly report on new reviews and rating.</li>
 </ul>
-<p>${GUIDES_LINE}</p>`,
+<p>${GUIDES_LINE}</p>
+<p>Looking for reviews of HVAC <em>job</em> software (ServiceTitan, Housecall Pro, Jobber, FieldEdge) rather than Google review tools? Read our <a href="/guides/hvac-software-reviews">HVAC software reviews</a>.</p>`,
       },
     ],
     faqs: [
