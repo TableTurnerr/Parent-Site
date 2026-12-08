@@ -31,7 +31,7 @@ import { FSM, combosForService, getService, guidesInTopic, plain, serviceTopics,
 
 
 // Price line per service comes from app/lib/pricing.ts (one source for every page).
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 
 // Example searches shown in the hero illustration of the search-style services (illustrative, not tracked keywords).
 const SCENE_QUERIES: Record<string, string[]> = {

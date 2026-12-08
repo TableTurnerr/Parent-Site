@@ -7,7 +7,7 @@ import { AuditBand, GrowthHero, GuideCards, InlineHtml, NextSteps, SectionHead }
 import { generateBreadcrumbSchema } from "@/app/lib/schema";
 import { getGuide, guides, services, slugify, topics, trades } from "@/app/lib/growth";
 
-const base = "https://tableturnerr.com";
+const base = "https://www.tableturnerr.com";
 
 export const metadata: Metadata = {
   title: pageTitle("Guides for Home-Service Owners: Reviews, CRM & Google Maps"),
