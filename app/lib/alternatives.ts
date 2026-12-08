@@ -271,7 +271,7 @@ export const ALTERNATIVES: Record<string, Alternative> = {
       },
       {
         q: "How much does GatherUp cost?",
-        a: "GatherUp's pricing page lists $99/mo for one location billed annually, or $124/mo month to month. Multiple locations are $60 per location billed annually or $75 month to month, and Listings Management is $40 per location on top (checked December 2026).",
+        a: "GatherUp's pricing page lists $99/mo for one location billed annually, or $124/mo month to month. Multiple locations are $60 per location billed annually or $75 month to month, Listings Management is $40 per location on top, and Review Defense starts at $45 per location a month billed annually (checked December 9, 2026).",
       },
       {
         q: "Can I switch from GatherUp easily?",

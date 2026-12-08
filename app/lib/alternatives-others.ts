@@ -51,7 +51,7 @@ export const OTHER_OPTIONS: OtherOption[] = [
     url: "https://gatherup.com/pricing/",
     bestFor: "Owners who want surveys and review monitoring and don't mind some setup",
     note: "Review requests, AI-drafted replies, NPS surveys and monitoring across 100+ sites. Job-software links run mainly through Zapier.",
-    pricing: "Published: $99/mo billed annually or $124/mo month to month, for one location; more locations priced per location (checked Dec 2026)",
+    pricing: "Published: $99/mo billed annually or $124/mo month to month, for one location; multi-location plans from $60/mo per location billed annually; add-ons extra: Listings Management $40/mo per location, Review Defense from $45/mo per location (checked Dec 9, 2026)",
   },
   {
     name: "Grade.us",
@@ -185,7 +185,7 @@ export const ALT_META: Record<string, { metaTitle: string; metaDescription: stri
   "gatherup-alternative": {
     metaTitle: "13 GatherUp Alternatives (2026): Prices Compared",
     metaDescription:
-      "GatherUp costs $99/mo billed yearly or $124 month to month. 13 alternatives for contractors, from cheaper DIY tools to done-for-you, prices side by side.",
+      "GatherUp costs $99/mo billed yearly ($124 month to month), $60 per location for multi-location, plus add-ons. 13 alternatives for contractors, prices side by side.",
   },
   "nicejob-alternative": {
     metaTitle: "13 NiceJob Alternatives for Home Services (2026)",

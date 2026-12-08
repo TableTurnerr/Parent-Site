@@ -211,12 +211,13 @@ export const guides9 = [
     description: "HomeAdvisor and Angi are now one lead network for pros, so the real choice is Angi or Thumbtack. How each charges per lead, how many pros share a lead, refunds, and which to test first.",
     h1: "HomeAdvisor vs Angi vs Thumbtack: what contractors actually pay",
     lede: "HomeAdvisor and Angi are now one lead network for pros, so the real choice is Angi or Thumbtack, with Google Local Services Ads as the yardstick. Here's how each one charges, checked November 2026.",
-    eyebrow: "Lead sources", readMinutes: 7, article: { date: DATE },
+    eyebrow: "Lead sources", readMinutes: 8, article: { date: DATE, updated: "2026-12-09" },
     ctaTitle: "Want jobs from leads nobody else is sold?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> HomeAdvisor's pro product now runs as Angi Leads, so for contractors it's one network. Angi charges per lead, matches each request with no more than five pros and bills subscription pros monthly. Thumbtack is free to join and charges per lead at prices you set within its range, with a weekly budget. Test each on cost per booked job, and answer within minutes or neither will pay.</p></div>
 <h2>HomeAdvisor and Angi: one company, one pro product</h2>
 <p>HomeAdvisor and Angie's List merged under Angi Inc. HomeAdvisor's pro help pages are now titled Angi Leads, and current answers about lead fees and billing live in ${ANGI_LEADS_FAQ()}. Homeowners may still see the HomeAdvisor name, but if you buy leads from either brand you're dealing with the same company and largely the same rules.</p>
+<p>Angi Inc. has also stood on its own since March 31, 2025, when IAC finished spinning it off as an independent public company (<a href="https://www.sec.gov/Archives/edgar/data/1705110/000110465925030301/tm2511010d1_ex99-1.htm" rel="noopener">Angi's announcement filed with the SEC</a>, checked December 2026). For pros, that changed the owner, not the lead rules above.</p>
 <p>Some background worth knowing. In 2023, ${FTC_HA()} required it to pay up to $7.2 million and barred false claims about lead quality. The FTC alleged that from at least 2014 HomeAdvisor misrepresented the quality and source of leads it sold. At the time, the FTC said pros generally paid a $287.99 annual membership plus a fee per lead. Ask for today's membership terms in writing, because Angi doesn't publish a price list.</p>
 <h2>How each one charges</h2>
 <table>
@@ -253,11 +254,19 @@ export const guides9 = [
 <li>After at least 20 leads per source, divide spend by booked jobs. Use the <a href="/tools/cost-per-lead-calculator">cost per lead calculator</a>.</li>
 <li>Keep the source with the lowest cost per booked job, and cap its spend at what one job earns you.</li>
 </ol>
+<table>
+<tr><th>Example (your numbers will differ)</th><th>Lead price</th><th>Leads that book</th><th>Cost per booked job</th></tr>
+<tr><td>Source A</td><td>$50</td><td>1 in 5 (20%)</td><td>$250</td></tr>
+<tr><td>Source B</td><td>$30</td><td>1 in 10 (10%)</td><td>$300</td></tr>
+<tr><td>Source C</td><td>$90</td><td>2 in 5 (40%)</td><td>$225</td></tr>
+</table>
+<p>The cheapest lead isn't the cheapest job. Divide the lead price by your booking rate, and compare that with the profit on the job.</p>
 <p>For a shorter breakdown of the billing moments, see <a href="/guides/angi-vs-thumbtack-vs-local-services-ads">Angi vs Thumbtack vs Local Services Ads</a>.</p>
 <h2>What none of them build for you</h2>
 <p>Every lead you buy is rented. When you stop paying, the calls stop, and the customer's review usually lands on the platform, not on your Google profile. Put part of the budget into things you keep: <a href="/services/review-generation">Google reviews</a>, your <a href="/services/google-business-profile">Google Business Profile</a> and a <a href="/services/contractor-websites">website</a> that converts. The math is in <a href="/guides/exclusive-vs-shared-leads">exclusive vs shared leads</a>.</p>`,
     faq: [
       ["Are HomeAdvisor and Angi the same company?", "Yes. Both belong to Angi Inc., and HomeAdvisor's pro product now runs as Angi Leads, so contractors deal with one network and one set of lead rules."],
+      ["Is HomeAdvisor still owned by IAC?", "No. IAC completed its spin-off of Angi Inc., which owns HomeAdvisor, on March 31, 2025. Angi is now an independent public company. The change didn't alter how pros buy leads."],
       ["Is Thumbtack cheaper than Angi?", "Thumbtack has no membership fee and lets you set lead prices within its range, which makes it cheaper to start. Which costs less per booked job depends on your trade, town and response speed."],
       ["How many contractors get the same Angi lead?", "Angi says each homeowner request is matched with no more than five pros."],
       ["Can I get refunds for bad leads on Thumbtack or Angi?", "Thumbtack takes refund requests within 45 days for listed reasons and has a separate Fair Shot refund for some unanswered leads. Angi says lead credits are available in some cases."],
