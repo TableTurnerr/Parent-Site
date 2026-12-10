@@ -1,6 +1,7 @@
 "use client";
 // Free-audit popup. Any click on a plain link to the audit page (nav button, CTAs, tool results) or an
-// <OpenAuditButton> opens this instead: our GoHighLevel form, then (once it's submitted) the self-serve light audit tool.
+// <OpenAuditButton> opens this instead: our GoHighLevel form, then (once it's submitted) our own report site, with what
+// they typed in the form passed along so it isn't asked again.
 // The audit page itself stays reachable by URL (search traffic), with its example report and its own start button.
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -13,7 +14,17 @@ import { ANALYTICS_EVENTS } from "@/app/lib/analytics/events";
 const AUDIT_PATH = "/free-google-maps-audit";
 const OPEN_EVENT = "tt:open-audit";
 const FORM_ID = "HCKpJORvNtjWDsLCXFKu";
-const AUDIT_TOOL_URL = "https://audit.seo.tableturnerr.com/light-audit/search";
+const REPORT_SITE_URL = "https://report.tableturnerr.com/";
+
+/** The report site reads these from the URL hash (never sent to a server) to fill in its form, then clears them. */
+function reportUrl(c: GhlContact) {
+  const params = new URLSearchParams();
+  if (c.business) params.set("business", c.business);
+  if (c.name) params.set("name", c.name);
+  if (c.phone) params.set("phone", c.phone);
+  const hash = params.toString();
+  return hash ? `${REPORT_SITE_URL}#${hash}` : REPORT_SITE_URL;
+}
 
 export function openAuditGate() {
   window.dispatchEvent(new Event(OPEN_EVENT));
@@ -71,11 +82,11 @@ export default function AuditGate() {
       new Promise<null>((resolve) => window.setTimeout(() => resolve(null), 4000)),
     ]);
     if (res && res.ok && !res.url) setState("manual");
-    else window.location.assign(AUDIT_TOOL_URL);
+    else window.location.assign(reportUrl(c));
   }, []);
 
   useEffect(() => {
-    // Coming back from the audit tool with the browser's Back button: don't leave "Opening your audit…" on screen.
+    // Coming back from the report site with the browser's Back button: don't leave "Opening your audit…" on screen.
     const onShow = (e: PageTransitionEvent) => {
       if (!e.persisted) return;
       sent.current = false;
