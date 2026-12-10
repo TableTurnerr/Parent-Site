@@ -112,7 +112,7 @@ Default theme **follows the OS** (`prefers-color-scheme`) on every surface. Admi
 
 - Only two long-lived branches: `main` (development, every change lands here first) and `release` (**production**; Cloudflare Workers Builds deploys tableturnerr.com from it).
 - `release` changes **only** through a PR from `main` → `release`, merged with a merge commit. It is branch-protected (no direct pushes, force-pushes or deletion, admins included). Never push to `release` or merge with `--admin`.
-- Delete short-lived branches after they merge into `main`. Details: `README.md` → "Branches and deploys".
+- Short-lived branches (`seo/`, `content/`, `feat/`, `fix/`, incl. scheduled SEO agents): branch from latest `main`, PR into `main` (never into `release`), delete the branch once merged. Details: `README.md` → "Branches and deploys".
 
 ## Conventions
 

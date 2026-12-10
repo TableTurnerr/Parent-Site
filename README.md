@@ -13,7 +13,18 @@ There are only two long-lived branches:
 2. Open a PR from `main` into `release`: `gh pr create --base release --head main`.
 3. Merge it with a merge commit (not squash or rebase), so `release` keeps the same commits as `main`. Cloudflare then builds and deploys production.
 
-Delete short-lived feature branches once they're merged into `main`. Re-apply the protection on `release` at any time with [`scripts/configure-release-protection.ps1`](scripts/configure-release-protection.ps1).
+### Short-lived branches (teammates and AI agents)
+
+Branches like `seo/daily-2026-12-05` or `seo/roofing-niche-pages` are made by teammates and by our scheduled SEO agents. They're fine, as long as each one lives for one change only:
+
+1. **Start from the latest `main`:** `git switch main && git pull && git switch -c seo/<short-topic>`. Use a prefix that says what it is: `seo/`, `content/`, `feat/`, `fix/`.
+2. **One topic per branch.** Commit the change, then the separate `chore(version): bump root version to vX.Y.Z` commit.
+3. **Open a PR into `main`, never into `release`.** `release` only accepts the `main` → `release` PR, so a branch PR'd straight into `release` would skip `main` and the two would drift apart.
+4. **Merge it, then delete the branch** (the "Delete branch" button on the merged PR, or `git push origin --delete <branch>`). If a newer change made the branch's PR stale, close the PR and delete the branch instead of leaving it around.
+5. **Ship to production** with the `main` → `release` PR above. One release PR can carry several merged branches.
+6. **Before starting a new branch, check for an open one on the same topic** (`gh pr list`) and continue it rather than opening a duplicate.
+
+Anything left on the remote that is fully merged into `main` can be deleted at any time; a merged PR keeps a "Restore branch" button if it's ever needed again. Re-apply the protection on `release` at any time with [`scripts/configure-release-protection.ps1`](scripts/configure-release-protection.ps1).
 
 ## Non-technical SEO manager workflow
 
