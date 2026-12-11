@@ -1,5 +1,5 @@
 "use client";
-// Floating lead-magnet widget (desktop and tablet; phones get the same offer in the sticky bar instead). A small
+// Floating lead-magnet widget, bottom-LEFT so it never covers the GHL A2P chat bubble (bottom-right) (desktop and tablet; phones get the same offer in the sticky bar instead). A small
 // chat-style card with the offer that matches the page: free Google profile verification help on Google Business
 // Profile pages, the AI receptionist demo line on call-answering pages, the first-10-reviews offer on review pages,
 // the free audit on marketing and SEO pages, and a plain "call us" everywhere else (see app/lib/lead-offers.ts).
@@ -69,7 +69,7 @@ export default function CallWidget() {
   );
 
   return (
-    <div className="fixed bottom-5 right-5 z-40 hidden flex-col items-end gap-3 lg:flex" data-analytics-section="call_widget" data-offer={offer.kind} data-call-widget-open={open ? "true" : "false"}>
+    <div className="fixed bottom-5 left-5 z-40 hidden flex-col items-start gap-3 lg:flex" data-analytics-section="call_widget" data-offer={offer.kind} data-call-widget-open={open ? "true" : "false"}>
       {open && (
         <div role="dialog" aria-labelledby="call-widget-title" className="w-[22rem] overflow-hidden rounded-2xl border border-line bg-bg text-ink shadow-2xl">
           <div className="flex items-center gap-3 bg-night px-4 py-3.5 text-white">
