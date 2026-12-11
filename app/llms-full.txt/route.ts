@@ -11,7 +11,7 @@ import { TOP_PLAN, priceOf } from "@/app/lib/pricing";
 
 export const dynamic = "force-static";
 
-const base = "https://www.tableturnerr.com";
+const base = "https://tableturnerr.com";
 
 export function GET() {
   const team = growthSite.owners.filter((o) => o.links.length > 0);

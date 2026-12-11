@@ -305,7 +305,7 @@ export const guidesSw3 = [
 <p>Housecall Pro is a general home-service tool. ${HCP_PRICE()} listed scheduling, estimates, payments, consumer financing and a price book on every plan, from Basic at $79 a month for one user. It's a reasonable choice for a fence company that already likes how it works, but it isn't built around fence drawings either.</p>
 
 <h2>Fence drawing and estimating tools</h2>
-<p>For bigger fence companies, the drawing tool is often the one the estimators love most. ArcSite lets you sketch the layout on a tablet, place panels, posts and gates, and turn it into a material list and a proposal with the drawing attached. Other fence-specific estimating tools exist too. Ask any vendor to quote one of your real jobs live in the demo. If the material list it produces matches what you'd order, it's worth a trial.</p>
+<p>For bigger fence companies, the drawing tool is often the one the estimators love most. ArcSite lets you sketch the layout on a tablet, place panels, posts and gates, and turn it into a material list and a proposal with the drawing attached. <a href="https://fence.cloud/" rel="noopener">Fence Cloud</a> is estimating software made only for fence companies: pick the style and run lengths and it builds the material list and the price. <a href="https://www.visualfencepro.com/" rel="noopener">Visual Fence Pro</a> draws fence lines on a satellite map by address, so you can price some jobs before you drive out, and shows the new fence on the customer's yard. ArcSite is also the American Fence Association's software partner. Ask any vendor to quote one of your real jobs live in the demo. If the material list it produces matches what you'd order, it's worth a trial.</p>
 
 <h2>Do you need field service software at your size?</h2>
 <table>
@@ -450,6 +450,7 @@ export const guidesSw3 = [
 <h2>If you buy Jobber: setup tips</h2>
 <ol>
 <li><strong>Start month-to-month.</strong> Switch to a commitment once you know you'll stay.</li>
+<li><strong>Put Jobber's request form on your website</strong> so web leads land in Jobber by themselves. See our <a href="/guides/jobber-website-integration">Jobber website integration guide</a>.</li>
 <li><strong>Turn on quote and invoice follow-ups on day one,</strong> if your plan has them. They're the fastest payback in the product.</li>
 <li><strong>Build quote templates</strong> for your five most common jobs so every tech prices the same way.</li>
 <li><strong>Connect QuickBooks Online</strong> before you send your first invoice, not after three months of double entry.</li>

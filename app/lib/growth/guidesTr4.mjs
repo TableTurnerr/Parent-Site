@@ -260,7 +260,7 @@ export const guidesTr4 = [
 <tr><td>Done-for-you service</td><td>A monthly fee</td><td>Owners who sell, measure and run crews, and have no one to do follow-up</td></tr>
 </tbody>
 </table>
-<p>Honest take: if your job software already sends review requests, set it up properly (text, straight to Google, same day) before buying anything else. Pay for a separate tool or service only when nobody will run the routine. If your customer list is scattered across estimates and texts, start with ${A("/guides/best-crm-for-fence-companies", "the best CRM for fence companies")}.</p>
+<p>Honest take: if your job software already sends review requests, set it up properly (text, straight to Google, same day) before buying anything else. Pay for a separate tool or service only when nobody will run the routine. Fence-specific tools such as Fence Cloud, ArcSite and Visual Fence Pro are built for measuring and quoting, so check whether yours sends review requests before you assume it does. If your customer list is scattered across estimates and texts, start with ${A("/guides/best-crm-for-fence-companies", "the best CRM for fence companies")}.</p>
 
 <h2>Rules that catch fence companies</h2>
 <ul>
@@ -369,7 +369,7 @@ export const guidesTr4 = [
 <tr><td>Done-for-you service</td><td>A monthly fee</td><td>Owners who sell, design and build, and whose follow-up stops in peak season</td></tr>
 </tbody>
 </table>
-<p>If you build 25 decks a year and will text each client yourself, do that: it's free and more personal than any tool. What a tool or service adds is the stuff that slips: the past-client campaign, replies within a few days, and asks on small repair jobs. For job software options, see ${A("/guides/deck-builder-software-reviews", "deck builder software reviews")}.</p>
+<p>If you build 25 decks a year and will text each client yourself, do that: it's free and more personal than any tool. What a tool or service adds is the stuff that slips: the past-client campaign, replies within a few days, and asks on small repair jobs. For job software options, see ${A("/guides/deck-builder-software-reviews", "deck builder software reviews")}. Design tools such as ArcSite or the Trex and TimberTech deck designers are built for drawing and quoting, so the review ask usually comes from your job app or from you.</p>
 
 <h2>Rules deck builders run into</h2>
 <ul>

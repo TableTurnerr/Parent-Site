@@ -14,6 +14,7 @@ import { getFeature, type ProductFeature } from "@/app/lib/features";
 import { INDUSTRIES, type Industry } from "@/app/lib/industries";
 import { DoneForYouBand, Html, TradeProof } from "@/app/components/growth/Growth";
 import { getCombo, slugify, tradeForIndustry } from "@/app/lib/growth";
+import { PLANS, usd } from "@/app/lib/pricing";
 import {
   generateBreadcrumbSchema,
   generateFAQSchema,
@@ -111,7 +112,7 @@ function IndustryGuide({ industry, comboPath, tradeLabel }: { industry: Industry
 export default function IndustryPage({ industry }: { industry: Industry }) {
   const doneTrade = tradeForIndustry(industry.slug);
   const reviewCombo = doneTrade ? getCombo(doneTrade.slug, "review-generation") : undefined;
-  const base = "https://www.tableturnerr.com";
+  const base = "https://tableturnerr.com";
   const features = industry.featureSlugs
     .map(getFeature)
     .filter((feature): feature is ProductFeature => Boolean(feature));
@@ -155,7 +156,7 @@ export default function IndustryPage({ industry }: { industry: Industry }) {
                 <a href="tel:+13323331008" className="btn btn-ghost">Call (332) 333-1008</a>
               </div>
               <ul className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-ink-soft">
-                {["Free Google Maps audit", "No contracts", "Done for you"].map((item) => (
+                {["Free Google Maps audit", `From ${usd(PLANS[0].price)}/mo, no contract`, "Done for you"].map((item) => (
                   <li key={item} className="inline-flex items-center gap-2"><Check className="h-4 w-4 text-success" />{item}</li>
                 ))}
               </ul>
@@ -175,6 +176,9 @@ export default function IndustryPage({ industry }: { industry: Industry }) {
         </div>
       </section>
 
+      {/* Proof first: searchers comparing review tools decide on real results before reading the guide. */}
+      <div className="pt-4 md:pt-6"><TradeProof trade={doneTrade?.slug ?? industry.slug} tradeName={doneTrade ? softLower(doneTrade.name) : undefined} fallback /></div>
+
       <section className="section bg-surface">
         <div className="container-tt">
           <div className="mx-auto max-w-2xl text-center"><span className="eyebrow">Why it matters</span><h2 className="display-2 mt-5 text-ink">A better review habit for every {softLower(industry.name)} job</h2></div>
@@ -184,7 +188,6 @@ export default function IndustryPage({ industry }: { industry: Industry }) {
         </div>
       </section>
 
-      {doneTrade ? <div className="pt-16 md:pt-20"><TradeProof trade={doneTrade.slug} tradeName={softLower(doneTrade.name)} /></div> : null}
 
       {industry.sections?.length ? <IndustryGuide industry={industry} comboPath={reviewCombo?.path} tradeLabel={doneTrade?.plural ?? (doneTrade ? softLower(doneTrade.name) : undefined)} /> : null}
 

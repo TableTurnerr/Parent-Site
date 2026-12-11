@@ -10,11 +10,14 @@ import type { Database } from "@/app/lib/supabase/types";
  * so the visitor session is never needed.
  */
 function createPublicClient() {
-  return createSupabaseClient<Database>(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
-    { auth: { autoRefreshToken: false, persistSession: false } }
-  );
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  // A build or host without Supabase settings (e.g. a new hosting setup) must still
+  // build: callers treat a missing client like an empty result.
+  if (!url || !key) return null;
+  return createSupabaseClient<Database>(url, key, {
+    auth: { autoRefreshToken: false, persistSession: false },
+  });
 }
 
 /** A published post as shown in the public list (no body). */
@@ -45,6 +48,7 @@ const PUBLIC_FILTER = { status: "published", visibility: "public" } as const;
 /** All publicly visible posts, newest first. Returns [] on any error. */
 export async function getPublishedPosts(): Promise<BlogListItem[]> {
   const supabase = createPublicClient();
+  if (!supabase) return [];
   const { data, error } = await supabase
     .from("blog_posts")
     .select(
@@ -63,6 +67,7 @@ export async function getPublishedPostSlugs(): Promise<
   { slug: string; updated_at: string }[]
 > {
   const supabase = createPublicClient();
+  if (!supabase) return [];
   const { data, error } = await supabase
     .from("blog_posts")
     .select("slug, updated_at")
@@ -98,6 +103,7 @@ export async function getPublishedPostSlugsForBuild(): Promise<{ slug: string }[
 /** A single public post by slug, or null if not found / not public. */
 export async function getPostBySlug(slug: string): Promise<BlogPost | null> {
   const supabase = createPublicClient();
+  if (!supabase) return null;
   const { data, error } = await supabase
     .from("blog_posts")
     .select(

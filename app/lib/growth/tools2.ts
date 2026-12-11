@@ -238,24 +238,26 @@ export const tools2: Tool[] = [
   {
     slug: "google-review-link-generator",
     path: "/tools/google-review-link-generator",
-    name: "Google review link & QR code",
-    title: "Google Review Link Generator + Free QR Code",
+    name: "Google review link, QR code & card",
+    title: "Google Review Link, QR Code and Review Card Generator",
     description:
-      "Free Google review link and QR code generator. Paste your Place ID or profile link, get the direct review link, a QR code to print and a text to send.",
-    h1: "Google review link and QR code generator",
+      "Free Google review link and QR code generator. Get your direct review link, a QR code, a printable Google review card with QR code and a text to send.",
+    h1: "Google review link, QR code and review card generator",
     lede:
-      "Paste your Google Place ID or profile link and get the link that opens the review box, a QR code you can print on cards and invoices, and a text to send. Free, with no sign-up.",
-    card: "Your direct Google review link, a QR code to print and a text to send.",
+      "Paste your Google Place ID or profile link and get the link that opens the review box, a QR code, a business-card-size Google review card with your name and the QR code ready to print, and a text to send. Free, with no sign-up.",
+    card: "Your direct Google review link, a QR code, a printable review card and a text to send.",
     heading: "How to use it",
     method: [
       ["Get your link", "In your Google Business Profile, tap Ask for reviews and copy the link. Or use Google's Place ID finder and paste the ID here."],
-      ["Print the code", "Put it on invoices, leave-behind cards, the truck or a counter sign. Scan it with your own phone first."],
+      ["Print the code or the card", "Download the QR code for invoices, the truck or a counter sign, or download the ready-made review card (3.5 x 2 in, the size of a business card) and send it to any print shop. Scan it with your own phone first."],
       ["Ask everyone", "Send every customer the same link, right after the job. Don't offer anything for a review and don't filter out unhappy customers."],
     ],
     faq: [
       ["How do I find my Google review link?", "Search your business name on Google while signed in to the account that manages it, open your profile and choose Ask for reviews. Google shows a link and a QR code you can copy."],
       ["Does the QR code expire?", "No. The code is just your link drawn as a picture, so it works as long as Google keeps your profile at that link. We don't track scans and there's no subscription."],
       ["What is a Google Place ID?", "The code Google uses for one place on the map. It starts with letters such as ChIJ. Added to Google's write-a-review address, it opens the review box for your business."],
+      ["How do I make Google review cards with a QR code?", "Paste your review link above, type your business name, and tap Download review card. You get a business-card-size image with your name, a short ask and the QR code. Upload it to any business card printer (most print 3.5 x 2 inch cards from an image), or print it on card stock at home. Hand one to every customer after the job and send the same link by text."],
+      ["What should a Google review card say?", "Keep it short: your business name, one line such as \"Happy with the work? Scan to leave us a quick Google review\", and the QR code. Don't offer a discount or a gift for the review, and don't say \"5-star reviews only\"; Google doesn't allow either."],
       ["Are QR code reviews allowed by Google?", "Yes. Google offers its own review QR code. What isn't allowed is paying for reviews, asking only happy customers or having reviews left by people who weren't customers."],
     ],
     next: [
@@ -378,6 +380,62 @@ export const tools2: Tool[] = [
       ["/guides/is-review-gating-allowed", "Is review gating allowed?", "What Google and the FTC say."],
       ["/tools/review-request-templates", "Review request templates", "How to ask in the first place."],
       ["/services/review-generation", "Review generation", "We ask every customer and reply to every review."],
+    ],
+  },
+  {
+    slug: "estimate-follow-up-texts",
+    path: "/tools/estimate-follow-up-texts",
+    name: "Estimate follow-up texts",
+    title: "Estimate Follow-Up Texts: Free 7-Text Sequence for Contractors",
+    description:
+      "Free estimate follow-up text pack for contractors: 7 texts and 2 voicemails over two weeks, filled in with your business name. Copy, paste, send.",
+    h1: "Estimate follow-up texts",
+    lede:
+      "Type your business name and the job, and get a ready-to-send follow-up sequence: seven texts and two voicemails, from the same day to three months later. Polite, short, and easy to answer with a yes or a no.",
+    card: "A 7-text follow-up sequence with your business name filled in.",
+    heading: "How to use the sequence",
+    method: [
+      ["Start the same day", "The first text goes out within an hour of the estimate, while you're still the company they just talked to."],
+      ["Make it easy to answer", "Every text ends with a question they can answer in a word. \"Still thinking, or went another way?\" gets more replies than \"Just checking in.\""],
+      ["Stop when they ask", "Only text people who gave you their number for this job, and stop as soon as they say so. Business texting also needs A2P 10DLC registration in the US."],
+    ],
+    faq: [
+      ["How many times should you follow up on an estimate?", "More than most contractors do. Many stop after one call. A short sequence over two weeks, then one check-in a couple of months later, catches people who were busy rather than uninterested."],
+      ["Should I follow up by text or by phone?", "Both. Texts are easy to answer between other things; a call or voicemail adds a human voice. The sequence mixes the two."],
+      ["Isn't this pushy?", "Not if every message is short, useful and easy to say no to. The day-14 text says you'll stop, and then you do."],
+      ["Can this run automatically?", "Yes. A CRM can send the sequence when an estimate goes out and stop it when the customer replies or books. That's what we set up for clients."],
+    ],
+    next: [
+      ["/guides/how-to-follow-up-on-an-estimate", "How to follow up on an estimate", "The full guide, with timing and what to say."],
+      ["/tools/unsold-estimate-calculator", "Unsold estimate calculator", "What a better close rate is worth to you."],
+      ["/services/crm-automation", "CRM and automations", "Follow-ups that send themselves."],
+    ],
+  },
+  {
+    slug: "unsold-estimate-calculator",
+    path: "/tools/unsold-estimate-calculator",
+    name: "Unsold estimate calculator",
+    title: "Unsold Estimate Calculator: What Follow-Up Is Worth to You",
+    description:
+      "Free calculator for contractors: what a few points of close rate and reviving old, unsold estimates are worth each month and year. Use your own numbers.",
+    h1: "Unsold estimate calculator",
+    lede:
+      "Every estimate you sent cost you a visit, a measure and an evening of paperwork. Put in your own numbers to see what closing a few more of them, and waking up the old ones, is worth.",
+    card: "What a better close rate and reviving old estimates is worth.",
+    method: [
+      ["More jobs from follow-up", "Estimates a month times the difference between today's close rate and the close rate with steady follow-up."],
+      ["Money from follow-up", "Those extra jobs times your average job value, per month and per year."],
+      ["Old estimates revived", "Old unsold estimates times the share you could win back with a short campaign, times your average job value. It's one-time money, so it's shown separately."],
+    ],
+    faq: [
+      ["What is a good close rate on estimates?", "It depends on the trade and the lead source. Referrals close far better than shared leads. Track your own rate by source for a few months; that's the number to improve."],
+      ["How do I revive old estimates?", "Text the customer, mention the job by name, and ask a question that's easy to answer: is it still on your list? Offer to update the price or options. Only contact people who gave you their number."],
+      ["Why does follow-up raise close rates?", "Homeowners get busy, compare quotes and forget. The company that answers questions and checks in politely is often the one that's still in their head when they decide."],
+    ],
+    next: [
+      ["/tools/estimate-follow-up-texts", "Estimate follow-up texts", "The texts to send, ready to copy."],
+      ["/guides/how-to-follow-up-on-an-estimate", "How to follow up on an estimate", "Timing and what to say."],
+      ["/services/email-sms-campaigns", "Email and text campaigns", "Past-customer and old-estimate campaigns, done for you."],
     ],
   },
 ];

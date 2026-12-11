@@ -663,7 +663,56 @@
 .growth-prose ol.remind-year-touches li { margin: 0; padding: 0.5rem 0.7rem; border-left: 3px solid var(--color-primary); border-radius: 0 0.5rem 0.5rem 0; background: var(--color-primary-soft); color: var(--color-ink); font-size: 0.85rem; }
 .growth-prose ol.remind-year-touches strong { display: block; color: var(--color-primary); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; }
 .growth-prose .remind-year-note { margin: 0.9rem 0 0; color: var(--color-muted); font-size: 0.85rem; line-height: 1.5; }
+
+/* Lead path on /guides/jobber-website-integration: 6 steps from search to Google review, Jobber steps vs leak points. */
+.growth-prose .jw-path { padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .jw-path-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose ol.jw-path-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.5rem; margin: 0; padding: 0; list-style: none; counter-reset: jw; }
+.growth-prose ol.jw-path-steps li { position: relative; margin: 0; padding: 0.65rem 0.75rem 0.7rem; border: 1px solid var(--color-line); border-radius: 0.6rem; background: var(--color-bg, transparent); color: var(--color-ink-soft); font-size: 0.82rem; line-height: 1.4; counter-increment: jw; }
+.growth-prose ol.jw-path-steps li strong { display: block; margin-bottom: 0.2rem; color: var(--color-ink); font-size: 0.86rem; }
+.growth-prose ol.jw-path-steps li strong::before { content: counter(jw) ". "; color: var(--color-primary); }
+.growth-prose ol.jw-path-steps li.is-jobber { border-color: transparent; background: color-mix(in oklab, #22c55e 22%, var(--color-surface)); }
+.growth-prose ol.jw-path-steps li.is-risk { border: 2px dashed #ea580c; background: color-mix(in oklab, #f97316 14%, var(--color-surface)); }
+.growth-prose .jw-path-key { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.82rem; }
+.growth-prose .jw-path-dot { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 0.25rem; vertical-align: -0.1rem; }
+.growth-prose .jw-path-dot.is-jobber { background: color-mix(in oklab, #22c55e 45%, var(--color-surface)); }
+.growth-prose .jw-path-dot.is-risk { border: 2px dashed #ea580c; margin-left: 0.6rem; }
 @media (min-width: 700px) { .growth-prose ol.remind-year-months { grid-template-columns: repeat(12, minmax(0, 1fr)); } .growth-prose ol.remind-year-touches { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+
+/* Quote split on /guides/painting-marketing-company: one example agency price split into ad spend, fee, SEO and tools. */
+.growth-prose .pmc-split { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .pmc-split-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .pmc-split-bar { display: flex; overflow: hidden; height: 3.1rem; border-radius: 0.6rem; }
+.growth-prose .pmc-seg { display: flex; flex: 0 0 var(--w); flex-direction: column; justify-content: center; min-width: 0; padding: 0 0.5rem; overflow: hidden; color: var(--color-ink); font-size: 0.74rem; line-height: 1.2; white-space: nowrap; }
+.growth-prose .pmc-seg b { font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+.growth-prose .pmc-seg.is-spend, .growth-prose .pmc-dot.is-spend { background: color-mix(in oklab, #3b82f6 30%, var(--color-surface)); }
+.growth-prose .pmc-seg.is-fee, .growth-prose .pmc-dot.is-fee { background: color-mix(in oklab, #f59e0b 35%, var(--color-surface)); }
+.growth-prose .pmc-seg.is-seo, .growth-prose .pmc-dot.is-seo { background: color-mix(in oklab, #22c55e 30%, var(--color-surface)); }
+.growth-prose .pmc-seg.is-tools, .growth-prose .pmc-dot.is-tools { background: color-mix(in oklab, #a855f7 30%, var(--color-surface)); }
+.growth-prose ul.pmc-split-key { display: grid; gap: 0.45rem; margin: 0.9rem 0 0; padding: 0; list-style: none; }
+.growth-prose ul.pmc-split-key li { margin: 0; color: var(--color-ink-soft); font-size: 0.86rem; line-height: 1.45; }
+.growth-prose .pmc-dot { display: inline-block; width: 0.8rem; height: 0.8rem; margin-right: 0.4rem; border-radius: 0.25rem; vertical-align: -0.1rem; }
+.growth-prose .pmc-split-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+@media (min-width: 700px) { .growth-prose ul.pmc-split-key { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Jobber reporting routes and owner dashboard on /guides/jobber-marketing-reports (.jmr-*). */
+.growth-prose .jmr-routes, .growth-prose .jmr-dash { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .jmr-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose ol.jmr-lanes { display: grid; gap: 0.7rem; margin: 0; padding: 0; list-style: none; }
+.growth-prose .jmr-lane { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin: 0; padding: 0.65rem 0.75rem; border-left: 4px solid var(--jmr-c, #3b82f6); border-radius: 0.5rem; background: color-mix(in oklab, var(--jmr-c, #3b82f6) 8%, var(--color-surface)); }
+.growth-prose .jmr-lane.is-manual { --jmr-c: #64748b; }
+.growth-prose .jmr-lane.is-sched { --jmr-c: #f59e0b; }
+.growth-prose .jmr-lane.is-auto { --jmr-c: #22c55e; }
+.growth-prose .jmr-step { padding: 0.25rem 0.55rem; border: 1px solid var(--color-line); border-radius: 0.4rem; background: var(--color-surface); color: var(--color-ink); font-size: 0.82rem; line-height: 1.3; }
+.growth-prose .jmr-arrow { color: var(--color-muted); font-weight: 700; }
+.growth-prose .jmr-tag { flex-basis: 100%; color: var(--color-ink-soft); font-size: 0.78rem; }
+.growth-prose .jmr-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.6rem; }
+.growth-prose .jmr-tile { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.75rem; border: 1px solid var(--color-line); border-radius: 0.6rem; }
+.growth-prose .jmr-tile span { color: var(--color-ink-soft); font-size: 0.78rem; }
+.growth-prose .jmr-tile b { color: var(--color-ink); font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+.growth-prose .jmr-tile small { color: var(--color-muted); font-size: 0.72rem; line-height: 1.35; }
+.growth-prose .jmr-tile.is-key { border-color: #22c55e; background: color-mix(in oklab, #22c55e 10%, var(--color-surface)); }
+.growth-prose .jmr-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
 
 /* Plan x routes price grid on /guides/gorilladesk-reviews: cell shade grows with the monthly price (--h). */
 .growth-prose .route-grid { padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
@@ -686,6 +735,43 @@
 .growth-prose .review-check-a.is-stop { background: var(--tt-bad-soft); }
 @media (min-width: 760px) { .growth-prose ol.review-check-steps li { grid-template-columns: 1fr 1fr; align-items: center; } }
 .growth-prose .route-grid-note { margin: 0.9rem 0 0; color: var(--color-muted); font-size: 0.85rem; line-height: 1.5; }
+/* Review guides (app/lib/growth/reviewTextKit.mjs): stock text from job software vs a personal text, per trade. */
+.growth-prose .rv-texts { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .rv-texts-title { margin: 0 0 0.9rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .rv-texts-grid { display: grid; gap: 0.8rem; }
+.growth-prose .rv-phone { margin: 0; padding: 0.8rem; border-radius: 1.1rem; border: 1px solid var(--color-line); background: var(--color-bg, transparent); }
+.growth-prose .rv-phone > p { margin: 0; }
+.growth-prose .rv-phone-head { color: var(--color-muted); font-size: 0.78rem; line-height: 1.35; }
+.growth-prose .rv-phone-tag { display: inline-block; margin-right: 0.35rem; padding: 0.1rem 0.45rem; border-radius: 999px; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.03em; text-transform: uppercase; }
+.growth-prose .is-stock .rv-phone-tag { background: var(--color-line); color: var(--color-ink-soft); }
+.growth-prose .is-personal .rv-phone-tag { background: var(--color-primary); color: #fff; }
+.growth-prose .rv-phone .rv-bubble { margin-top: 0.6rem; padding: 0.7rem 0.85rem; border-radius: 1rem 1rem 1rem 0.3rem; font-size: 0.9rem; line-height: 1.5; }
+.growth-prose .is-stock .rv-bubble { background: color-mix(in oklab, var(--color-line) 70%, var(--color-surface)); color: var(--color-ink-soft); }
+.growth-prose .is-personal { border: 2px solid var(--color-primary); }
+.growth-prose .is-personal .rv-bubble { background: var(--color-primary-soft); color: var(--color-ink); }
+.growth-prose .rv-phone .rv-phone-foot { margin-top: 0.5rem; color: var(--color-muted); font-size: 0.76rem; }
+.growth-prose ul.rv-texts-notes { display: grid; gap: 0.35rem; margin: 0.9rem 0 0; padding: 0; list-style: none; }
+.growth-prose ul.rv-texts-notes li { margin: 0; padding-left: 1.3rem; position: relative; color: var(--color-ink-soft); font-size: 0.86rem; line-height: 1.45; }
+.growth-prose ul.rv-texts-notes li::before { content: "✓"; position: absolute; left: 0; color: var(--color-primary); font-weight: 800; }
+.growth-prose .rv-texts-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.78rem; line-height: 1.45; }
+@media (min-width: 700px) { .growth-prose .rv-texts-grid { grid-template-columns: 1fr 1fr; } }
+/* Cooling Comfort proof block with the real personalized photo. */
+.growth-prose .rv-proof { display: grid; gap: 1.1rem; margin: 1.5rem 0; padding: 1.1rem; border: 1px solid var(--color-line); border-radius: 1rem; background: var(--color-surface); }
+.growth-prose .rv-proof-media { position: relative; overflow: hidden; border-radius: 0.8rem; border: 1px solid var(--color-line); align-self: start; }
+.growth-prose .rv-proof-media img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+.growth-prose .rv-proof-chip { position: absolute; left: 0.6rem; bottom: 0.6rem; padding: 0.2rem 0.55rem; border-radius: 999px; background: rgba(10, 19, 38, 0.78); color: #fff; font-size: 0.72rem; font-weight: 600; }
+.growth-prose .rv-proof-body > p { margin: 0; }
+.growth-prose .rv-proof-body > * + * { margin-top: 0.6rem; }
+.growth-prose .rv-proof-kicker { color: var(--color-primary); font-size: 0.74rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+.growth-prose .rv-proof-title { color: var(--color-ink); font-size: 1.2rem; font-weight: 800; line-height: 1.3; }
+.growth-prose .rv-proof-lead { font-size: 0.95rem; line-height: 1.6; }
+.growth-prose ol.rv-proof-steps { display: grid; gap: 0.4rem; margin: 0.8rem 0 0; padding: 0; list-style: none; counter-reset: rvp; }
+.growth-prose ol.rv-proof-steps li { position: relative; margin: 0; padding-left: 1.9rem; font-size: 0.88rem; line-height: 1.5; counter-increment: rvp; }
+.growth-prose ol.rv-proof-steps li::before { content: counter(rvp); position: absolute; left: 0; top: 0.1rem; width: 1.3rem; height: 1.3rem; border-radius: 999px; background: var(--color-primary); color: #fff; font-size: 0.72rem; font-weight: 800; line-height: 1.3rem; text-align: center; }
+.growth-prose .rv-proof-result { padding: 0.55rem 0.75rem; border-radius: 0.6rem; background: color-mix(in oklab, var(--color-star) 18%, var(--color-surface)); color: var(--color-ink); font-size: 0.88rem; }
+.growth-prose .rv-proof-result b { font-size: 1rem; font-variant-numeric: tabular-nums; }
+.growth-prose .rv-proof-link { font-size: 0.9rem; }
+@media (min-width: 700px) { .growth-prose .rv-proof { grid-template-columns: 15rem 1fr; padding: 1.3rem; } }
 
 /* Example audit report screenshots on /free-google-maps-audit */
 .audit-shot a { display: block; background: var(--color-surface-2); border-bottom: 1px solid var(--color-line); }
@@ -916,3 +1002,104 @@
 @media (prefers-reduced-motion: reduce) {
   .tt-seq > li, .tt-grow-x { animation: none; }
 }
+
+/* ServiceM8 cost-per-job ladder on /guides/servicem8-reviews (.sm8-*). */
+.growth-prose .sm8-ladder, .growth-prose .jst-fees { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .sm8-title, .growth-prose .jst-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose ul.sm8-rows { display: grid; gap: 0.55rem; margin: 0; padding: 0; list-style: none; }
+.growth-prose .sm8-row { display: grid; grid-template-columns: 7.5rem 1fr; align-items: center; gap: 0.25rem 0.75rem; margin: 0; padding: 0; }
+.growth-prose .sm8-plan { color: var(--color-ink); font-size: 0.85rem; font-weight: 600; }
+.growth-prose .sm8-bar { display: flex; align-items: center; width: var(--w, 50%); min-width: 3.5rem; height: 1.9rem; padding: 0 0.6rem; border-radius: 0.4rem; background: linear-gradient(90deg, #0ea5e9, #6366f1); color: #fff; }
+.growth-prose .sm8-bar b { font-variant-numeric: tabular-nums; }
+.growth-prose .sm8-cap { grid-column: 2; color: var(--color-muted); font-size: 0.75rem; }
+.growth-prose .sm8-note, .growth-prose .jst-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+
+/* Joist fee comparison on /guides/joist-reviews (.jst-*). */
+.growth-prose .jst-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 0.6rem; }
+.growth-prose .jst-col { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.8rem; border: 1px solid var(--color-line); border-top: 4px solid #f97316; border-radius: 0.6rem; }
+.growth-prose .jst-col.is-best { border-top-color: #22c55e; background: color-mix(in oklab, #22c55e 8%, var(--color-surface)); }
+.growth-prose .jst-way { color: var(--color-ink-soft); font-size: 0.8rem; font-weight: 600; }
+.growth-prose .jst-fee { color: var(--color-ink); font-size: 1.45rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.growth-prose .jst-keep { color: var(--color-ink-soft); font-size: 0.82rem; }
+.growth-prose .jst-rule { color: var(--color-muted); font-size: 0.72rem; }
+
+/* Plumbing review request clock on /guides/plumbing-review-management (.prr-*). */
+.growth-prose .prr-clock { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .prr-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .prr-rows { display: grid; gap: 0.45rem; }
+.growth-prose .prr-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.55rem 0.75rem; border: 1px solid var(--color-line); border-radius: 0.55rem; }
+.growth-prose .prr-job { color: var(--color-ink-soft); font-size: 0.9rem; }
+.growth-prose .prr-send { padding: 0.2rem 0.6rem; border-radius: 999px; color: #fff; font-size: 0.78rem; font-weight: 700; white-space: nowrap; }
+.growth-prose .prr-now { background: #16a34a; }
+.growth-prose .prr-hold { background: #2563eb; }
+.growth-prose .prr-late { background: #7c3aed; }
+.growth-prose .prr-who { background: #b45309; }
+.growth-prose .prr-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+
+/* Review management cost bars on /guides/review-management-cost (.rmc-*). */
+.growth-prose .rmc-chart { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .rmc-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .rmc-row { display: grid; grid-template-columns: minmax(8rem, 12rem) 1fr; align-items: center; gap: 0.6rem; margin: 0.4rem 0; font-size: 0.85rem; color: var(--color-ink-soft); }
+.growth-prose .rmc-bar { display: flex; align-items: center; height: 1.6rem; padding: 0 0.5rem; border-radius: 0.4rem; background: #0ea5e9; color: #fff; font-size: 0.78rem; font-weight: 700; white-space: nowrap; min-width: 3.2rem; }
+.growth-prose .rmc-bar.rmc-alt { background: #f59e0b; }
+.growth-prose .rmc-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+/* Markate cost stack on /guides/markate-reviews (.mkt-*). */
+.growth-prose .mkt-chart { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .mkt-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .mkt-row { display: grid; grid-template-columns: minmax(9rem, 15rem) 1fr; align-items: center; gap: 0.7rem; margin: 0.55rem 0; font-size: 0.84rem; color: var(--color-ink-soft); }
+.growth-prose .mkt-track { display: flex; height: 1.7rem; border-radius: 0.4rem; overflow: hidden; background: color-mix(in oklab, var(--color-line) 40%, transparent); }
+.growth-prose .mkt-seg { display: flex; align-items: center; justify-content: flex-end; padding: 0 0.4rem; color: #fff; font-size: 0.74rem; font-weight: 700; white-space: nowrap; overflow: hidden; }
+.growth-prose .mkt-base { background: #7c3aed; }
+.growth-prose .mkt-emp { background: #2563eb; }
+.growth-prose .mkt-add { background: #d97706; }
+.growth-prose .mkt-key { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.6rem; margin: 0.8rem 0 0; color: var(--color-ink-soft); font-size: 0.8rem; }
+.growth-prose .mkt-dot { display: inline-block; width: 0.75rem; height: 0.75rem; border-radius: 0.2rem; }
+.growth-prose .mkt-note { margin: 0.5rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+@media (max-width: 640px) { .growth-prose .mkt-row { grid-template-columns: 1fr; gap: 0.3rem; } }
+
+/* ServiceTrade money loop on /guides/servicetrade-reviews (.stx-*). */
+.growth-prose .stx-loop { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .stx-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose ol.stx-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.55rem; margin: 0; padding: 0; list-style: none; counter-reset: none; }
+.growth-prose .stx-step { display: flex; align-items: flex-start; gap: 0.5rem; margin: 0; padding: 0.65rem 0.7rem; border: 1px solid var(--color-line); border-left: 4px solid #14b8a6; border-radius: 0.55rem; color: var(--color-ink-soft); font-size: 0.85rem; line-height: 1.35; }
+.growth-prose .stx-step:nth-child(n+4) { border-left-color: #0d9488; }
+.growth-prose .stx-n { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 1.5rem; height: 1.5rem; border-radius: 999px; background: #14b8a6; color: #fff; font-size: 0.75rem; font-weight: 700; }
+.growth-prose .stx-outside { margin-top: 0.8rem; padding: 0.75rem 0.9rem; border: 2px dashed #f59e0b; border-radius: 0.6rem; background: color-mix(in oklab, #f59e0b 8%, var(--color-surface)); color: var(--color-ink-soft); font-size: 0.88rem; }
+.growth-prose .stx-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+
+/* Smith.ai vs Ruby billing meters on /guides/smith-ai-vs-ruby-answering-service (.svr-*). */
+.growth-prose .svr-meter { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .svr-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .svr-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.9rem; }
+.growth-prose .svr-call { padding: 0.8rem 0.9rem; border: 1px dashed var(--color-line); border-radius: 0.7rem; }
+.growth-prose .svr-label { margin: 0 0 0.5rem; color: var(--color-ink); font-size: 0.9rem; font-weight: 700; }
+.growth-prose .svr-line { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; margin: 0.35rem 0; font-size: 0.85rem; color: var(--color-ink-soft); }
+.growth-prose .svr-tag { padding: 0.15rem 0.55rem; border-radius: 999px; background: #e2e8f0; color: #0f172a; font-size: 0.8rem; }
+.growth-prose .svr-tag.svr-low { background: #16a34a; color: #fff; }
+.growth-prose .svr-tag.svr-high { background: #dc2626; color: #fff; }
+.growth-prose .svr-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+
+/* Podium vs Birdeye coverage map on /guides/podium-vs-birdeye-review-software (.pvb-*). */
+.growth-prose .pvb-map { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .pvb-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .pvb-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0.7rem; }
+.growth-prose .pvb-col { padding: 0.75rem 0.85rem; border-radius: 0.7rem; border: 1px solid var(--color-line); border-top-width: 5px; }
+.growth-prose .pvb-be { border-top-color: #6366f1; }
+.growth-prose .pvb-both { border-top-color: #14b8a6; background: color-mix(in oklab, #14b8a6 7%, var(--color-surface)); }
+.growth-prose .pvb-po { border-top-color: #f97316; }
+.growth-prose .pvb-head { margin: 0 0 0.4rem; color: var(--color-ink); font-size: 0.9rem; font-weight: 700; }
+.growth-prose .pvb-col ul { margin: 0; padding-left: 1.05rem; }
+.growth-prose .pvb-col li { margin: 0.2rem 0; color: var(--color-ink-soft); font-size: 0.84rem; line-height: 1.35; }
+.growth-prose .pvb-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }
+
+/* Fake-listing report flow on /guides/report-fake-listings-on-google-maps (.rfl-*). */
+.growth-prose .rfl-flow { margin: 1.5rem 0; padding: 1.1rem 1.3rem; border: 1px solid var(--color-line); border-radius: 0.9rem; background: var(--color-surface); }
+.growth-prose .rfl-title { margin: 0 0 0.8rem; color: var(--color-ink); font-weight: 700; }
+.growth-prose .rfl-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 0.6rem; margin: 0; padding: 0; list-style: none; counter-reset: none; }
+.growth-prose .rfl-step { position: relative; display: flex; flex-direction: column; gap: 0.2rem; margin: 0; padding: 0.7rem 0.75rem 0.75rem; border: 1px solid var(--color-line); border-left: 4px solid #e11d48; border-radius: 0.6rem; background: color-mix(in oklab, #e11d48 4%, var(--color-surface)); }
+.growth-prose .rfl-step:nth-child(3), .growth-prose .rfl-step:nth-child(4) { border-left-color: #d97706; background: color-mix(in oklab, #d97706 5%, var(--color-surface)); }
+.growth-prose .rfl-step:nth-child(5), .growth-prose .rfl-last { border-left-color: #0d9488; background: color-mix(in oklab, #0d9488 5%, var(--color-surface)); }
+.growth-prose .rfl-num { display: inline-flex; width: 1.5rem; height: 1.5rem; align-items: center; justify-content: center; border-radius: 999px; background: var(--color-ink); color: var(--color-surface); font-size: 0.75rem; font-weight: 700; }
+.growth-prose .rfl-name { color: var(--color-ink); font-size: 0.92rem; font-weight: 700; }
+.growth-prose .rfl-what { color: var(--color-ink-soft); font-size: 0.82rem; line-height: 1.35; }
+.growth-prose .rfl-note { margin: 0.8rem 0 0; color: var(--color-muted); font-size: 0.8rem; }

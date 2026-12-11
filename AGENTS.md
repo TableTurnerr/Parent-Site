@@ -12,6 +12,7 @@ Use this workflow for requests to change marketing copy, service descriptions, m
 6. Every published content or code change increments the final segment of the root `package.json` version. Versions use `X.Y.Z`: keep `X.Y` unchanged and increase `Z` (for example, `4.5.1` becomes `4.5.2`). Make that update the final, standalone commit: `chore(version): bump root version to vX.Y.Z`.
 7. Use conventional project commit messages such as `docs(SEO): ...`, `feat(Marketing): ...`, `fix(Marketing): ...`, and the version message above. Keep commits focused; do not add co-author trailers.
 8. Push the SEO branch and open a PR from the SEO branch to `main` only after that confirmation. After it is merged, promote `main` to `release` with a separate PR only when explicitly asked. `release` is the production branch and must only change through a normal PR; never force-push or use an administrator bypass.
+9. Once the SEO branch's PR is merged into `main` (or closed as superseded), delete the branch on GitHub and locally. Never open a PR from an SEO branch straight into `release`. See "Short-lived branches" in `README.md`.
 
 SEO work is limited to the requested marketing/content surface. Do not change authentication, billing, APIs, database migrations, analytics configuration, environment files, deployment settings, dependencies, or unrelated UI unless the requester explicitly asks for it.
 

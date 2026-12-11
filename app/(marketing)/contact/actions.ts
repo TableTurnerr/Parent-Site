@@ -139,7 +139,7 @@ export type InstantAuditResult =
 
 /** Instant audits a month before we stop sending people to the self-serve tool (each scan costs us). */
 const INSTANT_AUDIT_MONTHLY_CAP = 90;
-const LIGHT_AUDIT_URL = "https://audit.seo.tableturnerr.com/light-audit/search";
+const LIGHT_AUDIT_URL = "https://report.tableturnerr.com/";
 const INSTANT_AUDIT_MESSAGE = "Instant Google Maps audit request";
 
 /**

@@ -309,7 +309,7 @@ export const guides2 = [
     description: 'How electricians get more Google reviews: when to ask for each job type, texts you can copy, how to reply to bad reviews, and software vs. done for you.',
     h1: 'Electrician review management: how to get more Google reviews',
     lede: 'To get more Google reviews as an electrician, text every customer your direct Google review link the day the job is done (after the inspection for permitted work), send one reminder, ask past customers once, and reply to every review. Homeowners can\'t inspect your wiring, so they read your reviews instead. Here\'s the full system, with texts you can copy.',
-    eyebrow: 'Electrician reviews', readMinutes: 9, article: { date: DATE, updated: '2026-12-01' },
+    eyebrow: 'Electrician reviews', readMinutes: 9, article: { date: DATE, updated: '2026-12-05' },
     ctaTitle: 'Want us to run your reviews for you?',
     content: `
 <div class="callout"><p><strong>Short version:</strong> text every customer a direct Google review link the day the job is done, mention the tech and the work, send one reminder, ask past customers once, and reply to every review within a few days. Never ask only the happy ones, and never offer anything in return.</p></div>
@@ -362,6 +362,17 @@ export const guides2 = [
 <p>Under ${POLICY}, you can\'t selectively ask only satisfied customers (review gating), offer discounts or gifts for reviews, or post reviews for yourself. Breaking these rules can get reviews removed or your profile restricted.</p>
 <h2>Review software or done for you?</h2>
 <p>If your field-service tool already sends requests and your reviews are growing, you may not need anything else. Standalone platforms such as Podium, Birdeye, NiceJob or GatherUp add messaging and dashboards, but someone still has to run them. See our <a href="/blog/best-review-software-for-contractors">honest comparison of review software</a>. If the problem is time, our <a href="/services/review-generation">done-for-you review generation</a> runs requests, past-customer campaigns and replies for you, connected to the software you already use.</p>
+<h3>What each option costs an electrical contractor</h3>
+<table>
+<thead><tr><th>Option</th><th>Money</th><th>Time each week</th></tr></thead>
+<tbody>
+<tr><td>Text the Google link yourself</td><td>$0</td><td>1 to 3 hours, and it slips on inspection-heavy weeks</td></tr>
+<tr><td>Built into your job software</td><td>Included or an add-on, by plan</td><td>15 to 30 minutes for replies</td></tr>
+<tr><td>Self-serve review tool</td><td>About $95 to $124 a month where prices are published (NiceJob, GatherUp, checked November 27, 2026); Birdeye and Podium quote-based</td><td>30 to 60 minutes to run it</td></tr>
+<tr><td>Done-for-you service</td><td>A fixed monthly fee</td><td>Close to none</td></tr>
+</tbody>
+</table>
+<p>Setup fees, annual terms and per-location pricing change the real number. Our <a href="/guides/review-management-cost">review management cost guide</a> lists what each vendor publishes and shows how to work out your cost per review.</p>
 <h2>How to monitor your Google reviews as an electrician</h2>
 <p>Monitoring just means hearing about every new review the day it lands. Turn on customer review emails in your Google Business Profile notification settings and add a second person, so a bad review doesn't wait until you're back from a job. Once a week, open the profile itself: alerts can miss edited reviews, reviews Google removed and new Q&amp;A. If a review you were told about never appears, see <a href="/guides/google-reviews-not-showing-up">why Google reviews don't show up</a>. Comparing electrician review software? Our <a href="/industries/electrical">electrician review management software</a> page shows what to look for, and <a href="/guides/electrical-contractor-software-reviews">electrical contractor software reviews</a> covers the job software side.</p>
 <h2>A 15-minute weekly routine</h2>

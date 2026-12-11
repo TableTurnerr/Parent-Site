@@ -108,6 +108,12 @@ Default theme **follows the OS** (`prefers-color-scheme`) on every surface. Admi
 - **Migrations** live in `supabase/migrations/` (numeric timestamps). Apply via `mcp__supabase__apply_migration` or the Supabase CLI. Always read existing migrations first — the schema evolved: blog-only (Mar 2026) → multi-tenant clients+reports (May 2026) → ingestion (May 12–13 2026) → telemetry/monitoring.
 - Workflow: `mcp__supabase__list_tables` first, then `apply_migration`; ad-hoc reads via `execute_sql`; run `get_advisors` after any schema change to catch missing RLS/indexes.
 
+## Branches and deploys
+
+- Only two long-lived branches: `main` (development, every change lands here first) and `release` (**production**; Cloudflare Workers Builds deploys tableturnerr.com from it).
+- `release` changes **only** through a PR from `main` → `release`, merged with a merge commit. It is branch-protected (no direct pushes, force-pushes or deletion, admins included). Never push to `release` or merge with `--admin`.
+- Short-lived branches (`seo/`, `content/`, `feat/`, `fix/`, incl. scheduled SEO agents): branch from latest `main`, PR into `main` (never into `release`), delete the branch once merged. Details: `README.md` → "Branches and deploys".
+
 ## Conventions
 
 - Path alias `@/*` maps to the repo root (`tsconfig.json`). **Beware the dual roots**: shadcn ui + the report renderer live at root `components/` while app components live at `app/components/{admin,portal,sections,layout,site,blog,ui,icons,templates}`; similarly root `lib/` (only `report-schema.ts`, `utils.ts`) vs `app/lib/` (everything else). Also `app/lib/schema.ts` ≠ `lib/report-schema.ts` — pick imports carefully.

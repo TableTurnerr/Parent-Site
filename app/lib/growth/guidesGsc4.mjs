@@ -83,7 +83,7 @@ export const guidesGsc4 = [
   {
     slug: "tree-service-seo",
     path: "/guides/tree-service-seo",
-    title: "Tree Service SEO Company: What It Should Do and Cost",
+    title: "Tree Service SEO: What a Good SEO Company Does and Costs",
     description: "What a tree service SEO company should do: storm and removal pages, town pages, photos and reviews. Real agency prices, red flags and DIY steps.",
     h1: "Tree service SEO: what a good SEO company does, and what it costs",
     lede: "A tree service SEO company should get you into the Google Maps results for tree removal, trimming and emergency storm work in the towns you serve, and make sure those searches turn into answered calls. Home-service SEO usually runs $1,000 to $3,500 a month at an agency, per Hook Agency's 2026 guide. Here's the work that matters, what prices look like, the red flags, and what you can do yourself.",
@@ -291,13 +291,15 @@ export const guidesGsc4 = [
     slug: "painting-contractor-seo",
     path: "/guides/painting-contractor-seo",
     title: "Painting Contractor SEO Pricing: What Painters Really Pay",
-    description: "Painting contractor SEO and marketing agency pricing, with real published prices, what each budget buys, what a painter marketing service should include.",
+    description: "Painting contractor SEO pricing from real published prices ($249 to $9,200 a month), what each budget buys a painter, and what painter SEO should include.",
     h1: "Painting contractor SEO pricing: what painters pay, and what they should get",
     lede: "Painting contractor SEO and marketing services range from about $249 a month for a bundled website-and-SEO program to $2,900 to $9,200 a month for big-agency SEO plans, based on prices published in November 2026. Most painters land in the $1,000 to $3,500 a month range for real work. Here's what each budget buys, what to demand, and the red flags.",
     eyebrow: "Painter marketing", readMinutes: 9, article: { date: DATE },
     ctaTitle: "See how your painting company compares to the top 3 near you",
     content: `
 <div class="callout"><p><strong>Short version:</strong> published prices we found run from $249 a month (Footbridge Media's painter program, no contract) to $2,900 to $9,200 a month (WebFX's SEO plans, 6-month commitment). Surveys and agency guides put typical SEO retainers at $1,000 to $5,000 a month. For a local house painter, money is best spent on your Google Business Profile, a page for each service, reviews from every job and fast replies, not on 30 city pages or traffic reports.</p></div>
+
+<p>Choosing a full-service agency (ads, follow-up and contract terms too), not just SEO? See <a href="/guides/painting-marketing-company">how to choose a painting contractor marketing agency</a>.</p>
 
 <h2>How much does painting contractor SEO cost?</h2>
 <p>Here's what we found published, checked November 30, 2026. Agencies that specialize in painters rarely publish prices, so the table mixes painter-specific, contractor and general SEO figures. Each one is labeled.</p>

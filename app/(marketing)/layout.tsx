@@ -6,6 +6,7 @@ import AuditGate from "@/app/components/growth/AuditGate";
 import CallWidget from "@/app/components/growth/CallWidget";
 import OfferPopup from "@/app/components/growth/OfferPopup";
 import Clarity from "@/app/components/analytics/Clarity";
+import GhlChatWidget from "@/app/components/growth/GhlChatWidget";
 
 export default function MarketingLayout({
   children,
@@ -25,6 +26,7 @@ export default function MarketingLayout({
       <CallWidget />
       <OfferPopup />
       <Clarity />
+      <GhlChatWidget />
     </MarketingThemeProvider>
   );
 }

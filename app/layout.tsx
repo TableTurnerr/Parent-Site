@@ -1,7 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { SpeedInsights } from "@vercel/speed-insights/next";
-import { Analytics } from "@vercel/analytics/next";
 import AnalyticsProvider from "@/app/components/analytics/AnalyticsProvider";
 import ConsentManager from "@/app/components/analytics/ConsentManager";
 import JsonLd from "@/app/components/site/JsonLd";
@@ -37,7 +35,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.tableturnerr.com"),
+  metadataBase: new URL("https://tableturnerr.com"),
   title: {
     default: "Home-Service Marketing Agency: Websites, SEO & Reviews | TableTurnerr",
     template: "%s | TableTurnerr",
@@ -66,7 +64,7 @@ export const metadata: Metadata = {
     title: "Home-Service Marketing Agency: Websites, SEO & Reviews | TableTurnerr",
     description:
       "Done-for-you online marketing for home-service businesses, with our own review and call-capture software behind it. Get a free Google Maps audit.",
-    url: "https://www.tableturnerr.com",
+    url: "https://tableturnerr.com",
   },
   twitter: {
     card: "summary_large_image",
@@ -107,8 +105,8 @@ export default function RootLayout({
         {children}
         <AnalyticsProvider />
         <ConsentManager />
-        <SpeedInsights />
-        <Analytics />
+        {/* Visits and page speed: Cloudflare Web Analytics, which Cloudflare adds to every
+            page itself (cookieless). The Vercel scripts were removed with the move off Vercel. */}
       </body>
     </html>
   );

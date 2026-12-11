@@ -1,4 +1,6 @@
 allowBuilds:
+  esbuild: true
+  workerd: true
   core-js: true
   msw: true
   sharp: true

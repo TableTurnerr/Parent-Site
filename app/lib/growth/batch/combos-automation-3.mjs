@@ -63,7 +63,7 @@ export const combos = [
 <tr><td>Months later</td><td>Touch-up and next-room offer</td><td>A check-in on how the paint is holding up</td></tr>
 </tbody>
 </table>
-<p>It runs alongside your job software: Jobber through its official integration, Housecall Pro on its plan that allows integrations, and others through Zapier or Make. No software yet? We import your customers from a spreadsheet or your phone. We set it up, write every message in your voice and keep it running. Your customer list stays yours.</p>
+<p>It runs alongside your job software: Jobber through its official integration, Housecall Pro on its plan that allows integrations, and tools like PaintScout or DripJobs through Zapier or Make where the software allows it. No software yet? We import your customers from a spreadsheet or your phone. We set it up, write every message in your voice and keep it running. Your customer list stays yours.</p>
 <p>For a side-by-side of tools, see our <a href="/guides/best-crm-for-painters">best CRM for painters</a> guide, or the full <a href="/services/crm-automation">CRM and automation service</a>.</p>`,
     tactics: [
       ['Estimate follow-up that sounds like you', `Quiet estimates get a short check-in, then one more. It stops the moment the customer replies. Our guide on <a href="/guides/how-to-follow-up-on-an-estimate">how to follow up on an estimate</a> covers the timing.`],
@@ -102,7 +102,7 @@ export const combos = [
 <tr><td>After a one-time clean</td><td>Recurring offer</td><td>An offer to set up weekly or biweekly cleans</td></tr>
 </tbody>
 </table>
-<p>It runs alongside your scheduling software: Jobber through its official integration, Housecall Pro on its plan that allows integrations, and other tools through Zapier or Make. Running on a calendar and a phone? We import your client list. We set it up, write the messages in your voice and keep it running. Your client list stays yours.</p>
+<p>It runs alongside your scheduling software: Jobber through its official integration, Housecall Pro on its plan that allows integrations, and tools like ZenMaid, Launch27 or BookingKoala through Zapier or Make where the software allows it. Running on a calendar and a phone? We import your client list. We set it up, write the messages in your voice and keep it running. Your client list stays yours.</p>
 <p>Compare tools in our <a href="/guides/best-crm-for-cleaning-business">best CRM for cleaning businesses</a> guide, or see the full <a href="/services/crm-automation">CRM and automation service</a>.</p>`,
     tactics: [
       ['Reminders before every clean', `Clients get a text the day before with arrival time and anything your cleaners need, like a gate code or a pet that should be put away. Fewer lockouts, fewer wasted trips.`],
@@ -141,7 +141,7 @@ export const combos = [
 <tr><td>A few years later</td><td>Staining and sealing reminder</td><td>A note that a wood deck is due for care, with an easy way to book</td></tr>
 </tbody>
 </table>
-<p>It runs alongside your job software: Jobber through its official integration, Housecall Pro on its plan that allows integrations, and others through Zapier or Make. No software? We import your past customers. We set it up, write the messages in your voice and keep it running. Your customer list stays yours.</p>
+<p>It runs alongside your job software: Jobber through its official integration, Housecall Pro on its plan that allows integrations, and tools like JobTread or Buildertrend through Zapier or Make where the software allows it. No software? We import your past customers. We set it up, write the messages in your voice and keep it running. Your customer list stays yours.</p>
 <p>See our <a href="/guides/best-crm-for-deck-builders">best CRM for deck builders</a> guide, or the full <a href="/services/crm-automation">CRM and automation service</a>.</p>`,
     tactics: [
       ['Follow-up paced for a big decision', `A deck quote isn't decided in a week. Follow-ups are spaced out over weeks and stop the moment the homeowner replies, so you stay in the picture without pushing.`],
@@ -180,7 +180,7 @@ export const combos = [
 <tr><td>Years later</td><td>Sealing reminder</td><td>A note that the patio or driveway is due for sealing</td></tr>
 </tbody>
 </table>
-<p>It runs alongside your job software: Jobber through its official integration, Housecall Pro on its plan that allows integrations, and others through Zapier or Make. Work only from a phone and a spreadsheet? We import your customers. We set it up, write the messages in your voice and keep it running. Your customer list stays yours.</p>
+<p>It runs alongside your job software: Jobber through its official integration, Housecall Pro on its plan that allows integrations, and tools like QuoteIQ, Projul or JobTread through Zapier or Make where the software allows it. Work only from a phone and a spreadsheet? We import your customers. We set it up, write the messages in your voice and keep it running. Your customer list stays yours.</p>
 <p>Our <a href="/guides/best-crm-for-concrete-contractors">best CRM for concrete contractors</a> guide compares tools, and the full service is on the <a href="/services/crm-automation">CRM and automation page</a>.</p>`,
     tactics: [
       ['Quote follow-up that wins the comparison', `Homeowners rarely pick on the day they get the quote. A short check-in, then one more, keeps your number in front of them. It stops as soon as they reply.`],

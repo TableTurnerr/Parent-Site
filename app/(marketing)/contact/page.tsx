@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: pageTitle("Contact TableTurnerr: Call, Email or Book a Call"),
   description:
     "Talk to an owner at TableTurnerr: call (332) 333-1008, email us or book a 15-minute call about marketing for your home-service business or restaurant.",
-  alternates: { canonical: "https://www.tableturnerr.com/contact" },
+  alternates: { canonical: "https://tableturnerr.com/contact" },
 };
 
 const POINTS = [
@@ -29,10 +29,10 @@ export default function ContactPage() {
           "@context": "https://schema.org",
           "@type": "ContactPage",
           name: "Contact TableTurnerr",
-          url: "https://www.tableturnerr.com/contact",
-          about: { "@id": "https://www.tableturnerr.com/#organization" },
+          url: "https://tableturnerr.com/contact",
+          about: { "@id": "https://tableturnerr.com/#organization" },
         },
-        generateBreadcrumbSchema([{ name: "Home", url: "https://www.tableturnerr.com" }, { name: "Contact", url: "https://www.tableturnerr.com/contact" }]),
+        generateBreadcrumbSchema([{ name: "Home", url: "https://tableturnerr.com" }, { name: "Contact", url: "https://tableturnerr.com/contact" }]),
       ]}
     />
     <section className="hero-wash relative overflow-hidden pt-36 pb-20 md:pt-44">

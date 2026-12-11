@@ -2,6 +2,7 @@
 // Free tools on /tools/<slug>: three calculators and the review-request templates. All math runs in the browser;
 // nothing is sent anywhere. Each result ends with the free audit, which is the real next step.
 import { useState, type ReactNode } from "react";
+import { useApplyPreset, useTradePreset } from "@/app/lib/trade-presets";
 import Link from "next/link";
 import { ArrowRight, Check, Copy } from "lucide-react";
 import { PRICE_RANGE } from "@/app/lib/pricing";
@@ -121,6 +122,54 @@ export function ReviewCalculator() {
   );
 }
 
+/** Exact average from star counts, the way Google works it out (a plain average of every published star rating). */
+export function StarRatingChecker() {
+  const [c5, setC5] = useState(40);
+  const [c4, setC4] = useState(6);
+  const [c3, setC3] = useState(1);
+  const [c2, setC2] = useState(0);
+  const [c1, setC1] = useState(3);
+
+  const counts = [c5, c4, c3, c2, c1].map((v) => clamp(Math.round(v), 0, 1e6));
+  const total = counts.reduce((a, b) => a + b, 0);
+  const stars = counts.reduce((a, n, i) => a + n * (5 - i), 0);
+  const avg = total > 0 ? stars / total : 0;
+  // Next 0.1 step above the exact average, and the 5-star reviews it takes: (stars + 5n) / (total + n) >= next.
+  const next = Math.min(5, Math.floor(avg * 10 + 1e-9) / 10 + 0.1);
+  const need = total === 0 || avg >= 5 || next >= 5 ? Infinity : Math.ceil((next * total - stars) / (5 - next) - 1e-9);
+  const lowShare = total > 0 ? (counts[3] + counts[4]) / total : 0;
+
+  return (
+    <Shell
+      inputs={
+        <>
+          <p className="text-sm leading-relaxed text-ink-soft">Open your Google profile, tap your rating, and copy the number of reviews at each star level.</p>
+          <div className="grid gap-5 sm:grid-cols-2">
+            <Input id="sr-5" label="5-star reviews" value={c5} onChange={setC5} />
+            <Input id="sr-4" label="4-star reviews" value={c4} onChange={setC4} />
+            <Input id="sr-3" label="3-star reviews" value={c3} onChange={setC3} />
+            <Input id="sr-2" label="2-star reviews" value={c2} onChange={setC2} />
+          </div>
+          <Input id="sr-1" label="1-star reviews" value={c1} onChange={setC1} />
+        </>
+      }
+      results={
+        <>
+          <Stat big value={total > 0 ? `${avg.toFixed(2)}★` : "-"} label={total > 0 ? `exact average of ${num(total)} reviews` : "add your review counts"} />
+          <Stat big value={total > 0 ? `${avg.toFixed(1)}★` : "-"} label="about what Google shows (one decimal)" />
+          <Stat value={need === Infinity ? "-" : num(need)} label={need === Infinity ? "no higher step to reach" : `5-star reviews in a row to average ${next.toFixed(1)}★`} />
+          <Stat value={`${Math.round(lowShare * 100)}%`} label="of your reviews are 1 or 2 stars" />
+        </>
+      }
+      summary={
+        total === 0
+          ? "Put in your counts to see your exact rating."
+          : `Your exact average is ${avg.toFixed(2)} stars from ${num(total)} reviews. ${need === Infinity ? "" : `It takes ${num(need)} 5-star reviews in a row to average ${next.toFixed(1)}. `}The more reviews you have, the more each new one takes to move the number, so a steady flow after every job beats a one-time push.`
+      }
+    />
+  );
+}
+
 export function MissedCallCalculator() {
   const [calls, setCalls] = useState(40);
   const [missed, setMissed] = useState(25);
@@ -128,16 +177,30 @@ export function MissedCallCalculator() {
   const [noCallback, setNoCallback] = useState(60);
   const [close, setClose] = useState(40);
   const [ticket, setTicket] = useState(450);
+  const trade = useTradePreset();
+  useApplyPreset(trade, (p) => {
+    setCalls(p.calls);
+    setClose(p.close);
+    setTicket(p.ticket);
+  });
 
   const missedMo = clamp(calls, 0, 1e5) * 4.33 * (clamp(missed, 0, 100) / 100);
   const lostLeads = missedMo * (clamp(newShare, 0, 100) / 100) * (clamp(noCallback, 0, 100) / 100);
   const lostJobs = lostLeads * (clamp(close, 0, 100) / 100);
   const lostMo = lostJobs * clamp(ticket, 0, 1e7);
+  // In the trade's busy spell, calls multiply and more of them go unanswered: a week's loss at the peak volume.
+  const peak = trade?.preset.peak;
+  const peakWeek = peak ? (lostMo / 4.33) * peak.times : 0;
 
   return (
     <Shell
       inputs={
         <>
+          {trade && (
+            <p className="rounded-xl bg-primary-soft/60 px-4 py-3 text-sm text-ink">
+              Example numbers for {trade.preset.label}. Type your own over them.
+            </p>
+          )}
           <div className="grid gap-5 sm:grid-cols-2">
             <Input id="mc-calls" label="Calls per week" value={calls} onChange={setCalls} />
             <Input id="mc-missed" label="Calls you miss" value={missed} onChange={setMissed} max={100} suffix="%" hint="Check your phone log." />
@@ -158,9 +221,10 @@ export function MissedCallCalculator() {
           <Stat big value={usd(lostMo * 12)} label="lost each year" />
           <Stat value={num(missedMo)} label="missed calls a month" />
           <Stat value={lostJobs.toFixed(1)} label="jobs lost a month" />
+          {peak && <Stat value={usd(peakWeek)} label={`lost in one ${peak.name} (calls ×${peak.times})`} />}
         </>
       }
-      summary={`About ${num(lostLeads)} new customers a month call, get voicemail and move on. A text back within seconds of a missed call keeps most of them talking to you instead of the next company on Google. These numbers leave out repeat work and referrals, so the real cost is higher.`}
+      summary={`About ${num(lostLeads)} new customers a month call, get voicemail and move on.${peak ? ` In a ${peak.name}, when calls jump about ${peak.times} times, one week can cost ${usd(peakWeek)}, and that's when callers wait the least.` : ""} A text back within seconds of a missed call keeps most of them talking to you instead of the next company on Google. These numbers leave out repeat work and referrals, so the real cost is higher.`}
     />
   );
 }

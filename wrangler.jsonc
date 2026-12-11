@@ -1,0 +1,23 @@
+// Cloudflare Workers config for the parent site (tableturnerr.com).
+// Built with the OpenNext adapter: `pnpm run build` writes .open-next/, then `wrangler deploy` uploads it.
+// The name must match the Worker that Cloudflare Workers Builds deploys to.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "parent-site",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "parent-site"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

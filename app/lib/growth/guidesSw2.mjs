@@ -296,8 +296,10 @@ ${WHERE({
 <tr><td>Housecall Pro</td><td>Small and mid-size shops</td><td>Scheduling, invoicing, mobile app, tap-to-pay</td><td>Slow support, billing and cancellation trouble, price increases</td><td>Plans with 1, 5 or 8 users</td></tr>
 <tr><td>Workiz</td><td>Phone-heavy dispatch shops</td><td>Ease of use, support that follows through</td><td>Paid add-ons, user minimums, contract and billing concerns</td><td>Quote ("request pricing")</td></tr>
 <tr><td>ServiceTitan</td><td>Larger multi-truck companies</td><td>Deep reporting and sales tools</td><td>Built for bigger teams</td><td>Quote</td></tr>
+<tr><td>Service Fusion</td><td>Growing shops that want call recording and GPS</td><td>Estimates from preloaded line items, payments in the field, a "track my tech" link for customers</td><td>We have not gathered owner reviews for it yet</td><td>Quote</td></tr>
 </tbody>
 </table>
+<p>Two door-specific tools sit next to these. <a href="https://www.servicetitan.com/partners/clopay" rel="noopener">Clopay MyDoor</a> is Clopay's dealer tool for showing doors, quoting and ordering, and it now works inside ServiceTitan Mobile, so a tech can quote a new door in the driveway. Clopay's free EZDoor visualizer lets a homeowner try door styles on a photo of their own house, which makes it a useful link to send before an install quote.</p>
 <p>"What owners like" and "common complaints" for Jobber, Housecall Pro and Workiz come from their Trustpilot pages, read in December 2026.</p>
 
 <h2>What do garage door owners say about Jobber?</h2>

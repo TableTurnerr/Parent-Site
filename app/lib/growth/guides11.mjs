@@ -57,7 +57,7 @@ export const guides11 = [
 <tr><td>Housecall Pro</td><td>Built into job software</td><td>Home services</td><td>Built in</td><td>Published; on all plans, from $79/mo monthly</td></tr>
 <tr><td>ServiceTitan Reputation</td><td>Built into job software</td><td>Larger trade shops</td><td>Built in (Marketing Pro)</td><td>Quote-based</td></tr>
 <tr><td>NiceJob</td><td>DIY review tool</td><td>Service businesses</td><td>Marketplace integrations</td><td>Published: from $95/mo</td></tr>
-<tr><td>GatherUp</td><td>DIY review tool</td><td>Local businesses</td><td>Via Zapier</td><td>Published: from $99/mo, billed annually</td></tr>
+<tr><td>GatherUp</td><td>DIY review tool</td><td>Local businesses</td><td>Via Zapier</td><td>Published: $99/mo billed annually, $124/mo month to month</td></tr>
 <tr><td>Grade.us</td><td>DIY / agency tool</td><td>Marketing agencies</td><td>Check before buying</td><td>Published: from $99/mo</td></tr>
 <tr><td>pulseM</td><td>DIY review tool</td><td>Home services</td><td>ServiceTitan; others via Zapier</td><td>Quote-based</td></tr>
 <tr><td>Birdeye</td><td>Broad platform</td><td>Multi-location</td><td>ServiceTitan, Housecall Pro</td><td>Quote-based, per location</td></tr>
@@ -68,6 +68,7 @@ export const guides11 = [
 <tr><td>Weave</td><td>Practice communications</td><td>Dental, vet, optometry</td><td>Practice software</td><td>Published: from $199/mo</td></tr>
 </tbody>
 </table>
+<p>Want the full cost picture, with setup fees, annual terms and a cost-per-review worked example? See ${A("/guides/review-management-cost", "how much review management costs")}.</p>
 <h2>Each option, and who it fits</h2>
 <h3>1. TableTurnerr</h3>
 <p>Our service. We send the review requests, write replies with AI, run missed-call text-back, ship NFC review cards and send a monthly report. It costs {{PRICE:reviews}}. Jobber is an official integration, Housecall Pro connects on its premium plan, and other software connects through Zapier or Make. The trade-off: it's a service, so you get less hands-on control than a self-serve dashboard. <strong>Best for:</strong> owner-operators who know they should ask for reviews but never get to it.</p>
@@ -80,7 +81,7 @@ export const guides11 = [
 <h3>5. NiceJob</h3>
 <p>A self-serve review tool with SMS and email requests, website widgets and a team leaderboard. ${NICEJOB()} shows Starter at $95/mo and Pro at $135/mo, no contracts and a 14-day trial. <strong>Best for:</strong> small shops happy to run an affordable tool themselves.</p>
 <h3>6. GatherUp</h3>
-<p>Review requests, AI-drafted replies, surveys and monitoring across 100+ sites. ${GATHERUP()} shows $99/mo for one location billed annually and $60 per location for multiple locations. Job-software links run mainly through Zapier. <strong>Best for:</strong> owners who want surveys and monitoring and don't mind some setup.</p>
+<p>Review requests, AI-drafted replies, surveys and monitoring across 100+ sites. ${GATHERUP()} shows $99/mo for one location billed annually ($124/mo month to month) and $60 per location for multiple locations billed annually. Job-software links run mainly through Zapier. <strong>Best for:</strong> owners who want surveys and monitoring and don't mind some setup.</p>
 <h3>7. Grade.us</h3>
 <p>Its own site calls it a review platform for marketing agencies, with white-label options. ${GRADEUS()} lists $99/mo for one location and $60 per location for 2 to 10. <strong>Best for:</strong> agencies managing reviews for several contractor clients.</p>
 <h3>8. pulseM</h3>

@@ -6,6 +6,8 @@ export interface Integration {
   blurb: string;
   syncs: string[];
   faqs: { q: string; a: string }[];
+  /** Optional guides shown first in the cross-links (e.g. the Jobber website guide). */
+  guides?: { href: string; label: string; sub: string }[];
 }
 
 export const INTEGRATIONS: Record<string, Integration> = {
@@ -25,6 +27,12 @@ export const INTEGRATIONS: Record<string, Integration> = {
       { q: "Does TableTurnerr work with Jobber?", a: "Yes. We connect directly to Jobber, so every completed job can trigger an automatic review request by text and email, with no manual work from your team." },
       { q: "What does the Jobber connection access?", a: "Only what's needed to send requests: customer contact info, completed-job events, and the assigned technician. We never change anything in your Jobber account." },
       { q: "How long does it take to connect?", a: "About a minute. Authorize Jobber, we import your customers, and review requests start firing on your next completed job." },
+      { q: "Can I put Jobber on my website?", a: "Yes, and it's separate from our connection. Jobber's request and booking forms can go on your site as a button link or embed code, and Jobber has official WordPress and Wix plugins. Our Jobber website integration guide walks through each method and what embedded forms can't do." },
+    ],
+    guides: [
+      { href: "/guides/jobber-website-integration", label: "Jobber website integration", sub: "Add Jobber's booking and request forms to your site" },
+      { href: "/guides/jobber-automations", label: "Jobber automations", sub: "What Jobber automates and what needs a CRM" },
+      { href: "/guides/jobber-google-reviews", label: "Google reviews from Jobber", sub: "Turn completed jobs into reviews" },
     ],
   },
   "housecall-pro": {
@@ -51,14 +59,14 @@ export const INTEGRATIONS: Record<string, Integration> = {
     category: "Field-service CRM",
     tagline: "ServiceTitan jobs in, 5-star reviews out",
     blurb:
-      "TableTurnerr connects to ServiceTitan through Zapier or Make and turns completed jobs into a steady stream of reviews, with technician-level attribution so your whole team competes to earn them.",
+      "TableTurnerr connects to ServiceTitan through Zapier or Make and turns completed jobs into a steady stream of reviews, with every request sent to your Google review page.",
     syncs: [
       "Customers and contact details",
       "Completed jobs across business units",
       "Job type and tags",
     ],
     faqs: [
-      { q: "Does TableTurnerr support ServiceTitan?", a: "Yes. We connect ServiceTitan through Zapier or Make, so completed jobs trigger automatic, personalized review requests, with the technician passed along for attribution." },
+      { q: "Does TableTurnerr support ServiceTitan?", a: "Yes. We connect ServiceTitan through Zapier or Make, so completed jobs trigger automatic, personalized review requests." },
       { q: "Is it hard to set up?", a: "No. We build the Zapier or Make connection and import your customers for you during onboarding." },
     ],
   },

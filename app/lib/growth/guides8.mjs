@@ -138,6 +138,7 @@ export const guides8 = [
 <tr><td>Ads or links</td><td>Advertising and solicitation</td><td>A review that promotes another company's number</td></tr>
 </table>
 <p><strong>Not removable:</strong> a real customer who thinks you charged too much, a rude but genuine complaint, or a low rating you disagree with. ${G_REPORT("Google's help page")} says you can report any review, but only ones that break policy are eligible for removal, and it asks you not to report reviews just because you don't like them.</p>
+<p>Is the problem a whole fake listing rather than a review, such as a copycat using your name or a lead seller posing as a local company? That's a different process: see <a href="/guides/report-fake-listings-on-google-maps">how to report fake listings on Google Maps</a>.</p>
 <h2>Step 1: Flag the review</h2>
 <ol>
 <li>Open your Business Profile on Google Search or Maps and choose <strong>Read reviews</strong>.</li>
@@ -227,7 +228,7 @@ export const guides8 = [
 <li>Require reviews on the premises, set solicitation quotas, or ask for specific content, including naming staff.</li>
 <li>Post or encourage reviews with a conflict of interest, such as current or former employees.</li>
 </ul>
-<p>Google treats incentivized or biased reviews as rating manipulation. The risk isn't a fine from Google. It's reviews being removed and, in bad cases, restrictions on your profile.</p>
+<p>Google treats incentivized or biased reviews as rating manipulation. The risk isn't a fine from Google. It's reviews being removed and, in bad cases, restrictions on your profile. (Removed reviews are one of the most common reasons <a href="/guides/google-reviews-not-showing-up">Google reviews stop showing up</a> on a profile.)</p>
 <h2>What's allowed and what isn't</h2>
 <table>
 <tr><th>Practice</th><th>FTC rule</th><th>Google policy</th><th>Our call</th></tr>

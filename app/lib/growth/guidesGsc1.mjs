@@ -76,7 +76,7 @@ export const guidesGsc1 = [
     description: "How HVAC companies get Google reviews on autopilot: when to ask per job, review automation in ServiceTitan or Housecall Pro, replies and a weekly routine.",
     h1: "HVAC review management: how to automate Google reviews",
     lede: "HVAC review management is a system that asks every customer for a Google review when the job closes, replies to every review, and watches for new ones. The simplest version runs from the software you already dispatch with: the request goes out automatically when the tech marks the job complete. Here's how to set it up, when to ask for each kind of HVAC job, and whether you need review software or a done-for-you service.",
-    eyebrow: "HVAC reviews", readMinutes: 10, article: { date: DATE },
+    eyebrow: "HVAC reviews", readMinutes: 12, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want your HVAC reviews handled for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> trigger a text with your direct Google review link when each job is marked complete, name the tech, send one reminder, ask your past customers once, and reply to every review within a few days. Ask maintenance-plan members once a year, not every tune-up. Do it the same way for every customer: no gating, no rewards.</p></div>
@@ -102,6 +102,18 @@ export const guidesGsc1 = [
 <p>Text beats email for most homeowners. Use your direct "write a review" link (in your Google Business Profile choose <em>Ask for reviews</em>, or use our ${A("/tools/google-review-link-generator", "Google review link generator")}). Keep it short and personal:</p>
 <div class="callout"><p>"Hi Linda, thanks for having Carlos out today. Glad the AC is cooling again. If you have a minute, a Google review helps other homeowners find an HVAC company they can trust: [link]. – Mike, Desert Air"</p></div>
 <p>More wording in our ${A("/tools/review-request-templates", "review request templates")}.</p>
+
+<h2>Two-visit repairs: wait for the second visit</h2>
+<p>A lot of HVAC repairs take two trips: the tech diagnoses a bad compressor, blower motor or control board, orders the part, and comes back days later. If your software sends the review request when the first visit closes, it lands while the customer is still sweating and waiting for a part. That's the review that says "still no AC after three days".</p>
+<ul>
+<li><strong>Don't close the first visit as "complete".</strong> Use a status like "part on order" so no request fires.</li>
+<li><strong>Send the request after the return visit,</strong> when the system is running again.</li>
+<li><strong>Tell the customer about the wait up front</strong>, with a date if the supplier gives one. A review that mentions the wait kindly ("they kept us updated on the part") helps you more than one that doesn't mention it.</li>
+</ul>
+
+<h2>Replacement jobs: name the installer, not just the salesperson</h2>
+<p>On system replacements, the customer usually meets two sets of people: the comfort advisor who sold the job and the crew who installed it. Your request should come after the install and name the install lead, because the install is what they just lived through. If your comfort advisor earns reviews too, that's fine, but don't send a request after a sales visit where nothing was bought. There's no job to review yet.</p>
+<p>Replacement customers write the most useful reviews you'll get, because they just spent thousands and want to tell other people it went well. Reviews that mention "no pressure", "explained the options" and "cleaned up after the install" do more selling than any ad. Our guide to ${A("/guides/how-to-get-more-hvac-customers", "getting more HVAC customers")} covers what happens before the sale.</p>
 
 <h2>HVAC review automation: using the software you already have</h2>
 <p>To automate reviews for an HVAC company, tie the request to the moment a job is marked complete or the invoice is paid. Most HVAC shops already run ServiceTitan, Housecall Pro, FieldEdge or Jobber, and the big three have review tools of their own (as listed on their sites on November 27, 2026):</p>
@@ -132,7 +144,7 @@ export const guidesGsc1 = [
 </table>
 
 <h2>What is the best HVAC review management software?</h2>
-<p>For most HVAC companies, the best review management software is the review feature inside the software you already pay for, set up properly. Add a standalone platform only if you need something it can't do, like surveys or monitoring many sites. If the real problem is that nobody has time to run any of it, a ${A("/services/review-generation", "done-for-you review service")} fits better than another login. Our ${A("/guides/best-review-management-software-for-contractors", "comparison of 14 review tools")} goes through each option with prices.</p>
+<p>For most HVAC companies, the best review management software is the review feature inside the software you already pay for, set up properly. Add a standalone platform only if you need something it can't do, like surveys or monitoring many sites. If the real problem is that nobody has time to run any of it, a ${A("/services/review-generation", "done-for-you review service")} fits better than another login. Our ${A("/guides/best-review-management-software-for-contractors", "comparison of 14 review tools")} goes through each option, and ${A("/guides/review-management-cost", "what review management costs")} adds up the fees, contracts and your time.</p>
 
 <h2>How to reply to HVAC reviews</h2>
 <p>Reply to every review. Per ${REPLY()}, the reviewer is notified when you reply, Google checks each reply against its policies, and the reviewer can still update their review afterwards.</p>
@@ -171,6 +183,8 @@ export const guidesGsc1 = [
       ["When should an HVAC company ask for a review?", "Same day for repairs, the day after for a new system install, and once a year for maintenance-plan members. Ask when the customer is comfortable again and still remembers the tech's name."],
       ["Can I give a discount for a Google review?", "No. Google's policy bans incentives for reviews, and the FTC has rules against buying reviews too. Ask everyone the same way and offer nothing in return."],
       ["Are \"HVAC software reviews\" the same as HVAC review software?", "No. HVAC software reviews are opinions about job software like ServiceTitan or Housecall Pro. HVAC review software is a tool that gets Google reviews from your customers. We compare the job software in our ServiceTitan vs Housecall Pro vs Jobber guide."],
+      ["When should I ask for a review if the repair needs a part ordered?", "After the return visit, once the system is running. Mark the first visit as \"part on order\" instead of complete so your software doesn't send the request while the customer is still waiting."],
+      ["How much does HVAC review management cost?", "Doing it yourself is free but takes hours each week. Self-serve review tools published prices from about $95 to $124 a month in November 2026, and some platforms are quote-based. Our review management cost guide breaks down setup fees, contracts and cost per review."],
     ],
   },
 
@@ -178,11 +192,11 @@ export const guidesGsc1 = [
   {
     slug: "plumbing-review-management",
     path: "/guides/plumbing-review-management",
-    title: "Plumber Review Management: Software, Services and Replies",
-    description: "Plumbing review management made simple: when to ask after emergencies, drains and water heaters, the best review software for plumbers, and how to reply.",
+    title: "Plumbing Review Management: Platforms, Timing and Replies",
+    description: "Plumbing review management: when to ask after 2am emergencies, rentals and home warranty jobs, 7 questions to pick a review platform, and price-complaint replies.",
     h1: "Plumbing review management: a Google review system for plumbers",
-    lede: "Plumber review management means asking every customer for a Google review within an hour or two of the fix, replying to every review, and knowing when a new one comes in. For most plumbers, the best review platform is Google itself, fed by automatic text requests from the job software you already use. Here's when to ask for each kind of plumbing job, which tools fit, and how to handle replies.",
-    eyebrow: "Plumbing reviews", readMinutes: 10, article: { date: DATE },
+    lede: "Plumber review management means asking every customer for a Google review soon after the fix, replying to every review, and knowing when a new one comes in. For most plumbers, the best review platform is Google itself, fed by automatic text requests from the job software you already use. Plumbing adds problems other trades don't have: 2am emergencies, tenants who aren't the ones paying, home warranty jobs and price-shock reviews. Here's how to handle each one.",
+    eyebrow: "Plumbing reviews", readMinutes: 13, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want your plumbing reviews handled for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> send a text with your direct Google review link within an hour or two of closing each job, name the plumber, send one reminder, ask past customers once, and reply to every review. Emergencies are your best review moments: the customer is never happier than when the water stops.</p></div>
@@ -209,6 +223,35 @@ export const guidesGsc1 = [
 <div class="callout"><p>"Hi Dan, thanks for having Rosa out to clear the main line today. If you have a minute, a quick Google review helps neighbors find a plumber they can trust: [link]. Thanks! – Joe, Northside Plumbing"</p></div>
 <p>Get your direct link from your Google Business Profile (<em>Ask for reviews</em>) or our ${A("/tools/google-review-link-generator", "review link generator")}. More messages in our ${A("/tools/review-request-templates", "review request templates")}.</p>
 
+<div class="prr-clock" role="img" aria-label="Plumbing review request clock. Daytime repair closed before 7pm: send the text right away. Emergency call closed between 9pm and 8am: hold the text and send it around 8 or 9am the same morning. Water heater install: send the next morning after the first hot shower. Sewer or repipe job: send at the final walkthrough, after backfill or inspection. Rental property: ask the person who was there when the work was done.">
+<p class="prr-title">The plumbing review request clock</p>
+<div class="prr-rows">
+<div class="prr-row"><span class="prr-job">Daytime repair, closed before 7pm</span><span class="prr-send prr-now">Send now</span></div>
+<div class="prr-row"><span class="prr-job">Emergency call closed 9pm to 8am</span><span class="prr-send prr-hold">Hold, send 8 to 9am</span></div>
+<div class="prr-row"><span class="prr-job">Water heater install</span><span class="prr-send prr-hold">Next morning</span></div>
+<div class="prr-row"><span class="prr-job">Sewer line or repipe</span><span class="prr-send prr-late">Final walkthrough</span></div>
+<div class="prr-row"><span class="prr-job">Rental property</span><span class="prr-send prr-who">Ask whoever was there</span></div>
+</div>
+<p class="prr-note">Our rule of thumb, not a Google rule. The point: the text should land when the customer is calm, awake and still remembers the plumber's name.</p>
+</div>
+
+<h2>After-hours emergencies: when not to send the request</h2>
+<p>Automatic requests fire when the job closes. For a plumber, that can be 2:40am, right after a burst pipe. A text at that hour wakes a family that just went back to bed, and it reads like a machine sent it. Hold after-hours requests and send them between 8 and 9am. Most job software lets you set a sending window or a delay; if yours doesn't, a done-for-you service or a CRM can queue them.</p>
+<p>The morning text is also a better ask. By then the customer has slept, the floor is dry and they're telling friends about the plumber who came at 2am. That's the review you want.</p>
+<p>One more thing about after-hours jobs: the emergency fee is what shows up in reviews. If you charge one, say so on the phone before you dispatch, and again before the work starts. A customer who heard the fee twice rarely writes "they charged me $250 just to show up". Our ${A("/guides/after-hours-calls-for-plumbers", "after-hours calls guide for plumbers")} covers the phone side.</p>
+
+<h2>Rentals, landlords and property managers: who do you ask?</h2>
+<p>A big share of plumbing work happens in rentals, where the person who let you in isn't the person who pays. Ask the person who actually saw the work. ${POLICY()} says reviews should reflect a real experience, and the tenant whose kitchen sink you fixed had one. The landlord who only saw the invoice had a different one.</p>
+<ul>
+<li><strong>Tenant was home:</strong> send the request to the tenant, if you have their number and they agreed to texts.</li>
+<li><strong>Landlord met you or paid on site:</strong> ask the landlord.</li>
+<li><strong>Property manager with many units:</strong> ask once a year per manager, after a job where you saved them a headache. Not after every work order. A manager who gets 40 review texts a year stops reading them.</li>
+</ul>
+
+<h2>Home warranty jobs: ask them too</h2>
+<p>If you take home warranty dispatches, those customers didn't pick you, and the warranty company decides what's covered. Some plumbers skip these customers to avoid unhappy reviews. Don't. Choosing who to ask based on how happy you think they are is ${A("/guides/is-review-gating-allowed", "review gating")}, which Google's policy bans. Ask every customer the same way.</p>
+<p>What you can control is the reply. When a warranty customer complains that a repair "wasn't covered", explain briefly that coverage is the warranty company's decision, say what you did on site, and offer to talk. Don't blame the customer and don't discuss their contract in public.</p>
+
 <h2>Is Google the only review platform a local plumbing business needs?</h2>
 <p>For calls, mostly yes. When someone searches "plumber near me", Google Maps results come first, and the stars and review count sit right next to your name. Yelp, Angi and Facebook have their own audiences, but if you can only build one, build Google. That's why we send every review request to Google.</p>
 
@@ -234,6 +277,23 @@ export const guidesGsc1 = [
 
 <h2>What's the best plumbing review management software?</h2>
 <p>The best review software for plumbers is the one that actually sends a request after every job. For most shops that's the built-in feature in their job software. Plumbing reputation management tools like Birdeye or Podium add messaging, dashboards and more sites, which helps a multi-truck shop with someone to run it. Our ${A("/guides/best-review-management-software-for-contractors", "list of 14 review tools")} compares them on price and fit.</p>
+
+<h2>7 questions to ask before you pick a plumbing review platform</h2>
+<p>Most review platform pages for plumbers list features. These are the questions that decide whether the thing works in a plumbing shop:</p>
+<ol>
+<li><strong>Does it fire from "job complete" in my job software?</strong> If someone has to upload a list every Friday, it will stop in the first freeze.</li>
+<li><strong>Can it hold texts overnight?</strong> Emergency jobs close at all hours. Ask how it handles a job closed at 2am.</li>
+<li><strong>Does the link open my Google review box directly?</strong> Every extra tap loses people.</li>
+<li><strong>Does it ask every customer the same way?</strong> A "how did we do?" screen that only sends 5-star answers to Google is gating. Walk away.</li>
+<li><strong>Who writes the replies?</strong> Software drafts them; someone still has to read and post. Know who that is.</li>
+<li><strong>What's the contract and setup fee?</strong> Some platforms are month to month; some want 12 months and a setup fee. Our ${A("/guides/review-management-cost", "review management cost guide")} lists what each one publishes.</li>
+<li><strong>Is it priced per location or per user?</strong> A plumber with two shops or a second truck yard can pay twice.</li>
+</ol>
+
+<h2>The "$400 to unclog a toilet" review: replying to price complaints</h2>
+<p>Price is the most common complaint in plumbing reviews, because the customer can't see the work inside the wall or the drain. You can't argue numbers in public, but you can show you were upfront:</p>
+<div class="callout"><p>"Thanks for the feedback, Mark. We quote a flat price before we start any work, so you know the cost before you say yes. In your case the clog was in the main line, not the toilet, which is why we ran the camera. I'd be glad to go over the invoice with you: call me directly at the shop. – Joe, owner"</p></div>
+<p>Flat-rate pricing makes these replies easy because there's a quote to point to. If you're still billing by the hour, our ${A("/guides/flat-rate-pricing-for-plumbers", "flat-rate pricing guide for plumbers")} shows how to build a price book.</p>
 
 <h2>Plumbing seasons and review timing</h2>
 <ul>
@@ -275,6 +335,9 @@ export const guidesGsc1 = [
       ["Which review platform matters most for a local plumbing business?", "Google. Its Maps results show first for \"plumber near me\" searches, with your stars next to your name. Build Google reviews first."],
       ["Should I pay a review management service?", "If your software already sends requests and your reviews keep growing, you may not need one. A service makes sense when requests, reminders and replies aren't getting done because you're busy on jobs."],
       ["Can I ask only happy customers for reviews?", "No. That's review gating, which Google's policy bans. Ask every customer the same way."],
+      ["Should I send a review request right after a 2am emergency call?", "No. Hold it and send it between 8 and 9am. The customer is rested, the problem is fixed, and a text at 2am wakes the family and reads like a machine sent it."],
+      ["Who should I ask for a review on a rental property job?", "The person who saw the work. If the tenant was home, ask the tenant; if the landlord met you, ask the landlord. For property managers with many units, ask about once a year, not after every work order."],
+      ["Should I skip home warranty customers when asking for reviews?", "No. Choosing who to ask based on how happy you think they'll be is review gating, which Google bans. Ask everyone the same way and reply calmly to any coverage complaints."],
     ],
   },
 
@@ -286,7 +349,7 @@ export const guidesGsc1 = [
     description: "Review management for roofing companies: when to ask on long and insurance jobs, storm-season timing, replying to reviews, and software vs done-for-you.",
     h1: "Roofing review management: how roofers get more Google reviews",
     lede: "Review management for roofers comes down to asking at the right moment: at the final walkthrough, when the yard is clean and the new roof is up, not weeks later when the insurance money finally clears. Then reply to every review and keep asking past customers. Roofers do fewer, bigger jobs than most trades, so every missed request costs more. Here's the system.",
-    eyebrow: "Roofing reviews", readMinutes: 10, article: { date: DATE },
+    eyebrow: "Roofing reviews", readMinutes: 11, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want your roofing reviews handled for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> ask every customer for a Google review at the final walkthrough, with before-and-after photos in hand. Don't wait for the last insurance payment. Ask repair and inspection customers the same day. Text your past customers once. Reply to every review, and never discuss claim details in public.</p></div>
@@ -311,6 +374,18 @@ export const guidesGsc1 = [
 </tbody>
 </table>
 <p>That inspection line matters. Telling a homeowner "your roof has years left" earns trust, and they'll often say so in a review if you ask.</p>
+
+<h2>How many reviews can a roofing company expect? A worked example</h2>
+<p>Roofers finish fewer jobs than most trades, so the small jobs matter more than they look. Here's the math with assumptions you can swap for your own: 12 full roofs and 20 repairs, inspections and gutter jobs a month, with 1 in 4 asked customers leaving a review.</p>
+<table>
+<thead><tr><th>Who you ask</th><th>Requests a month</th><th>Reviews a month</th><th>Reviews a year</th></tr></thead>
+<tbody>
+<tr><td>Full replacements only</td><td>12</td><td>3</td><td>36</td></tr>
+<tr><td>Replacements plus repairs and inspections</td><td>32</td><td>8</td><td>96</td></tr>
+<tr><td>Same, but storm-season requests slip for two months</td><td>32, then 0 for 2 months</td><td>8, then 0</td><td>80</td></tr>
+</tbody>
+</table>
+<p>The rates are planning assumptions, not a promise. The lesson: most of a roofer's reviews can come from the small jobs, and the months you're busiest are the ones where requests stop. Asking every repair and inspection customer the same day more than doubles the flow in this example.</p>
 <div class="callout"><p>"Hi Karen, thanks for trusting us with your new roof. Here are your before-and-after photos. If you're happy with how it turned out, a Google review would mean a lot to our crew and help your neighbors find a local roofer: [link]. – Dave, Summit Roofing"</p></div>
 <p>Grab your link from your Google Business Profile (<em>Ask for reviews</em>) or our ${A("/tools/google-review-link-generator", "Google review link generator")}.</p>
 
@@ -335,7 +410,7 @@ export const guidesGsc1 = [
 <tr><td>Done-for-you review management</td><td>Monthly fee</td><td>You want requests, reminders and replies off your plate</td><td>Less hands-on control than a dashboard</td></tr>
 </tbody>
 </table>
-<p>For a wider look at tools, see ${A("/guides/best-review-management-software-for-contractors", "the best review management software for contractors")}.</p>
+<p>For a wider look at tools, see ${A("/guides/best-review-management-software-for-contractors", "the best review management software for contractors")}. For setup fees, annual contracts and cost per review, see ${A("/guides/review-management-cost", "what review management costs")}.</p>
 
 <h2>Online reputation management for roofers: replying to reviews</h2>
 <p>Reply to every review. ${REPLY()} notes the reviewer is notified of your reply and can still edit their review.</p>
@@ -370,6 +445,8 @@ export const guidesGsc1 = [
       ["How do I handle a bad review about an insurance claim?", "Reply calmly, show you're still helping, and offer to talk by phone. Never post claim amounts, policy details or blame the insurer in public."],
       ["How many Google reviews does a roofing company need?", "Enough to match or beat the top three roofers near you, with new ones coming in every month. Recent reviews matter, not just the total."],
       ["Can I offer a discount for a review?", "No. Google bans incentives for reviews, and the FTC has rules against buying reviews. Ask every customer the same way."],
+      ["How much does review management cost for a roofing company?", "From $0 if your project manager texts the link, to about $95 to $124 a month for self-serve review tools with published prices (checked November 27, 2026), with Birdeye and Podium quote-based. Ask about setup fees and annual contracts, and compare cost per review."],
+      ["Should roofers ask repair and inspection customers for reviews?", "Yes. Roofers finish fewer full replacements than most trades finish jobs, so repairs, inspections and gutter jobs can bring in more than half of your reviews. Ask them the same day."],
     ],
   },
 
@@ -381,7 +458,7 @@ export const guidesGsc1 = [
     description: "Review management for tree service companies: when to ask after removals, trimming and storm work, photo tricks, replies, and DIY vs a done-for-you service.",
     h1: "Tree service review management: getting more Google reviews",
     lede: "Review management for a tree service means asking every customer for a Google review once the cleanup is done and the yard looks better than before, replying to every review, and keeping an eye on new ones. Tree work is loud, risky and often done while the homeowner is away, so send before-and-after photos with the request. Here's when to ask for each job, how storm work changes things, and which option fits your company.",
-    eyebrow: "Tree service reviews", readMinutes: 9, article: { date: DATE },
+    eyebrow: "Tree service reviews", readMinutes: 10, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want your tree service reviews handled for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> text a direct Google review link the evening the job is finished, with a before-and-after photo, send one reminder, ask past customers once, and reply to every review. For emergency storm work, ask a day later, once the stress has passed. Ask everyone the same way and offer nothing in return.</p></div>
@@ -415,6 +492,17 @@ export const guidesGsc1 = [
 <li><strong>Spring and summer:</strong> estimates pile up. Customers who were quoted weeks before the job may need a reminder of who you are, which is another reason to send the photo.</li>
 </ul>
 
+<h2>What a storm does to your review count: a worked example</h2>
+<p>Tree companies get their most grateful customers in the weeks they're least likely to ask. Here's the math with assumptions you can swap: 40 jobs in a normal month, 90 in a storm month, and 1 in 5 asked customers leaving a review.</p>
+<table>
+<thead><tr><th></th><th>Normal month (40 jobs)</th><th>Storm month (90 jobs)</th></tr></thead>
+<tbody>
+<tr><td>Every customer gets a request with a photo</td><td>8 reviews</td><td>18 reviews</td></tr>
+<tr><td>Requests only when someone remembers (half the jobs)</td><td>4 reviews</td><td>Often 0 to 4: nobody remembers in a storm</td></tr>
+</tbody>
+</table>
+<p>These rates are planning assumptions, not results. The point is the storm column: it's the month you could add the most reviews, and the month a hand-sent system falls apart. A request that goes out automatically when the job is closed, or a set time each evening to send them, keeps it going.</p>
+
 <h2>Tree service software and review requests</h2>
 <p>Tree companies commonly run ArboStar, SingleOps or Jobber. Check whether yours can send a Google review request when a job is marked complete, and whether it goes by text. ${JOBBER_REVIEWS()} describes requests after a visit, job or paid invoice (Reviews was listed as an add-on when checked on November 27, 2026). For other systems, ask their support. Our ${A("/guides/best-crm-for-tree-service", "best CRM for tree service")} guide explains how job software and a marketing CRM fit together.</p>
 
@@ -428,7 +516,7 @@ export const guidesGsc1 = [
 <tr><td>Done-for-you review management service</td><td>Monthly fee</td><td>Almost none</td><td>Owners who are in the bucket truck all day</td></tr>
 </tbody>
 </table>
-<p>For a full list of tools and prices, see ${A("/guides/best-review-management-software-for-contractors", "review management software for contractors")}.</p>
+<p>For a full list of tools and prices, see ${A("/guides/best-review-management-software-for-contractors", "review management software for contractors")}, and for setup fees, contracts and cost per review, ${A("/guides/review-management-cost", "what review management costs")}.</p>
 
 <h2>Is Google the right review platform for a local tree service?</h2>
 <p>For calls, yes. When someone searches "tree removal near me" or "tree service near me", the Google Maps results come first, with your stars right beside your name. Facebook groups and neighborhood apps help with word of mouth, but Google is where most people compare companies before they call. That's why we send every review request to Google.</p>
@@ -466,6 +554,8 @@ export const guidesGsc1 = [
       ["Why send photos with the review request?", "Many homeowners aren't home while you work. A before-and-after photo reminds them what you did and gives them something to write about."],
       ["How should I reply to a review about property damage?", "Apologize, say you'll make it right, and take the details to a phone call. Don't argue in public. The next customer is reading how you handle it."],
       ["Can I offer free stump grinding for a review?", "No. Google bans incentives for reviews. Ask every customer the same way and offer nothing in return."],
+      ["How much does review management cost for a tree service?", "From $0 if the crew lead texts the link, to about $95 to $124 a month for self-serve review tools with published prices (checked November 27, 2026). Done-for-you services charge a monthly fee. Ask about setup fees and contracts, and compare cost per review."],
+      ["Why do tree companies lose reviews during storm season?", "Crews work long days and nobody sends requests, even though storm customers are often the most grateful. Send requests automatically when a job is closed, or at a set time every evening."],
     ],
   },
 
@@ -477,7 +567,7 @@ export const guidesGsc1 = [
     description: "Review management for pest control companies: when to ask recurring customers, Google review monitoring, privacy in replies, and DIY vs a review service.",
     h1: "Pest control review management: asking, monitoring and replying",
     lede: "Review management for a pest control company means asking each customer for a Google review once the treatment has worked, not at the first spray, then asking recurring customers again no more than about once a year. Turn on Google's review notifications so you see every new review, and reply without naming the pest. Here's how to set it up and whether a Google review service is worth it.",
-    eyebrow: "Pest control reviews", readMinutes: 9, article: { date: DATE },
+    eyebrow: "Pest control reviews", readMinutes: 10, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want your pest control reviews handled for you?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> ask after the visit where the problem is clearly solved (often the second service), cap requests to one per customer per year on recurring plans, ask one-time jobs the day the follow-up confirms success, turn on review notifications in your Google Business Profile, and reply to every review without mentioning bed bugs, rodents or roaches by name.</p></div>
@@ -501,6 +591,18 @@ export const guidesGsc1 = [
 </tbody>
 </table>
 <p>Most routing software can flag a visit or tag a customer. Use that so a request goes out on the second service, not every service.</p>
+
+<h2>How many reviews can a recurring route bring in? A worked example</h2>
+<p>A recurring customer base is a steady review source if you spread the asks across the year. Assumptions you can swap: 400 customers on recurring plans, 30 new one-time jobs a month, each recurring customer asked once a year (about 33 a month), and 1 in 5 asked customers leaving a review.</p>
+<table>
+<thead><tr><th>Approach</th><th>Requests a month</th><th>Reviews a month</th><th>What customers feel</th></tr></thead>
+<tbody>
+<tr><td>One-time jobs only</td><td>30</td><td>6</td><td>Fine</td></tr>
+<tr><td>One-time jobs plus recurring customers once a year</td><td>63</td><td>About 12</td><td>Fine: one ask a year</td></tr>
+<tr><td>Ask at every recurring visit</td><td>Hundreds</td><td>A spike, then requests get ignored</td><td>Annoyed, and less likely to review</td></tr>
+</tbody>
+</table>
+<p>The rates are assumptions, not results. Spreading the asks gives you new reviews every month, and recent reviews are what the next customer looks at first.</p>
 <div class="callout"><p>"Hi Maria, it's Jake from Shield Pest. Glad the ants have settled down since the last visit. If you have a minute, a Google review helps neighbors find a pest company they can trust: [link]. Thanks! – Jake"</p></div>
 <p>Find your direct link under <em>Ask for reviews</em> in your Google Business Profile, or use our ${A("/tools/google-review-link-generator", "review link generator")}.</p>
 
@@ -530,7 +632,7 @@ export const guidesGsc1 = [
 <tr><td>Done-for-you review service</td><td>Monthly fee</td><td>Yes, the service sets the rule for you</td><td>Owners who want it handled</td></tr>
 </tbody>
 </table>
-<p>More options in ${A("/guides/best-review-management-software-for-contractors", "the best review management software for contractors")}.</p>
+<p>More options in ${A("/guides/best-review-management-software-for-contractors", "the best review management software for contractors")}. For setup fees, per-location pricing and cost per review, see ${A("/guides/review-management-cost", "what review management costs")}.</p>
 
 <h2>How to reply to pest control reviews</h2>
 <p>Reply to every review. ${REPLY()} says the reviewer is notified and can still update their review after you reply.</p>
@@ -565,6 +667,8 @@ export const guidesGsc1 = [
       ["What does a Google review service for pest control do?", "It sends review requests at the right visit, follows up once, replies to every review and watches for new ones, so your techs and office don't have to."],
       ["Should I mention bed bugs or mice in my reply?", "No. Keep replies general so you don't reveal what the customer was dealing with. Thank them and say you're glad things are back to normal."],
       ["Can I give a free month of service for a review?", "No. Google's policy bans incentives for reviews. Ask every customer the same way."],
+      ["How much does review management cost for a pest control company?", "From $0 if techs text the link, to about $95 to $124 a month for self-serve review tools with published prices (checked November 27, 2026), with per-location pricing on some. Done-for-you services charge a monthly fee. Compare cost per review, not price per month."],
+      ["How many reviews can a pest control company get from recurring customers?", "Asking each recurring customer once a year spreads requests across every month. With 400 recurring customers that's about 33 asks a month on top of one-time jobs; at 1 in 5, about 6 or 7 extra reviews a month (a planning assumption, not a promise)."],
     ],
   },
 
@@ -626,7 +730,7 @@ export const guidesGsc1 = [
 <ol>
 <li><strong>Keep your details identical everywhere:</strong> the same business name, phone and website on Google, your trucks, invoices and website.</li>
 <li><strong>Search your own business name every month</strong> on Google Maps. Look for listings using your name, photos or reviews.</li>
-<li><strong>Report fakes:</strong> you can ${MAPS_REPORT()} as fake or spam. Keep screenshots and the listing link. Report only listings you know are fake, not real competitors you dislike.</li>
+<li><strong>Report fakes:</strong> you can ${MAPS_REPORT()} as fake or spam. Keep screenshots and the listing link. Report only listings you know are fake, not real competitors you dislike. Copycats and fraud with a name, phone or website go on Google's Business Redressal Complaint form; our <a href="/guides/report-fake-listings-on-google-maps">guide to reporting fake listings on Google Maps</a> shows which route fits which problem and what proof to send.</li>
 <li><strong>Never fight spam with spam.</strong> Adding keywords to your business name or making a second listing breaks Google's rules and can get your real profile suspended. If that's already happened, read ${A("/guides/google-business-profile-suspended", "what to do if your profile is suspended")}.</li>
 <li><strong>Watch for fake reviews on your own profile</strong> and report any that break the rules. Our ${A("/guides/how-to-remove-fake-google-reviews", "guide to removing fake Google reviews")} walks through it.</li>
 </ol>
@@ -674,7 +778,7 @@ export const guidesGsc1 = [
       ["What is reputation management for garage door services?", "It's getting real Google reviews from every job, replying to all of them, keeping your Google profile accurate and watching for fake listings that use your name. In garage doors, the last part matters more than in most trades."],
       ["Why are there so many fake garage door listings on Google Maps?", "Garage door repair is urgent, so scammers target it with fake or hijacked listings that reroute calls. A 2019 Wall Street Journal investigation led with a garage door example, and Google requires extra verification for garage door services that advertise with it."],
       ["How do real reviews help against fake listings?", "Fake listings can copy a name, but not years of real customers naming your techs and describing fair prices. Wary homeowners look for a steady review history and owner replies."],
-      ["How do I report a fake garage door listing?", "Use Google Maps' option to report a place as fake or spam, and keep screenshots and the listing link. Only report listings you know are fake."],
+      ["How do I report a fake garage door listing?", "Open the listing, tap Suggest an edit, choose Place is closed or not here, then Offensive, harmful, or misleading. If it copies your name or uses a fraudulent phone number or website, or you've found several, use Google's Business Redressal Complaint form with screenshots and the Maps link for each listing. Google won't send status updates, so check back in about two weeks."],
       ["When should a garage door company ask for a review?", "Before the tech leaves the driveway, while the customer is testing the fixed door. Use your direct review link so the review lands on your real profile."],
       ["Should I add keywords to my business name to compete?", "No. Google's guidelines require your real business name, and keyword-stuffed names can get your profile suspended."],
     ],

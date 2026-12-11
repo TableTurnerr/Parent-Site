@@ -142,6 +142,8 @@ export const guidesGsc8 = [
 </ul>
 <p><strong>Can I text from my existing business number?</strong> Often, yes. Many providers can add texting to a landline or VoIP number without moving your calls. ${TWILIO_HOSTED()} explains that hosting a number for texting leaves voice with your current carrier, but it doesn't work for mobile numbers, and the number still needs 10DLC registration. Ask your provider what's possible for your number. Putting every call, text and web chat in one place is what our ${A("/services/unified-inbox", "one-inbox setup")} does.</p>
 
+<p>Texts are best for one-to-one messages people need to see today. For seasonal reminders, newsletters and offers to your whole customer list, email is cheaper and needs no carrier registration: see <a href="/guides/email-marketing-for-contractors">email marketing for contractors</a>.</p>
+
 <h2>What texting tools do contractors use?</h2>
 <table>
 <thead><tr><th>Option</th><th>Good at</th><th>Watch out for</th></tr></thead>

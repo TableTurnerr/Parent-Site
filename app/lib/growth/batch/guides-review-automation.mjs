@@ -400,6 +400,7 @@ export const guides = [
 <li><strong>Choose the trigger</strong> from the table above. One trigger, not three.</li>
 <li><strong>Connect your software.</strong> Use the direct integration if there is one. Otherwise, a Zapier or Make step that watches for "job completed" or "invoice paid" and passes the customer's first name, mobile number, email and job type.</li>
 <li><strong>Register your texting number</strong> for 10DLC before you send anything, so carriers don't filter you.</li>
+<li><strong>Send as jobs finish, not in one big blast.</strong> Steady requests look normal. If reviews you expected never appear, see <a href="/guides/google-reviews-not-showing-up">why Google reviews aren't showing up</a>.</li>
 <li><strong>Write the request.</strong> First name, your name, the job, one link, an opt-out. No survey, no star picker, no offer. Start from our <a href="/tools/review-request-templates">review request templates</a>.</li>
 <li><strong>Write one reminder</strong> for two to three days later, sent only if they haven't reviewed, replied or opted out. More than one reminder costs you opt-outs.</li>
 <li><strong>Set quiet hours and a delay</strong> so nothing goes out the second the tech closes the job or late at night.</li>

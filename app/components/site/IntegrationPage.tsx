@@ -14,7 +14,7 @@ export default function IntegrationPage({ integration }: { integration: Integrat
     { n: "03", t: "Reviews on autopilot", b: `Every finished job in ${integration.name} automatically asks that customer for a review.` },
   ];
 
-  const base = "https://www.tableturnerr.com";
+  const base = "https://tableturnerr.com";
   return (
     <>
       <JsonLd
@@ -141,6 +141,7 @@ export default function IntegrationPage({ integration }: { integration: Integrat
       {/* Cross-links */}
       <CrossLinks
         links={[
+          ...(integration.guides ?? []),
           ...Object.values(INTEGRATIONS)
             .filter((i) => i.slug !== integration.slug)
             .map((i) => ({
