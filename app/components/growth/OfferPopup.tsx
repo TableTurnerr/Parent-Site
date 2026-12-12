@@ -135,7 +135,7 @@ export default function OfferPopup() {
           {[0, 1, 2, 3, 4].map((i) => <Star key={i} className="h-5 w-5 fill-current" />)}
         </div>
         <h2 id="offer-title" className="mt-2.5 pr-6 text-[1.5rem] font-bold leading-tight text-white">
-          {state === "done" ? "You're in. We'll call you." : "Get your first 10 Google reviews free"}
+          {state === "done" ? "You're in. We'll be in touch." : "Get your first 10 Google reviews free"}
         </h2>
         {state !== "done" && (
           <p className="mt-2 text-sm leading-relaxed text-white/75">
@@ -148,7 +148,7 @@ export default function OfferPopup() {
       {state === "done" ? (
         <div className="px-6 py-7 text-center md:px-8" role="status">
           <span className="mx-auto grid h-12 w-12 place-items-center rounded-full bg-[#14733a]/15 text-[#14733a]"><Check className="h-6 w-6" /></span>
-          <p className="mt-4 leading-relaxed text-[#4a5170]">An owner will call you to set up your 10 free reviews. Want to start now?</p>
+          <p className="mt-4 leading-relaxed text-[#4a5170]">An owner will reach out to set up your 10 free reviews. Want to start now?</p>
           <a href="tel:+13323331008" className="btn mt-5 w-full bg-[#36408f] text-[#fff]"><Phone className="h-4 w-4" aria-hidden /> Call (332) 333-1008</a>
           <button type="button" onClick={() => ref.current?.close()} className="mt-3 text-sm font-semibold text-[#4a5170] underline">Close</button>
         </div>
@@ -156,7 +156,7 @@ export default function OfferPopup() {
         <div className="px-6 pb-5 pt-2 md:px-8">
           <GhlForm formId={FORM_ID} title="Claim your first 10 Google reviews free" onSubmitted={onSubmitted} />
           <p className="border-t border-[#d9dded] pt-4 text-center text-xs leading-relaxed text-[#5c637d]">
-            TableTurnerr LLC will call you about this offer. Reviews come only from your real customers.{" "}
+            TableTurnerr LLC will reach out about this offer. Reviews come only from your real customers.{" "}
             <Link href="/privacy" className="font-semibold text-[#36408f]" onClick={() => ref.current?.close()}>Privacy</Link>
           </p>
         </div>
