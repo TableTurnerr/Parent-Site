@@ -104,7 +104,7 @@ function Pricing() {
           <span className="eyebrow">Pricing</span>
           <h2 className="display-2 mt-5 text-ink">Simple packages. No contracts.</h2>
           <p className="lead mt-4">
-            Each one includes everything in the one before it, from {priceOf("reviews")} a month.
+            Two plans: everything you need to get more jobs for {priceOf("growth")} a month, or a full marketing team on top.
           </p>
         </div>
         <Reveal className="mt-12">
@@ -128,7 +128,7 @@ const FAQS = [
   { q: "What does the free Google Maps audit include?", a: "A ranking heatmap across your service area, your top 5 competitors' ratings and review counts next to yours, whether AI assistants like ChatGPT recommend you, a homepage check, and what to fix first. We walk you through it on a short call and you keep the report." },
   { q: "How fast will I see new reviews?", a: "Usually as soon as the past-customer campaign goes out. For example, Presidential Roofing in Utah went from 27 to 43 Google reviews in 20 days, and new jobs keep the reviews coming after that. Every request goes to your Google review page: no gating, no fake reviews." },
   { q: "Does it work with my software?", a: "Yes. Jobber has an official integration, Housecall Pro connects on its plan that allows integrations, and any other software (ServiceTitan, Workiz, QuickBooks and more) connects through Zapier or Make. No software? We import your customer list." },
-  { q: "How much does it cost?", a: `Five packages, each with everything in the one before it: ${PLANS_LIST} a month. ${TOP_PLAN.name} is our all-inclusive in-house marketing department. Need something different? Call us for custom pricing. No contracts, and 2 months free if you pay yearly.` },
+  { q: "How much does it cost?", a: `Two plans: ${PLANS_LIST}. ${TOP_PLAN.name} is our all-inclusive in-house marketing department. Need just one piece? Call us for custom pricing. No contracts, and 2 months free if you pay yearly.` },
   { q: "Do I need a contract?", a: "No. Move up or down whenever you need: drop a plan in the slow season and step back up when it gets busy. No penalties." },
 ];
 function FAQ() {
