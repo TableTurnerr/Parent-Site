@@ -11,7 +11,7 @@ import { VerifyTimelineVisual } from "@/app/components/growth/ResultVisuals";
 import JsonLd from "@/app/components/site/JsonLd";
 import CrossLinks from "@/app/components/site/CrossLinks";
 import { generateFAQSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
-import { PLANS, PRICING_FAQS, PRICING_TERMS, DEMO_PHONE_DISPLAY, priceOf } from "@/app/lib/pricing";
+import { PLANS, PRICING_FAQS, PRICING_TERMS, DEMO_PHONE_DISPLAY, CORE_PLAN, TOP_PLAN, priceOf, usd } from "@/app/lib/pricing";
 
 // Prices as structured data, so search and AI tools can read each package price.
 const OFFERS = {
@@ -20,7 +20,7 @@ const OFFERS = {
   name: "TableTurnerr pricing",
   url: "https://tableturnerr.com/pricing",
   itemListElement: [
-    ...PLANS.map((p) => ({ "@type": "Offer", name: `${p.name} package`, description: p.adds.join("; "), price: p.price, priceCurrency: "USD",
+    ...PLANS.map((p) => ({ "@type": "Offer", name: `${p.name} plan`, description: p.adds.join("; "), price: p.price, priceCurrency: "USD",
       priceSpecification: { "@type": "UnitPriceSpecification", price: p.price, priceCurrency: "USD", unitCode: "MON", referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" } } })),
   ],
 };
@@ -31,9 +31,9 @@ import PricingExplorer from "@/app/components/growth/PricingExplorer";
 import { AUDIT_PATH, getResult, growthSite } from "@/app/lib/growth";
 
 export const metadata: Metadata = {
-  title: pageTitle(`Pricing: 5 Simple Packages from ${priceOf("reviews")}/mo`),
+  title: pageTitle(`Pricing: 2 Simple Plans from ${priceOf("growth")}/mo`),
   description:
-    `Five simple packages for home-service businesses, from ${priceOf("reviews")}/mo for reviews to ${priceOf("partner")}/mo for an all-inclusive in-house marketing department. AI answering included from ${priceOf("growth")}/mo. Need something different? Call us for custom pricing. No contracts.`,
+    `Two simple plans for home-service businesses: ${CORE_PLAN.name} at ${priceOf("growth")}/mo with reviews, website, Google profile, CRM and 24/7 AI answering, or ${TOP_PLAN.name} from ${usd(TOP_PLAN.price)}/mo with ads and SEO. 20 reviews in 60 days or your next month free. No contracts.`,
   alternates: { canonical: "https://tableturnerr.com/pricing" },
 };
 
@@ -59,10 +59,10 @@ export default function PricingPage() {
         <div className="container-tt relative pb-10 md:pb-14">
           <div className="mx-auto max-w-2xl text-center">
             <span className="eyebrow">Pricing</span>
-            <h1 className="display mt-6 text-ink">Five simple packages.</h1>
+            <h1 className="display mt-6 text-ink">Two simple plans.</h1>
             <p className="lead mt-6">
-              Each package includes everything in the one before it, from {priceOf("reviews")} to {priceOf("partner")} a month. No contracts. Need something
-              different? Call us for custom pricing.
+              {CORE_PLAN.name} gives you everything you need to get more jobs, for {priceOf("growth")} a month. {TOP_PLAN.name} adds ads, SEO and
+              a marketing team, from {usd(TOP_PLAN.price)} a month. No contracts.
             </p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
               <a href={growthSite.bookingUrl} className="btn btn-primary">Book a call <ArrowRight className="h-4 w-4" /></a>
@@ -79,7 +79,7 @@ export default function PricingPage() {
           <div className="card mt-4 grid items-center gap-8 p-6 sm:p-8 md:grid-cols-12">
             <div className="md:col-span-7">
               <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-primary">
-                <Nfc className="h-4 w-4" aria-hidden /> In the Reviews package and up
+                <Nfc className="h-4 w-4" aria-hidden /> In both plans
               </p>
               <h3 className="mt-2 text-2xl font-bold text-ink">Custom NFC review cards, free</h3>
               <p className="mt-2 text-sm leading-relaxed text-ink-soft">
@@ -147,7 +147,7 @@ export default function PricingPage() {
         <div className="container-tt">
           <div className="mx-auto max-w-2xl text-center">
             <span className="eyebrow">On every plan</span>
-            <h2 className="display-2 mt-5 text-ink">No contracts. Move up or down any time.</h2>
+            <h2 className="display-2 mt-5 text-ink">A guarantee, and no contracts.</h2>
           </div>
           <div className="mt-12 grid gap-5 md:grid-cols-3">
             {PRICING_TERMS.map(([h, p]) => (
