@@ -245,8 +245,9 @@ export async function claimReviewOffer(formData: FormData): Promise<LeadResult> 
   const person = clean(formData.get("name"), MAX.name);
   const phone = normalizePhone(clean(formData.get("phone"), MAX.phone));
   const digits = phone.replace(/\D/g, "");
-  if (!businessName || digits.length < 10 || digits.length > 15) {
-    return { ok: false, error: "Please add your business name and a phone number we can call." };
+  // The GHL form no longer asks for a phone (A2P: the chat widget is the only SMS opt-in on the site), so a phone is optional.
+  if (!businessName || (digits && (digits.length < 10 || digits.length > 15))) {
+    return { ok: false, error: "Please add your business name." };
   }
 
   const hdrs = await headers();
@@ -266,14 +267,14 @@ export async function claimReviewOffer(formData: FormData): Promise<LeadResult> 
   const rows: [string, string][] = [
     ["Business", businessName],
     ["Name", person || "not given"],
-    ["Phone", phone],
+    ["Phone", phone || "not given (find them in GoHighLevel)"],
     ["Page", sourcePageUrl ?? "unknown"],
     ["Time", `${when} ET`],
   ];
   const subject = `Call now: ${businessName} wants the 10 free reviews offer`;
   const text = `${rows.map(([k, v]) => `${k}: ${v}`).join("\n")}\n\nThey asked for a call. The full form, with the texting consent they gave, is in GoHighLevel.`;
   const html = `<div style="font-family:system-ui,sans-serif;color:#111827"><h2>New offer claim: 10 free reviews</h2>${rows
-    .map(([k, v]) => `<p style="margin:0 0 6px"><strong>${k}:</strong> ${k === "Phone" ? `<a href="tel:${escapeHtml(v)}">${escapeHtml(v)}</a>` : escapeHtml(v)}</p>`)
+    .map(([k, v]) => `<p style="margin:0 0 6px"><strong>${k}:</strong> ${k === "Phone" && phone ? `<a href="tel:${escapeHtml(v)}">${escapeHtml(v)}</a>` : escapeHtml(v)}</p>`)
     .join("")}<p>They asked for a call. The full form, with the texting consent they gave, is in GoHighLevel.</p></div>`;
   const supabase = await createClient();
 
