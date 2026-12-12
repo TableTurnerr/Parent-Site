@@ -172,7 +172,7 @@ export const guidesGsc4 = [
 </ol>
 
 <h2>How we do tree service SEO</h2>
-<p>TableTurnerr is a small, owner-run marketing company for home-service businesses. When you call, you talk to an owner. For tree companies we manage your Google Business Profile (you own it, we manage it), build pages for each service and town you want, ask every customer for a Google review and text back every missed call. Our local SEO is {{PRICE:seo}}, and every package is month to month. If your profile is stuck unverified, call us at ${PHONE}: we walk you through verification free, and Cooling Comfort went from months stuck to verified 3 days after one call (<a href="/results/cooling-comfort">read the story</a>).</p>
+<p>TableTurnerr is a small, owner-run marketing company for home-service businesses. When you call, you talk to an owner. For tree companies we manage your Google Business Profile (you own it, we manage it), build pages for each service and town you want, ask every customer for a Google review and text back every missed call. Our local SEO is {{PRICE:seo}}, and every plan is month to month. If your profile is stuck unverified, call us at ${PHONE}: we walk you through verification free, and Cooling Comfort went from months stuck to verified 3 days after one call (<a href="/results/cooling-comfort">read the story</a>).</p>
 <p>Start with a <a href="/free-google-maps-audit">free Google Maps audit</a>, or see our <a href="/services/local-seo">local SEO service</a> and <a href="/pricing">pricing</a>. For the website side, read <a href="/guides/tree-service-website-cost">what a tree service website costs</a>.</p>
 `,
     faq: [

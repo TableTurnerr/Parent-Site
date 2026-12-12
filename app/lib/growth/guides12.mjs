@@ -166,7 +166,7 @@ export const guides12 = [
 </ul>
 <p>Upgrade when you want new customers from search, when you add services or towns, or when the site has sat untouched for a year.</p>
 <h2>What ours costs</h2>
-<p>Our <a href="/services/contractor-websites">website service</a> costs {{PRICE:website}}. That package also includes review requests, AI review replies and missed-call text-back. If you want every form lead texted back instantly and followed up, that's the CRM in our Growth package, which costs {{PRICE:crm}}. New service-and-town pages each month and AI search work are in our Complete package. All plans are on the <a href="/pricing">pricing page</a>.</p>`,
+<p>Our <a href="/services/contractor-websites">website service</a> costs {{PRICE:website}}. That package also includes review requests, AI review replies and missed-call text-back. If you want every form lead texted back instantly and followed up, that's the CRM in our Growth package, which costs {{PRICE:crm}}. New service-and-town pages each month and AI search work are in our Growth Partner plan. All plans are on the <a href="/pricing">pricing page</a>.</p>`,
     faq: [
       ["How much does a website cost?", "In November 2026, builder plans cost about $12 to $49 a month, basic marketplace freelancer sites a few hundred dollars, and agency builds usually $3,000 and up. Done-for-you monthly plans started around $99 a month."],
       ["What is the average cost of a website?", "There's no single average. A builder you run yourself costs about $240 to $680 a year with email and a domain. A small agency template build is about $3,000 to $5,000 plus roughly $420 to $1,200 a year for upkeep. Custom builds start around $10,000."],
@@ -248,7 +248,7 @@ export const guides12 = [
 </ol>
 <p>For the price side of this decision, read <a href="/guides/how-much-does-a-website-cost">how much a website costs</a>. Contractors with several services and towns should also see the <a href="/guides/contractor-website-cost">contractor website cost guide</a>.</p>
 <h2>Where we fit</h2>
-<p>Our <a href="/services/contractor-websites">contractor websites</a> are built and kept up for you. It costs {{PRICE:website}}. Instant texts to form leads and follow-ups come with the <a href="/services/crm-automation">CRM</a> in our Growth package, and monthly service-and-town pages with <a href="/services/local-seo">local SEO</a> in our Complete package. If a builder fits you better today, use one. Come back when you want the phone to ring more.</p>`,
+<p>Our <a href="/services/contractor-websites">contractor websites</a> are built and kept up for you. It costs {{PRICE:website}}. Instant texts to form leads and follow-ups come with the <a href="/services/crm-automation">CRM</a> in our Growth package, and monthly service-and-town pages with <a href="/services/local-seo">local SEO</a> in our Growth Partner plan. If a builder fits you better today, use one. Come back when you want the phone to ring more.</p>`,
     faq: [
       ["Are AI website builders good for small businesses?", "They're good for getting online fast and cheap. They write a first draft but don't plan service and town pages, gather real photos or follow up on leads for you."],
       ["What do you get from a $300 website on Fiverr?", "Usually a theme set up with your logo, a few pages and a contact form, with you supplying the text and images. SEO, hosting and later edits are often extra."],
@@ -343,7 +343,7 @@ export const guides12 = [
 <li><strong>A long contract</strong> for what's really just hosting.</li>
 </ul>
 <h2>What ours includes</h2>
-<p>With our <a href="/services/contractor-websites">contractor websites</a>, hosting, security and edits are included. It costs {{PRICE:website}}. Our Complete package adds 4 new service-and-town pages a month plus AI search work, and costs {{PRICE:seo}}. Comparing up-front costs instead? Read <a href="/guides/how-much-does-a-website-cost">how much a website costs</a> or <a href="/guides/ai-website-builder-vs-freelancer-vs-agency">builder vs freelancer vs agency</a>.</p>`,
+<p>With our <a href="/services/contractor-websites">contractor websites</a>, hosting, security and edits are included. It costs {{PRICE:website}}. Our Growth Partner plan adds 4 new service-and-town pages a month plus AI search work, and costs {{PRICE:seo}}. Comparing up-front costs instead? Read <a href="/guides/how-much-does-a-website-cost">how much a website costs</a> or <a href="/guides/ai-website-builder-vs-freelancer-vs-agency">builder vs freelancer vs agency</a>.</p>`,
     faq: [
       ["How much does website maintenance cost per month?", "Doing it yourself costs roughly $15 to $60 a month in tools. Paying someone typically runs $50 to $500 a month for a small business site, per GoDaddy's 2026 guide."],
       ["What does website maintenance include?", "Hosting, domain renewal, security certificate, software updates, backups and small edits. For a contractor it should also cover new photos, seasonal updates and new service pages."],
@@ -411,7 +411,7 @@ export const guides12 = [
 </tbody>
 </table>
 <h2>Where we help</h2>
-<p>Our <a href="/services/contractor-websites">contractor websites</a> are built with click-to-call, reviews and fast pages from day one. It costs {{PRICE:website}}. Instant texts to every form lead, follow-ups and 24/7 AI answering are in our Growth package, which costs {{PRICE:crm}}. Missed calls get an automatic text in every package: <a href="/services/missed-call-text-back">missed-call text-back</a>. Hear our AI receptionist at {{DEMO}}.</p>`,
+<p>Our <a href="/services/contractor-websites">contractor websites</a> are built with click-to-call, reviews and fast pages from day one. It costs {{PRICE:website}}. Instant texts to every form lead, follow-ups and 24/7 AI answering are in our Growth package, which costs {{PRICE:crm}}. Missed calls get an automatic text in every plan: <a href="/services/missed-call-text-back">missed-call text-back</a>. Hear our AI receptionist at {{DEMO}}.</p>`,
     faq: [
       ["Why is my website not getting any calls?", "Usually because it doesn't show up for local searches, is slow or awkward on a phone, hides the phone number, or doesn't reply to form leads quickly. Check each with free tools before spending money."],
       ["How do I check if my website shows up on Google?", "Search your main service plus \"near me\" or your town in an incognito window. Then check Google Search Console, which shows the searches you appeared for and how many clicks you got."],

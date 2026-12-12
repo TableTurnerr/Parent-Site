@@ -193,7 +193,7 @@ export const guides9 = [
 </ol>
 <p>Also walk away from anyone who offers to buy reviews or filter out unhappy customers. See <a href="/guides/is-review-gating-allowed">is review gating allowed</a>.</p>
 <h2>How we price</h2>
-<p>We sell {{PRICE:plans}}, paid month to month with no contract. Every package lists what's in it, and we put who owns your site, Google profile and data in writing before we start. Google Ads and Local Services Ads management is {{PRICE:ads}}. Compare them on the <a href="/pricing">pricing page</a>, or see what's behind the work in <a href="/services/local-seo">local SEO</a>.</p>
+<p>We sell {{PRICE:plans}}, paid month to month with no contract. Every plan lists what's in it, and we put who owns your site, Google profile and data in writing before we start. Google Ads and Local Services Ads management is {{PRICE:ads}}. Compare them on the <a href="/pricing">pricing page</a>, or see what's behind the work in <a href="/services/local-seo">local SEO</a>.</p>
 <p>To decide how big the whole budget should be first, read <a href="/guides/how-much-should-contractors-spend-on-marketing">how much contractors should spend on marketing</a>.</p>`,
     faq: [
       ["How much does a home-service marketing agency cost per month?", "Quotes commonly run from about $1,000 to $10,000 a month depending on scope, with ad spend paid separately. One 2026 agency guide puts typical home-service retainers at $2,500 to $10,000."],
@@ -508,7 +508,7 @@ export const guides9 = [
 <li><strong>Track booked jobs, not just leads.</strong> Tag every lead with its outcome. A $70 lead that books a $9,000 system beats three $30 leads that don't answer. <a href="/services/call-tracking">Call tracking</a> and a <a href="/services/crm-automation">CRM</a> make this easy.</li>
 </ol>
 <h2>Who manages it</h2>
-<p>You can run Local Services Ads yourself in an hour a week if you answer leads and rate them. If you'd rather hand it off, our Google Ads and Local Services Ads management is {{PRICE:ads}}. See every package on the <a href="/pricing">pricing page</a>. Trade pages: <a href="/marketing/plumbing">plumbing</a>, <a href="/marketing/hvac">HVAC</a>, <a href="/marketing/garage-door-repair">garage door repair</a>, <a href="/marketing/roofing">roofing</a>.</p>`,
+<p>You can run Local Services Ads yourself in an hour a week if you answer leads and rate them. If you'd rather hand it off, our Google Ads and Local Services Ads management is {{PRICE:ads}}. See every plan on the <a href="/pricing">pricing page</a>. Trade pages: <a href="/marketing/plumbing">plumbing</a>, <a href="/marketing/hvac">HVAC</a>, <a href="/marketing/garage-door-repair">garage door repair</a>, <a href="/marketing/roofing">roofing</a>.</p>`,
     faq: [
       ["How much does a Google Local Services Ads lead cost?", "Google doesn't publish prices. Recent agency reports put most home-service trades between about $25 and $130 per lead, with HVAC, plumbing and roofing toward the middle and damage restoration far higher."],
       ["Do I pay for every call from Local Services Ads?", "No. You pay for valid leads. Missed calls count only if they come during business hours and last over 20 seconds, and repeat contacts from the same customer within 15 days aren't charged again."],

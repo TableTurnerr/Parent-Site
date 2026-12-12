@@ -245,7 +245,7 @@ export const services2 = [
     faq: [
       ['Which platforms do you post to?', 'Your Google Business Profile, Facebook and Instagram. Ask us about others.'],
       ['What if I don\'t have photos?', 'We start with reviews, tips and your team, and give your crew a one-minute photo habit.'],
-      ['Do you answer comments and messages?', 'We let you know, and from the Growth package up, messages come into one inbox. You or your office reply.'],
+      ['Do you answer comments and messages?', 'We let you know, and on both plans, messages come into one inbox. You or your office reply.'],
       ['What does it cost?', 'It comes with Google Business Profile management in {{PRICE:pkgStarter}}, with reviews included.'],
     ],
   },

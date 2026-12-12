@@ -409,7 +409,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
 <li><strong>Complaint about the work:</strong> apologize for the trouble, say you want to make it right and give a direct number. Then call.</li>
 <li><strong>Never</strong> post private details such as their address, what you found in the home or what they paid.</li>
 </ul>
-<p>In our Reviews package, replies are drafted with AI in your voice, so no review sits unanswered. When AI should reply and when a person should: <a href="/features/ai-review-requests-and-replies">AI review replies for home services</a>.</p>`,
+<p>In both our plans, replies are drafted with AI in your voice, so no review sits unanswered. When AI should reply and when a person should: <a href="/features/ai-review-requests-and-replies">AI review replies for home services</a>.</p>`,
       },
       priceSection("Plumbing", "Plumbing owners with nobody free to run reviews: we set it up and run it"),
       {
@@ -545,7 +545,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
 <li><strong>Watch your count against closed jobs.</strong> If you closed 40 jobs this month and got 2 reviews, the ask isn't going out. If reviews vanish, see <a href="/guides/google-reviews-not-showing-up">why Google reviews don't show up</a>.</li>
 <li><strong>Flag fake or off-topic reviews</strong> through Google's own review tools. Don't argue with them in public.</li>
 </ul>
-<p>Most review software for electricians bundles monitoring with requests. The part software can't do is the reply and the phone call to an unhappy customer. In our Reviews package, every new Google review gets a reply drafted in your voice, so nothing sits unanswered. Looking for reviews of electrical <em>job</em> software (ServiceTitan, Housecall Pro, Jobber) instead? Read our <a href="/guides/electrical-contractor-software-reviews">electrical contractor software reviews</a>.</p>`,
+<p>Most review software for electricians bundles monitoring with requests. The part software can't do is the reply and the phone call to an unhappy customer. In both our plans, every new Google review gets a reply drafted in your voice, so nothing sits unanswered. Looking for reviews of electrical <em>job</em> software (ServiceTitan, Housecall Pro, Jobber) instead? Read our <a href="/guides/electrical-contractor-software-reviews">electrical contractor software reviews</a>.</p>`,
       },
       {
         h: "How to reply to electrician reviews",
@@ -737,7 +737,7 @@ ${table([ROW.workiz, ROW.jobber, ROW.hcp, ROW.servicetitan, other("Service Fusio
 <li><strong>Multi-day projects</strong> (deck repair, a bathroom refresh): ask after the final walkthrough or when the invoice is paid.</li>
 <li><strong>Regulars:</strong> ask once, then leave them alone. A customer you see every month shouldn't get a request every month.</li>
 </ul>
-<p>If you ask in person, a tap card makes it easy: the customer taps their phone and the Google review form opens. Our Reviews package includes NFC review cards; see our guide on <a href="/guides/google-review-qr-code-and-nfc-cards">QR codes and NFC review cards</a>.</p>
+<p>If you ask in person, a tap card makes it easy: the customer taps their phone and the Google review form opens. Both our plans include NFC review cards; see our guide on <a href="/guides/google-review-qr-code-and-nfc-cards">QR codes and NFC review cards</a>.</p>
 <p>${GATING_LINE}</p>`,
       },
       {
@@ -777,7 +777,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.quickbooks, other("Workiz, Markate and others"
       { q: "What is the best review software for a handyman business?", a: "The best option is simple: a text request after every job, one follow-up and help with replies, whether or not you use job software. TableTurnerr does this for you." },
       { q: "I don't use any job software. Can I still automate reviews?", a: "Yes. We import your customer list from a spreadsheet or export, ask past customers first, and agree with you how new jobs get added. If you use QuickBooks, we can connect it through Zapier or Make." },
       { q: "Should a handyman ask for a review after small jobs?", a: "Yes. Small jobs are most of the work and most of the reviews. Ask the same day, even for a 30-minute repair." },
-      { q: "How do I ask for a review in person?", a: "Hand the customer a tap card or show a QR code that opens your Google review form. Our Reviews package includes NFC review cards." },
+      { q: "How do I ask for a review in person?", a: "Hand the customer a tap card or show a QR code that opens your Google review form. Both our plans include NFC review cards." },
       { q: "How often should I ask repeat customers?", a: "Once. After they've left a review, don't ask again on every visit." },
       costFaq("handyman"),
     ],

@@ -253,7 +253,7 @@ export const guides = [
 </table>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every package we work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered or texted back when you're on a job. Want to see how your reviews and profile compare with the handymen you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every plan we work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered or texted back when you're on a job. Want to see how your reviews and profile compare with the handymen you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
 `,
     faq: [
       ["Can handyman businesses use Google Local Services Ads?", "Yes. Google's Local Services getting-started page lists Handyman as a category. Availability varies by area, so check eligibility in the Local Services sign-up, and only switch on job types you're licensed to do in your state."],

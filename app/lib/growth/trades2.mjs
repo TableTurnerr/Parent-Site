@@ -209,7 +209,7 @@ export const trades2 = [
 <tr><th>Ask them</th><th>A good answer</th><th>Our answer</th></tr>
 <tr><td>Who owns my Google Business Profile?</td><td>You do. They're added as a manager.</td><td>You own it, we manage it.</td></tr>
 <tr><td>Is there a contract?</td><td>Short or none, so they keep earning your business.</td><td>Month to month, no contract.</td></tr>
-<tr><td>What does it cost each month?</td><td>A fixed price you can see before you call.</td><td>Five packages from {{PRICE:from}}, listed on our <a href="/pricing">pricing page</a>.</td></tr>
+<tr><td>What does it cost each month?</td><td>A fixed price you can see before you call.</td><td>Two plans from {{PRICE:from}}, listed on our <a href="/pricing">pricing page</a>.</td></tr>
 <tr><td>Are the leads shared with other painters?</td><td>No. Calls from your own profile and site are yours.</td><td>We grow your own Google profile and website, so those calls come to you alone.</td></tr>
 <tr><td>What happens to my website if I leave?</td><td>You can keep it or buy it out.</td><td>You can buy your website for a one-time fee. Ask us for the amount.</td></tr>
 <tr><td>How will I know it's working?</td><td>Calls, booked estimates and reviews, not only rankings.</td><td>You get a monthly report, and you can check your own Google profile numbers any time.</td></tr>
@@ -221,7 +221,7 @@ export const trades2 = [
     faq: [
       ['How do painting contractors get more leads?', 'Most steady painting leads come from Google Maps, a website with a page for each service, recent Google reviews, and referrals from past customers. Paid ads and lead sites add volume fast, but you pay for every lead, won or lost. Replying within minutes and following up on every estimate turns more of those leads into jobs.'],
       ['How much do painting leads cost?', 'Housecall Pro\'s May 2026 guide puts most painting leads between $15 and $150, depending on the channel: about $15 to $60 for marketplace leads (often shared), $20 to $80 for Google Local Services Ads and $30 to $150 for Google Ads. Track cost per booked job, not just cost per lead.'],
-      ['How much does a painting contractor marketing company cost?', 'Prices vary a lot, so ask for a fixed monthly price and a written list of what\'s included before you sign. Ours are five packages from {{PRICE:from}}, month to month, listed on our pricing page. For anything different, call us for custom pricing.'],
+      ['How much does a painting contractor marketing company cost?', 'Prices vary a lot, so ask for a fixed monthly price and a written list of what\'s included before you sign. Ours are two plans from {{PRICE:from}}, month to month, listed on our pricing page. For anything different, call us for custom pricing.'],
       ['Should painters buy leads from Angi or Thumbtack?', 'They can fill gaps when you\'re new or in a slow month. Long term, your own Google profile and reviews cost less per job, and those customers are yours, not the platform\'s.'],
       ['Should we publish prices?', 'Ranges and the factors that change them. Exact prices without seeing the job set the wrong expectation.'],
       ['How do we stop competing on price?', 'Show your process and let reviews talk about it. Buyers who care about quality will pay for it if they can see it.'],

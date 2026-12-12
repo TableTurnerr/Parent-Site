@@ -244,7 +244,7 @@ export const guides = [
 <p>If the ads are working, many plumbers add Search ads for searches Local Services doesn't cover. The trade-offs are in ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every package we work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered, with AI answering that picks up when you're on another call. Want to see how your reviews and profile compare with the plumbers you'd be bidding against? Start with a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every plan we work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered, with AI answering that picks up when you're on another call. Want to see how your reviews and profile compare with the plumbers you'd be bidding against? Start with a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
 `,
     faq: [
       ["How much do Google Local Services Ads cost for plumbers?", "Google doesn't publish prices. SearchLight's February 2026 data put plumbing leads at $57 and drain and sewer at $59; The Media Captain's August 2025 client data put plumbing at $69. Prices are set by bidding and can climb when many plumbers want the same calls, such as during a freeze."],

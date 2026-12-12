@@ -255,7 +255,7 @@ export const guides = [
 <p>If Local Services Ads aren't open to you, Google Search ads on build and replacement terms are the usual alternative; the trade-offs are in ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}. Before you spend on either, get a ${A("/free-google-maps-audit", "free Google Maps audit")} to see how your reviews and profile stack up against the builders who'd show next to you.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every package we work on what these ads rank on: Google reviews after every build, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up when you're on a build or another call.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every plan we work on what these ads rank on: Google reviews after every build, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up when you're on a build or another call.</p>
 `,
     faq: [
       ["Can deck builders use Google Local Services Ads?", "There's no deck builder category in the US list. Google's Carpenters category description includes decking, so many deck builders apply there. Fencing services or General contractor can fit if you do that work too. Google decides eligibility."],

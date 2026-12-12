@@ -100,7 +100,7 @@ export const guides20 = [
 <p>If steps 1 or 2 turn something up, fix that first. It costs the least and pays back the fastest.</p>
 
 <h2>What we do about it</h2>
-<p>TableTurnerr is a small, owner-run marketing company for home-service businesses. We text back every missed call, can answer calls with AI when you're busy, run your Google Business Profile, ask every customer for a Google review and keep your listings straight. We sell {{PRICE:plans}}, and you can see every package on our <a href="/pricing">pricing page</a>. If you'd rather start by finding out what's wrong, book a <a href="/free-google-maps-audit">free Google Maps audit</a> or call us at ${PHONE}. You talk to an owner.</p>
+<p>TableTurnerr is a small, owner-run marketing company for home-service businesses. We text back every missed call, can answer calls with AI when you're busy, run your Google Business Profile, ask every customer for a Google review and keep your listings straight. We sell {{PRICE:plans}}, and you can see every plan on our <a href="/pricing">pricing page</a>. If you'd rather start by finding out what's wrong, book a <a href="/free-google-maps-audit">free Google Maps audit</a> or call us at ${PHONE}. You talk to an owner.</p>
 `,
     faq: [
       ["Why did my business phone suddenly stop ringing?", "Check missed calls first: many owners find calls are coming in but going unanswered. If calls really fell, the usual causes are dropping out of Google's top 3 map results, competitors getting more reviews, a suspended or edited Google Business Profile, competitors buying Local Services Ads, or the season."],
