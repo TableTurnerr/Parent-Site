@@ -88,7 +88,7 @@ const faq: Pair[] = [
   ["Does posting on Instagram and Facebook help SEO?", "A little directly, more indirectly. Social activity was rated about 4% of map rankings. But regular posts show homeowners you're active and real, give Google and AI tools fresh photos and mentions of your name, and lead people to search for you by name, which feeds the behavior signals Google watches."],
   ["What is the difference between SEO and AEO?", "SEO gets your website and Google profile to rank in Google. AEO (answer engine optimization) gets your business named inside AI answers from ChatGPT, Google AI Mode, Gemini, Perplexity and Copilot. The foundation is shared: reviews, a strong profile, clear pages and consistent listings."],
   ["Do I need both?", "For most home-service businesses, yes. Google still sends most local calls, but more homeowners now ask an AI assistant first. The same work (reviews, a strong profile, clear pages, consistent listings) helps both, so doing them together costs less than doing them apart."],
-  ["How much do SEO and AEO cost?", `Local SEO and AI search (4 new service-and-town pages a month plus AEO) are included in the ${priceOf("complete")} Complete package with your website, Google profile, reviews, social posting, CRM and 24/7 AI answering. ${TOP_PLAN.name} (${priceOf("partner")}) adds aggressive SEO and AEO with managed ads. No contracts.`],
+  ["How much do SEO and AEO cost?", `Local SEO and AI search (4 new service-and-town pages a month plus AEO) are included in ${TOP_PLAN.name} (from ${priceOf("complete")} a month) with your website, Google profile, reviews, social posting, CRM and 24/7 AI answering. It also adds managed Google, Local Services and Meta Ads. No contracts.`],
   ["How long until I see results?", "Profile, review and listing fixes can move things in weeks. New pages usually take 2 to 4 months to rank, and AI assistants pick up changes on their own schedule, so expect a few months for steady mentions."],
   ["Can you guarantee rankings or ChatGPT mentions?", "No. Nobody controls Google's rankings or what an AI assistant says. We commit to the work, show you exactly what we did and report the results every month."],
 ];
@@ -122,7 +122,7 @@ export default function Page() {
         rows={[
           ["What it is", "Local SEO (Google Maps and search) plus answer engine optimization (AEO) for AI assistants, run as one program for home-service businesses."],
           ["What's included", "Google Business Profile, review requests and replies, service and town pages, Instagram and Facebook posting, listings and citations, schema and a monthly AI visibility check."],
-          ["What it costs", <span key="p">Included in the {priceOf("complete")} Complete package. See <Link href="/pricing" className="font-semibold text-primary">pricing</Link>.</span>],
+          ["What it costs", <span key="p">Included in {TOP_PLAN.name}, from {priceOf("complete")} a month. See <Link href="/pricing" className="font-semibold text-primary">pricing</Link>.</span>],
           ["Terms", "Month to month. Starts with a free Google Maps audit that also checks whether AI assistants recommend you."],
         ]}
       />
@@ -332,7 +332,7 @@ export default function Page() {
         items={[
           ["/guides/how-to-get-recommended-by-chatgpt", "Get recommended by ChatGPT", "Where each AI assistant looks, and the 10-step checklist we use."],
           ["/guides/contractor-seo-cost", "What contractor SEO costs", "Typical prices, what you should get and the red flags."],
-          ["/pricing", "Pricing", `Five packages: ${PLANS_LIST} a month, no contracts. Custom pricing on a call.`],
+          ["/pricing", "Pricing", `Two plans: ${PLANS_LIST}, no contracts. Custom pricing on a call.`],
         ]}
       />
     </>

@@ -89,7 +89,7 @@ export const trades = [
     ctaTitle: 'See which handyman jobs you\'re missing in your area',
     faq: [
       ['What is the best marketing for a handyman business?', 'For most small handyman businesses it\'s a complete Google Business Profile, a review after every job and answering every call. Those bring in local small-job calls at the lowest cost per job. Paid leads and ads can fill gaps, but on small tickets they often cost more than they earn.'],
-      ['How much does a handyman marketing company cost?', 'Prices vary a lot, so ask for a fixed monthly price and a written list of what\'s included before you sign. Ours are five packages from {{PRICE:from}}, month to month, listed on our pricing page. For anything different, call us for custom pricing.'],
+      ['How much does a handyman marketing company cost?', 'Prices vary a lot, so ask for a fixed monthly price and a written list of what\'s included before you sign. Ours are two plans from {{PRICE:from}}, month to month, listed on our pricing page. For anything different, call us for custom pricing.'],
       ['How long does handyman SEO take to work?', 'Profile and review improvements often show up in map rankings within a few weeks. Task pages usually take 2 to 4 months to rank, depending on how competitive your town is.'],
       ['Do I need a new website?', 'Not always. If your current site is fast and you can add pages to it, we work with it. If it\'s slow or locked inside a builder we can\'t edit, we\'ll recommend a rebuild and explain why.'],
       ['Should I use Thumbtack or Angi?', 'They can fill gaps when you\'re starting out. Long term, owning your Google presence is cheaper per job, and those customers are yours, not the platform\'s.'],
@@ -301,7 +301,7 @@ export const trades = [
 <tr><th>Ask them</th><th>A good answer</th><th>Our answer</th></tr>
 <tr><td>Who owns my Google Business Profile?</td><td>You do. They're added as a manager.</td><td>You own it, we manage it.</td></tr>
 <tr><td>Is there a contract?</td><td>Short or none, so they keep earning your business.</td><td>Month to month, no contract.</td></tr>
-<tr><td>What does it cost each month?</td><td>A fixed price you can see before you call.</td><td>Five packages from {{PRICE:from}}, listed on our <a href="/pricing">pricing page</a>.</td></tr>
+<tr><td>What does it cost each month?</td><td>A fixed price you can see before you call.</td><td>Two plans from {{PRICE:from}}, listed on our <a href="/pricing">pricing page</a>.</td></tr>
 <tr><td>What happens to my website if I leave?</td><td>You can keep it or buy it out.</td><td>You can buy your website for a one-time fee. Ask us for the amount.</td></tr>
 <tr><td>How will I know it's working?</td><td>Calls, booked jobs and reviews, not only rankings.</td><td>You get a monthly report, and you can check your own Google profile numbers any time.</td></tr>
 </table>
@@ -309,7 +309,7 @@ export const trades = [
     ctaTitle: 'See how you rank for tree removal in your area',
     faq: [
       ['What does a tree service SEO company do?', 'It gets your business found when people near you search for tree removal, trimming or emergency tree work. That mostly means managing your Google Business Profile, building service pages that rank, earning Google reviews and making sure calls get answered.'],
-      ['How much does tree service SEO cost?', 'Agency prices vary a lot, so ask for a fixed monthly price before you sign. Ours are five packages from {{PRICE:from}}, month to month, listed on our pricing page. For anything different, call us for custom pricing.'],
+      ['How much does tree service SEO cost?', 'Agency prices vary a lot, so ask for a fixed monthly price before you sign. Ours are two plans from {{PRICE:from}}, month to month, listed on our pricing page. For anything different, call us for custom pricing.'],
       ['How long does tree service SEO take to work?', 'Answering missed calls helps right away. Ranking gains on Google Maps usually build over weeks to a few months.'],
       ['Can you help us get more commercial and HOA work?', 'Yes. Property managers and HOAs search differently and care about reliability and insurance. We build pages and proof aimed at them.'],
       ['We get most work from referrals. Why invest in Google?', 'Referrals still check Google before calling. A strong profile and reviews make referrals convert, and bring in the homeowners who don\'t have one.'],

@@ -1,13 +1,12 @@
 "use client";
-// The all-inclusive top tier (owner, 2026-12-01): "Your In-House Marketing Department", for businesses doing $500K+ a
-// year. A premium dark panel with two code-built visuals: the department around the owner's business (who does what)
+// The all-inclusive top tier, Growth Partner (owner, 2026-12-12; was "Elite"): "Your In-House Marketing Department". A premium dark panel with two code-built visuals: the department around the owner's business (who does what)
 // and the three growth levers multiplying into revenue. Facts and price come from TOP_PLAN in app/lib/pricing.ts; the
 // visuals are diagrams of what's included, with no made-up numbers.
 import {
   ArrowRight, Check, ClipboardCheck, Crown, Globe2, Megaphone, Repeat, Search, Send, TrendingUp, UserPlus, Users,
 } from "lucide-react";
 import { growthSite } from "@/app/lib/growth";
-import { PLANS, TOP_PLAN } from "@/app/lib/pricing";
+import { CORE_PLAN, TOP_PLAN } from "@/app/lib/pricing";
 import { PriceTag, type Billing } from "@/app/components/growth/PricingExplorer";
 
 /** The team around the business: label, what they do, icon, and position on the ring (% of the square). */
@@ -20,8 +19,8 @@ const ROLES = [
   { t: "Strategy", d: "3 founder calls / mo", icon: Users, x: 12, y: 30 },
 ];
 
-/** Everything from the other packages that comes with the top tier. */
-const INCLUDED = ["Google reviews", "Missed-call text-back", "Website", "Google profile", "Social posts", "AI answering", "CRM + follow-ups", "Seasonal campaigns", "Town pages", "AI search"];
+/** Everything in Get More Jobs that comes with the top tier. */
+const INCLUDED = ["Google reviews", "Missed-call text-back", "Website", "Google profile", "Social posts", "AI answering", "CRM + follow-ups", "Seasonal campaigns"];
 
 function DepartmentVisual() {
   return (
@@ -118,8 +117,8 @@ function LeversVisual() {
   );
 }
 
-export default function EliteShowcase({ billing, selected, onSelect }: { billing: Billing; selected: boolean; onSelect: () => void }) {
-  const others = PLANS.slice(0, -1).map((p) => p.name).join(", ").replace(/, ([^,]+)$/, " and $1");
+export default function EliteShowcase({ billing }: { billing: Billing }) {
+  const others = CORE_PLAN.name;
   return (
     <section aria-labelledby="elite-title" className="relative mt-14 overflow-hidden rounded-[2rem] bg-night px-5 py-10 text-white shadow-2xl sm:px-10 sm:py-14">
       <div aria-hidden className="hero-grid pointer-events-none absolute inset-0 opacity-30" />
@@ -139,16 +138,16 @@ export default function EliteShowcase({ billing, selected, onSelect }: { billing
             <TrendingUp className="h-4 w-4" aria-hidden /> {TOP_PLAN.bestFor}
           </p>
 
-          <div className="mt-6"><PriceTag monthly={TOP_PLAN.price} billing={billing} size="text-5xl sm:text-6xl" /></div>
+          <div className="mt-6"><PriceTag monthly={TOP_PLAN.price} billing={billing} size="text-5xl sm:text-6xl" from /></div>
 
           <ul className="mt-6 grid gap-2.5 sm:grid-cols-2">
             {[
               "Google Ads, LSA and Meta Ads, fully managed",
-              "Aggressive SEO and AEO",
+              "Local SEO and AI search",
+              "Reactivation of past customers",
               "Weekly audits",
               "3 strategy calls a month",
-              "Custom strategy and growth roadmap",
-              "Seasonal campaigns",
+              "Flat fee, or lower fee + share of booked jobs",
             ].map((t) => (
               <li key={t} className="flex items-start gap-2 text-sm text-white/90">
                 <span className="mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded-full bg-success/20"><Check className="h-3 w-3 text-success" aria-hidden /></span>
@@ -162,9 +161,6 @@ export default function EliteShowcase({ billing, selected, onSelect }: { billing
             <a href={growthSite.bookingUrl} className="btn btn-light">
               Book a call about {TOP_PLAN.name} <ArrowRight className="h-4 w-4" aria-hidden />
             </a>
-            <button type="button" onClick={onSelect} className="btn btn-outline-light" aria-pressed={selected}>
-              {selected ? <><Check className="h-4 w-4" aria-hidden /> Selected in your plan</> : `Choose ${TOP_PLAN.name} in the builder`}
-            </button>
           </div>
         </div>
 
@@ -175,7 +171,7 @@ export default function EliteShowcase({ billing, selected, onSelect }: { billing
 
       <div className="relative mt-10 rounded-2xl border border-white/10 bg-[#ffffff]/[0.04] p-5 sm:p-6">
         <p className="text-sm font-semibold text-white">
-          Everything in {others} is included. No add-ons to pick.
+          Everything in {others} is included, setup too. No add-ons to pick.
         </p>
         <ul className="mt-3 flex flex-wrap gap-2">
           {INCLUDED.map((t) => (

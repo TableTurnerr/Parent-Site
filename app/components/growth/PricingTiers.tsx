@@ -8,9 +8,9 @@ export function CustomPricingBar() {
           <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-primary">
             <MessageSquare className="h-4 w-4" aria-hidden /> Custom pricing
           </p>
-          <h3 className="mt-2 text-2xl font-bold text-ink">Need something different? Contact us for custom pricing.</h3>
+          <h3 className="mt-2 text-2xl font-bold text-ink">Only need one piece? Call us for custom pricing.</h3>
           <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-            Tell us about your business and we&apos;ll give you a price that fits it.
+            Just reviews, just AI answering, or more than one location? Tell us about your business and we&apos;ll price it honestly.
           </p>
         </div>
         <div className="flex flex-col gap-2.5 lg:col-span-5">
@@ -26,11 +26,11 @@ export function CustomPricingBar() {
   );
 }
 
-/** One line under the packages: the terms. */
+/** One line under the plans: the terms. */
 export function PricingNote() {
   return (
     <p className="mx-auto mt-8 max-w-2xl text-center text-sm leading-relaxed text-ink-soft">
-      Move up or down whenever you need, no contracts and no penalties. Pay yearly and get 2 months free.
+      Month to month, no contracts and no penalties. Pay yearly and get 2 months free.
     </p>
   );
 }

@@ -243,7 +243,7 @@ export const guides = [
 </table>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every package we work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up several calls at once when a heat wave hits. Want to see how your reviews and profile compare with the shops you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every plan we work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up several calls at once when a heat wave hits. Want to see how your reviews and profile compare with the shops you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
 `,
     faq: [
       ["How much do Google Local Services Ads cost for HVAC?", "Google doesn't publish prices. Agency figures put HVAC leads at about $51 (SearchLight Digital, February 2026) to $80 (The Media Captain, August 2025). Your price depends on your town, job types and competition."],

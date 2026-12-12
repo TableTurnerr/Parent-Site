@@ -262,7 +262,7 @@ export const guides = [
 <p>Once Local Services Ads work, many owners add Google Search ads for termite and bed bug searches. The trade-offs are in ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every package we work on what these ads rank on: Google reviews after service, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up when your techs are on a job. Want to see how your reviews and profile compare with the companies you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every plan we work on what these ads rank on: Google reviews after service, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up when your techs are on a job. Want to see how your reviews and profile compare with the companies you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
 `,
     faq: [
       ["Can pest control companies use Google Local Services Ads?", "Yes. Pest control services is an eligible category. Google is moving Local Services Ads into Google Ads as pay-per-lead campaigns, and pest control is one of the trades named for the first phase, starting with select US advertisers in August 2026."],

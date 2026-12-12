@@ -155,7 +155,7 @@ export const guidesPlatforms4 = [
 <p>Every step is in one system, which is the main reason bigger shops choose it. It also means every step has to be set up, and someone has to keep it clean.</p>
 
 <h2>What features does ServiceTitan include?</h2>
-<p>The core platform, included in every package on ${ST_PRICE()}, lists:</p>
+<p>The core platform, included in every plan on ${ST_PRICE()}, lists:</p>
 <ul>
 <li>Scheduling, dispatching and call booking</li>
 <li>Invoicing and a pricebook</li>

@@ -271,7 +271,7 @@ export const guides = [
 <p>The trade-offs between the two ad types are in ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} If you want ads run for you, Google Ads and Local Services Ads are {{PRICE:ads}}. Our lower packages work on what ads and Maps rank on: Google review requests after every job (in every package), a managed Google Business Profile (from Starter), and AI answering that picks up when you're on a pour (from Growth). Want to see how you stack up first? Get a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
+<p>${WHO} If you want ads run for you, Google Ads and Local Services Ads are {{PRICE:ads}}. Our lower packages work on what ads and Maps rank on: Google review requests after every job (in every plan), a managed Google Business Profile (in every plan), and AI answering that picks up when you're on a pour (from Growth). Want to see how you stack up first? Get a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
 `,
     faq: [
       ["Can concrete contractors use Google Local Services Ads?", "There's no concrete, masonry or paving category in Google's US list. Some concrete contractors qualify under General contractor or Foundations services if they really do that work. If you only pour flatwork, there's probably no honest fit today."],

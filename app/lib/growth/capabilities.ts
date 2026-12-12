@@ -91,5 +91,5 @@ export const NOT_FOR: [string, string][] = [
   ["Dispatch boards and route planning", "Keep Jobber, Housecall Pro, ServiceTitan or Workiz for running jobs. We add leads, follow-up, reviews and campaigns around them. Dispatch inside our CRM needs FieldTask, a separate add-on."],
   ["Job costing, payroll and truck stock", "That's field-service or accounting software."],
   ["Bookkeeping", "QuickBooks, or whatever your accountant uses."],
-  ["Paid ads", `Google, Local Services and Meta Ads management on ${TOP_PLAN.name} (${priceOf("partner")}/mo), our all-inclusive package, with ad spend billed separately. Everything else here works without an ad budget.`],
+  ["Paid ads", `Google, Local Services and Meta Ads management on ${TOP_PLAN.name} (from ${priceOf("partner")}/mo), our all-inclusive plan, with ad spend billed separately. Everything else here works without an ad budget.`],
 ];
