@@ -297,8 +297,8 @@ const TRADES = [
   {
     key: "garage-door-companies", trade: "garage-door-repair", combo: true, cost: "garage-door-answering-service-cost",
     plural: "garage door companies", single: "garage door company", shop: "garage door company",
-    title: "Best AI Answering Service for Garage Door Companies (2026)",
-    description: "Five kinds of AI answering for garage door companies compared, a stuck-door and broken-spring test script, a published case study and a free demo line.",
+    title: "Garage Door Answering Service: AI vs Live, Compared (2026)",
+    description: "Garage door answering service options compared, from AI to live call centers: a stuck-door and broken-spring test script, a published case study and a free demo line.",
     h1: "Best AI answering service for garage door companies: your options, and how to test them free",
     proof: `
 <h2>What happened when one garage door company let AI answer</h2>
@@ -445,8 +445,8 @@ const TRADES = [
   {
     key: "tree-service", trade: "tree-service", combo: true, cost: "tree-service-answering-service-cost", date: "2026-12-01",
     plural: "tree service companies", single: "tree service company", shop: "tree service",
-    title: "Best AI Answering Service for Tree Services (Test It Free)",
-    description: "What the best AI answering service for a tree service does when a storm drops a tree on a house, with limbs on lines and removal quotes, plus a free demo line.",
+    title: "Answering Service for Tree Service Companies: AI vs Live",
+    description: "Answering service options for tree service and tree care companies, AI and live: storm calls, limbs on lines, removal quotes, a test script and a free demo line.",
     lede: "After a storm, the calls are a tree on the roof, a limb across the driveway and a split trunk leaning toward the house, all at once, while every crew is out cutting. Here's how to pick an AI answering service that sorts them, and how to test it free.",
     short: "the best AI answering service for tree service companies treats a tree on a house or a limb on a power line as urgent by your rules, takes the details that shape a removal quote (how many trees, how tall, how close to the house, stump grinding), and keeps up when a storm brings everyone's calls at once.",
     calls: [

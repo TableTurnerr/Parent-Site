@@ -260,8 +260,8 @@ export const guidesPlatforms3 = [
   {
     slug: "acculynx-software-guide",
     path: "/guides/acculynx-software-guide",
-    title: "AccuLynx Software: Everything You Need to Know (2026)",
-    description: "What is AccuLynx? How the roofing software works, Pro vs Elite plans, add-ons, contract terms, integrations, and whether it fits your crew size in 2026.",
+    title: "AccuLynx Pricing and Review (2026): Plans, Add-ons, Contract",
+    description: "AccuLynx pricing is quote-only. What the Pro and Elite plans include, which add-ons cost extra, the contract terms, and the four numbers to ask for in your quote.",
     h1: "What is AccuLynx? A plain guide for roofing contractors",
     lede: "AccuLynx is all-in-one roofing software for contractors with sales reps, production crews and an office. Here's how it works, what's in the Pro and Elite plans, which add-ons cost extra, what the contract actually says, and whether you're big enough to need it.",
     eyebrow: "Software guide", readMinutes: 13, article: { date: DATE },
