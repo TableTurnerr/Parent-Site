@@ -138,6 +138,7 @@ export const guides8 = [
 <tr><td>Ads or links</td><td>Advertising and solicitation</td><td>A review that promotes another company's number</td></tr>
 </table>
 <p><strong>Not removable:</strong> a real customer who thinks you charged too much, a rude but genuine complaint, or a low rating you disagree with. ${G_REPORT("Google's help page")} says you can report any review, but only ones that break policy are eligible for removal, and it asks you not to report reviews just because you don't like them.</p>
+<p>Is the problem a whole fake listing rather than a review, such as a copycat using your name or a lead seller posing as a local company? That's a different process: see <a href="/guides/report-fake-listings-on-google-maps">how to report fake listings on Google Maps</a>.</p>
 <h2>Step 1: Flag the review</h2>
 <ol>
 <li>Open your Business Profile on Google Search or Maps and choose <strong>Read reviews</strong>.</li>

@@ -441,7 +441,7 @@ export const guidesGsc3 = [
     description: "How many 5-star Google reviews you need to go from 4.2 to 4.5 or any target, with the formula, worked examples and a free Google review calculator.",
     h1: "How many 5-star reviews do you need to raise your Google rating?",
     lede: "It depends on how many reviews you have now. Your Google rating is the average of all your ratings, so the more reviews you have, the more new 5-stars it takes to move it. Example: at 4.2 stars with 40 reviews, you need 24 new 5-star reviews in a row to reach 4.5. Use our free Google review calculator for your own numbers.",
-    eyebrow: "Google reviews", readMinutes: 7, article: { date: DATE },
+    eyebrow: "Google reviews", readMinutes: 7, article: { date: DATE, updated: "2026-12-06" },
     ctaTitle: "Want those 5-star reviews coming in every week?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> the number of 5-star reviews you need is (current reviews × (target − current rating)) ÷ (5 − target), rounded up. At 4.2 with 40 reviews, reaching 4.5 takes 24 five-star reviews. At 4.2 with 50 reviews it takes 30. Skip the math with our free <a href="/tools/google-review-calculator">Google review calculator</a>. It also works out how many reviews you need to pass the top competitor and how long that will take.</p></div>
@@ -520,6 +520,16 @@ export const guidesGsc3 = [
 <p>Start with the customers you already have. A one-time, polite request to everyone you've worked for in the last year or two is usually the quickest way to close the gap, because those people already know you.</p>
 <p>Two real examples from our clients. Cooling Comfort Inc. got 30 Google reviews in 25 days from fewer than 100 past customers (<a href="/results/cooling-comfort-google-reviews">case study</a>). Presidential Roofing went from 27 to 43 Google reviews in 20 days (<a href="/results/presidential-roofing">case study</a>). Your results will depend on your customers and how you ask.</p>
 
+<h2>Is 4.2 a good Google rating?</h2>
+<p>A 4.2 is a solid rating: most of your customers were happy. Whether it's <em>good enough</em> depends on who sits next to you in the map pack, because that's the comparison a homeowner makes. If the three plumbers above you show 4.8, 4.9 and 4.7, your 4.2 looks like the risky choice, even though it isn't a bad score.</p>
+<ul>
+<li><strong>Check your real benchmark.</strong> Search your main service and town on Google Maps and write down the rating and review count of the top three. That's your target, not a number from a blog.</li>
+<li><strong>Look at count and recency too.</strong> A 4.2 with 180 reviews and new ones every week reads better than a 4.9 with 9 reviews from 2023.</li>
+<li><strong>Know the cost of moving it.</strong> From 4.2 with 40 reviews, reaching 4.5 takes 24 new 5-star reviews in a row; reaching 4.7 takes 67. The worked examples above show why: the more reviews you have, the slower the average moves.</li>
+<li><strong>Reply to the low ones.</strong> A calm, specific reply to a 2-star review shows the next customer how you handle problems. See our <a href="/tools/review-response-templates">review response templates</a>.</li>
+</ul>
+<p>So 4.2 isn't a problem to hide. It's a starting point: keep asking every customer, and the rating moves up as the honest 5-star reviews come in.</p>
+
 <h2>Rating isn't everything: count and freshness matter too</h2>
 <p>Customers look at the number of reviews and how recent they are, not just the stars. And for ranking on Google Maps, reviews are one signal among several. If you're also trying to climb the map pack, read <a href="/guides/how-many-google-reviews-to-rank">how many Google reviews you need to rank</a>. It's about matching the businesses above you, not hitting a magic rating.</p>
 
@@ -535,6 +545,7 @@ export const guidesGsc3 = [
 <h2>What we do</h2>
 <p>TableTurnerr is a small, owner-run marketing company for home-service businesses. Our <a href="/services/review-generation">review generation service</a> sends every customer a Google review request by text and email after each job, follows up once, replies to every review, and includes free custom NFC review cards for your team. Every request goes to your Google review page, with no filtering and no incentives. It costs {{PRICE:reviews}}. See <a href="/pricing">pricing</a>, or get a <a href="/free-google-maps-audit">free Google Maps audit</a> to see how your reviews compare with the businesses around you.</p>`,
     faq: [
+      ["Is 4.2 a good Google rating?", "Yes, it means most customers were happy. Whether it wins the call depends on the businesses next to you in the map pack: if they show 4.7 to 4.9, a 4.2 looks weaker. From 4.2 with 40 reviews, 24 new 5-star reviews in a row take you to 4.5."],
       ["How many 5-star reviews do I need to go from 4.2 to 4.5?", "It depends on your current count. With 40 reviews you need 24 five-star reviews in a row, with 50 you need 30, and with 100 you need 60. The formula is current reviews × (target − current rating) ÷ (5 − target), rounded up."],
       ["How does Google calculate my star rating?", "Google says the review score is the average of all ratings published on Google for your business. It's shown to one decimal place, and Google says it can take up to 2 weeks to update after a new review."],
       ["Does Google round my rating up?", "Google doesn't publish its rounding rule. Plan to reach your target exactly rather than counting on rounding, and add a few reviews for safety."],

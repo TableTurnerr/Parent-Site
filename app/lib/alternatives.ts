@@ -97,6 +97,11 @@ export const ALTERNATIVES: Record<string, Alternative> = {
         a: "No. TableTurnerr is month-to-month and you can cancel anytime.",
       },
     ],
+    related: [
+      { href: "/guides/podium-vs-birdeye-review-software", label: "Podium vs Birdeye for contractors" },
+      { href: "/guides/review-management-cost", label: "What review management really costs" },
+      { href: "/results/presidential-roofing", label: "Case study: 27 to 43 Google reviews in 20 days" },
+    ],
   },
 
   "nicejob-alternative": {
@@ -206,6 +211,11 @@ export const ALTERNATIVES: Record<string, Alternative> = {
         a: "We do the setup: connect your job software or import your customer list, then requests go out after your next completed jobs. Month to month.",
       },
     ],
+    related: [
+      { href: "/guides/podium-vs-birdeye-review-software", label: "Podium vs Birdeye for contractors" },
+      { href: "/guides/review-management-cost", label: "What review management really costs" },
+      { href: "/results/cooling-comfort-google-reviews", label: "Case study: 30 Google reviews in 25 days" },
+    ],
   },
 
   "gatherup-alternative": {
@@ -282,7 +292,7 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     slug: "pulsem-alternative",
     competitor: "PulseM",
     category: "Technician-centric reviews",
-    metaTitle: "PulseM Alternatives for Home Services (2026) | TableTurnerr",
+    metaTitle: "PulseM Alternative Not Priced Per Technician (2026) | TableTurnerr",
     metaDescription:
       "A PulseM alternative priced by package, not per technician: Google review requests run for you, AI replies, missed-call text-back and NFC review cards.",
     tagline: "A PulseM alternative that doesn't charge per technician",

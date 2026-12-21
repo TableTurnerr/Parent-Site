@@ -16,7 +16,7 @@ import { generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
 import { AUDIT_PATH, FSM, clientStatesText, getGuide, services, type Guide, type Pair } from "@/app/lib/growth";
 import { PLANS_LIST } from "@/app/lib/pricing";
 
-const base = "https://www.tableturnerr.com";
+const base = "https://tableturnerr.com";
 const description =
   "Done-for-you marketing and CRM for home-service businesses: Google, reviews, SEO, websites, call answering, online booking, payments and follow-up.";
 

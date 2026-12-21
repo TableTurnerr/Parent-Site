@@ -18,7 +18,7 @@ import { EndContactOptions, ServicePlug, TopContactOptions, plugFor, splitForPlu
 import { generateArticleSchema, generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
 import { getGuide, guides, plain, relatedGuides, services, slugify, topics, tradeForGuide, withToc } from "@/app/lib/growth";
 
-const base = "https://www.tableturnerr.com";
+const base = "https://tableturnerr.com";
 // Guides about AI answering get the live demo line (the lead magnet) as the hero visual plus the floating call button.
 // Other guides that mention the demo line in their text get the floating button only.
 const AI_ANSWERING_EXTRA = new Set(["speed-to-lead-home-services"]);

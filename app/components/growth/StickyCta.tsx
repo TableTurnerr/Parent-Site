@@ -47,7 +47,7 @@ export default function StickyCta() {
     <>
       <div aria-hidden className="h-[4.5rem] lg:hidden" />
       <div
-        className={`fixed inset-x-0 bottom-0 z-40 border-t border-line bg-bg/95 px-4 py-3 backdrop-blur-md transition-transform duration-300 lg:hidden ${show ? "translate-y-0" : "translate-y-full"}`}
+        className={`fixed inset-x-0 bottom-0 z-40 border-t border-line bg-bg/95 pl-4 pr-[5rem] py-3 backdrop-blur-md transition-transform duration-300 lg:hidden ${show ? "translate-y-0" : "translate-y-full"}`}
         aria-hidden={!show}
         data-analytics-section="sticky_cta"
       >

@@ -22,7 +22,7 @@ import { generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } fr
 import { AUDIT_PATH, guidesInTopic, results, type Pair } from "@/app/lib/growth";
 import { PLANS_LIST, TOP_PLAN, priceOf } from "@/app/lib/pricing";
 
-const base = "https://www.tableturnerr.com";
+const base = "https://tableturnerr.com";
 const description =
   "SEO and AEO for home-service businesses: what really ranks you on Google Maps, in search and in AI answers, and the profile, reviews, website and posts behind it.";
 

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: pageTitle("Home-Service Review Automation & Field Operations Features"),
   description:
     "Review automation and FieldTask operations features for home-service businesses: review requests, local visibility, dispatch, work orders and invoicing.",
-  alternates: { canonical: "https://www.tableturnerr.com/features" },
+  alternates: { canonical: "https://tableturnerr.com/features" },
 };
 
 export default function FeaturesPage() {

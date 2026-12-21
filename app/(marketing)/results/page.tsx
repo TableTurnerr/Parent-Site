@@ -10,7 +10,7 @@ import { AuditBand, GrowthHero, NextSteps, SectionHead } from "@/app/components/
 import { generateBreadcrumbSchema } from "@/app/lib/schema";
 import { results } from "@/app/lib/growth";
 
-const base = "https://www.tableturnerr.com";
+const base = "https://tableturnerr.com";
 
 export const metadata: Metadata = {
   title: "Client Results",

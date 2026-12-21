@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ feature: 
   return {
     title: pageTitle(item.seoTitle),
     description: item.metaDescription,
-    alternates: { canonical: `https://www.tableturnerr.com/features/${item.slug}` },
+    alternates: { canonical: `https://tableturnerr.com/features/${item.slug}` },
   };
 }
 

@@ -11,7 +11,7 @@ import { CallNowBand } from "@/app/components/growth/ContactCtas";
 import { AuditBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
 import { generateArticleSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
 
-const base = "https://www.tableturnerr.com";
+const base = "https://tableturnerr.com";
 const path = "/results/cooling-comfort";
 const h1 = "How Cooling Comfort got its Google profile verified in 3 days after months of trying";
 const description =

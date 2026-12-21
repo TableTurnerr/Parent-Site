@@ -8,7 +8,7 @@ import { getPublishedPostSlugs } from "./lib/blog";
 import { combos, guides, results, services, trades } from "./lib/growth";
 import { tools } from "./lib/growth/tools";
 
-const baseUrl = "https://www.tableturnerr.com";
+const baseUrl = "https://tableturnerr.com";
 
 // lastmod must be true. Google and Bing only trust it when it matches real edits, and a date
 // that changes every day on pages that didn't change teaches them to ignore it site-wide.

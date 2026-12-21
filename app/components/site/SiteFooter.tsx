@@ -1,7 +1,7 @@
 // Footer: a CTA row, then columns grouped the way prospects think (outcomes, trades, resources, company) and a
 // contact column, so everything an owner looks for is one click away. Shares its data with the header menus.
 import Link from "next/link";
-import { Mail, Phone } from "lucide-react";
+import { Bot, Mail, MapPin, Phone } from "lucide-react";
 import EmailLink from "@/app/components/site/EmailLink";
 import { Logo } from "@/app/components/ui/Logo";
 import ConsentManager from "@/app/components/analytics/ConsentManager";
@@ -9,6 +9,7 @@ import { SOCIAL_LINKS } from "@/app/lib/constants";
 import {
   AUDIT_HREF, BOOKING_URL, COMPANY_LINKS, PHONE_DISPLAY, PHONE_E164, RESOURCE_LINKS, SERVICE_GROUPS, SIGN_IN_URL, TRADE_LINKS, type NavItem,
 } from "@/app/lib/site-nav";
+import { DEMO_PHONE_DISPLAY, DEMO_PHONE_E164 } from "@/app/lib/pricing";
 
 const COLS: { title: string; links: NavItem[] }[] = [
   ...SERVICE_GROUPS.map((g) => ({ title: g.title, links: g.items })),
@@ -61,7 +62,20 @@ export default function SiteFooter() {
             <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Talk to us</p>
             <ul className="mt-4 space-y-3 text-sm">
               <li><a href={`tel:${PHONE_E164}`} className="inline-flex items-center gap-2 font-semibold text-ink hover:text-primary"><Phone className="h-4 w-4" aria-hidden /> {PHONE_DISPLAY}</a></li>
+              <li>
+                <a href={`tel:${DEMO_PHONE_E164}`} className="inline-flex items-start gap-2 text-ink-soft hover:text-ink">
+                  <Bot className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+                  <span><span className="font-semibold text-ink">{DEMO_PHONE_DISPLAY}</span><span className="block text-xs">Our AI receptionist. Call to hear it answer.</span></span>
+                </a>
+              </li>
               <li className="flex items-center gap-2 text-ink-soft"><Mail className="h-4 w-4" aria-hidden /> <EmailLink className="hover:text-ink" /></li>
+              <li className="flex items-start gap-2 text-ink-soft">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+                <address className="not-italic" itemScope itemType="https://schema.org/PostalAddress">
+                  <span itemProp="streetAddress">1001 S Main St, Ste 600</span><br />
+                  <span itemProp="addressLocality">Kalispell</span>, <span itemProp="addressRegion">MT</span> <span itemProp="postalCode">59901</span>
+                </address>
+              </li>
               <li><a href={BOOKING_URL} className="font-semibold text-primary hover:underline">Book a 15-minute call</a></li>
             </ul>
             <ul className="mt-5 flex flex-wrap gap-x-4 gap-y-1 text-sm">

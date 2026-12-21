@@ -8,7 +8,7 @@ import { AI_MINUTE_TEXT, ANSWERING, PLANS_LIST, TOP_PLAN } from "@/app/lib/prici
 
 export const dynamic = "force-static";
 
-const base = "https://www.tableturnerr.com";
+const base = "https://tableturnerr.com";
 const line = (path: string, name: string, desc?: string) => `- [${plain(name)}](${base}${path})${desc ? `: ${plain(desc)}` : ""}`;
 
 export function GET() {
