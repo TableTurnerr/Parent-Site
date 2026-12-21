@@ -30,7 +30,7 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "*", allow: "/", disallow: PRIVATE },
       { userAgent: AI_AND_SEARCH_BOTS, allow: "/", disallow: PRIVATE },
     ],
-    sitemap: "https://tableturnerr.com/sitemap.xml",
-    host: "https://tableturnerr.com",
+    sitemap: "https://www.tableturnerr.com/sitemap.xml",
+    host: "https://www.tableturnerr.com",
   };
 }
