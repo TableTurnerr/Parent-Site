@@ -44,7 +44,7 @@ export const SOCIAL_LINKS = [
 
 export const SITE_CONFIG = {
   name: "TableTurnerr",
-  url: "https://tableturnerr.com",
+  url: "https://www.tableturnerr.com",
   tagline: "Done-for-you online marketing for home-service businesses, with our own software behind it.",
   email: "contact@tableturnerr.com",
   phone: "+1 (332) 333-1008",

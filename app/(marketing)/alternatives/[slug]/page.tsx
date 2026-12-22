@@ -25,7 +25,7 @@ export async function generateMetadata({
     // List-style titles ("13 GatherUp Alternatives...") match what searchers want; the site template adds the brand.
     title: ALT_META[alt.slug]?.metaTitle ?? { absolute: alt.metaTitle },
     description: ALT_META[alt.slug]?.metaDescription ?? alt.metaDescription,
-    alternates: { canonical: `https://tableturnerr.com/alternatives/${alt.slug}` },
+    alternates: { canonical: `https://www.tableturnerr.com/alternatives/${alt.slug}` },
   };
 }
 

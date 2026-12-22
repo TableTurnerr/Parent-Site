@@ -8,8 +8,10 @@ import {
 } from "@/app/lib/schema";
 import { getPostBySlug, getPublishedPosts, getPublishedPostSlugsForBuild } from "@/app/lib/blog";
 
-// Revalidate hourly; unknown slugs render on demand then cache.
-export const revalidate = 3600;
+// Built once per deploy, like /blog (see the note there): hourly ISR crashed on Cloudflare with no
+// revalidation queue. Unknown slugs return a plain 404 instead of rendering on demand.
+export const revalidate = false;
+export const dynamicParams = false;
 
 // Pre-render every published post at build so a freshly published URL is live
 // the moment Google crawls it (rather than waiting for the first on-demand hit).
