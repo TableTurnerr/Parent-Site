@@ -30,6 +30,7 @@
 // Fact-checked and edited 2026-12-01: vendor prices, plan features, Trustpilot scores and ServiceTitan's Terms of Use
 // (sections 5(a) and 5(c)) re-read against the linked pages; the HighLevel Jobber article confirms two-way client sync.
 // TableTurnerr prices only via {{PRICE:<key>}} tokens. FieldTask claims limited to OWNER-FACTS.md and fieldtask.io/features.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-12-01";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -763,3 +764,6 @@ export const guidesSw3 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesSw3);

@@ -275,8 +275,8 @@ export const guidesPlatforms1 = [
   {
     slug: "workiz-software-guide",
     path: "/guides/workiz-software-guide",
-    title: "Workiz Software: Everything You Need to Know (2026)",
-    description: "What is Workiz, how it works, 2026 pricing (quote only), Genius add-ons, contract terms, integrations, and who it fits by trade and crew size.",
+    title: "Workiz Review and Pricing (2026): Plans and Add-ons",
+    description: "Workiz pricing is quote-only. What each plan includes, the Genius add-ons, contract terms, integrations, and who Workiz fits by trade and crew size.",
     h1: "Workiz software: everything you need to know in 2026",
     lede: "Workiz is field service software built around the phone call, made for trades like locksmith, garage door, appliance repair, HVAC and plumbing. This guide explains how it works, what each plan includes, why you can't see a price, what the contract says and what costs extra. It finishes with who it fits, who it doesn't, and what to pick instead.",
     eyebrow: "Software guide", readMinutes: 15, article: { date: DATE },

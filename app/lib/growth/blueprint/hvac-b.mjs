@@ -162,8 +162,8 @@ export const guides = [
   {
     slug: "local-services-ads-for-hvac-companies",
     path: "/guides/local-services-ads-for-hvac-companies",
-    title: "Local Services Ads for HVAC: Lead Cost and When It Pays",
-    description: "Local Services Ads for HVAC companies: what a lead costs, paying for missed calls in a heat wave, the Google Verified badge, reviews and when LSA pays off.",
+    title: "Local Services Ads for HVAC Companies: Cost and Management",
+    description: "Local Services Ads for HVAC companies: what a lead costs, managing LSA yourself vs hiring it out after the 2026 move into Google Ads, reviews, and when it pays.",
     h1: "Google Local Services Ads for HVAC companies: what leads cost and when they pay",
     lede: "Google Local Services Ads charge HVAC companies per lead (a call, message or booking), not per click. Agency figures put HVAC leads at about $51 to $80 each; Google publishes no prices. They pay when calls get answered even in a heat wave, your Google reviews hold up against nearby shops, and your cost per booked job leaves room on a repair ticket.",
     eyebrow: "HVAC ads", readMinutes: 9, article: { date: DATE },
@@ -231,6 +231,20 @@ export const guides = [
 <li>${LSA_MIGRATION()} names HVAC in the first group of US home-service advertisers moving Local Services Ads into Google Ads, starting August 2026. After the move, manual lead disputes are no longer supported, weekly budgets become daily averages, and one target cost applies to the whole campaign unless you split campaigns. Download your old reports before migrating: Google says past performance reports don't carry over.</li>
 </ul>
 
+<h2>HVAC Local Services Ads management: do it yourself or hire it out?</h2>
+<p>Managing Local Services Ads means four jobs, every week: answering and marking every lead, adjusting budget and hours to the weather, keeping job types and service area tight, and keeping reviews coming in. Since HVAC moved into Google Ads (from August 2026), there's a fifth: setting up campaigns, because one target cost now covers a whole campaign unless you split it.</p>
+<table>
+<thead><tr><th></th><th>Manage it yourself</th><th>Hire someone to manage it</th></tr></thead>
+<tbody>
+<tr><td>Weekly time</td><td>An hour or two of office time, more in the first month</td><td>A short check of their report</td></tr>
+<tr><td>Marking leads booked or not</td><td>You or the office, every lead</td><td>Usually still you: only your team knows what booked. A good manager makes it a one-tap habit</td></tr>
+<tr><td>Season changes</td><td>You raise and lower the budget yourself</td><td>They change it ahead of heat waves and cold snaps</td></tr>
+<tr><td>Campaign setup in Google Ads</td><td>You learn it</td><td>They split campaigns so repairs and replacements don't share one target cost</td></tr>
+<tr><td>Good fit</td><td>One location, steady weeks, an office manager who likes numbers</td><td>Busy seasons, several towns, or nobody with time to watch it</td></tr>
+</tbody>
+</table>
+<p>If you hire it out, ask three things before you sign: do they report <strong>cost per booked job</strong>, not just leads; is their fee flat or a percentage of ad spend (a percentage rewards spending more); and does the account stay in your name if you leave. Whoever manages it, the ads only pay if calls get answered: in a heat wave, that's where most HVAC lead money is lost.</p>
+
 <h2>When are Local Services Ads worth it for an HVAC company?</h2>
 <table>
 <thead><tr><th>Worth it when</th><th>Probably not yet when</th></tr></thead>
@@ -246,6 +260,7 @@ export const guides = [
 <p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every package we work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up several calls at once when a heat wave hits. Want to see how your reviews and profile compare with the shops you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
 `,
     faq: [
+      ["Should I hire someone to manage Local Services Ads for my HVAC company?", "Hire it out if nobody has an hour or two a week to mark leads, change the budget by season and set up campaigns in Google Ads. Before signing, ask whether they report cost per booked job, whether the fee is flat or a percentage of spend, and whether the account stays in your name."],
       ["How much do Google Local Services Ads cost for HVAC?", "Google doesn't publish prices. Agency figures put HVAC leads at about $51 (SearchLight Digital, February 2026) to $80 (The Media Captain, August 2025). Your price depends on your town, job types and competition."],
       ["Do I pay for missed calls with Local Services Ads?", "Yes, in some cases. Google charges for a missed call during your business hours if the caller stays on the line more than 20 seconds. Missed calls can also hurt your ranking, which matters most in a heat wave."],
       ["Is Google Guaranteed still available for HVAC companies?", "No. Google replaced Google Guaranteed, Google Screened and License Verified by Google with one Google Verified badge in October 2025, and ended the money-back guarantee for services booked from December 7, 2025."],

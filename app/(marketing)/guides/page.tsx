@@ -74,7 +74,7 @@ export default function Page() {
                 {t.intro}{" "}
                 {pillar ? <>Want it done for you? See <Link href={pillar.path} className="font-semibold text-primary">{pillar.short}</Link>.</> : <>See <Link href="/marketing" className="font-semibold text-primary">marketing plans for {trades.length} trades</Link>.</>}
               </p>
-              <GuideCards list={list} />
+              <GuideCards list={list} compact />
             </div>
           </section>
         );

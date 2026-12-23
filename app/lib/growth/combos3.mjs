@@ -197,12 +197,12 @@ export const combos3 = [
     why: '<p>Garage door companies get more Google reviews by sending a short text request right after every repair and install, mentioning the tech by name, and replying to every review. Customers are relieved when the door works again, so the best time to ask is the same day.</p><p>In a category with fake listings and suspicious reviews, detail is your advantage. A review that names the tech and the repair, like a broken spring fixed the same afternoon, reads like a real customer, because it is one.</p>',
     tactics: [
       ['Same-day request', 'Sent by text when the job is marked complete in ServiceTitan, Housecall Pro, Jobber or Workiz, while the relief is fresh.'],
-      ['Tech named in the ask', 'Requests mention the technician who came out, so customers tend to mention them too.'],
+      ['Tech named in the thank-you', 'Requests thank the customer by the name of the technician who came out, so the message feels personal. We never ask customers to name the tech in their review, because Google does not allow it.'],
       ['Review cards for techs', 'Custom tap-to-review cards your techs can hand over at the door once the repair is done.'],
       ['Every review answered', 'Replies in your voice, including to the rare unhappy customer. Homeowners in this category read replies to judge who\'s real.'],
     ],
     faq: [
-      ['How do garage door companies get more Google reviews?', 'Ask every customer the same day, by text, with a direct link, and mention the tech by name. Then reply to every review. Many customers will leave one when it takes 30 seconds.'],
+      ['How do garage door companies get more Google reviews?', 'Ask every customer the same day, by text, with a direct link, and thank them using the name of the tech who came out. Then reply to every review. Many customers will leave one when it takes 30 seconds.'],
       ['Can we offer a discount for a Google review?', 'No. Google doesn\'t allow incentives for reviews, including discounts and gift cards. Asking every customer, happy or not, is the safe way to grow.'],
       ['Will reviews help us beat the fake listings?', 'Recent, detailed reviews are one of the things that make a real company stand out next to thin listings, for homeowners and for Google. You can also report clear spam to Google.'],
       ['What does it cost?', 'It\'s {{PRICE:reviews}}.'],

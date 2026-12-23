@@ -18,6 +18,7 @@
 // Trustpilot kickserv.com (claimed profile, 0 reviews); Make's community-built Kickserv integration page.
 // Capterra and G2 blocked automated reads, so no ratings are quoted from them directly.
 // TableTurnerr prices only via {{PRICE:<key>}} tokens. FieldTask claims limited to OWNER-FACTS.md and fieldtask.io/features.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-12-01";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -168,3 +169,6 @@ export const guidesSw11 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesSw11);

@@ -1,9 +1,20 @@
 // Google review guides (added 2026-11-24). Topics picked from Google autocomplete: "how to get more google reviews
 // (for my business / fast / from customers)", "how to ask past clients for reviews", "why are my google reviews not
 // showing up", "google review cards nfc / qr code". Policy points checked against Google's help pages that day.
+// 2026-12-05 upgrade of google-reviews-not-showing-up (avg position 27.6 from Search Console): reason 12 (profile
+// restrictions), a filtered vs removed vs bug vs restriction table, a dated 2025-2026 incident log, a text to send a
+// customer whose review vanished, BrightLocal 2026 recency figures and 3 FAQs. Sources read 2026-12-05: Google help
+// business/answer/14114287 (review restrictions) and 10313341, Google's April 16, 2026 Maps post, Search Engine
+// Roundtable (July 3, 2026 mass removal; November 26, 2026 local pack display bug), Roya (February 11, 2025), BrightLocal.
 const DATE = "2026-11-24";
 const POLICY = `<a href="https://support.google.com/contributionpolicy/answer/7400114" rel="noopener">Google's review policy</a>`;
 const SURVEY = `<a href="https://www.brightlocal.com/research/local-consumer-review-survey/" rel="noopener">BrightLocal's 2026 survey of 1,002 US adults</a>`;
+// Read 2026-12-05 for google-reviews-not-showing-up.
+const RESTRICT = (t) => `<a href="https://support.google.com/business/answer/14114287" rel="noopener">${t}</a>`;
+const G_PROTECT = (t) => `<a href="https://blog.google/products-and-platforms/products/maps/new-ways-were-protecting-businesses-on-maps/" rel="noopener">${t}</a>`;
+const SER_VANISH = (t) => `<a href="https://seroundtable.com/google-business-profile-reviews-vanish-41620.html" rel="noopener">${t}</a>`;
+const SER_PACK = (t) => `<a href="https://seroundtable.com/google-local-pack-no-reviews-bug-42624.html" rel="noopener">${t}</a>`;
+const ROYA = (t) => `<a href="https://www.roya.com/blog/google-business-profile-reviews-disappearing.html" rel="noopener">${t}</a>`;
 
 export const guides4 = [
   {
@@ -167,11 +178,11 @@ export const guides4 = [
   {
     slug: "google-reviews-not-showing-up",
     path: "/guides/google-reviews-not-showing-up",
-    title: "Google Reviews Not Showing Up? 11 Reasons and Owner Fixes",
-    description: "Google reviews not showing up on your business profile? The 11 reasons Google holds, hides or removes reviews, a 60-second check, and what owners can fix.",
-    h1: "Google reviews not showing up on your business profile? 11 reasons and fixes for owners",
-    lede: "If customers say they left your business a Google review but it isn't showing up, it's usually still being checked (Google says that can take a few days) or Google removed it for breaking its review policy, which it says it won't undo. This guide is for business owners: how to tell which one hit your profile, and what you can actually fix.",
-    eyebrow: "Missing reviews", readMinutes: 10, article: { date: DATE, updated: "2026-12-02" },
+    title: "Google Reviews Not Showing Up? 12 Causes and Owner Fixes",
+    description: "Google reviews not showing up on your business profile? 12 causes, how to tell a filter from a bug or a restriction, recent Google glitches and what to fix.",
+    h1: "Google reviews not showing up on your business profile? 12 causes and fixes for owners",
+    lede: "Google reviews usually don't show up for one of two reasons: Google is still checking them (it says that can take a few days), or it removed them for breaking its review policy, which it says it won't undo. Less often it's a Google bug or a restriction on your profile. This guide is for business owners: how to tell which one hit you, and what you can actually fix.",
+    eyebrow: "Missing reviews", readMinutes: 13, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want us to look at your profile?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> wait a few days first. If the review still isn't there, check that the customer reviewed the right profile, then look at how you ask for reviews: rewards, asking only happy customers, staff quotas and sudden bursts of reviews are the usual reasons Google removes them. If you think a genuine review was removed by mistake, contact Google Business Profile support. Removed-for-policy reviews don't come back, so the real fix is a steady, rule-following way to ask.</p></div>
@@ -190,7 +201,7 @@ export const guides4 = [
 <li><span class="review-check-q">Is it less than 5 days old?</span><span class="review-check-a is-wait">Yes: still being checked. Wait.</span></li>
 <li><span class="review-check-q">Can the customer see it in their own Google Maps contributions?</span><span class="review-check-a is-wait">Yes, but nobody else can: held or filtered. Give it a few more days.</span></li>
 <li><span class="review-check-q">Does their screenshot show your exact business name?</span><span class="review-check-a is-fix">No: it went to another profile. Send your review link.</span></li>
-<li><span class="review-check-q">None of the above?</span><span class="review-check-a is-stop">It was removed. Check how you ask (reasons 7 to 11). Contact support only if a real review was removed by mistake.</span></li>
+<li><span class="review-check-q">None of the above?</span><span class="review-check-a is-stop">It was removed. Check how you ask (reasons 7 to 12). Contact support only if a real review was removed by mistake.</span></li>
 </ol>
 </div>
 <h2>First: which problem do you have?</h2>
@@ -198,7 +209,7 @@ export const guides4 = [
 <table>
 <tr><th>What you see</th><th>Most likely cause</th><th>Start with</th></tr>
 <tr><td>One customer says they posted, but you can't see it</td><td>Still being checked, posted on the wrong profile, or filtered</td><td>Reasons 1, 3 and 6</td></tr>
-<tr><td>Your review count dropped overnight</td><td>Google removed reviews for a policy reason or as suspected spam</td><td>Reasons 7 to 11</td></tr>
+<tr><td>Your review count dropped overnight</td><td>Google removed reviews for a policy reason or as suspected spam</td><td>Reasons 7 to 12</td></tr>
 <tr><td>A batch of new reviews never appeared</td><td>Too many requests sent at once, or the requests broke a rule</td><td>Reasons 9 and 10</td></tr>
 <tr><td>No reviews show on your profile at all</td><td>Reviews switched off for now, a merge, or a recent reinstatement</td><td>Reasons 2, 4 and 5</td></tr>
 <tr><td>Reviews show in the app but your stars or count don't show in Search</td><td>A display or caching difference between Maps and Search</td><td><a href="/guides/google-review-stars-not-showing">Google review stars not showing</a></td></tr>
@@ -222,7 +233,31 @@ export const guides4 = [
 <li><strong>The asking was steered.</strong> Google doesn't allow asking only happy customers (often called review gating), discouraging bad reviews, giving staff a review quota, or asking people to include specific content such as a tech's name. Many "happy? leave a review; unhappy? tell us first" tools work exactly like that.</li>
 <li><strong>Too many reviews arrived too fast.</strong> Google's policy lists unusual volumes or patterns of reviews as manipulation. Texting your whole customer list on one afternoon can look like that to a filter, even if every review is real.</li>
 <li><strong>The spam filter made a mistake.</strong> <a href="https://support.google.com/business/answer/4596773" rel="noopener">Google says</a> its automated spam detection may occasionally remove real reviews. This is the one case where contacting support can help.</li>
+<li><strong>Google put a restriction on your profile.</strong> When Google sees suspicious review activity on a profile, ${RESTRICT("its help page on review restrictions")} says it can block new reviews for a set time, unpublish existing reviews and show a warning on your profile that fake reviews were removed. Google says it emails the owner first, and you can appeal. If you got that email, read it before you do anything else.</li>
 </ol>
+<h2>Filtered, removed, a Google bug or a restriction? How to tell</h2>
+<p>These four look the same from your side (reviews you expected aren't there), but the fix is different for each.</p>
+<table>
+<thead><tr><th>What it is</th><th>What you'll notice</th><th>Comes back?</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>Held or filtered</td><td>The customer can see their review in their own contributions; nobody else can</td><td>Sometimes, after Google's check</td><td>Wait 3 to 5 days, then check how you ask</td></tr>
+<tr><td>Removed for policy</td><td>Gone for everyone, including the reviewer, often several at once</td><td>No, Google says it won't restore them</td><td>Fix how you ask, then keep asking every customer</td></tr>
+<tr><td>A Google bug</td><td>Many businesses report the same problem on the same day; counts drop or show wrong</td><td>Usually, once Google fixes it</td><td>Check the Help Community, wait, and don't ask customers to repost</td></tr>
+<tr><td>A restriction on your profile</td><td>An email from Google, a warning banner on your profile, no new reviews posting at all</td><td>New reviews resume when the restriction ends; you can appeal</td><td>Read Google's email, appeal if you think it's wrong, stop any risky asking</td></tr>
+</tbody>
+</table>
+<h2>Recent Google review problems, 2025 to 2026</h2>
+<p>Sometimes it really isn't you. These are the reported cases we track, newest first. If your problem started on one of these dates, wait before you change anything.</p>
+<table>
+<thead><tr><th>When</th><th>What happened</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>November 26, 2026</td><td>Some local pack results showed "No reviews" or no stars for businesses whose full listing still showed them (one example: 83 reviews at 4.7). No statement from Google at the time of the report.</td><td>${SER_PACK("Search Engine Roundtable")}</td></tr>
+<tr><td>July 3, 2026</td><td>Owners reported reviews vanishing in bulk, tied to review blocks. One business went from about 4,651 reviews to 63 in about a day. Google said it would restore reviews that were removed by mistake, and later called the issue resolved.</td><td>${SER_VANISH("Search Engine Roundtable")}</td></tr>
+<tr><td>April 16, 2026</td><td>Google said that when a profile gets a spike of spam reviews, Maps now removes them, pauses new reviews for a while, alerts the owner and shows customers a banner. It also said it blocked or removed more than 292 million policy-breaking reviews in 2025.</td><td>${G_PROTECT("Google")}</td></tr>
+<tr><td>February 2025</td><td>A bug cut the review counts shown on some profiles.</td><td>${ROYA("Roya")}</td></tr>
+</tbody>
+</table>
+<p>A pause after a spam attack is meant to protect you, but it also stops real customers from posting. If your profile has a pause banner, hold off on review requests until it lifts, so customers don't hit a wall.</p>
 <h2>Are your reviews missing for everyone, or only for you?</h2>
 <p>Before you contact anyone, check what other people see. Open your profile in a private browser window, signed out, and on a phone that isn't yours. Then compare:</p>
 <ul>
@@ -239,11 +274,15 @@ export const guides4 = [
 <li><strong>Look honestly at how you ask.</strong> Stop any reward, any happy-customers-only filter and any staff quota. These cost you more reviews than they ever bring in.</li>
 <li><strong>Contact Google Business Profile support</strong> through the <a href="https://support.google.com/business/gethelp" rel="noopener">Business Profile help contact page</a> if you believe genuine reviews were removed. Have ready: your profile link, the reviewer's name as it appears on Google, the date they posted, a screenshot, and any earlier case ID. Expect to wait, and keep a note of each case.</li>
 </ol>
+<h2>What to text a customer whose review vanished</h2>
+<p>Customers notice when their review disappears, and some think you deleted it. A short, honest text keeps the relationship and doesn't pressure them to post again:</p>
+<div class="callout"><p>"Hi Dana, thanks again for the review you left us. Google sometimes holds or removes reviews while it checks them, and yours isn't showing right now. That's on Google's side, not something we did. No need to do anything. We really appreciated you taking the time. – Rick"</p></div>
+<p>Don't ask them to post it again the same day, and don't send a reworded version for them to paste. Repeat posts and scripted wording are both things Google's filters look for. If it still isn't there after a week and they offer to try again, send your direct review link once.</p>
 <h2>How to keep it from happening again</h2>
 <p>The businesses that rarely lose reviews all ask the same boring way:</p>
 <ul>
 <li><strong>Ask every customer</strong>, with the same neutral message and the same link. No screening for happy ones.</li>
-<li><strong>Ask as jobs finish</strong>, a few a day, not hundreds in one go. A steady flow also keeps your newest review recent, which customers notice.</li>
+<li><strong>Ask as jobs finish</strong>, a few a day, not hundreds in one go. A steady flow also keeps your newest review recent, which customers notice: in ${SURVEY}, 74% said they only consider reviews from the last 3 months.</li>
 <li><strong>Let people post from their own phone</strong>, at home, in their own words. Don't hand them your tablet in the driveway.</li>
 <li><strong>Never reward a review</strong>, and don't run review contests between techs.</li>
 <li><strong>Reply to every review</strong>, good and bad, within a few days.</li>
@@ -264,6 +303,9 @@ export const guides4 = [
       ["Can sending too many review requests at once get reviews removed?", "It can. Google's policy lists unusual volumes or patterns of reviews as manipulation. Sending requests as jobs finish, a few a day, is safer than texting your whole list in one afternoon."],
       ["Does Google remove reviews if I offer a discount?", "Yes. Google doesn't allow payments, discounts or free services in exchange for a review, and removes reviews posted because of one."],
       ["Why are my Google reviews not showing up for my customers?", "Check your profile signed out, in a private window, on another phone. If the reviews are missing for everyone, they were removed or posted on another listing. If only some people can't see them, it's usually a display or caching difference that clears on its own."],
+      ["Why did my Google review count drop overnight?", "Either Google removed reviews it decided broke its policy, your profile got a restriction after suspicious activity, or a Google bug hit many businesses at once. In July 2026, for example, owners reported mass review losses that Google said it would restore. Check whether other owners report the same thing before you change anything."],
+      ["How do I appeal a Google review restriction?", "Google says it emails the owner when it restricts reviews on a profile, and that you can appeal. Follow the link in that email or go through Business Profile support, and explain how you ask for reviews. Stop anything risky, like incentives or asking only happy customers, before you appeal."],
+      ["What should I tell a customer whose Google review disappeared?", "Thank them, explain that Google sometimes holds or removes reviews while it checks them, and tell them there's nothing they need to do. Don't ask them to repost right away or give them wording to paste."],
       ["I left a review for a business and it isn't showing. Is this page for me?", "This page is for business owners. If you're the customer who wrote the review, our guide on why your Google review is not showing covers the reviewer's side: your account, policy filters and how to check your own contributions."],
     ],
   },

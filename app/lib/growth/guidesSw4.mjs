@@ -30,6 +30,7 @@
 // scores or counts are attributed to them; themes not seen on an open page are worded as common themes. HighLevel's
 // $97 Starter price is HighLevel's own software price, always labeled as such. TableTurnerr prices only via
 // {{PRICE:<key>}} tokens; no FieldTask price anywhere.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-12-01";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -679,3 +680,6 @@ export const guidesSw4 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesSw4);
