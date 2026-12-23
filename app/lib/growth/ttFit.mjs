@@ -1,15 +1,16 @@
 // TableTurnerr in every comparison (owner, 2026-12-05): every software review, "best X", "X vs Y" and alternatives
 // guide shows TableTurnerr next to the options it compares, and says plainly who we fit.
 // Positioning (owner): best fit for small to mid-size, owner-run home-service businesses. Not for large or
-// multi-location companies with their own marketing team. Brand-new or very small businesses start on the free trial
-// (/signup) and the smallest package, and move up as they grow. Every package includes the one before it.
+// multi-location companies with their own marketing team. Brand-new or very small businesses start with the free Google
+// Maps audit and the smallest plan, and move up as they grow. Every plan includes the smaller ones. No free trial (owner,
+// 2026-12-24): never offer one.
 //
 // Honesty rules, same as the rest of the guides:
 // - On field service software pages we are NOT the job software. We're placed as the pick for getting and booking the
 //   work, alongside whichever job app fits. The row never claims scheduling, dispatch or invoicing.
 // - Columns that summarize public reviews ("What owners like", "Common complaints") never get invented praise for us:
 //   our row says we don't rate ourselves and states what the service does and where it stops.
-// - Prices only through {{PRICE:<key>}} tokens. Trial length is not stated here (the /signup page owns it).
+// - Prices only through {{PRICE:<key>}} tokens. No free trial anywhere.
 //
 // Usage: call addTableTurnerr(list) at the bottom of a guide file. It changes only the slugs listed in KIND below, and
 // skips any table that already has a TableTurnerr row.
@@ -57,7 +58,7 @@ set("leads", ["angi-vs-thumbtack-vs-homeadvisor", "angi-vs-thumbtack-vs-local-se
 set("web", ["ai-website-builder-vs-freelancer-vs-agency"]);
 set("marketing", ["home-service-marketing-companies-compared", "best-aeo-services-for-contractors"]);
 
-const TRIAL = `<a href="/signup">free trial</a>`;
+const AUDIT = `<a href="/free-google-maps-audit">free Google Maps audit</a>`;
 
 // One line that says who we are the pick for, per kind of page.
 const VERDICT = {
@@ -93,8 +94,8 @@ const fitBlock = (kind) => `
 <thead><tr><th>Your business</th><th>Our honest take</th><th>Where to start</th></tr></thead>
 <tbody>
 <tr><td>Small to mid-size and owner-run: a few trucks or crews, and more calls than you can always pick up</td><td><strong>Our best fit.</strong> It's who we built TableTurnerr for: owners who want more booked jobs without another app to learn or a marketer to hire.</td><td>${START[kind]}</td></tr>
-<tr><td>Just starting out, or a one-person shop</td><td>A fit, on a small plan. You don't need a big system yet, and we won't sell you one.</td><td>Start with the ${TRIAL}, then the Get More Jobs plan at {{PRICE:from}}: review requests after every job, AI replies to reviews and missed-call text-back. Add more only as the work grows.</td></tr>
-<tr><td>Large or multi-location, with an in-house marketing team, a call center or a room of dispatchers</td><td>Probably not us. A company that size usually needs more people on its account than a small, owner-run team like ours.</td><td>${BIG[kind] ?? BIG.crm}</td></tr>
+<tr><td>Just starting out, or a one-person shop</td><td>A fit, on a small plan. You don't need a big system yet, and we won't sell you one.</td><td>Start with the ${AUDIT}, then the Get More Jobs plan at {{PRICE:from}}: review requests after every job, AI replies to reviews and missed-call text-back. Add more only as the work grows.</td></tr>
+<tr><td>$5M+ or more than one location</td><td>A fit on our Market Leader plan ({{PRICE:priceLeader}}): we join your weekly meeting and work alongside your team. A national brand with a call center and a room of dispatchers is probably not us.</td><td>${BIG[kind] ?? BIG.crm}</td></tr>
 </tbody>
 </table>
 <p>Every plan includes everything in the smaller plans ({{PRICE:list}}), so you move up when the business does, not before. See <a href="/pricing">pricing</a>.</p>
@@ -108,8 +109,8 @@ const cellFor = (header, i) => {
   if (/best for|built for/.test(h)) return `<strong>Our pick for small to mid-size, owner-run shops</strong> that want more booked jobs. Works alongside the job software on this list`;
   if (/like/.test(h)) return `We don't rate ourselves. What it does: review requests after every job, missed-call text-back, 24/7 AI answering and estimate follow-up, set up and run for you`;
   if (/strength|strong|well|stands out|built around|offers/.test(h)) return `Done for you: review requests after every job, missed-call text-back, 24/7 AI answering and estimate follow-up. You deal with an owner, not a sales team`;
-  if (/complain|watch|check/.test(h)) return `Not field service software, so keep a job app for scheduling and invoices. Not built for large, multi-location companies`;
-  if (/pric/.test(h)) return `Month to month, from {{PRICE:from}}. New businesses can start on the ${TRIAL}`;
+  if (/complain|watch|check/.test(h)) return `Not field service software, so keep a job app for scheduling and invoices. Not built for national brands with their own call center`;
+  if (/pric/.test(h)) return `Month to month, from {{PRICE:from}}. Start with the ${AUDIT}`;
   return "";
 };
 

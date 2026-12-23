@@ -103,7 +103,7 @@ export default function TermsOfServicePage() {
 
               <section>
                 <h2 className="font-display font-semibold text-xl text-charcoal mb-3">
-                  3. Accounts &amp; Free Trial
+                  3. Accounts
                 </h2>
                 <p className="mb-3">
                   You must provide accurate account information and are
@@ -112,12 +112,8 @@ export default function TermsOfServicePage() {
                   behalf of the business you register.
                 </p>
                 <p>
-                  We may offer a free trial. Unless stated otherwise, trials run
-                  for the stated period and require no credit card. At the end of
-                  a trial, the Service may pause until you start a paid
-                  subscription. Promotional offers (for example, introductory
-                  discount codes) apply only as described at the time of the
-                  offer.
+                  Promotional offers (for example, introductory discount codes)
+                  apply only as described at the time of the offer.
                 </p>
               </section>
 
