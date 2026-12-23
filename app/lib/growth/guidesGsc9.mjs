@@ -182,7 +182,7 @@ export const guidesGsc9 = [
 <p>Roofing is the trade where a bad agency costs the most and a good one pays back fastest. One signed replacement can cover months of fees, so roofing agencies charge more than most. But roofing also has long sales cycles, insurance delays and storm spikes that make it easy for an agency to look busy while bringing you tire-kickers. Here's how to tell them apart.</p>
 
 <h2>What should a roofing marketing company actually do?</h2>
-<p>First, it should ask how you sell. Roofing companies grow in very different ways, and a roofing marketing agency that pitches the same package to all of them isn't listening:</p>
+<p>(If you'd rather see the SEO work itself, page by page, read our <a href="/guides/roofing-seo">roofing SEO guide</a>.) First, it should ask how you sell. Roofing companies grow in very different ways, and a roofing marketing agency that pitches the same package to all of them isn't listening:</p>
 <table>
 <thead><tr><th>Type of roofer</th><th>Where jobs come from</th><th>What marketing should focus on</th></tr></thead>
 <tbody>
@@ -196,7 +196,7 @@ export const guidesGsc9 = [
 <p>Our own roofing plan (searches, pages, storm content) is on <a href="/marketing/roofing">roofing marketing</a>. This page is about choosing any agency.</p>
 
 <h2>Door-knocking vs inbound: where an agency fits</h2>
-<p>Many storm roofers built their business on canvassing, and it still works after a hail event. An agency doesn't replace a canvassing team; it makes what the team does stick. When a homeowner gets a knock, they look you up before they sign. If they find a thin Google profile with no reviews, the door-knock was wasted. A good roofing marketing company makes sure that search finds a verified profile, local project photos and reviews from their street.</p>
+<p>Many storm roofers built their business on canvassing, and it still works after a hail event. An agency doesn't replace a canvassing team; it makes what the team does stick. When a homeowner gets a knock, they look you up before they sign. If they find a thin Google profile with no reviews, the door-knock was wasted. A good roofing marketing company makes sure that search finds a verified profile, local project photos and reviews from their street. For what to capture at the door and how to follow up until the roof is signed, see <a href="/guides/roofing-canvassing-follow-up">roofing canvassing follow-up</a>.</p>
 <p>If your team sells at the door, the paperwork matters too. Under the ${FTC_COOLING()}, sales of $25 or more made at the buyer's home generally come with a three-business-day right to cancel, and the seller must give notice of it and cancellation forms (there's an exception for sales needed to meet an emergency). An agency writing your canvassing scripts or landing pages should know this, and your state may add its own rules.</p>
 <p>Inbound (Google, Local Services Ads, referrals) is slower to build but steadier. Calls come to you alone, rather than to several roofers at once, which is the problem with shared leads. See <a href="/guides/exclusive-vs-shared-leads">exclusive vs shared leads</a>.</p>
 
