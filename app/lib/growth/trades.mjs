@@ -203,17 +203,26 @@ export const trades = [
       ['Reviews after every roof', 'Requests go out after the final walkthrough, the same way to every homeowner, with the words left to them. Homeowners who just watched a tear-off often describe the cleanup and the crew on their own, and those reviews build more trust than "great job."'],
       ['Replacement and material pages', 'Pages for shingle, metal and flat roofs that explain lifespan, cost factors and warranty options in plain language.'],
       ['Storm-response readiness', 'A ready-to-publish storm damage page and profile post for your area, so you show up fast after a weather event.'],
+      ['Storm-week calls answered', 'After hail or wind, calls stack up faster than the office can pick up. Every missed caller gets a text in seconds and AI answering takes the details at night, so the inspection lands on your calendar instead of the next roofer\'s.'],
+      ['Follow-up that lasts as long as the decision', 'Replacement quotes, door-knock leads and insurance jobs can take weeks. The CRM follows up on the homeowner\'s timeline (inspection, adjuster, estimate) and stops the moment they reply.'],
     ],
     deepDive: `
 <h2>Insurance and storm content, done carefully</h2>
 <p>Homeowners search for help with insurance claims after storms. A page that explains how the process usually works in your state, what an inspection involves and what to watch for is genuinely useful and ranks well. We keep it accurate and avoid promises about claim outcomes, which some contractors get in trouble for.</p>
 <h2>Local proof beats big ad budgets</h2>
-<p>Roofing ads are expensive in most markets. The map pack shows up on nearly every local home-service search (98 of 100 keywords in a 2026 ${WEBFX} study), and a roofer with consistent recent reviews and local project photos can compete there without outspending anyone.</p>`,
+<p>Roofing ads are expensive in most markets. The map pack shows up on nearly every local home-service search (98 of 100 keywords in a 2026 ${WEBFX} study), and a roofer with consistent recent reviews and local project photos can compete there without outspending anyone.</p>
+<h2>Replacement work is won on your website</h2>
+<p>Repair calls mostly come from the map. Replacements start weeks earlier, with searches about cost, materials and storm damage, and they're won by the roofer whose site answers those questions: a page per service and roof type, an honest cost page and project pages from real jobs in your towns. Our <a href="/guides/roofing-seo">roofing SEO guide</a> lays out every page, what it should say and what it costs to have it done.</p>
+<h2>Door knocking and commercial work</h2>
+<p>If your reps knock doors, the money is in what happens after the knock: every lead in one system with a next step, and follow-up on the homeowner's timeline. See <a href="/guides/roofing-canvassing-follow-up">roofing canvassing follow-up</a>. If you want more commercial work, the buyer is a property manager with a vendor list and a budget cycle, not a homeowner: see <a href="/guides/commercial-roofing-marketing">commercial roofing marketing</a>.</p>`,
     ctaTitle: 'See where your roofing company ranks in each town you serve',
     faq: [
       ['How do you get reviews for jobs that happen once in a decade?', 'We ask at the right moment (right after the final walkthrough) and make it a one-tap text. We can also run a one-time request to past customers from the last few years.'],
       ['Do you build pages for every city near us?', 'Only where you work or want to work, and only with real substance like projects, photos and reviews from that town. Thin city pages can hurt.'],
-      ['Can you help with commercial roofing?', 'Yes. Commercial roofing gets its own pages and a review approach aimed at property managers and facility owners.'],
+      ['Can you help with commercial roofing?', 'Yes. Commercial work gets its own pages for each roof system you install, case pages from real buildings, Google reviews from property managers, and follow-up timed to each manager\'s budget cycle.'],
+      ['We door-knock after storms. Can you help with that?', 'We don\'t knock doors. We set up what happens after the knock: every lead goes into one CRM with a next step, follow-up texts go out on the homeowner\'s timeline, and every finished roof gets a review request your reps can show the neighbors.'],
+      ['What happens to our calls the week after a big storm?', 'Every missed call gets a text back in seconds asking for the address and offering an inspection, and AI answering can pick up after hours and take the details. Nobody who calls you ends up calling the next roofer because they hit voicemail.'],
+      ['How much does roofing marketing cost with you?', 'We offer {{PRICE:plans}}. Local SEO with new service and town pages is {{PRICE:seo}}.'],
       ['Is this a long contract?', 'No. Month to month.'],
     ],
     related: [svc.presidential, svc.reviews, svc.seo],
