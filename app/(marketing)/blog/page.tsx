@@ -9,8 +9,10 @@ import { getPublishedPosts, formatPostDate } from "@/app/lib/blog";
 import { AuditBand, GrowthHero, GuideCards, SectionHead } from "@/app/components/growth/Growth";
 import { guides } from "@/app/lib/growth";
 
-// Revalidate hourly so newly published posts appear without a redeploy.
-export const revalidate = 3600;
+// Built once per deploy. Hourly revalidation crashed on Cloudflare: OpenNext hands a stale ISR page to a
+// revalidation queue, none is configured, so /blog returned a 500 and Search Console reported a server error.
+// A newly published post appears on the next deploy.
+export const revalidate = false;
 
 export const metadata: Metadata = createPageMetadata({
   title: "Contractor Marketing Blog: Reviews & CRM",
