@@ -253,7 +253,7 @@ export const guides = [
 </table>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every package we work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered or texted back when you're on a job. Want to see how your reviews and profile compare with the handymen you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every plan we work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered or texted back when you're on a job. Want to see how your reviews and profile compare with the handymen you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
 `,
     faq: [
       ["Can handyman businesses use Google Local Services Ads?", "Yes. Google's Local Services getting-started page lists Handyman as a category. Availability varies by area, so check eligibility in the Local Services sign-up, and only switch on job types you're licensed to do in your state."],
@@ -371,7 +371,7 @@ export const guides = [
 <p>This is our rule of thumb, not survey data. Track every job's source from day one, so next year's budget starts from your own numbers instead of a guideline.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our prices are published: {{PRICE:plans}}, with no contract. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Compare on the ${A("/pricing", "pricing page")}, or get a ${A("/free-google-maps-audit", "free Google Maps audit")} to see where your budget would do the most.</p>
+<p>${WHO} Our prices are published: {{PRICE:plans}}. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Compare on the ${A("/pricing", "pricing page")}, or get a ${A("/free-google-maps-audit", "free Google Maps audit")} to see where your budget would do the most.</p>
 `,
     faq: [
       ["How much should a handyman spend on marketing?", "Home-service guidelines say 5 to 7% of revenue, more when growing. Because handyman jobs are small, new-customer marketing often runs closer to 10%. Build the real number from jobs needed, repeat share, booking rate and cost per lead."],

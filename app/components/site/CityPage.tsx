@@ -64,7 +64,7 @@ export default function CityPage({ city }: { city: ReviewCity }) {
                 <a href="tel:+13323331008" className="btn btn-ghost">Call (332) 333-1008</a>
               </div>
               <ul className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-ink-soft">
-                {["Done for you", "No contracts", "Texas clients in Richardson and Dallas"].map((t) => (
+                {["Done for you", "Month-to-month options", "Texas clients in Richardson and Dallas"].map((t) => (
                   <li key={t} className="inline-flex items-center gap-2">
                     <Check className="h-4 w-4 text-success" /> {t}
                   </li>

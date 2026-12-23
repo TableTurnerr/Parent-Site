@@ -156,7 +156,7 @@ export default function IndustryPage({ industry }: { industry: Industry }) {
                 <a href="tel:+13323331008" className="btn btn-ghost">Call (332) 333-1008</a>
               </div>
               <ul className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-ink-soft">
-                {["Free Google Maps audit", `From ${usd(PLANS[0].price)}/mo, no contract`, "Done for you"].map((item) => (
+                {["Free Google Maps audit", `From ${usd(PLANS[0].price)}/mo, month to month`, "Done for you"].map((item) => (
                   <li key={item} className="inline-flex items-center gap-2"><Check className="h-4 w-4 text-success" />{item}</li>
                 ))}
               </ul>

@@ -59,7 +59,7 @@ export default function ProofStats({ title = "Real results, real clients", class
               <span className="font-display text-3xl font-bold leading-tight tracking-tight text-ink">Month to month</span>
               <CalendarCheck aria-hidden className="mb-1 h-8 w-8 shrink-0 text-primary" />
             </span>
-            <span className="mt-3 flex-1 text-sm leading-snug text-ink-soft">No long-term contracts. Done for you, and you talk to an owner, not a rep.</span>
+            <span className="mt-3 flex-1 text-sm leading-snug text-ink-soft">Month-to-month plans. Done for you, and you talk to an owner, not a rep.</span>
           </div>
         </div>
       </div>

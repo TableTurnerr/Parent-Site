@@ -262,7 +262,7 @@ export const guides = [
 <p>Once Local Services Ads work, many owners add Google Search ads for termite and bed bug searches. The trade-offs are in ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every package we work on what these ads rank on: Google reviews after service, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up when your techs are on a job. Want to see how your reviews and profile compare with the companies you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every plan we work on what these ads rank on: Google reviews after service, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up when your techs are on a job. Want to see how your reviews and profile compare with the companies you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
 `,
     faq: [
       ["Can pest control companies use Google Local Services Ads?", "Yes. Pest control services is an eligible category. Google is moving Local Services Ads into Google Ads as pay-per-lead campaigns, and pest control is one of the trades named for the first phase, starting with select US advertisers in August 2026."],
@@ -380,7 +380,7 @@ export const guides = [
 <p>This comes from planning with home-service owners, not survey data. Whatever stage you're at, write down where every new plan customer came from, so next year's budget starts from your own numbers instead of a percentage.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our prices are published: {{PRICE:plans}}, with no contract. That covers the always-on side: Google profile, Google reviews, website, follow-up texts and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. ${CONNECT} Compare on the ${A("/pricing", "pricing page")}.</p>
+<p>${WHO} Our prices are published: {{PRICE:plans}}. That covers the always-on side: Google profile, Google reviews, website, follow-up texts and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. ${CONNECT} Compare on the ${A("/pricing", "pricing page")}.</p>
 `,
     faq: [
       ["How much should a pest control company spend on marketing?", "The 2025 NPMA and PCO Bookkeepers cost study put the industry average at 6.6% of revenue, as reported by Cube Creative. Build your own number from the plan customers you need, the share who go on a plan, your booking rate and cost per lead."],

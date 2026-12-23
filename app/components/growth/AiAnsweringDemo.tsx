@@ -3,7 +3,7 @@
 // the live demo line, and a minutes calculator. Sample calls are illustrations (not recordings) and say so.
 import { useState } from "react";
 import { PhoneCall, MessageSquareText, CalendarCheck } from "lucide-react";
-import { AI_MINUTE_RATE, ANSWERING, DEMO_PHONE_DISPLAY, DEMO_PHONE_E164, planById } from "@/app/lib/pricing";
+import { AI_MINUTE_RATE, ANSWERING, DEMO_PHONE_DISPLAY, DEMO_PHONE_E164, PLANS } from "@/app/lib/pricing";
 
 type Sample = { trade: string; time: string; lines: [who: "ai" | "caller", text: string][]; summary: string };
 
@@ -38,15 +38,14 @@ const SAMPLES: Sample[] = [
   ], summary: "Door stuck halfway, likely broken spring, car trapped. 77 Ridge Rd. Urgent, sent to on-call." },
 ];
 
-export default function AiAnsweringDemo() {
+/** calculator=false hides the minutes-and-cost table (the /pricing page shows every plan's minutes in its own table). */
+export default function AiAnsweringDemo({ calculator = true }: { calculator?: boolean }) {
   const [i, setI] = useState(0);
   const [minutes, setMinutes] = useState(300);
   const s = SAMPLES[i];
   const rows = [
     { name: "AI answering on its own", base: ANSWERING.price, inc: ANSWERING.minutes, note: "with the CRM and missed-call text-back" },
-    { name: `${planById("growth").name} package`, base: planById("growth").price, inc: planById("growth").aiMinutes, note: "with reviews, website, GBP, CRM" },
-    { name: `${planById("complete").name} package`, base: planById("complete").price, inc: planById("complete").aiMinutes, note: "plus local SEO and AI search" },
-    { name: `${planById("partner").name} package`, base: planById("partner").price, inc: planById("partner").aiMinutes, note: "with everything, ads and strategy" },
+    ...PLANS.map((p) => ({ name: `${p.name} plan`, base: p.price, inc: p.aiMinutes, note: `for ${p.revenueShort} a year` })),
   ].map((r) => ({ ...r, total: r.base + Math.max(0, minutes - r.inc) * AI_MINUTE_RATE }));
 
   return (
@@ -86,14 +85,14 @@ export default function AiAnsweringDemo() {
           <p className="mt-2 text-ink-soft">Pretend you&apos;re a customer with a no-heat call, ask what we charge, or try to trip it up. It answers 24/7.</p>
           <a href={`tel:${DEMO_PHONE_E164}`} className="btn btn-primary mt-5 text-lg"><PhoneCall className="h-5 w-5" aria-hidden /> Call {DEMO_PHONE_DISPLAY}</a>
         </div>
-        <div className="card p-6 sm:p-8">
+        {calculator && <div className="card p-6 sm:p-8">
           <label htmlFor="demo-minutes" className="flex flex-wrap items-baseline justify-between gap-2 font-bold text-ink">
             How many minutes a month?
             <span className="text-sm font-normal text-ink-soft">{minutes.toLocaleString()} min ≈ {Math.round(minutes / 3).toLocaleString()} calls</span>
           </label>
           <input id="demo-minutes" type="range" min={0} max={1500} step={25} value={minutes} onChange={(e) => setMinutes(+e.target.value)} className="mt-3 w-full accent-[var(--color-primary)]" />
           <table className="mt-5 w-full text-sm">
-            <thead><tr className="text-left text-xs uppercase tracking-wide text-muted"><th className="pb-2 font-semibold">Package</th><th className="pb-2 font-semibold">Included</th><th className="pb-2 text-right font-semibold">Per month</th></tr></thead>
+            <thead><tr className="text-left text-xs uppercase tracking-wide text-muted"><th className="pb-2 font-semibold">Plan</th><th className="pb-2 font-semibold">Included</th><th className="pb-2 text-right font-semibold">Per month</th></tr></thead>
             <tbody>
               {rows.map((r) => (
                 <tr key={r.name} className="border-t border-line">
@@ -104,8 +103,8 @@ export default function AiAnsweringDemo() {
               ))}
             </tbody>
           </table>
-          <p className="mt-3 text-xs text-muted">Extra minutes are ${AI_MINUTE_RATE.toFixed(2)} each on every package. Calls average 2 to 4 minutes.</p>
-        </div>
+          <p className="mt-3 text-xs text-muted">Extra minutes are ${AI_MINUTE_RATE.toFixed(2)} each on every plan. Calls average 2 to 4 minutes.</p>
+        </div>}
       </div>
     </div>
   );

@@ -264,7 +264,7 @@ export const guides = [
 <p>If the ads are working, many companies add Google Search ads for the searches Local Services Ads don't cover. The trade-offs are in ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our other packages work on what these ads rank on: Google review requests after every job (every package), a managed Google Business Profile (from Starter), and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} (from Growth) that picks up while you're in the bucket or on another call. Want to see how your reviews and profile compare with the tree companies you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our other plans work on what these ads rank on: Google review requests after every job (every plan), a managed Google Business Profile (in every plan), and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} (from Growth) that picks up while you're in the bucket or on another call. Want to see how your reviews and profile compare with the tree companies you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
 `,
     faq: [
       ["Can tree service companies run Google Local Services Ads?", "Yes. Tree services is on Google's list of Local Services Ads categories for the United States, with no state restriction shown as of December 2026. You pass Google's screening before ads run."],

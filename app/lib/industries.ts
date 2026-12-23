@@ -339,7 +339,7 @@ const table = (rows: Row[]) =>
 
 const costFaq = (trade: string) => ({
   q: `How much does ${trade} review management cost?`,
-  a: `It costs ${PRICE_TEXT.reviews}. There's no contract, and paying yearly gets you 2 months free. Bigger packages add a website, Google Business Profile management and AI answering; we offer ${PRICE_TEXT.plans}.`,
+  a: `It costs ${PRICE_TEXT.reviews}. It's month to month, and paying yearly gets you 2 months free. Bigger plans add social posts, estimate follow-ups, new town pages and ads; we offer ${PRICE_TEXT.plans}.`,
 });
 const gatingFaq = (trade: string) => ({
   q: `Can my ${trade} business only ask happy customers for reviews?`,
@@ -358,7 +358,7 @@ const priceSection = (trade: string, who: string) => ({
 <table><thead><tr><th>Tool</th><th>Best for</th><th>Price</th></tr></thead><tbody>${PRICE_TOOLS.map((n) => OTHER_OPTIONS.find((o) => o.name === n))
     .filter((o): o is (typeof OTHER_OPTIONS)[number] => Boolean(o))
     .map((o) => `<tr><td><a href="${o.url}" rel="noopener nofollow">${o.name}</a></td><td>${o.bestFor}</td><td>${o.pricing}</td></tr>`)
-    .join("")}<tr><td><strong>TableTurnerr</strong></td><td>${who}</td><td>${FROM}/mo (Reviews package), month to month, no contract</td></tr></tbody></table>
+    .join("")}<tr><td><strong>TableTurnerr</strong></td><td>${who}</td><td>${FROM}/mo (Get More Jobs plan, plus ${usd(PLANS[0].setup!)} setup), month to month</td></tr></tbody></table>
 <p>Price is only half of it. The other half is who runs the tool: with most software, someone on your team still sends the lists and writes the replies. We set it up, send the requests and reply to every review for you. For the full list, read <a href="/guides/best-review-management-software-for-contractors">the best review management software for contractors</a>, or <a href="/free-google-maps-audit">get a free audit</a> to see how your reviews stack up against the shops around you.</p>`,
 });
 const bestFaq = (q: string, trade: string, techLine: string) => ({
@@ -409,7 +409,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
 <li><strong>Complaint about the work:</strong> apologize for the trouble, say you want to make it right and give a direct number. Then call.</li>
 <li><strong>Never</strong> post private details such as their address, what you found in the home or what they paid.</li>
 </ul>
-<p>In our Reviews package, replies are drafted with AI in your voice, so no review sits unanswered. When AI should reply and when a person should: <a href="/features/ai-review-requests-and-replies">AI review replies for home services</a>.</p>`,
+<p>In every plan, replies are drafted with AI in your voice, so no review sits unanswered. When AI should reply and when a person should: <a href="/features/ai-review-requests-and-replies">AI review replies for home services</a>.</p>`,
       },
       priceSection("Plumbing", "Plumbing owners with nobody free to run reviews: we set it up and run it"),
       {
@@ -483,7 +483,7 @@ ${table([ROW.servicetitan, ROW.hcp, ROW.jobber, ROW.workiz, other("FieldEdge, Su
 <li><strong>"They tried to upsell me":</strong> explain that techs share what they find and the choice is always the homeowner's. Offer to talk it through.</li>
 <li><strong>Repeat breakdown:</strong> apologize, say you'll check it under warranty and give a direct number.</li>
 </ul>
-<p>Keep private details out of every reply. Our Reviews package drafts replies with AI in your voice, so nothing sits unanswered for weeks.</p>`,
+<p>Keep private details out of every reply. Every plan includes replies drafted with AI in your voice, so nothing sits unanswered for weeks.</p>`,
       },
       priceSection("HVAC", "HVAC owners with nobody free to run reviews: we set it up and run it"),
       {
@@ -546,7 +546,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
 <li><strong>Watch your count against closed jobs.</strong> If you closed 40 jobs this month and got 2 reviews, the ask isn't going out. If reviews vanish, see <a href="/guides/google-reviews-not-showing-up">why Google reviews don't show up</a>.</li>
 <li><strong>Flag fake or off-topic reviews</strong> through Google's own review tools. Don't argue with them in public.</li>
 </ul>
-<p>Most review software for electricians bundles monitoring with requests. The part software can't do is the reply and the phone call to an unhappy customer. In our Reviews package, every new Google review gets a reply drafted in your voice, so nothing sits unanswered. Looking for reviews of electrical <em>job</em> software (ServiceTitan, Housecall Pro, Jobber) instead? Read our <a href="/guides/electrical-contractor-software-reviews">electrical contractor software reviews</a>.</p>`,
+<p>Most review software for electricians bundles monitoring with requests. The part software can't do is the reply and the phone call to an unhappy customer. In every plan, every new Google review gets a reply drafted in your voice, so nothing sits unanswered. Looking for reviews of electrical <em>job</em> software (ServiceTitan, Housecall Pro, Jobber) instead? Read our <a href="/guides/electrical-contractor-software-reviews">electrical contractor software reviews</a>.</p>`,
       },
       {
         h: "How to reply to electrician reviews",
@@ -556,7 +556,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
 <li><strong>Price or permit complaints:</strong> explain briefly that permits and inspections protect the homeowner, then offer a call.</li>
 <li><strong>Safety concerns:</strong> take them offline right away with a direct number. Never discuss code issues or what's in someone's walls in public.</li>
 </ul>
-<p>Our Reviews package drafts replies with AI in your voice, so every review gets answered.</p>`,
+<p>Every plan includes replies drafted with AI in your voice, so every review gets answered.</p>`,
       },
       {
         h: "Do it yourself, use software, or have it done for you?",
@@ -570,7 +570,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, ROW.workiz, other("Service Fusio
 <tr><td>Setup with ServiceTitan, Jobber, Housecall Pro</td><td>None</td><td>You connect it</td><td>Set up for you</td></tr>
 <tr><td>Good fit</td><td>A handful of jobs a month</td><td>An office manager who owns it</td><td>Busy shops with nobody to own it</td></tr>
 </table>
-<p>Our Reviews package is the done-for-you column. It costs ${PRICE_TEXT.reviews}, month to month. See all packages on the <a href="/pricing">pricing page</a>.</p>`,
+<p>Our Get More Jobs plan is the done-for-you column. It costs ${PRICE_TEXT.reviews}, month to month. See all plans on the <a href="/pricing">pricing page</a>.</p>`,
       },
       {
         h: "A weekly review routine for an electrical shop",
@@ -643,7 +643,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.servicetitan, other("JobNimbus, AccuLynx, Roof
 <li><strong>Timeline complaints:</strong> be honest about weather and material delays without blaming the customer.</li>
 <li><strong>Insurance disputes:</strong> never discuss claim amounts or adjuster decisions in public. Offer a call.</li>
 </ul>
-<p>Our Reviews package drafts replies with AI in your voice, so every review gets a response.</p>`,
+<p>Every plan includes replies drafted with AI in your voice, so every review gets a response.</p>`,
       },
       {
         h: "What to look for in roofing review software",
@@ -701,7 +701,7 @@ ${table([ROW.workiz, ROW.jobber, ROW.hcp, ROW.servicetitan, other("Service Fusio
 <li><strong>"They pushed a new door":</strong> say techs share options and the choice was the customer's. Keep it short.</li>
 <li><strong>A review from someone you never served:</strong> reply calmly that you can't find a record of the job and invite them to call, then report it in Google if it breaks Google's rules.</li>
 </ul>
-<p>Our Reviews package drafts replies with AI in your voice, so no review goes unanswered.</p>`,
+<p>Every plan includes replies drafted with AI in your voice, so no review goes unanswered.</p>`,
       },
       {
         h: "What to look for in garage door review software",
@@ -738,7 +738,7 @@ ${table([ROW.workiz, ROW.jobber, ROW.hcp, ROW.servicetitan, other("Service Fusio
 <li><strong>Multi-day projects</strong> (deck repair, a bathroom refresh): ask after the final walkthrough or when the invoice is paid.</li>
 <li><strong>Regulars:</strong> ask once, then leave them alone. A customer you see every month shouldn't get a request every month.</li>
 </ul>
-<p>If you ask in person, a tap card makes it easy: the customer taps their phone and the Google review form opens. Our Reviews package includes NFC review cards; see our guide on <a href="/guides/google-review-qr-code-and-nfc-cards">QR codes and NFC review cards</a>.</p>
+<p>If you ask in person, a tap card makes it easy: the customer taps their phone and the Google review form opens. Every plan includes free NFC review cards; see our guide on <a href="/guides/google-review-qr-code-and-nfc-cards">QR codes and NFC review cards</a>.</p>
 <p>${GATING_LINE}</p>`,
       },
       {
@@ -759,7 +759,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.quickbooks, other("Workiz, Markate and others"
 <li><strong>Quality complaint:</strong> apologize and offer to come back. A fixed problem and a calm reply often impress the next customer more than another 5-star review.</li>
 <li><strong>Never</strong> share private details or what the customer paid.</li>
 </ul>
-<p>Our Reviews package drafts replies with AI in your voice, so you're not writing replies at 10 p.m.</p>`,
+<p>Every plan includes replies drafted with AI in your voice, so you're not writing replies at 10 p.m.</p>`,
       },
       {
         h: "What to look for in handyman review software",
@@ -778,7 +778,7 @@ ${table([ROW.jobber, ROW.hcp, ROW.quickbooks, other("Workiz, Markate and others"
       { q: "What is the best review software for a handyman business?", a: "The best option is simple: a text request after every job, one follow-up and help with replies, whether or not you use job software. TableTurnerr does this for you." },
       { q: "I don't use any job software. Can I still automate reviews?", a: "Yes. We import your customer list from a spreadsheet or export, ask past customers first, and agree with you how new jobs get added. If you use QuickBooks, we can connect it through Zapier or Make." },
       { q: "Should a handyman ask for a review after small jobs?", a: "Yes. Small jobs are most of the work and most of the reviews. Ask the same day, even for a 30-minute repair." },
-      { q: "How do I ask for a review in person?", a: "Hand the customer a tap card or show a QR code that opens your Google review form. Our Reviews package includes NFC review cards." },
+      { q: "How do I ask for a review in person?", a: "Hand the customer a tap card or show a QR code that opens your Google review form. Every plan includes free NFC review cards." },
       { q: "How often should I ask repeat customers?", a: "Once. After they've left a review, don't ask again on every visit." },
       costFaq("handyman"),
     ],
@@ -819,7 +819,7 @@ ${table([ROW.jobber, ROW.hcp, ["GorillaDesk", "Through Zapier or Make."], other(
 <li><strong>Missed or late visits:</strong> apologize and say how you'll fix the schedule.</li>
 <li><strong>Privacy:</strong> never confirm the pest, the address or anything about the home in public.</li>
 </ul>
-<p>Our Reviews package drafts replies with AI in your voice, so every review gets answered.</p>`,
+<p>Every plan includes replies drafted with AI in your voice, so every review gets answered.</p>`,
       },
       {
         h: "What to look for in pest control review software",
@@ -877,7 +877,7 @@ ${table([ROW.jobber, ROW.hcp, other("LMN, Aspire, Service Autopilot, Yardbook an
 <li><strong>Damage</strong> (a broken sprinkler head, a scuffed fence): apologize and say you'll make it right, with a direct number.</li>
 <li><strong>Never</strong> share the address, gate codes or what they pay.</li>
 </ul>
-<p>Our Reviews package drafts replies with AI in your voice, so replies don't wait until winter.</p>`,
+<p>Every plan includes replies drafted with AI in your voice, so replies don't wait until winter.</p>`,
       },
       {
         h: "What to look for in lawn care review software",

@@ -138,13 +138,13 @@ export const guides13 = [
 <h2>Who should just buy the cheap option</h2>
 <p>A builder at about $20 a month, or a $300 freelancer site, is the right call for some plumbers: a brand-new license, one truck, and work that comes from a contractor you sub for or from word of mouth. If you have no budget for monthly marketing, a clean one-page site with your number, license and reviews is far better than nothing.</p>
 <p>The catch: a website has one job, getting you more customers. For that it has to show up in Google and in AI answers, and that takes monthly work (new pages, reviews, fixes) that compounds over a year or two. AI tools lean heavily on business sites: in ${BRIGHTLOCAL()}, business websites made up 42% of the sources cited in local AI answers. A site nobody touches after launch slowly drops out of both.</p>
-<h2>What ours includes, by package</h2>
+<h2>What ours includes, by plan</h2>
 <ul>
-<li><strong>Starter:</strong> {{PRICE:website}}. That also covers review requests, AI review replies, missed-call text-back and NFC review cards.</li>
-<li><strong>Growth:</strong> {{PRICE:ai}}. This is the one that matters most for night calls: the AI answers 24/7, takes several calls at once, and forwards true emergencies to your on-call plumber by your rules. Every website form lead gets an instant text, estimates get reminders, and past customers get seasonal campaigns, all in one inbox. More on our <a href="/marketing/plumbing/ai-answering-service">AI answering for plumbers</a>.</li>
-<li><strong>Complete:</strong> {{PRICE:seo}}, so you get new drain, water heater and town pages every month, picked from what people in your area search.</li>
+<li><strong>Get More Jobs:</strong> {{PRICE:website}}. That also covers review requests, AI review replies, missed-call text-back and NFC review cards.</li>
+<li><strong>Growth:</strong> {{PRICE:crm}}. This is the one that matters most for night calls: the AI answers 24/7, takes several calls at once, and forwards true emergencies to your on-call plumber by your rules. Every website form lead gets an instant text, estimates get reminders, and past customers get seasonal campaigns, all in one inbox. More on our <a href="/marketing/plumbing/ai-answering-service">AI answering for plumbers</a>.</li>
+<li><strong>Growth Partner:</strong> {{PRICE:pricePartner}}, so you get new drain, water heater and town pages every month, picked from what people in your area search.</li>
 </ul>
-<p>See everything we do for <a href="/marketing/plumbing">plumbing companies</a>, how we build <a href="/marketing/plumbing/contractor-websites">plumbing websites</a>, or compare all packages on the <a href="/pricing">pricing page</a>. For the wider picture, read the <a href="/guides/contractor-website-cost">contractor website cost guide</a> and <a href="/guides/how-much-does-a-website-cost">how much a website costs in general</a>. Pricing the phones too? See <a href="/guides/plumbing-answering-service-cost">plumbing answering service cost</a>. Running heating and cooling as well? See <a href="/guides/hvac-website-cost">HVAC website cost</a>.</p>`,
+<p>See everything we do for <a href="/marketing/plumbing">plumbing companies</a>, how we build <a href="/marketing/plumbing/contractor-websites">plumbing websites</a>, or compare all plans on the <a href="/pricing">pricing page</a>. For the wider picture, read the <a href="/guides/contractor-website-cost">contractor website cost guide</a> and <a href="/guides/how-much-does-a-website-cost">how much a website costs in general</a>. Pricing the phones too? See <a href="/guides/plumbing-answering-service-cost">plumbing answering service cost</a>. Running heating and cooling as well? See <a href="/guides/hvac-website-cost">HVAC website cost</a>.</p>`,
     faq: [
       ["How much does a plumber website cost in 2026?", "About $12 to $49 a month with a builder, $150 to $750 for a basic marketplace freelancer site, about $2,200 to $7,250 for a full freelancer build, or about $5,800 to $17,400 from an agency. Hosting and tools add about $30 to $150 a month to one-time builds."],
       ["What does a plumbing website cost in the first year?", "About $240 to $680 if you run a builder yourself, about $2,560 to $9,050 for an experienced freelancer build plus hosting and upkeep, or about $1,387 on a done-for-you plan at NiceJob's $99 a month plus $199 setup."],
@@ -244,11 +244,11 @@ export const guides13 = [
 <li>Paying for custom design before you have the basic pages above. A plain site with a working plan signup and a current seasonal banner beats a beautiful one stuck on last summer.</li>
 </ul>
 <p>To be fair to the cheap routes: if you're a one-tech shop that lives on builder referrals and warranty work, a $20-a-month builder site with your number, license and reviews is enough for now. Spend more when you want new customers from search, because that takes steady monthly work on pages and reviews that pays off over the long run.</p>
-<h2>What ours includes, by package</h2>
+<h2>What ours includes, by plan</h2>
 <ul>
-<li><strong>Starter:</strong> {{PRICE:website}}. Review requests, AI review replies, missed-call text-back and NFC review cards come with it, and seasonal banner changes are part of the edits.</li>
+<li><strong>Get More Jobs:</strong> {{PRICE:website}}. Review requests, AI review replies, missed-call text-back and NFC review cards come with it, and seasonal banner changes are part of the edits.</li>
 <li><strong>Growth:</strong> {{PRICE:crm}}. Past customers get tune-up reminders before each season, quotes for new systems get follow-ups, and form leads get an instant text. During a heat wave the AI answers several calls at once, books repairs, and sends no-heat or no-cool emergencies to your on-call tech by your rules.</li>
-<li><strong>Complete:</strong> {{PRICE:seo}}, aimed at the system types and towns where you want more installs.</li>
+<li><strong>Growth Partner:</strong> {{PRICE:pricePartner}}, aimed at the system types and towns where you want more installs.</li>
 </ul>
 <p>See everything we do for <a href="/marketing/hvac">HVAC companies</a>, how we build <a href="/marketing/hvac/contractor-websites">HVAC websites</a> and how <a href="/marketing/hvac/ai-answering-service">AI answering works for HVAC</a>. All packages are on the <a href="/pricing">pricing page</a>. For the wider picture, read the <a href="/guides/contractor-website-cost">contractor website cost guide</a> and <a href="/guides/how-much-does-a-website-cost">how much a website costs</a>. Related: <a href="/guides/hvac-heat-wave-playbook">the HVAC heat wave playbook</a>, <a href="/guides/plumber-website-cost">plumber website cost</a> and <a href="/guides/electrician-website-cost">electrician website cost</a>.</p>`,
     faq: [
@@ -338,11 +338,11 @@ export const guides13 = [
 <li><strong>A price list for panel upgrades.</strong> Service size, permits and utility work vary too much. Give a range and a fast quote instead.</li>
 </ul>
 <p>When is the cheap route right? If you're licensed, working mostly as a sub for general contractors, and not looking for homeowner calls yet, a $20-a-month builder page with your license number and a phone button does the job. Once you want panel and EV work from search, the site needs steady monthly effort: new pages, reviews, fixes like the one above. That is what makes the phone ring over the long run.</p>
-<h2>What ours includes, by package</h2>
+<h2>What ours includes, by plan</h2>
 <ul>
-<li><strong>Starter:</strong> {{PRICE:website}}. Your license number goes on every page, and you also get review requests, AI review replies, missed-call text-back and NFC review cards.</li>
+<li><strong>Get More Jobs:</strong> {{PRICE:website}}. Your license number goes on every page, and you also get review requests, AI review replies, missed-call text-back and NFC review cards.</li>
 <li><strong>Growth:</strong> {{PRICE:crm}}. Panel and EV quotes get estimate reminders so they don't go cold, and every website form gets an instant text. The 24/7 AI answering follows your rules: for example, callers who report burning smells or sparks are told to leave the house and call 911, and real emergencies go to your on-call electrician.</li>
-<li><strong>Complete:</strong> {{PRICE:seo}}, such as a panel upgrade page for each town you want those jobs in.</li>
+<li><strong>Growth Partner:</strong> {{PRICE:pricePartner}}, such as a panel upgrade page for each town you want those jobs in.</li>
 </ul>
 <p>See everything we do for <a href="/marketing/electricians">electrical contractors</a>, our <a href="/marketing/electricians/contractor-websites">websites for electricians</a> and <a href="/marketing/electricians/ai-answering-service">AI answering for electricians</a>, or compare packages on the <a href="/pricing">pricing page</a>. More reading: the <a href="/guides/contractor-website-cost">contractor website cost guide</a>, <a href="/guides/how-much-does-a-website-cost">how much a website costs</a>, the <a href="/guides/electrician-storm-outage-playbook">electrician storm outage playbook</a> and the <a href="/guides/hvac-website-cost">HVAC website cost guide</a>.</p>`,
     faq: [
@@ -431,11 +431,11 @@ export const guides13 = [
 <li><strong>Fake urgency</strong> like "only 2 inspection slots left."</li>
 </ul>
 <p>A budget route makes sense for some roofers: a new company doing mostly repairs for a few builders, or an owner who gets plenty of work from referrals, can live with a $20-a-month builder site for a while. If you want replacement jobs from search, though, remember what a website is for: more customers. That takes SEO and showing up in AI answers, which means new pages and reviews every month, and it pays off over the long run.</p>
-<h2>What ours includes, by package</h2>
+<h2>What ours includes, by plan</h2>
 <ul>
-<li><strong>Starter:</strong> {{PRICE:website}}. Review requests (what Presidential Roofing used), AI review replies, missed-call text-back and NFC review cards are included.</li>
-<li><strong>Growth:</strong> {{PRICE:ai}}. When a storm hits, the AI picks up several calls at once and books inspections. Bids get estimate reminders, and every website form lead gets an instant text so you're the first roofer to reply.</li>
-<li><strong>Complete:</strong> {{PRICE:seo}}, such as metal roofing or storm-repair pages for the towns you want.</li>
+<li><strong>Get More Jobs:</strong> {{PRICE:website}}. Review requests (what Presidential Roofing used), AI review replies, missed-call text-back and NFC review cards are included.</li>
+<li><strong>Growth:</strong> {{PRICE:crm}}. When a storm hits, the AI picks up several calls at once and books inspections. Bids get estimate reminders, and every website form lead gets an instant text so you're the first roofer to reply.</li>
+<li><strong>Growth Partner:</strong> {{PRICE:pricePartner}}, such as metal roofing or storm-repair pages for the towns you want.</li>
 </ul>
 <p>See everything we do for <a href="/marketing/roofing">roofing companies</a>, how we build <a href="/marketing/roofing/contractor-websites">roofing websites</a> and <a href="/marketing/roofing/ai-answering-service">AI answering for roofers</a>, or check every package on the <a href="/pricing">pricing page</a>. Also useful: the <a href="/guides/contractor-website-cost">contractor website cost guide</a>, <a href="/guides/how-much-does-a-website-cost">how much a website costs</a>, <a href="/guides/roofing-answering-service-cost">roofing answering service cost</a> and the <a href="/results/presidential-roofing">Presidential Roofing results</a>.</p>`,
     faq: [
@@ -519,11 +519,11 @@ export const guides13 = [
 <li>Two separate websites for lawn care and landscaping. You split your reviews and rankings in half.</li>
 </ul>
 <p>The low-cost route is fine for some: a solo operator with a full route and a waiting list doesn't need more leads yet, and a $20-a-month builder page with a phone number and a few photos is plenty. If you want to add crews, though, the site has to bring in new customers, which takes SEO and showing up in AI answers. That's steady monthly work, and it pays off season after season.</p>
-<h2>What ours includes, by package</h2>
+<h2>What ours includes, by plan</h2>
 <ul>
-<li><strong>Starter:</strong> {{PRICE:website}}, with seasonal banner changes as part of edits. Review requests, AI review replies, missed-call text-back and NFC review cards come with it.</li>
+<li><strong>Get More Jobs:</strong> {{PRICE:website}}, with seasonal banner changes as part of edits. Review requests, AI review replies, missed-call text-back and NFC review cards come with it.</li>
 <li><strong>Growth:</strong> {{PRICE:crm}}. Spring sign-ups get an instant text, estimates get reminders, and past customers hear about aeration or leaf cleanup at the right time of year. The AI answering handles calls while your crews are on mowers.</li>
-<li><strong>Complete:</strong> {{PRICE:seo}}, such as a lawn care page for each neighborhood on your route.</li>
+<li><strong>Growth Partner:</strong> {{PRICE:pricePartner}}, such as a lawn care page for each neighborhood on your route.</li>
 </ul>
 <p>See our <a href="/marketing/landscaping/contractor-websites">landscaping websites</a> and <a href="/marketing/landscaping/ai-answering-service">AI answering for landscapers</a>, or compare packages on the <a href="/pricing">pricing page</a>. For more detail, read the <a href="/guides/contractor-website-cost">contractor website cost guide</a>, <a href="/guides/how-much-does-a-website-cost">how much a website costs</a>, and the <a href="/guides/roofing-website-cost">roofing website cost guide</a>.</p>`,
     faq: [

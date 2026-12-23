@@ -248,7 +248,7 @@ export const guides = [
 <p>For Search ads, Jobber's article suggests starting with "no more than $50 a day". At the window cleaning average of $66.69 a lead, $1,500 a month buys about 22 leads; booking half is about 11 jobs, or $66.69 ÷ 0.50 = about $133 per job. Compare that to your Maps listing with the same math. The trade-offs are in ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our packages focus on what pays whether or not you're eligible for Local Services Ads: Google reviews after every job, a managed Google Business Profile, and calls that get answered while you're washing. If you want ads run for you, Google Ads and Local Services Ads are {{PRICE:ads}}. To see how your reviews and profile compare with the pressure washers near you, get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
+<p>${WHO} Our plans focus on what pays whether or not you're eligible for Local Services Ads: Google reviews after every job, a managed Google Business Profile, and calls that get answered while you're washing. If you want ads run for you, Google Ads and Local Services Ads are {{PRICE:ads}}. To see how your reviews and profile compare with the pressure washers near you, get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
 `,
     faq: [
       ["Can pressure washing companies use Google Local Services Ads?", "Google's US category list, checked December 2, 2026, includes window cleaning and house cleaning but no pressure washing category. Use the Check eligibility link on Google's page for your area, and only sign up for a category you really serve."],
@@ -355,7 +355,7 @@ export const guides = [
 <p>Track every lead's source from day one (${A("/guides/how-to-track-lead-sources", "how to track lead sources")}), or none of this math works.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our prices are published: {{PRICE:plans}}. The packages cover the always-on side: Google profile, reviews, website, follow-up, spring reminder texts and answering. If you want ads run for you, Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}.</p>
+<p>${WHO} Our prices are published: {{PRICE:plans}}. The plans cover the always-on side: Google profile, reviews, website, follow-up, spring reminder texts and answering. If you want ads run for you, Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}.</p>
 `,
     faq: [
       ["How much should a pressure washing company spend on marketing?", "One marketing firm that works with power washers suggests 3 to 5% of gross revenue. Build the real number by working back from your goal: subtract repeat revenue, divide by your average job, then work out quotes, leads and cost per lead by channel."],

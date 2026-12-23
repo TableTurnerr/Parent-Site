@@ -4,7 +4,7 @@ import { AUDIT_PATH, combos, guides, plain, results, services, trades } from "@/
 import { SITE_CONFIG } from "@/app/lib/constants";
 import { PODCAST, VSL, podcastWatchUrl, vslWatchUrl } from "@/app/lib/growth/video";
 import { tools } from "@/app/lib/growth/tools";
-import { AI_MINUTE_TEXT, ANSWERING, PLANS_LIST, TOP_PLAN } from "@/app/lib/pricing";
+import { AI_MINUTE_TEXT, ANSWERING, FIRST_PLAN, PLANS_LIST, TERMS_LINE, usd } from "@/app/lib/pricing";
 
 export const dynamic = "force-static";
 
@@ -15,7 +15,7 @@ export function GET() {
   const body = [
     "# TableTurnerr",
     "",
-    "> TableTurnerr is a small, owner-run online marketing agency for US home-service businesses (HVAC, plumbing, roofing, electrical, handyman and more), with its own software behind the work. Done for you, month to month: websites and local SEO, Google Business Profile management, Google review generation, CRM and automations, seasonal campaigns, missed-call text-back and AI-search visibility. Every engagement starts with a free Google Maps audit. We have served 50+ businesses since we started.",
+    "> TableTurnerr is a small, owner-run online marketing agency for US home-service businesses (HVAC, plumbing, roofing, electrical, handyman and more), with its own software behind the work. Done for you: websites and local SEO, Google Business Profile management, Google review generation, CRM and automations, seasonal campaigns, missed-call text-back and AI-search visibility. Every engagement starts with a free Google Maps audit. We have served 50+ businesses since we started.",
     "",
     `Contact: ${SITE_CONFIG.email} · ${SITE_CONFIG.phone}`,
     "",
@@ -27,7 +27,7 @@ export function GET() {
     line("/services", "Done-for-you services", "Everything we run for home-service businesses, month to month."),
     line("/services/everything-we-set-up", "Everything we set up", "The full list of what we set up for home-service companies, with an example and the limits of each, and what we don't replace."),
     line("/seo", "SEO & AEO", "Local SEO plus answer engine optimization: get found on Google and recommended by ChatGPT, Gemini, Perplexity and Google AI answers."),
-    line("/pricing", "Pricing", `Five packages, each with everything in the one before: ${PLANS_LIST} a month. Growth adds 24/7 AI answering (150 min); ${TOP_PLAN.name} is an all-inclusive in-house marketing department. AI answering on its own: $${ANSWERING.price}/mo with ${ANSWERING.minutes} min and the CRM. Extra AI minutes ${AI_MINUTE_TEXT}. Custom pricing on a call. No contracts, 2 months free yearly.`),
+    line("/pricing", "Pricing", `Four plans, matched to yearly revenue, each with everything in the smaller plans: ${PLANS_LIST} a month (Get More Jobs adds a ${usd(FIRST_PLAN.setup!)} one-time setup). 24/7 AI answering is in every plan, 150 to 750 minutes. AI answering on its own: $${ANSWERING.price}/mo with ${ANSWERING.minutes} min and the CRM. Extra AI minutes ${AI_MINUTE_TEXT}. ${TERMS_LINE} 2 months free yearly.`),
     `- [Price list in Markdown](${base}/pricing.md): every plan and single-service price as a table, with worked AI-minute examples.`,
     line("/services/ai-answering-service", "AI answering service", "24/7 AI receptionist for home-service businesses. Live demo line: (270) 207-9006."),
     line("/about", "About", "Who we are, how we work and our rules (no fake reviews, no review gating)."),

@@ -88,7 +88,7 @@ export default async function Page({ params }: Params) {
           ["Who it's for", `US ${t.plural} who want more calls from Google.`],
           ["What we do", <ul key="t" className="list-disc pl-5">{c.tactics.map(([h]) => <li key={h}>{h}</li>)}</ul>],
           ["Works with", `${FSM}, or no software at all.`],
-          ["Terms", "Done for you, month to month. You talk to an owner."],
+          ["Terms", "Done for you. Month to month on Get More Jobs and Growth; the larger plans start with 90 days. You talk to an owner."],
           t.slug === "roofing" ? ["Proof", <Link key="r" href="/results/presidential-roofing" className="font-semibold text-primary">Presidential Roofing went from 27 to 43 Google reviews in 20 days</Link>] : null,
           ["First step", <span key="a">A <Link href={AUDIT_PATH} className="font-semibold text-primary">free Google Maps audit</Link> of your business and the top competitors near you.</span>],
         ]}

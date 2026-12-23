@@ -74,10 +74,10 @@ const VERDICT = {
 const START = {
   fsm: `Keep the job software that fits you. We add review requests after every job, missed-call text-back, 24/7 AI answering and estimate follow-up on top, connected to it. That's {{PRICE:pkgGrowth}}.`,
   crm: `We set up and run the CRM: every lead answered, quotes chased, reviews asked for, past customers reminded, connected to your job software. It's in {{PRICE:pkgGrowth}}, with 24/7 AI answering included.`,
-  reviews: `Review requests after every job, AI replies to every review and missed-call text-back, in the Reviews package at {{PRICE:from}}. {{PRICE:pkgGrowth}} adds 24/7 AI answering and estimate follow-up.`,
+  reviews: `Review requests after every job, AI replies to every review and missed-call text-back, in the Get More Jobs plan at {{PRICE:from}}. {{PRICE:pkgGrowth}} adds 24/7 AI answering and estimate follow-up.`,
   answering: `AI answering on its own is {{PRICE:aiShort}}. {{PRICE:pkgGrowth}} puts it together with reviews, your website and estimate follow-up.`,
   leads: `Review requests, missed-call text-back, AI answering and follow-up, so more of the calls you already get turn into jobs. Most shops your size start with {{PRICE:pkgGrowth}}.`,
-  web: `A website built for Google and AI search, with hosting and edits included, plus Google Business Profile and social posting: {{PRICE:pkgStarter}}.`,
+  web: `A website built for Google and AI search, with hosting and edits included, plus Google Business Profile management: {{PRICE:pkgJobs}}.`,
   marketing: `Reviews, website, Google profile, AI answering and follow-up, done for you and month to month. Most shops your size start with {{PRICE:pkgGrowth}}.`,
 };
 
@@ -93,11 +93,11 @@ const fitBlock = (kind) => `
 <thead><tr><th>Your business</th><th>Our honest take</th><th>Where to start</th></tr></thead>
 <tbody>
 <tr><td>Small to mid-size and owner-run: a few trucks or crews, and more calls than you can always pick up</td><td><strong>Our best fit.</strong> It's who we built TableTurnerr for: owners who want more booked jobs without another app to learn or a marketer to hire.</td><td>${START[kind]}</td></tr>
-<tr><td>Just starting out, or a one-person shop</td><td>A fit, on a small plan. You don't need a big system yet, and we won't sell you one.</td><td>Start with the ${TRIAL}, then the Reviews package at {{PRICE:from}}: review requests after every job, AI replies to reviews and missed-call text-back. Add more only as the work grows.</td></tr>
+<tr><td>Just starting out, or a one-person shop</td><td>A fit, on a small plan. You don't need a big system yet, and we won't sell you one.</td><td>Start with the ${TRIAL}, then the Get More Jobs plan at {{PRICE:from}}: review requests after every job, AI replies to reviews and missed-call text-back. Add more only as the work grows.</td></tr>
 <tr><td>Large or multi-location, with an in-house marketing team, a call center or a room of dispatchers</td><td>Probably not us. A company that size usually needs more people on its account than a small, owner-run team like ours.</td><td>${BIG[kind] ?? BIG.crm}</td></tr>
 </tbody>
 </table>
-<p>Every package runs month to month and includes everything in the one before it ({{PRICE:list}}), so you move up when the business does, not before. See <a href="/pricing">pricing</a>.</p>
+<p>Every plan includes everything in the smaller plans ({{PRICE:list}}), so you move up when the business does, not before. See <a href="/pricing">pricing</a>.</p>
 `;
 
 // Our row for "Software | Best for | ... | Pricing model" style comparison tables, cell by header.

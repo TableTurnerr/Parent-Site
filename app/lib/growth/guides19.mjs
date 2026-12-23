@@ -84,7 +84,7 @@ export const guides19 = [
 <tr><td>Footbridge Media</td><td>$249/mo (${FOOTBRIDGE()})</td><td>Month to month, 90-day money-back guarantee</td><td>Website, Google profile management, automated review requests, citations, blog and service pages, AEO and GEO</td><td>Not described on the page</td><td>Owners who want a low monthly price and a new site</td></tr>
 <tr><td>Freelancer</td><td>Varies by person</td><td>Whatever you sign</td><td>Whatever you agree in writing</td><td>Ask before you hire</td><td>Owners who know exactly what they want done</td></tr>
 <tr><td>Hook Agency</td><td>Local SEO + AEO $3,750/mo (${HOOK_PRICE()})</td><td>SEO contracts start at 12 months, then month to month (${HOOK_SEO()})</td><td>Organic search, map pack, Google profile visibility, monthly video call</td><td>"25+ ChatGPT prompts, tracked and reported on monthly"</td><td>Larger contractors ready to commit a year</td></tr>
-<tr><td>TableTurnerr</td><td>{{PRICE:planComplete}}</td><td>Month to month, no contract</td><td>Website, Google profile management, review requests, 4 service-and-town pages a month, AI search work</td><td>The same questions re-asked each month on ChatGPT, Claude, Gemini, Grok, Meta AI and Perplexity, reported with calls and rankings</td><td>Owners who want reviews, profile and AEO on one bill without a contract</td></tr>
+<tr><td>TableTurnerr</td><td>{{PRICE:planPartner}}</td><td>90-day start, then month to month</td><td>Website, Google profile management, review requests, 4 service-and-town pages a month, AI search work</td><td>The same questions re-asked each month on ChatGPT, Claude, Gemini, Grok, Meta AI and Perplexity, reported with calls and rankings</td><td>Owners who want reviews, profile and AEO on one bill without a contract</td></tr>
 <tr><td>Thryv</td><td>Plans at $99 and $399/mo; the $399 Signature plan lists an "SEO &amp; AEO custom website" (${THRYV_PRICE()}). Its done-for-you AEO is custom priced (${THRYV_AEO()}).</td><td>Renews automatically; cancel at least 30 days before the next period (${THRYV_TERMS()})</td><td>Listings on 60+ sites, Google profile help, reputation tools, website</td><td>Not specified on its AEO page</td><td>Owners who also want Thryv's software</td></tr>
 <tr><td>WebFX</td><td>AI SEO from $3,000/mo (${WEBFX_AI()})</td><td>6-month commitment</td><td>AI visibility work across 10 AI answer engines, SEO plans from $2,900/mo (${WEBFX_PRICE()})</td><td>About 50 tracked prompts on its entry tier, in its own OmniSEO tool</td><td>Bigger budgets that want detailed AI tracking</td></tr>
 </tbody>
@@ -103,7 +103,7 @@ export const guides19 = [
 <li><strong>Lowest published monthly price with a site included:</strong> Footbridge Media at $249 a month, month to month, with a 90-day money-back guarantee on its page.</li>
 <li><strong>A large, multi-crew company with a year to invest:</strong> Hook Agency or WebFX, which publish deeper SEO plans and named prompt-tracking numbers.</li>
 <li><strong>You already want an all-in-one software platform:</strong> Thryv, if you're comfortable with its renewal terms.</li>
-<li><strong>Reviews, Google profile, website and AEO in one place, no contract:</strong> that's where we fit. If you only want an AEO audit or a single service, we're not the right pick, since we sell fixed packages.</li>
+<li><strong>Reviews, Google profile, website and AEO in one place, no contract:</strong> that's where we fit. If you only want an AEO audit or a single service, we're not the right pick, since we sell fixed plans.</li>
 </ul>
 <h2>Questions to ask any AEO provider</h2>
 <ol>
@@ -160,7 +160,7 @@ export const guides19 = [
 <tr><td>Hibu</td><td>Not published</td><td>An initial term, then monthly. Hibu's own reply on BBB: "All Hibu contracts are moved to month-to-month billing after the initial term period."</td><td>Moves to monthly billing</td><td>Owners who want a local rep and bundled ads</td></tr>
 <tr><td>Hook Agency</td><td>Local SEO + AEO $3,750/mo; Google Ads + LSA from $2,000/mo (${HOOK_PRICE()})</td><td>SEO starts at 12 months (${HOOK_SEO()})</td><td>Month to month after 12 months</td><td>Bigger contractors ready to commit a year</td></tr>
 <tr><td>Scorpion</td><td>Not published</td><td>${SCORPION_FAQ()} says typically 12 months for its technology and SEO; Google Ads, LSA and Meta typically month to month</td><td>Not stated in the FAQ; check the agreement</td><td>Multi-location companies that want one large vendor and its own platform</td></tr>
-<tr><td>TableTurnerr</td><td>{{PRICE:plans}}</td><td>No contract</td><td>Monthly, or 2 months free if paid yearly</td><td>Owners who want reviews, profile, AI answering and marketing in fixed packages</td></tr>
+<tr><td>TableTurnerr</td><td>{{PRICE:plans}}</td><td>Month to month on the two smaller plans; 90-day start on the two larger</td><td>Monthly, or 2 months free if paid yearly</td><td>Owners who want reviews, profile, AI answering and marketing in fixed packages</td></tr>
 <tr><td>Thryv</td><td>$99 and $399/mo plans; custom above that (${THRYV_PRICE()})</td><td>Set by your subscription period</td><td>Annual periods renew annually, shorter ones monthly; cancel 30+ days before the next period (${THRYV_TERMS()})</td><td>Owners who want software and marketing from one company</td></tr>
 <tr><td>WebFX</td><td>SEO from $2,900/mo (${WEBFX_PRICE()}); AI SEO from $3,000/mo (${WEBFX_AI()})</td><td>6 months</td><td>Not stated on the pricing page</td><td>Larger companies that want detailed reporting</td></tr>
 </tbody>
@@ -275,7 +275,7 @@ export const guides19 = [
       ["Does Scorpion require a contract?", "Scorpion's FAQ says it typically requires a 12-month contract for its marketing technology and SEO, while Google Ads, LSA and Meta ads are typically month to month. Check your own agreement for the exact terms."],
       ["How much does Thryv cost?", "Thryv's pricing page listed plans at $99 and $399 a month in November 2026, with custom pricing above that. Its terms say plans renew automatically unless you cancel at least 30 days before the next period."],
       ["Does Hibu auto-renew?", "Hibu's own reply on its BBB profile says all Hibu contracts move to month-to-month billing after the initial term period. Hibu doesn't publish prices on its site."],
-      ["Which marketing companies are month to month?", "Of the companies we checked in November 2026, Footbridge Media and Blue Corona say they don't lock you into a fixed term, and TableTurnerr has no contract. Hook Agency starts SEO at 12 months and WebFX lists a 6-month commitment."],
+      ["Which marketing companies are month to month?", "Of the companies we checked in November 2026, Footbridge Media and Blue Corona say they don't lock you into a fixed term, and TableTurnerr's two smaller plans have no contract (the two larger start with 90 days). Hook Agency starts SEO at 12 months and WebFX lists a 6-month commitment."],
       ["Are BBB complaint counts a fair way to compare agencies?", "Only partly. Larger companies have more customers and so more complaints. The themes, such as billing after cancelling, matter more than the raw number."],
     ],
   },
@@ -350,7 +350,7 @@ export const guides19 = [
 <li>There's a named person you can reach and a monthly report you can understand.</li>
 <li>No "#1 on Google" or "#1 in ChatGPT" guarantees.</li>
 </ul>
-<p>Hold us to the same list. We're month to month with no contract, and our prices are on <a href="/pricing">the pricing page</a> ({{PRICE:plans}}). Here's our answer up front: if you cancel, you can buy your website from us for a one-time fee (ask us for the amount). Our CRM, backend and automations stay with us. Comparing companies? See <a href="/guides/home-service-marketing-companies-compared">home service marketing companies compared</a> and <a href="/alternatives">alternatives</a>. A messy Google profile handover is common: Cooling Comfort's profile was stuck for months and <a href="/results/cooling-comfort">got verified 3 days after one free call</a>. For a free look at where you stand, get a <a href="/free-google-maps-audit">free Google Maps audit</a>, or call ${PHONE}.</p>`,
+<p>Hold us to the same list. Our two smaller plans are month to month with no contract, the two larger start with 90 days, and our prices are on <a href="/pricing">the pricing page</a> ({{PRICE:plans}}). Here's our answer up front: if you cancel, you can buy your website from us for a one-time fee (ask us for the amount). Our CRM, backend and automations stay with us. Comparing companies? See <a href="/guides/home-service-marketing-companies-compared">home service marketing companies compared</a> and <a href="/alternatives">alternatives</a>. A messy Google profile handover is common: Cooling Comfort's profile was stuck for months and <a href="/results/cooling-comfort">got verified 3 days after one free call</a>. For a free look at where you stand, get a <a href="/free-google-maps-audit">free Google Maps audit</a>, or call ${PHONE}.</p>`,
     faq: [
       ["Can a marketing agency keep my website when I cancel?", "It depends on your contract. Some agencies hand over the site, others keep the platform it runs on and give you only files and content. Read the ownership clause and get the handover terms in writing before you give notice."],
       ["How do I get my Google Business Profile back from an agency?", "Ask them to add your Google account as an owner, then transfer primary ownership after Google's 7-day wait. If they don't respond, request access through Google, which gives the current owner 3 days to reply."],
@@ -448,7 +448,7 @@ export const guides19 = [
 </tbody>
 </table>
 <h2>What we charge to do it for you</h2>
-<p>We sell {{PRICE:plans}}. The Reviews package handles review requests, AI replies and missed-call text-back for {{PRICE:from}}. Higher packages add your website and Google profile, then AI answering, CRM and follow-ups, then local SEO pages and AI search work, then Google Ads and LSA management. One real example: Presidential Roofing <a href="/results/presidential-roofing">went from 27 to 43 Google reviews in 20 days</a>.</p>
+<p>We sell {{PRICE:plans}}. The Get More Jobs plan handles review requests, AI replies and missed-call text-back for {{PRICE:from}}. Higher packages add your website and Google profile, then AI answering, CRM and follow-ups, then local SEO pages and AI search work, then Google Ads and LSA management. One real example: Presidential Roofing <a href="/results/presidential-roofing">went from 27 to 43 Google reviews in 20 days</a>.</p>
 <p>If you'd rather keep doing it yourself, that's a good choice for plenty of owners. Start with a <a href="/free-google-maps-audit">free Google Maps audit</a> to see what to fix first. If you're weighing companies instead, see <a href="/guides/home-service-marketing-companies-compared">home service marketing companies compared</a>, <a href="/guides/how-much-should-contractors-spend-on-marketing">how much to spend on marketing</a> and <a href="/guides/best-aeo-services-for-contractors">best AEO services for contractors</a>.</p>`,
     faq: [
       ["Can I do my own marketing as a contractor?", "Yes. A complete Google Business Profile, a review request after every job, replies to every review, weekly photos and a working website cover most of the basics, in about 2 to 3 hours a week after setup."],
@@ -456,7 +456,7 @@ export const guides19 = [
       ["Is it worth paying a marketing company for a small contracting business?", "It's worth it when you aren't doing the basics consistently, when you miss calls on jobs, or when you run Google Ads without experience. If you serve one small town and keep up the weekly list, you may not need one."],
       ["Can I set up Local Services Ads myself?", "Yes. Check that your trade is eligible, then sign up through Google. You'll need your license or business registration, and you pay per lead rather than per click."],
       ["Can I offer a discount for Google reviews?", "No. Google's policy prohibits offering free or discounted items in exchange for reviews. Ask every customer the same way instead."],
-      ["What does TableTurnerr charge to do this for me?", "We sell {{PRICE:plans}}, from the Reviews package up to {{PRICE:top}}, with no contract. Every price is on our pricing page."],
+      ["What does TableTurnerr charge to do this for me?", "We sell {{PRICE:plans}}, from Get More Jobs up to {{PRICE:top}}. Every price is on our pricing page."],
     ],
   },
 ];

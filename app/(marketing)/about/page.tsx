@@ -91,7 +91,7 @@ export default function AboutPage() {
           ["Clients", `${growthSite.businessesServed} businesses served since we started.`],
           ["Where", `Clients in ${clientStatesText}. We work with businesses anywhere in the US.`],
           ["Reviews", <a key="tp" href={growthSite.trustpilotUrl} className="font-semibold text-primary" target="_blank" rel="noopener noreferrer">TableTurnerr on Trustpilot</a>],
-          ["How we work", "Done for you, month to month, by the rules: no fake reviews, no review gating."],
+          ["How we work", "Done for you, by the rules: no fake reviews, no review gating."],
           r ? ["Results", <Link key="r" href={r.path} className="font-semibold text-primary">{r.client}: {r.reviewsBefore} to {r.reviewsAfter} Google reviews in {r.days} days</Link>] : null,
           ["Contact", <span key="c"><a href={`tel:${growthSite.phoneE164}`} className="font-semibold text-primary">{growthSite.phoneDisplay}</a> · <EmailLink className="font-semibold text-primary" /> · <a href={growthSite.bookingUrl} className="font-semibold text-primary">book a 15-minute call</a></span>],
         ]}
