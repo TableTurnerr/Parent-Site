@@ -4,6 +4,7 @@
 // Vendor prices come only from the vendor's own pages or are attributed to the third party that reported them.
 // TableTurnerr prices are never typed here: {{PRICE:<key>}} tokens are filled from app/lib/pricing.ts.
 // Re-check dated figures when updating, especially Google's Local Services Ads migration into Google Ads.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-11-27";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -519,3 +520,6 @@ export const guides9 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guides9);

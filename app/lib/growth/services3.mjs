@@ -9,9 +9,9 @@ export const services3 = [
     slug: 'ai-answering-service', short: 'AI answering service',
     path: '/services/ai-answering-service',
     title: 'AI Answering Service for Contractors | TableTurnerr',
-    description: `A 24/7 AI answering service for home-service businesses: answers in your name, takes job details, books or texts you, and forwards emergencies.`,
+    description: `A 24/7 AI answering service for contractors and home-service businesses: answers in your name, takes job details, books or texts you, forwards emergencies.`,
     eyebrow: 'AI answering, 24/7',
-    h1: 'An AI answering service that picks up every call, in your name',
+    h1: 'An AI answering service for contractors that picks up every call, in your name',
     lede: `When you're on a job, driving or asleep, the assistant answers. It asks what's wrong and where, answers the simple questions, and books the visit or texts you the details. True emergencies go straight to whoever's on call. Call our demo line at {{DEMO}} and ask it anything.`,
     includedIntro: `Set up and tuned by us. You answer a few questions about your business and approve what it says.`,
     included: [
@@ -61,6 +61,19 @@ export const services3 = [
 </table>
 <p>For reference, in November 2026 Jobber listed its AI Receptionist add-on at $99 a month, and Ruby listed live receptionists from $250 for 50 minutes. Many shops run <a href="/services/missed-call-text-back">missed-call text-back</a> during the day and AI at night. More on choosing in <a href="/guides/missed-call-text-back-vs-ai-receptionist">text-back vs AI receptionist vs answering service</a>.</p>
 
+<h2>Why contractors need a different answering service</h2>
+<p>A general answering service is built for offices: take a message, pass it on. A contractor's calls are different. They come in waves (the first heat wave, the morning after a storm), a lot of them are urgent, and the caller hires whoever picks up first. So an answering service for contractors has to do three things a message service doesn't: pick up several calls at once, sort emergencies from routine jobs by your rules, and take the details that shape the job (address, what's broken, how old the system or roof is) so you can call back ready to book.</p>
+<p>Comparing options, not just ours? Our guide to <a href="/guides/answering-service-for-contractors">answering services for contractors</a> sets live, AI and text-back side by side with published prices. For your trade's own calls and a test script, see the AI answering guide for
+<a href="/guides/best-ai-answering-service-for-hvac">HVAC companies</a>,
+<a href="/guides/best-ai-answering-service-for-plumbers">plumbers</a>,
+<a href="/guides/best-ai-answering-service-for-electricians">electricians</a>,
+<a href="/guides/best-ai-answering-service-for-roofers">roofers</a>,
+<a href="/guides/best-ai-answering-service-for-garage-door-companies">garage door companies</a>,
+<a href="/guides/best-ai-answering-service-for-tree-service">tree service companies</a>,
+<a href="/guides/best-ai-answering-service-for-handyman">handyman businesses</a>,
+<a href="/guides/best-ai-answering-service-for-remodelers">remodelers</a> or
+<a href="/guides/best-ai-answering-service-for-landscapers">landscapers</a>.</p>
+
 <h2>What it sounds like in your trade</h2>
 <h3>HVAC: no cooling at 9 p.m. in July</h3>
 <p>It asks whether the system is running at all, whether anyone at home is at risk from the heat, and the address. If you run an on-call tech at night, a call that matches your emergency rules is forwarded. If not, it books the first morning slot and texts you the summary.</p>
@@ -71,6 +84,7 @@ export const services3 = [
 <h3>Pest control: wasps by the back door</h3>
 <p>It asks what they're seeing, where, and whether anyone has an allergy. A nest by the entrance of a home with an allergic child can go on your same-day list or to your on-call tech. Anyone having a reaction is told to call 911. "Do you do quarterly service?" gets answered and booked.</p>`,
     faq: [
+      ['What is the best answering service for contractors?', `The one that picks up every call, even several at once after a storm, sorts emergencies from routine jobs by your rules, and texts you the details. For most small contractors that's AI answering, set up for their trade, with a person on call for true emergencies. Live answering suits fewer, high-value calls. Call our demo line at {{DEMO}} and test ours against any other.`],
       ['How much does an AI answering service cost?', `Ours costs {{PRICE:ai}}, set up and tuned for you. Self-serve options cost less but you write the script yourself: in November 2026, Rosie listed $49 a month for 250 minutes and Jobber listed its AI Receptionist add-on at $99 a month.`],
       ['Can an AI answering service book appointments?', `Yes. It books the visit types you choose, such as estimates and tune-ups, into the calendar we set up for you. Calls you'd rather schedule yourself get texted to you as a summary.`],
       ['Will customers know it\'s AI?', `Yes. It says it's an assistant at the start, which we recommend and some states have rules about. Most callers just want the problem handled. Anyone who wants a person gets a callback.`],

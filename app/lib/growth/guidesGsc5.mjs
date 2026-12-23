@@ -29,6 +29,9 @@
 //    plumber online visibility 5, which website companies can separate emergency plumbing calls from scheduled
 //    installation estimates 4, plumber websites 3, websites for plumbers 2. Intent: what a plumbing website that
 //    gets calls has, as a checklist. No real competitor sites are named or linked.
+//    2026-12-05 upgrade (avg position 19.2 from Search Console): page 1 (Jobber, ServiceTitan, Wix, Housecall Pro, Angi)
+//    lists example sites without stating criteria, so added a weighted 100-point scorecard, a small-shop page plan,
+//    new title/lede and 3 FAQs. Only outside link added: PageSpeed Insights.
 //
 // Sources read 2026-11-30: getjobber.com pricing, automations, reviews and Local Services Ads pages; Jobber help
 // center on review requests and request-form embeds; Make's Jobber page; Zapier's Jobber + Google Sheets page;
@@ -69,6 +72,7 @@ const J_EMBED = (t = "Jobber's help article on request forms") => A("https://hel
 const J_ZAP_SHEETS = (t = "Zapier's Jobber + Google Sheets page") => A("https://zapier.com/apps/jobber/integrations/google-sheets", t);
 const J_MAKE = (t = "Make's Jobber page") => A("https://www.make.com/en/integrations/jobber", t);
 const VITALS = (t = "Google's Core Web Vitals") => A("https://web.dev/articles/vitals", t);
+const PSI = (t = "PageSpeed Insights") => A("https://pagespeed.web.dev/", t);
 
 export const guidesGsc5 = [
   // 1 ─────────────────────────────────────────────────────────────────────────────────────────────
@@ -588,11 +592,11 @@ export const guidesGsc5 = [
   {
     slug: "best-plumbing-websites",
     path: "/guides/best-plumbing-websites",
-    title: "Best Plumbing Websites: 6 Things That Make the Phone Ring",
-    description: "What the best plumbing websites have: click-to-call, separate emergency and estimate paths, service and town pages, speed, reviews and booking. A checklist.",
-    h1: "The best plumbing websites: 6 things they all have in common",
-    lede: "The best plumbing websites get the phone to ring. They put a tap-to-call number at the top of every page, split emergencies from scheduled work, have a page for each service and main town, load fast on a phone, show real Google reviews and make booking easy. Looks matter far less than those six things.",
-    eyebrow: "Plumbing websites", readMinutes: 8, article: { date: DATE },
+    title: "Best Plumbing Websites: A 100-Point Scorecard for More Calls",
+    description: "What the best plumbing websites have, as a 100-point scorecard: tap-to-call, emergency vs estimate paths, service and town pages, speed, reviews and booking.",
+    h1: "The best plumbing websites: what they have in common, and a 100-point scorecard to grade yours",
+    lede: "The best plumbing websites get the phone to ring. They put a tap-to-call number at the top of every page, split emergencies from scheduled work, have a page for each service and main town, load fast on a phone, show real Google reviews and make booking easy. Looks matter far less than those six things. Below is a 100-point scorecard to grade your own site in 15 minutes, plus the layout that works for a one- or two-truck shop.",
+    eyebrow: "Plumbing websites", readMinutes: 11, article: { date: DATE, updated: "2026-12-05" },
     ctaTitle: "Want a plumbing website built to get calls?",
     content: `
 <div class="callout"><p><strong>Short version:</strong> a plumber's website exists to turn a searching homeowner into a call or a booked estimate. The best ones have a sticky tap-to-call button, a clear "Emergency? Call now" path separate from "Book an estimate", one page per service and main town, fast load times on a phone, real reviews near every button, honest pricing guidance, and someone (or something) answering every call.</p></div>
@@ -616,6 +620,37 @@ export const guidesGsc5 = [
 <tr><td>Calls answered</td><td>Every call answered or texted back within seconds</td><td>A great site is wasted if calls hit voicemail</td></tr>
 </tbody>
 </table>
+
+<h2>The plumbing website scorecard: grade yours out of 100</h2>
+<p>Most "best plumbing websites" lists show pretty franchise sites and never say how they picked them. Here are the criteria we'd use, with points weighted by how much each one affects calls. Grade your own site on your phone, on a cell connection, in about 15 minutes.</p>
+<table>
+<thead><tr><th>Criterion</th><th>Points</th><th>How to check it</th></tr></thead>
+<tbody>
+<tr><td>Tap-to-call number visible without scrolling, on every page</td><td>15</td><td>Open three pages on your phone. Tap the number. Does it dial?</td></tr>
+<tr><td>Separate emergency and estimate paths</td><td>15</td><td>Is there a "call now" option and a "book an estimate" option at the top?</td></tr>
+<tr><td>One page per main service</td><td>10</td><td>Drain cleaning, water heaters, leaks, sewer lines: does each have its own page?</td></tr>
+<tr><td>Pages for the main towns you serve, with real jobs</td><td>10</td><td>Do town pages show local photos or reviews, or just swap the town name?</td></tr>
+<tr><td>Speed on a phone</td><td>10</td><td>Run the home page through ${PSI()}. Full points if the mobile Core Web Vitals pass.</td></tr>
+<tr><td>Google rating and recent reviews near the buttons</td><td>10</td><td>Is your rating shown, and is the newest review from the last month?</td></tr>
+<tr><td>License, insurance and real team photos</td><td>10</td><td>License number on the page? Photos of your own trucks and people, not stock?</td></tr>
+<tr><td>Pricing guidance</td><td>5</td><td>Service-call fee, starting prices or what affects the cost</td></tr>
+<tr><td>Hours and service area stated plainly</td><td>5</td><td>Could a caller tell in five seconds whether you'll come to them today?</td></tr>
+<tr><td>Every call and form answered</td><td>10</td><td>Call your own number after hours and fill in your own form. What happens, and how fast?</td></tr>
+</tbody>
+</table>
+<p><strong>80 or more:</strong> your site isn't the problem; look at reviews and your Google profile. <strong>50 to 79:</strong> fix the top three missing rows first, they're usually quick. <strong>Under 50:</strong> the site is likely costing you calls, and a rebuild may be cheaper than patching it.</p>
+
+<h2>A small-shop plumbing website: the pages a one- or two-truck plumber needs</h2>
+<p>The big franchise sites have hundreds of pages. A small shop doesn't need that. A site like this covers most of what gets calls:</p>
+<ol>
+<li><strong>Home page:</strong> what you do, where, your hours, your Google rating, and the two buttons.</li>
+<li><strong>An emergency page:</strong> burst pipes, sewer backups, no water, led by the phone number.</li>
+<li><strong>Four to six service pages</strong> for the jobs you want most, such as drain cleaning, water heaters, leak repair and repiping.</li>
+<li><strong>Two to five town pages</strong> for the towns you most want work in, each with a real job or two.</li>
+<li><strong>A reviews page</strong> linking to your Google profile.</li>
+<li><strong>About and contact:</strong> your face, your license, your trucks, your number.</li>
+</ol>
+<p>That's roughly 10 to 15 pages. Add one service or town page a month from there, starting with what customers ask for most. A small shop can beat a franchise in its own town because its pages show real local jobs and its owner answers the phone.</p>
 
 <h2>What should the top of a plumbing home page say?</h2>
 <p>The part of the page people see before scrolling decides whether they stay. On the best plumber websites it answers four questions in a few seconds:</p>
@@ -681,6 +716,9 @@ export const guidesGsc5 = [
       ["How do I get more calls for my plumbing and drain business?", "Show up on Google, look trusted with fresh reviews, make calling and booking easy, answer or text back every call, and remind past customers about drain maintenance and water heater checks."],
       ["How fast should a plumbing website load?", "Google's Core Web Vitals say the main content should load within 2.5 seconds and the page should respond to a tap within 200 milliseconds. Test on your phone on a cell connection."],
       ["Should a plumbing website show prices?", "Showing a service-call fee, starting prices or what affects the cost builds trust and filters out poor fits. You don't need to list exact prices for every job."],
+      ["How many pages should a plumbing website have?", "A one- or two-truck shop does well with about 10 to 15: a home page, an emergency page, four to six service pages, a few town pages with real jobs, reviews, about and contact. Add one service or town page a month from there."],
+      ["Do plumbers need a website if they have a Google Business Profile?", "Usually yes. The profile wins the map results, but the website explains each service, shows the towns you cover and real jobs, and gives Google and AI answers more to read. It also stays yours if your profile has a problem."],
+      ["How do I know if my plumbing website is any good?", "Grade it with the 100-point scorecard above: tap-to-call on every page, separate emergency and estimate paths, service and town pages, mobile speed, recent reviews, proof you're licensed, pricing guidance, clear hours and every call answered."],
     ],
   },
 ];

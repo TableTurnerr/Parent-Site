@@ -34,6 +34,7 @@
 // FieldTask features only as listed on fieldtask.io/features (read 2026-12-01); never a FieldTask price, never claims
 // about what it lacks ("ask us").
 // TableTurnerr facts from OWNER-FACTS.md only; prices only via {{PRICE:<key>}} tokens.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-12-01";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -580,3 +581,6 @@ export const guidesSw9 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesSw9);

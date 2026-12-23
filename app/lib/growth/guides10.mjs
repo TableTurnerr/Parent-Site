@@ -4,6 +4,7 @@
 // ENERGY STAR, Invoca, Service Direct, CallRail, HBR coverage) unless the text says otherwise. Re-check dated figures
 // when updating. TableTurnerr prices are never typed here: {{PRICE:<key>}} and {{DEMO}} tokens are filled from
 // app/lib/pricing.ts.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-11-27";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 const JOBBER = (t = "Jobber's pricing page") => A("https://www.getjobber.com/pricing/", t);
@@ -514,3 +515,6 @@ export const guides10 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guides10);

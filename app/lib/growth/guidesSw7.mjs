@@ -31,6 +31,7 @@
 // (/pricing-plans/) would not load for automated reading, so Workiz plan details are worded as "ask for a written quote".
 // FieldTask features only as listed on https://fieldtask.io/features (read 2026-12-01); no FieldTask price, no claims
 // about what it lacks.
+import { addTableTurnerr } from "./ttFit.mjs";
 const DATE = "2026-12-01";
 const A = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
 
@@ -529,3 +530,6 @@ export const guidesSw7 = [
     ],
   },
 ];
+
+// TableTurnerr row and fit-by-size table on the comparison pages (see ttFit.mjs).
+addTableTurnerr(guidesSw7);

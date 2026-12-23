@@ -216,13 +216,14 @@ export function generateArticleSchema(article: {
     ...(article.image && { image: article.image }),
     ...(article.datePublished && { datePublished: article.datePublished }),
     ...(article.dateModified && { dateModified: article.dateModified }),
-    author: {
-      "@type": "Organization",
-      name: article.authorName ?? SITE_CONFIG.name,
-      url: `${SITE_CONFIG.url}/about`,
-    },
+    // A named byline is a person, not an organization. With no byline the team wrote it, so point
+    // at the sitewide Organization entity by @id instead of minting an unlinked duplicate.
+    author: article.authorName
+      ? { "@type": "Person", name: article.authorName, worksFor: { "@id": ORG_ID } }
+      : { "@type": "Organization", "@id": ORG_ID, name: SITE_CONFIG.name, url: `${SITE_CONFIG.url}/about` },
     publisher: {
       "@type": "Organization",
+      "@id": ORG_ID,
       name: SITE_CONFIG.name,
       url: SITE_CONFIG.url,
       logo: {

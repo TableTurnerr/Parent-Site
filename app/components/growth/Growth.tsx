@@ -129,10 +129,26 @@ export function SectionHead({ eyebrow, title, intro }: { eyebrow?: string; title
   );
 }
 
-export function GuideCards({ list }: { list: Guide[] }) {
+/**
+ * `compact` drops the topic row and SVG icons. The /guides hub lists hundreds of guides under
+ * per-topic headings, where the icon and topic label repeat on every card; the SVGs alone were
+ * ~0.9MB of HTML + RSC payload on that one page.
+ */
+export function GuideCards({ list, compact = false }: { list: Guide[]; compact?: boolean }) {
   return (
     <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
       {list.map((g) => {
+        if (compact) {
+          return (
+            <Link key={g.slug} href={g.path} className="card card-hover group flex h-full flex-col p-6">
+              <InlineHtml as="p" html={g.h1} className="text-lg font-bold text-ink" />
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-soft">{g.description}</p>
+              <span className="mt-5 flex justify-between gap-3 text-sm font-semibold text-primary">
+                Read the guide →<span className="text-xs font-medium text-muted">{g.readMinutes} min</span>
+              </span>
+            </Link>
+          );
+        }
         const Icon = topicIcon(g.topics[0]);
         return (
           <Link key={g.slug} href={g.path} className="card card-hover group relative flex h-full flex-col overflow-hidden p-6">
