@@ -11,11 +11,12 @@
 // in-house marketing department for businesses doing $500K+ a year. It keeps the internal id "partner" so existing
 // {{PRICE:pkgPartner}} / {{PRICE:planPartner}} tokens keep working.
 
-// Extra AI answering minutes: $0.50 (owner, 2026-12-05; was $0.40 from 2026-12-03).
-export const AI_MINUTE_RATE = 0.5;
-/** "$0.50": the extra-minute price as shown on the site. Every price string below uses it, so the rate lives in one place. */
+// Extra AI answering minutes: $0.40 (owner, 2026-12-03). A move to $0.50 is waiting for the owner to confirm it
+// (2026-12-23); change only this number when they do.
+export const AI_MINUTE_RATE = 0.4;
+/** "$0.40": the extra-minute price as shown on the site. Every price string below uses it, so the rate lives in one place. */
 export const AI_MINUTE_TEXT = `$${AI_MINUTE_RATE.toFixed(2)}`;
-/** AI answering on its own (owner, 2026-12-03; minute rate 2026-12-05): $197/mo with 100 minutes and the CRM included, then $0.50 a minute.
+/** AI answering on its own (owner, 2026-12-03): $197/mo with 100 minutes and the CRM included, then $0.40 a minute.
  *  The one individual price we quote. Packages from Growth up still include AI answering with their own minutes. */
 export const ANSWERING = { price: 197, minutes: 100 };
 /** Monthly cost of AI answering on its own at a given number of minutes. */
