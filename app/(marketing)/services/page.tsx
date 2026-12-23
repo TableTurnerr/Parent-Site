@@ -14,7 +14,7 @@ import {
 } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
 import { AUDIT_PATH, FSM, clientStatesText, getGuide, services, type Guide, type Pair } from "@/app/lib/growth";
-import { PLANS_LIST } from "@/app/lib/pricing";
+import { PLANS_LIST, TERMS_LINE } from "@/app/lib/pricing";
 
 const base = "https://www.tableturnerr.com";
 const description =
@@ -38,7 +38,7 @@ const faq: Pair[] = [
   ["Do I have to learn any software?", "No. We run everything on our own software."],
   ["Does it work with my job software?", `Yes. Review requests connect to ${FSM}, or we can work from a customer list if you don't use one.`],
   ["Do you require a contract?", "No. Month to month."],
-  ["How much does it cost?", `Five packages, each with everything in the one before it: ${PLANS_LIST} a month, no contracts. Need something different? Call us for custom pricing. Some add-ons, such as payments or hiring pages, depend on your setup, so we confirm what's included in writing before you start.`],
+  ["How much does it cost?", `Four plans, matched to your yearly revenue, each with everything in the smaller plans: ${PLANS_LIST} a month. ${TERMS_LINE} Some add-ons, such as payments or hiring pages, depend on your setup, so we confirm what's included in writing before you start.`],
 ];
 
 // One icon per service card (lucide). Unknown slugs fall back to a generic check-list icon.
@@ -103,7 +103,7 @@ export default function Page() {
           ["What's included", <span key="s">{services.map((s, i) => <span key={s.slug}>{i > 0 && ", "}<Link href={s.path} className="font-semibold text-primary">{s.short}</Link></span>)}.</span>],
           ["Works with", `${FSM}, or no software at all.`],
           ["Where", `Anywhere in the US. Current clients in ${clientStatesText}.`],
-          ["Terms", "Done for you, month to month. No long contracts."],
+          ["Terms", "Done for you. Month to month on Get More Jobs and Growth; the larger plans start with 90 days."],
           ["First step", <span key="a">A <Link href={AUDIT_PATH} className="font-semibold text-primary">free Google Maps audit</Link> of your business against the top competitors near you.</span>],
         ]}
       />
@@ -164,7 +164,7 @@ export default function Page() {
       <NextSteps
         items={[
           ["/marketing", "Marketing plans by trade", "How homeowners search for your trade, and what we'd do first."],
-          ["/pricing", "Pricing", `Five packages: ${PLANS_LIST} a month, no contracts. Custom pricing on a call.`],
+          ["/pricing", "Pricing", `Four plans, matched to your size: ${PLANS_LIST} a month.`],
           ["/about", "How we work", "A small, owner-run team with clear rules: no fake reviews, no review gating."],
         ]}
       />

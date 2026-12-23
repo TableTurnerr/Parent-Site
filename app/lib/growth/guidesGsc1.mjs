@@ -852,7 +852,7 @@ export const guidesGsc1 = [
 <p>${POLICY()} bans review gating, incentives and self-reviews. In a category Google watches closely, breaking these rules is riskier than ever.</p>
 
 <h2>What we do for garage door companies</h2>
-<p>TableTurnerr is a small, owner-run marketing company for home-service businesses. When you call, you talk to an owner. ${OURS} We also manage Google Business Profiles in our Starter package and up. ${CONNECT}</p>
+<p>TableTurnerr is a small, owner-run marketing company for home-service businesses. When you call, you talk to an owner. ${OURS} We also manage Google Business Profiles in every plan. ${CONNECT}</p>
 <p>See ${A("/marketing/garage-door-repair/review-generation", "review generation for garage door companies")} and ${A("/marketing/garage-door-repair/google-business-profile", "Google Business Profile management for garage door companies")}, or get a ${A("/free-google-maps-audit", "free Google Maps audit")} to see who you're up against on the map.</p>
 `,
     faq: [

@@ -1,180 +1,270 @@
-// Single source of truth for pricing, shared by the homepage pricing section, the /pricing page, the pricing
-// calculator, service pages, /pricing.md and llms-full.txt. Plain data (no server imports) so client components can use it.
+// Single source of truth for pricing, shared by the /pricing page, the homepage pricing section, service pages,
+// /pricing.md and llms-full.txt. Plain data (no server imports) so client components can use it.
 //
-// Five packages, each includes everything in the one before it. Since 2026-11-30 (owner) the price builder on /pricing
-// and the homepage (app/components/growth/PricingExplorer.tsx) prices partial picks in steps between packages, never
-// above the package that covers them; anyone who needs something else calls or books a call for a custom price.
-// Content files use {{PRICE:<key>}} tokens (see PRICE_TEXT below) and pages use the helpers below (usd, priceOf,
-// PLANS_LIST, PRICE_RANGE), so a price change here updates every page. Never type a package price anywhere else.
-//
-// Top tier (owner, 2026-12-01): the old $1,797 "Partner" package was replaced by "Elite", a $3,000/mo all-inclusive
-// in-house marketing department for businesses doing $500K+ a year. It keeps the internal id "partner" so existing
-// {{PRICE:pkgPartner}} / {{PRICE:planPartner}} tokens keep working.
+// Four plans, picked by yearly revenue (owner, 2026-12-24, "layout A"): Get More Jobs $497 (+ $500 one-time setup),
+// Growth $1,500, Growth Partner $3,000 and Market Leader $5,000. Each includes everything in the smaller plans.
+// Get More Jobs and Growth are month to month; Growth Partner and Market Leader start with 90 days, then go month to
+// month. Yearly = 10 months' price (2 months free); the setup fee doesn't change.
+// Content files use {{PRICE:<key>}} tokens (see PRICE_TEXT below) and pages use the helpers below, so a price change
+// here updates every page. Never type a plan price anywhere else.
 
-// Extra AI answering minutes: $0.40 (owner, 2026-12-03). A move to $0.50 is waiting for the owner to confirm it
-// (2026-12-23); change only this number when they do.
-export const AI_MINUTE_RATE = 0.4;
-/** "$0.40": the extra-minute price as shown on the site. Every price string below uses it, so the rate lives in one place. */
+/** Extra AI answering minutes, on every plan (owner, 2026-12-24; was $0.50). */
+export const AI_MINUTE_RATE = 0.8;
+/** "$0.80": the extra-minute price as shown on the site. */
 export const AI_MINUTE_TEXT = `$${AI_MINUTE_RATE.toFixed(2)}`;
-/** AI answering on its own (owner, 2026-12-03): $197/mo with 100 minutes and the CRM included, then $0.40 a minute.
- *  The one individual price we quote. Packages from Growth up still include AI answering with their own minutes. */
+/** AI answering on its own: $197/mo with 100 minutes and the CRM included, then the minute rate above. */
 export const ANSWERING = { price: 197, minutes: 100 };
 /** Monthly cost of AI answering on its own at a given number of minutes. */
 export const answeringAt = (m: number) => Math.round(ANSWERING.price + Math.max(0, m - ANSWERING.minutes) * AI_MINUTE_RATE);
 export const DEMO_PHONE_E164 = "+12702079006";
 export const DEMO_PHONE_DISPLAY = "(270) 207-9006";
-export const PRICES_CHECKED = "2026-11-25";
+export const PRICES_CHECKED = "2026-12-24";
+
+/**
+ * Ads management on the two larger plans. true = included (Google + Local Services Ads on Growth Partner, plus Meta
+ * Ads on Market Leader). false = "Ads management available, quoted on a call" everywhere. Flip this one line.
+ */
+export const ADS_INCLUDED = true;
+const ADS_QUOTED = "Ads management available, quoted on a call";
+
+export type PlanId = "jobs" | "growth" | "partner" | "leader";
 
 export interface Plan {
-  id: "reviews" | "starter" | "growth" | "complete" | "partner";
+  id: PlanId;
   name: string;
+  /** Monthly price in USD. */
   price: number;
-  /** AI answering minutes included each month (0 = AI answering not in this package). */
+  /** One-time setup fee, if any. */
+  setup?: number;
+  /** First commitment in days, then month to month. None = month to month from day one. */
+  startDays?: number;
+  /** AI answering minutes included each month. */
   aiMinutes: number;
-  /** Shown as the recommended package. */
-  popular?: boolean;
-  forWho: string;
-  /** What this package adds on top of the one before it. */
-  adds: string[];
-  /** Top tier only: headline, who it's for, and the three growth levers it's built around. */
-  title?: string;
-  bestFor?: string;
-  levers?: { t: string; d: string }[];
-  /** Includes everything in every other package. */
-  allInclusive?: boolean;
+  /** Revenue button: the yearly revenue, and who that usually is. */
+  revenue: string;
+  crew: string;
+  /** Short revenue line for the comparison table header. */
+  revenueShort: string;
+  terms: string;
+  promise: string;
+  detail: string;
+  /** "What you get". */
+  get: string[];
+  /** The line under the list. */
+  plus: string;
 }
 
+const ai = (m: number) => `24/7 AI answering service, ${m} minutes a month, then ${AI_MINUTE_TEXT} a minute`;
+
+/** Smallest first. The /pricing page shows them largest first. */
 export const PLANS: Plan[] = [
   {
-    id: "reviews",
-    name: "Reviews",
-    price: 97,
-    aiMinutes: 0,
-    forWho: "More 5-star Google reviews, and no missed call left hanging.",
-    adds: [
-      "Review requests after every job, by text and email",
-      "AI replies to every review",
+    id: "jobs",
+    name: "Get More Jobs",
+    price: 497,
+    setup: 500,
+    aiMinutes: 150,
+    revenue: "Under $500K",
+    crew: "Just you or a small crew",
+    revenueShort: "Under $500K",
+    terms: "Plus $500 one-time setup. Month to month.",
+    promise: "Get found on Google and stop missing calls.",
+    detail: "We build your site, set you up for Google and AI search, keep your Google profile active and answer the phone when you can’t.",
+    get: [
+      "SEO and AI search engine optimization setup",
+      "Google profile optimization, with content posted every week",
+      "Website design, built to bring in calls",
+      "Google review requests after every job, and a reply to every review",
+      ai(150),
       "Missed-call text-back",
-      "Custom NFC review cards, free",
-      "Monthly report in plain English",
+      "Monthly report",
     ],
-  },
-  {
-    id: "starter",
-    name: "Starter",
-    price: 297,
-    aiMinutes: 0,
-    forWho: "Look trusted everywhere people check you out.",
-    adds: [
-      "A website built for Google and AI search, with hosting and edits included",
-      "Google Business Profile management with weekly posts",
-      "Social media posting on Facebook and Instagram",
-    ],
+    plus: "Plus everything on every plan, including free custom review cards",
   },
   {
     id: "growth",
     name: "Growth",
-    price: 497,
-    aiMinutes: 150,
-    popular: true,
-    forWho: "Every call answered and every estimate followed up.",
-    adds: [
-      "AI answering, 24/7, with 150 minutes a month included",
-      "CRM connected to your field-service software",
-      "Estimate reminders and AI follow-ups",
-      "Seasonal campaigns to past customers: tune-ups, referrals, repeat jobs",
-      "One inbox for calls, texts, chat and social messages",
+    price: 1500,
+    aiMinutes: 250,
+    revenue: "$500K to $1M",
+    crew: "A few crews on the road",
+    revenueShort: "$500K to $1M",
+    terms: "Month to month.",
+    promise: "Turn a busy month into a steady year.",
+    detail: "We add social posts and chase every open estimate, connected to the job software you already use.",
+    get: [
+      "SEO and AI search engine optimization on every service page",
+      "Google profile optimization, with content posted every week",
+      "Social media content posted regularly",
+      "Full website design, with a page for each service",
+      ai(250),
+      "Estimate follow-ups, connected to your job software",
+      "Win-back campaign to past customers in your first 30 days",
+      "Monthly report, reviewed on a call",
     ],
-  },
-  {
-    id: "complete",
-    name: "Complete",
-    price: 797,
-    aiMinutes: 150,
-    forWho: "Show up for every service, in every town, and in AI answers.",
-    adds: [
-      "4 new service-and-town pages every month",
-      "Optimization for AI search: ChatGPT, Gemini and Google AI",
-    ],
+    plus: "Plus everything in Get More Jobs",
   },
   {
     id: "partner",
-    name: "Elite",
+    name: "Growth Partner",
     price: 3000,
+    startDays: 90,
     aiMinutes: 400,
-    title: "Your In-House Marketing Department",
-    forWho: "We become your marketing team and strategist: ads, SEO and AI search, all aimed at more customers, more repeat jobs and bigger tickets.",
-    bestFor: "Best fit for businesses doing $500K+ a year",
-    allInclusive: true,
-    adds: [
-      "Everything we offer, all included: website, CRM, AI answering and every feature from the other packages, set up as you need it",
-      "Full-service paid ads: Google Ads, Local Services Ads and Meta (Facebook and Instagram) Ads, ad spend billed separately",
-      "Aggressive SEO and AEO, so you show up in more towns, more searches and in ChatGPT and Google AI answers",
-      "Weekly audits of your ads, rankings, calls, reviews and follow-ups",
-      "3 strategy calls a month with the founders",
-      "Custom marketing strategy, growth roadmap and seasonal campaigns",
-      "400 AI answering minutes a month",
+    revenue: "$1M to $5M",
+    crew: "No marketing team in-house",
+    revenueShort: "$1M to $5M",
+    terms: "90-day start, then month to month.",
+    promise: "We are your marketing department.",
+    detail: "We plan it, run it and report the jobs it booked. You approve the plan and run the business.",
+    get: [
+      "SEO and AI search engine optimization, town by town",
+      "New town pages written and added every month",
+      "Google profile optimization, with competitor tracking",
+      ADS_INCLUDED ? "Google and Local Services Ads management" : ADS_QUOTED,
+      ai(400),
+      "Seasonal campaigns to bring back past customers",
+      "Booked jobs reported by source",
+      "Strategy call every 2 weeks and a 90-day growth plan",
     ],
-    levers: [
-      { t: "More new customers", d: "Ads, SEO, AI search and your Google profile working together to bring in new calls." },
-      { t: "More repeat customers", d: "Follow-ups, reminders, memberships and seasonal campaigns that bring past customers back." },
-      { t: "Bigger tickets", d: "Upsells, bundles, offers and good/better/best quotes that raise what each job is worth." },
+    plus: "Plus everything in Growth",
+  },
+  {
+    id: "leader",
+    name: "Market Leader",
+    price: 5000,
+    startDays: 90,
+    aiMinutes: 750,
+    revenue: "$5M+",
+    crew: "Or more than one location",
+    revenueShort: "$5M+ or multi-location",
+    terms: "90-day start, then month to month.",
+    promise: "We become your marketing team, or plug into the one you have.",
+    detail: "We join your weekly meeting, get every location found on Google and in AI answers, work from one shared plan and take on what your team can’t get to.",
+    get: [
+      "SEO and AI search engine optimization for every location: blog posts, new pages and updates to existing pages based on what’s working",
+      "Google profile optimization for every location",
+      ADS_INCLUDED ? "Google, Local Services and Meta Ads management" : ADS_QUOTED,
+      ai(750),
+      "Results dashboard, broken down by location",
+      "Weekly strategy call and a shared Slack channel",
+      "Planning session every quarter",
     ],
+    plus: "Plus everything in Growth Partner",
   },
 ];
 
-export const planById = (id: Plan["id"]) => PLANS.find((p) => p.id === id)!;
+/** "Yours on every plan". */
+export const EVERY_PLAN = [
+  { t: "Custom review cards", d: "Tap-to-review cards with your logo, designed and shipped free." },
+  { t: "A monthly report", d: "What we did, what it brought in and what we do next, in plain English." },
+  { t: "Every review answered", d: "We reply to new Google reviews within one business day." },
+  { t: "A direct line to an owner", d: "Text or call the people who run the company, not a ticket desk." },
+];
+
+/** "Compare every plan": one row per line, cells in PLANS order (smallest first). */
+export const COMPARE_ROWS: { label: string; cells: [string, string, string, string] }[] = [
+  { label: "Per month", cells: ["$497 + $500 setup", "$1,500", "$3,000", "$5,000"] },
+  { label: "Website design", cells: ["Simple site, built to bring in calls", "Full site with service pages", "New town pages every month", "Pages for every location"] },
+  {
+    label: "SEO and AI search engine optimization",
+    cells: [
+      "Full setup, so Google and AI tools understand your business",
+      "Every service page optimized so Google and AI tools can quote it",
+      "Town-by-town optimization, plus a monthly check of what ChatGPT and Google AI say about you",
+      "Every location optimized for Google and AI search, tracked monthly",
+    ],
+  },
+  {
+    label: "Google profile optimization",
+    cells: ["Weekly content, review requests and replies", "Weekly content, plus social media posts", "Weekly content, plus competitor tracking", "Every location optimized, with weekly content"],
+  },
+  { label: "24/7 AI answering service", cells: ["150 minutes", "250 minutes", "400 minutes", "750 minutes"] },
+  { label: "Follow-up", cells: ["Missed-call text-back", "Estimate follow-ups, connected to your job software", "Seasonal campaigns to past customers", "Campaigns by location and service"] },
+  {
+    label: "Ads management",
+    cells: ADS_INCLUDED
+      ? ["Not included", "Not included", "Google and Local Services Ads", "Google, Local Services and Meta Ads"]
+      : ["Available, quoted on a call", "Available, quoted on a call", "Available, quoted on a call", "Available, quoted on a call"],
+  },
+  { label: "Reporting", cells: ["Monthly report", "Monthly report, reviewed on your call", "Booked jobs by source", "Dashboard by location"] },
+  { label: "Talk to us", cells: ["Text or call an owner", "Monthly call", "Call every 2 weeks", "Weekly call and shared Slack"] },
+  {
+    label: "Bonus",
+    cells: ["Google profile cleanup in your first week", "Win-back campaign to past customers in your first 30 days", "90-day growth plan in your first 2 weeks", "Planning session every quarter"],
+  },
+];
+
+export const PRICING_FOOTNOTE = `Each plan includes everything in the smaller plans. Ad spend is billed separately. Extra AI answering minutes are ${AI_MINUTE_TEXT} each.`;
+
+export const planById = (id: PlanId) => PLANS.find((p) => p.id === id)!;
 export const yearlyPrice = (p: Plan) => p.price * 10;
 
 /** "$3,000" */
 export const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
-/** Monthly price of a package as text: priceOf("growth") -> "$497". */
-export const priceOf = (id: Plan["id"]) => usd(planById(id).price);
-/** The top (all-inclusive) package. */
+/** Monthly price of a plan as text: priceOf("growth") -> "$1,500". */
+export const priceOf = (id: PlanId) => usd(planById(id).price);
+/** The smallest and the largest plan. */
+export const FIRST_PLAN = PLANS[0];
 export const TOP_PLAN = PLANS[PLANS.length - 1];
-/** "Reviews $97, Starter $297, Growth $497, Complete $797 and Elite $3,000" */
+/** "Get More Jobs $497, Growth $1,500, Growth Partner $3,000 and Market Leader $5,000" */
 export const PLANS_LIST = PLANS.map((p) => `${p.name} ${usd(p.price)}`).join(", ").replace(/, ([^,]+)$/, " and $1");
-/** "$97–$3,000/mo" */
-export const PRICE_RANGE = `${usd(PLANS[0].price)}–${usd(TOP_PLAN.price)}/mo`;
-const pkg = (id: Plan["id"]) => `our ${usd(planById(id).price)}/mo ${planById(id).name} package`;
-/** "$497 a month as part of our Growth package", for prose that reads "It costs ...". */
-const costs = (id: Plan["id"]) => `${usd(planById(id).price)} a month as part of our ${planById(id).name} package`;
-const CUSTOM = "Need something different? Call us for custom pricing";
+/** "$497–$5,000/mo" */
+export const PRICE_RANGE = `${usd(FIRST_PLAN.price)}–${usd(TOP_PLAN.price)}/mo`;
+/** The terms in one sentence. */
+export const TERMS_LINE = "Get More Jobs and Growth are month to month. Growth Partner and Market Leader start with 90 days, then go month to month.";
+/** "$497 a month plus a $500 one-time setup" */
+export const FROM_TEXT = `${usd(FIRST_PLAN.price)} a month plus a ${usd(FIRST_PLAN.setup!)} one-time setup`;
+
+/** "our $1,500/mo Growth plan" */
+const pkg = (id: PlanId) => `our ${usd(planById(id).price)}/mo ${planById(id).name} plan`;
+/** "$1,500 a month as part of our Growth plan", for prose that reads "It costs ...". */
+const costs = (id: PlanId) =>
+  id === "jobs"
+    ? `${usd(FIRST_PLAN.price)} a month (plus a ${usd(FIRST_PLAN.setup!)} one-time setup) as part of our ${FIRST_PLAN.name} plan`
+    : `${usd(planById(id).price)} a month as part of our ${planById(id).name} plan`;
+const ADS_TEXT = ADS_INCLUDED
+  ? `managed in ${pkg("partner")} (Google and Local Services Ads) and ${pkg("leader")} (Meta Ads too), with ad spend billed separately`
+  : "available on any plan, quoted on a call, with ad spend billed separately";
+
+/** Old package ids still used by tokens in content files, mapped to the plan that now covers them. */
+const LEGACY: Record<string, PlanId> = { reviews: "jobs", starter: "jobs", complete: "partner", elite: "leader" };
+const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
 
 /**
  * Text that replaces {{PRICE:<key>}} in content files (services, trade pages, guides). Written to read naturally after
- * "It costs ..." or "... is ...". Packages, plus one individual price: AI answering on its own (ANSWERING). Anything else
- * different is custom pricing on a call.
+ * "It costs ..." or "... is ...".
  */
 export const PRICE_TEXT: Record<string, string> = {
-  ai: `$${ANSWERING.price} a month, with ${ANSWERING.minutes} minutes, our CRM, missed-call text-back and Google review requests included, then ${AI_MINUTE_TEXT} for each extra minute`,
+  ai: `$${ANSWERING.price} a month on its own, with ${ANSWERING.minutes} minutes and our CRM included, then ${AI_MINUTE_TEXT} for each extra minute. It's also in every plan, from ${FIRST_PLAN.aiMinutes} minutes a month on ${pkg("jobs")}`,
   aiShort: `$${ANSWERING.price}/mo with ${ANSWERING.minutes} min and the CRM incl., then ${AI_MINUTE_TEXT}/min`,
-  // AI answering inside the Growth package, for pages that talk about the bundle.
-  aiGrowth: `${costs("growth")}, with 150 AI answering minutes included alongside reviews, your website, Google profile and CRM`,
-  textback: `${costs("reviews")}, which also includes review automation, and it's in every package`,
-  reviews: `${costs("reviews")}, which also includes missed-call text-back`,
-  gbp: `${costs("starter")}, together with your website and social posting`,
-  social: `included with Google Business Profile management in ${pkg("starter")}`,
-  website: `${costs("starter")}, with hosting, edits, Google Business Profile management and social posting included`,
-  campaigns: `${costs("growth")}, together with the CRM, follow-ups and 24/7 AI answering`,
-  crm: `${costs("growth")}, with follow-ups, seasonal campaigns and 24/7 AI answering included`,
-  seo: `${costs("complete")}: 4 new service-and-town pages a month plus AI search work`,
-  aeo: `${costs("complete")}, together with local SEO pages`,
-  ads: `managed in ${pkg("partner")}, our all-inclusive in-house marketing department, with ad spend billed separately`,
-  // {{PRICE:top}} -> "Elite"; {{PRICE:topFull}} -> "our $3,000/mo Elite package, our all-inclusive in-house marketing department"
+  aiGrowth: `${costs("growth")}, with ${planById("growth").aiMinutes} AI answering minutes a month alongside your website, Google profile and estimate follow-ups`,
+  textback: `${costs("jobs")}, with your website, Google profile, review requests and 24/7 AI answering, and it's in every plan`,
+  reviews: `${costs("jobs")}, which also includes missed-call text-back, your website and 24/7 AI answering`,
+  gbp: `${costs("jobs")}, together with your website, review requests and 24/7 AI answering`,
+  social: `included in ${pkg("growth")}, with weekly Google profile posts`,
+  website: `${costs("jobs")}, with your Google profile, review requests and 24/7 AI answering included`,
+  campaigns: `${costs("growth")}, starting with a win-back campaign to past customers in your first 30 days; seasonal campaigns come with ${pkg("partner")}`,
+  crm: `${costs("growth")}, with estimate follow-ups connected to your job software and 24/7 AI answering included`,
+  seo: `from ${usd(FIRST_PLAN.price)} a month in every plan, with every service page optimized on ${pkg("growth")} and new town pages every month on ${pkg("partner")}`,
+  aeo: `from ${usd(FIRST_PLAN.price)} a month in every plan, with a monthly check of what ChatGPT and Google AI say about you on ${pkg("partner")}`,
+  ads: ADS_TEXT,
   top: TOP_PLAN.name,
-  topFull: `${pkg("partner")}, our all-inclusive in-house marketing department`,
+  topFull: `${pkg("leader")}, for businesses doing $5M+ a year or running more than one location`,
   list: PLANS_LIST,
   range: PRICE_RANGE,
   minute: AI_MINUTE_TEXT,
-  // AI answering on its own at a given number of minutes, e.g. {{PRICE:aiAt300}} -> "$277".
+  terms: TERMS_LINE,
+  // AI answering on its own at a given number of minutes, e.g. {{PRICE:aiAt300}} -> "$357".
   ...Object.fromEntries([100, 200, 300, 600, 1000].map((m) => [`aiAt${m}`, usd(answeringAt(m))])),
-  plans: `five packages from ${usd(PLANS[0].price)} to ${usd(PLANS[PLANS.length - 1].price)} a month, month to month`,
-  // Short package names for mid-sentence use: {{PRICE:pkgGrowth}} -> "our $497/mo Growth package"; {{PRICE:from}} -> "$97 a month".
-  ...Object.fromEntries(PLANS.map((p) => [`pkg${p.id[0].toUpperCase()}${p.id.slice(1)}`, pkg(p.id)])),
-  // {{PRICE:planStarter}} -> "$297/mo (Starter package)", for tables and "Ours: ..." lines.
-  ...Object.fromEntries(PLANS.map((p) => [`plan${p.id[0].toUpperCase()}${p.id.slice(1)}`, `${usd(p.price)}/mo (${p.name} package)`])),
-  from: `${usd(PLANS[0].price)} a month`,
+  plans: `four plans from ${usd(FIRST_PLAN.price)} to ${usd(TOP_PLAN.price)} a month, matched to the size of your business`,
+  // {{PRICE:pkgGrowth}} -> "our $1,500/mo Growth plan"; {{PRICE:planGrowth}} -> "$1,500/mo (Growth plan)".
+  ...Object.fromEntries(PLANS.map((p) => [`pkg${cap(p.id)}`, pkg(p.id)])),
+  ...Object.fromEntries(PLANS.map((p) => [`plan${cap(p.id)}`, `${usd(p.price)}/mo (${p.name} plan)`])),
+  ...Object.fromEntries(Object.entries(LEGACY).map(([o, n]) => [`pkg${cap(o)}`, pkg(n)])),
+  ...Object.fromEntries(Object.entries(LEGACY).map(([o, n]) => [`plan${cap(o)}`, `${usd(planById(n).price)}/mo (${planById(n).name} plan)`])),
+  // {{PRICE:priceGrowth}} -> "$1,500 a month"; {{PRICE:priceJobs}} -> "$497 a month plus a $500 one-time setup".
+  ...Object.fromEntries(PLANS.map((p) => [`price${cap(p.id)}`, p.setup ? FROM_TEXT : `${usd(p.price)} a month`])),
+  from: FROM_TEXT,
 };
 
 const DEMO_LINK = `<a href="tel:${DEMO_PHONE_E164}">${DEMO_PHONE_DISPLAY}</a>`;
@@ -188,69 +278,70 @@ export function fillPriceTokens(s: string, html = true): string {
 
 /** Price line shown on each service page, by service slug. */
 export const SERVICE_PRICE: Record<string, string> = {
-  "ai-answering-service": `$${ANSWERING.price} a month on its own, with ${ANSWERING.minutes} minutes and the CRM included, then ${AI_MINUTE_TEXT} a minute. Also included in ${pkg("growth")} and up, with 150 minutes`,
-  "missed-call-text-back": `Included in every package, from ${pkg("reviews")}`,
-  "review-generation": `Included in every package, from ${pkg("reviews")}`,
-  "google-business-profile": `Included from ${pkg("starter")}`,
-  "social-media-posting": `Included from ${pkg("starter")}, with Google Business Profile management`,
-  "contractor-websites": `Included from ${pkg("starter")}, with hosting and edits`,
+  "ai-answering-service": `In every plan, from ${FIRST_PLAN.aiMinutes} minutes a month on ${pkg("jobs")}, then ${AI_MINUTE_TEXT} a minute. On its own: $${ANSWERING.price} a month with ${ANSWERING.minutes} minutes and the CRM included`,
+  "missed-call-text-back": `Included in every plan, from ${pkg("jobs")}`,
+  "review-generation": `Included in every plan, from ${pkg("jobs")}`,
+  "google-business-profile": `Included in every plan, from ${pkg("jobs")}`,
+  "social-media-posting": `Included from ${pkg("growth")}`,
+  "contractor-websites": `Included in every plan, from ${pkg("jobs")}; a full site with a page for each service from ${pkg("growth")}`,
   "crm-automation": `Included from ${pkg("growth")}`,
   "email-sms-campaigns": `Included from ${pkg("growth")}. Carrier and message fees depend on volume`,
-  "local-seo": `Included from ${pkg("complete")}`,
-  "ai-search-optimization": `Included from ${pkg("complete")}, with local SEO`,
+  "local-seo": `Included in every plan, from ${pkg("jobs")}; new town pages every month on ${pkg("partner")}`,
+  "ai-search-optimization": `Included in every plan, from ${pkg("jobs")}`,
 };
-/** Services that run on the CRM: included from the Growth package. */
+/** Services that run on the CRM: included from the Growth plan. */
 export const ON_CRM_PRICE = `Runs on the CRM, included from ${pkg("growth")}. We confirm what's included, and any usage or processing fees, in writing before you start`;
 
 export const PRICING_TERMS = [
-  ["Move up or down any time", "Slow season? Drop a package. Busy season? Step back up. No contracts and no penalties."],
-  ["2 months free on yearly", "Pay 12 months up front and you pay for 10."],
-  ["Custom packages on a call", "Just one service, a different mix or more than one location? Book a call or call us and we'll price it for you."],
+  ["Month to month on the smaller plans", "Get More Jobs and Growth have no contract. Move up or down whenever you need."],
+  ["90-day start on the larger plans", "Growth Partner and Market Leader start with 90 days, then go month to month."],
+  ["2 months free on yearly", `Pay 12 months up front and you pay for 10. The ${usd(FIRST_PLAN.setup!)} setup fee on Get More Jobs stays the same.`],
 ];
+
+const ADS_FAQ = ADS_INCLUDED
+  ? `Yes. Growth Partner (${priceOf("partner")} a month) includes Google Ads and Local Services Ads management, and Market Leader (${priceOf("leader")} a month) adds Meta Ads. Ad spend is billed separately. Get More Jobs and Growth work without an ad budget.`
+  : "Yes. Ads management is available on any plan and quoted on a call, with ad spend billed separately. Every plan works without an ad budget.";
 
 export const PRICING_FAQS = [
   {
     q: "How much does TableTurnerr cost?",
-    a: `Five packages, month to month: ${PLANS.map((p) => `${p.name} ${usd(p.price)}`).join(", ")} a month. Each includes everything in the one before it. Need something different for your business? Call us or book a call for custom pricing.`,
+    a: `Four plans, matched to your yearly revenue: ${PLANS_LIST} a month. Get More Jobs also has a ${usd(FIRST_PLAN.setup!)} one-time setup. Each plan includes everything in the smaller plans.`,
   },
   {
-    q: "How much does the AI answering service cost?",
-    a: `On its own it's $${ANSWERING.price} a month with ${ANSWERING.minutes} minutes included, plus our CRM and missed-call text-back, then ${AI_MINUTE_TEXT} for each extra minute. It's also included in the Growth (${usd(planById("growth").price)}) and Complete (${usd(planById("complete").price)}) packages with 150 minutes a month, and in ${TOP_PLAN.name} (${usd(TOP_PLAN.price)}) with 400 minutes. Hear it on our demo line, ${DEMO_PHONE_DISPLAY}.`,
-  },
-  {
-    q: "Can I pick and choose services?",
-    a: `Yes. Every plan starts with Google reviews at ${usd(PLANS[0].price)} a month. Switch on what else you need in the price builder on our pricing page and the price climbs in steps, but it never goes above the full package that covers everything you picked. We confirm your price on a quick call.`,
-  },
-  {
-    q: "Can I get an exact price for my business?",
-    a: "Yes. Book a 15-minute call or call us. We'll look at what your business needs and give you a custom price.",
+    q: "Which plan is right for my business?",
+    a: `Start from your yearly revenue. Under $500K, usually just you or a small crew: Get More Jobs. $500K to $1M, a few crews on the road: Growth. $1M to $5M with no marketing team in-house: Growth Partner. $5M+ or more than one location: Market Leader. Not sure? Book a call and we'll tell you which one fits.`,
   },
   {
     q: "Is there a contract?",
-    a: "No. Move up or down whenever you need. Slow season? Drop a package. Busy season? Step back up. No contracts and no penalties.",
+    a: `${TERMS_LINE} You can move between plans as the business changes.`,
+  },
+  {
+    q: "Is there a setup fee?",
+    a: `Only on Get More Jobs: ${usd(FIRST_PLAN.setup!)} one time, to build your site and set up your Google profile and AI answering. The other plans have no setup fee.`,
+  },
+  {
+    q: "How much does the AI answering service cost?",
+    a: `It's in every plan: ${PLANS.map((p) => `${p.aiMinutes} minutes a month on ${p.name}`).join(", ")}. Extra minutes are ${AI_MINUTE_TEXT} each. Hear it on our demo line, ${DEMO_PHONE_DISPLAY}.`,
+  },
+  { q: "Do you run ads?", a: ADS_FAQ },
+  {
+    q: "Is there a discount for paying yearly?",
+    a: `Yes. Pay 12 months up front and you pay for 10, so 2 months are free. The ${usd(FIRST_PLAN.setup!)} setup fee doesn't change.`,
+  },
+  {
+    q: "What are the free review cards?",
+    a: "Tap-to-review cards with your logo, designed and shipped free on every plan. Your crew hands one to the customer after the job. The customer taps it with their phone, or scans the QR code, and lands on your Google review page.",
   },
   {
     q: "What happens to my website if I cancel?",
     a: "If you cancel, you can buy your website from us for a one-time fee (ask us for the amount). Our CRM, the backend and the automations stay with us.",
   },
   {
-    q: "Is there a discount for paying yearly?",
-    a: "Yes. Pay 12 months up front and get 2 months free.",
-  },
-  {
-    q: "What are the free review cards?",
-    a: "Custom NFC review cards with your logo, designed and shipped free to new clients. Your crew hands one to the customer after the job. The customer taps it with their phone, or scans the QR code, and lands on your Google review page.",
-  },
-  {
-    q: "Do you run ads?",
-    a: `Yes, on ${TOP_PLAN.name} (${usd(TOP_PLAN.price)} a month), our all-inclusive in-house marketing department: Google Ads, Local Services Ads and Meta Ads, with ad spend billed separately. Every other package works without an ad budget.`,
-  },
-  {
-    q: `What is the ${TOP_PLAN.name} package?`,
-    a: `${TOP_PLAN.name} (${usd(TOP_PLAN.price)} a month) makes us your in-house marketing department. It includes everything we offer (website, CRM, AI answering and every other package's features), plus Google, Local Services and Meta Ads, aggressive SEO and AI search work, weekly audits, 3 strategy calls a month and a custom growth roadmap. It's built around three levers: more new customers, more repeat customers and bigger tickets. It's the best fit for businesses doing $500K or more a year.`,
-  },
-  {
     q: "Does it work with my job software?",
     a: "Yes. Jobber has an official integration, Housecall Pro connects on its plan that allows integrations, and any other software connects through Zapier or Make, so review requests and follow-ups go out when a job is marked done. No software? We import your customer list.",
+  },
+  {
+    q: "Can I get a custom price?",
+    a: "If none of the plans fits, book a 15-minute call or call us. We'll look at what your business needs and tell you what it would cost.",
   },
 ];

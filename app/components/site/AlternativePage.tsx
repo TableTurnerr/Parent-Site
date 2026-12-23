@@ -38,7 +38,7 @@ export default function AlternativePage({ alt }: { alt: Alternative }) {
       ? "Owners who want their Google profile, reviews, website and follow-up run for them, month to month"
       : "Owners who want Google review requests, replies and missed-call text-back done for them",
     note: alt.ourAngle,
-    pricing: `${PRICE_TEXT.plans[0].toUpperCase()}${PRICE_TEXT.plans.slice(1)}, no contract`,
+    pricing: `${PRICE_TEXT.plans[0].toUpperCase()}${PRICE_TEXT.plans.slice(1)}`,
   };
   const list = [us, ...others];
   const count = list.length;
@@ -100,7 +100,7 @@ export default function AlternativePage({ alt }: { alt: Alternative }) {
               <Link href="/contact" className="btn btn-ghost">Book a 15-minute call</Link>
             </div>
             <ul className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-ink-soft">
-              {(agency ? ["Month to month", "No contracts", "Done for you"] : ["Live the same day", "No contracts", "Done-for-you option"]).map((t) => (
+              {(agency ? ["Plans by business size", "Month-to-month options", "Done for you"] : ["Live the same day", "Month-to-month options", "Done-for-you option"]).map((t) => (
                 <li key={t} className="inline-flex items-center gap-2">
                   <Check className="h-4 w-4 text-success" /> {t}
                 </li>
@@ -329,7 +329,7 @@ export default function AlternativePage({ alt }: { alt: Alternative }) {
               </h2>
               <p className="lead mt-4 text-white/70">
                 We set it up and run it for you. Start with a free Google Maps audit.
-                Month to month, no contracts.
+                Plans matched to your size, month to month on the smaller ones.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
                 <Link href="/free-google-maps-audit" className="btn btn-light">Get your free audit <ArrowRight className="h-4 w-4" /></Link>

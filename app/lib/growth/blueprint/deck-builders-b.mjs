@@ -255,7 +255,7 @@ export const guides = [
 <p>If Local Services Ads aren't open to you, Google Search ads on build and replacement terms are the usual alternative; the trade-offs are in ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}. Before you spend on either, get a ${A("/free-google-maps-audit", "free Google Maps audit")} to see how your reviews and profile stack up against the builders who'd show next to you.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every package we work on what these ads rank on: Google reviews after every build, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up when you're on a build or another call.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every plan we work on what these ads rank on: Google reviews after every build, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up when you're on a build or another call.</p>
 `,
     faq: [
       ["Can deck builders use Google Local Services Ads?", "There's no deck builder category in the US list. Google's Carpenters category description includes decking, so many deck builders apply there. Fencing services or General contractor can fit if you do that work too. Google decides eligibility."],
@@ -370,7 +370,7 @@ export const guides = [
 <p>This is from planning with contractors, not survey data. Whatever stage you're at, track every lead's source from day one: ${A("/guides/how-to-track-lead-sources", "how to track lead sources")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our prices are published: {{PRICE:plans}}, with no contract. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}.</p>
+<p>${WHO} Our prices are published: {{PRICE:plans}}. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}.</p>
 `,
     faq: [
       ["How much should a deck builder spend on marketing?", "Published guidance runs from about 4% of revenue, what most small businesses spend, to 12% to 20% for a builder in its first five years. Build the real number from your goal: decks needed, consults needed, leads needed, then cost per lead by channel."],

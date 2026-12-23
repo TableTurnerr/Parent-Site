@@ -246,7 +246,7 @@ export const guides = [
 </table>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our other packages work on what these ads rank on: Google review requests and missed-call text-back in every package, a managed Google Business Profile from the Starter package, and ${A("/marketing/cleaning-services/ai-answering-service", "AI answering for cleaning businesses")} that picks up when you're mid-clean, which is {{PRICE:ai}}. Want to see how your reviews and profile compare with the cleaners you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our other plans work on what these ads rank on: Google review requests and missed-call text-back in every plan, a managed Google Business Profile in every plan, and ${A("/marketing/cleaning-services/ai-answering-service", "AI answering for cleaning businesses")} that picks up when you're mid-clean, which is {{PRICE:ai}}. Want to see how your reviews and profile compare with the cleaners you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
 `,
     faq: [
       ["How much do Local Services Ads cost for house cleaning?", "Google doesn't publish prices. One agency's December 2026 data showed a $36.68 median and $51.49 average per house cleaning lead across 4 campaigns, and ZenMaid reported about $66 across two accounts. Your area and season will move it."],

@@ -257,7 +257,7 @@ export const guides = [
 </table>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every package we work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up several calls at once when a heat wave hits. Want to see how your reviews and profile compare with the shops you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every plan we work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up several calls at once when a heat wave hits. Want to see how your reviews and profile compare with the shops you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
 `,
     faq: [
       ["Should I hire someone to manage Local Services Ads for my HVAC company?", "Hire it out if nobody has an hour or two a week to mark leads, change the budget by season and set up campaigns in Google Ads. Before signing, ask whether they report cost per booked job, whether the fee is flat or a percentage of spend, and whether the account stays in your name."],
@@ -375,7 +375,7 @@ export const guides = [
 <p>This comes from planning with contractors, not survey data. Whatever stage you're at, track every call's source from day one, or none of the math above works.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our prices are published: {{PRICE:plans}}, with no contract. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare packages on the ${A("/pricing", "pricing page")}.</p>
+<p>${WHO} Our prices are published: {{PRICE:plans}}. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare packages on the ${A("/pricing", "pricing page")}.</p>
 `,
     faq: [
       ["How much should an HVAC company spend on marketing?", "Agencies usually quote 5 to 10% of revenue, more during a growth push. Build the real number from calls: jobs needed divided by booking rate, minus calls from past customers and members, priced by channel."],

@@ -271,7 +271,7 @@ export const guides = [
 <p>The trade-offs between the two ad types are in ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} If you want ads run for you, Google Ads and Local Services Ads are {{PRICE:ads}}. Our lower packages work on what ads and Maps rank on: Google review requests after every job (in every package), a managed Google Business Profile (from Starter), and AI answering that picks up when you're on a pour (from Growth). Want to see how you stack up first? Get a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
+<p>${WHO} If you want ads run for you, Google Ads and Local Services Ads are {{PRICE:ads}}. Our smaller plans work on what ads and Maps rank on: Google review requests after every job (in every plan), a managed Google Business Profile (in every plan), and AI answering that picks up when you're on a pour (from Growth). Want to see how you stack up first? Get a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
 `,
     faq: [
       ["Can concrete contractors use Google Local Services Ads?", "There's no concrete, masonry or paving category in Google's US list. Some concrete contractors qualify under General contractor or Foundations services if they really do that work. If you only pour flatwork, there's probably no honest fit today."],
@@ -384,7 +384,7 @@ export const guides = [
 <p>This is our rule of thumb, not survey data. For channel-by-channel costs, see ${A("/guides/concrete-leads-without-angi", "concrete leads without Angi or HomeAdvisor")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our prices are published: {{PRICE:plans}}, with no contract. Those cover the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}, or get a ${A("/free-google-maps-audit", "free Google Maps audit")} to see where your budget would do the most.</p>
+<p>${WHO} Our prices are published: {{PRICE:plans}}. Those cover the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}, or get a ${A("/free-google-maps-audit", "free Google Maps audit")} to see where your budget would do the most.</p>
 `,
     faq: [
       ["How much should a concrete contractor spend on marketing?", "Agency rules of thumb say 5 to 10% of revenue, while IRS data for specialty trade contractors shows about 0.5% booked as advertising. Build your real number from your revenue goal: pours needed, estimates needed, leads needed, then cost per lead by channel."],

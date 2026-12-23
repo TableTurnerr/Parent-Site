@@ -159,7 +159,7 @@ export const guidesRoof1 = [
 </ol>
 
 <h2>How we do roofing SEO</h2>
-<p>${OWNER_RUN} For roofers we manage your Google Business Profile (you own it, we manage it), build service, material, storm and project pages for the towns you want, ask every customer for a Google review and text back every missed call. Our local SEO is {{PRICE:seo}}, and every package is month to month. We've done the review side for a roofer before: <a href="/results/presidential-roofing">Presidential Roofing went from 27 to 43 Google reviews in 20 days</a>.</p>
+<p>${OWNER_RUN} For roofers we manage your Google Business Profile (you own it, we manage it), build service, material, storm and project pages for the towns you want, ask every customer for a Google review and text back every missed call. Our local SEO is {{PRICE:seo}}, and the two smaller plans are month to month. We've done the review side for a roofer before: <a href="/results/presidential-roofing">Presidential Roofing went from 27 to 43 Google reviews in 20 days</a>.</p>
 <p>Start with a <a href="/free-google-maps-audit">free Google Maps audit</a>, or see our <a href="/marketing/roofing">roofing marketing plan</a> and <a href="/services/local-seo">local SEO service</a>. For the website side, read <a href="/guides/roofing-website-cost">what a roofing website costs</a>.</p>
 `,
     faq: [
@@ -257,7 +257,7 @@ export const guidesRoof1 = [
 </ul>
 
 <h2>Where we fit</h2>
-<p>${OWNER_RUN} We don't knock doors. We set up and run what happens after the knock: a CRM where every door-knock lead lands with a next step, the follow-up texts on the homeowner's timeline, review requests after every finished roof, and a missed-call text-back so the homeowner who calls the number on your door hanger never hits voicemail. The CRM with automations is {{PRICE:crm}}, and every package is month to month. See <a href="/marketing/roofing/crm-automation">CRM and automations for roofers</a> and our <a href="/marketing/roofing">roofing marketing plan</a>.</p>
+<p>${OWNER_RUN} We don't knock doors. We set up and run what happens after the knock: a CRM where every door-knock lead lands with a next step, the follow-up texts on the homeowner's timeline, review requests after every finished roof, and a missed-call text-back so the homeowner who calls the number on your door hanger never hits voicemail. The CRM with automations is {{PRICE:crm}}, and the two smaller plans are month to month. See <a href="/marketing/roofing/crm-automation">CRM and automations for roofers</a> and our <a href="/marketing/roofing">roofing marketing plan</a>.</p>
 `,
     faq: [
       ["Does door knocking still work for roofers?", "Yes, especially after a storm and around jobs you just finished. What usually fails is the follow-up: most homeowners need weeks to decide, and the lead is lost if it lives only in one rep's phone."],

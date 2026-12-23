@@ -11,6 +11,7 @@
   --color-bg: #f7f8fc;           /* soft mist-gray page bg */
   --color-surface: #eef0f7;      /* deeper panel */
   --color-surface-2: #e5e8f2;
+  --color-raised: #e5e8f2;       /* raised panel inside a surface (pricing "What you get") */
   --color-ink: #161a33;          /* deep navy — headings */
   --color-ink-soft: #4a5170;     /* slate — body */
   --color-muted: #5c637d;        /* captions (readable on every light surface) */
@@ -323,6 +324,7 @@
   --color-bg: #0d1120;
   --color-surface: #151b30;
   --color-surface-2: #202944;
+  --color-raised: #1b2340;
   --color-ink: #f4f6ff;
   --color-ink-soft: #c4cce0;
   --color-muted: #9da9c6;

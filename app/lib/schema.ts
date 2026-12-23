@@ -23,11 +23,11 @@ export const FOUNDERS = [
   },
 ];
 
-/** The five fixed monthly packages, from app/lib/pricing.ts, as an offer catalog AI answers can quote exactly. */
+/** The four monthly plans, from app/lib/pricing.ts, as an offer catalog AI answers can quote exactly. */
 const PRICE_OFFERS: [string, number, string][] = PLANS.map((p, i) => [
-  `${p.name} package`,
+  `${p.name} plan`,
   p.price,
-  (i > 0 ? `Everything in ${PLANS[i - 1].name}, plus: ` : "") + p.adds.join("; "),
+  `For businesses doing ${p.revenueShort} a year. ${p.terms} ` + (i > 0 ? `Everything in ${PLANS[i - 1].name}, plus: ` : "") + p.get.join("; "),
 ]);
 
 export function generateOrganizationSchema() {
@@ -40,10 +40,10 @@ export function generateOrganizationSchema() {
     logo: `${SITE_CONFIG.url}/logo.png`,
     image: `${SITE_CONFIG.url}/logo.png`,
     description:
-      `TableTurnerr is a done-for-you online marketing agency for US home-service businesses (HVAC, plumbing, roofing, electrical, landscaping, tree service and more) and local restaurants. We build SEO and AEO optimized websites, manage Google Business Profiles, generate Google reviews, and run CRM follow-ups, missed-call text-back and AI answering on our own software. Five packages from ${priceOf("reviews")} to ${priceOf("partner")} a month, month to month, with custom pricing on a call. Every engagement starts with a free Google Maps audit.`,
+      `TableTurnerr is a done-for-you online marketing agency for US home-service businesses (HVAC, plumbing, roofing, electrical, landscaping, tree service and more) and local restaurants. We build SEO and AEO optimized websites, manage Google Business Profiles, generate Google reviews, and run CRM follow-ups, missed-call text-back and AI answering on our own software. Four plans from ${priceOf("jobs")} to ${priceOf("leader")} a month, matched to the size of the business. Every engagement starts with a free Google Maps audit.`,
     email: SITE_CONFIG.email,
     telephone: SITE_CONFIG.phone,
-    priceRange: `${priceOf("reviews")}-${priceOf("partner")}/mo`,
+    priceRange: `${priceOf("jobs")}-${priceOf("leader")}/mo`,
     foundingDate: "2025-03",
     areaServed: { "@type": "Country", name: "United States" },
     slogan: "We get home-service businesses more calls from Google.",

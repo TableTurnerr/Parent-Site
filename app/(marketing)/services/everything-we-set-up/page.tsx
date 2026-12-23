@@ -7,7 +7,7 @@ import { generateBreadcrumbSchema, generateFAQSchema } from "@/app/lib/schema";
 import { FSM, type Pair } from "@/app/lib/growth";
 import { CAPABILITIES, NOT_FOR } from "@/app/lib/growth/capabilities";
 import { pageTitle } from "@/app/lib/metadata";
-import { TOP_PLAN, priceOf } from "@/app/lib/pricing";
+import { PRICE_TEXT, TERMS_LINE, TOP_PLAN, priceOf } from "@/app/lib/pricing";
 
 const base = "https://www.tableturnerr.com";
 const path = "/services/everything-we-set-up";
@@ -34,7 +34,7 @@ const EXAMPLES: Pair[] = [
 const faq: Pair[] = [
   ["Do I get all of this at once?", "No. We start with the thing costing you the most, usually missed calls, reviews or slow follow-up, and add pieces when you need them."],
   ["What software does it run on?", "Our CRM is built on HighLevel, with our own review software alongside it. You don't need a HighLevel account or any training."],
-  ["Is everything included in the plans?", `Reviews are ${priceOf("reviews")} a month. The Complete package at ${priceOf("complete")} covers the website, Google profile, local and AI search, missed-call text-back, AI answering with 150 minutes, CRM, follow-ups and seasonal campaigns; Starter (${priceOf("starter")}) and Growth (${priceOf("growth")}) add these step by step, and ${TOP_PLAN.name} (${priceOf("partner")}) includes everything plus ads, weekly audits and strategy calls. Some items here, such as payments, plans or hiring pages, depend on your setup, so we confirm what's included, and any carrier, usage or card fees, in writing before you start.`],
+  ["Is everything included in the plans?", `Get More Jobs (${PRICE_TEXT.from}) covers your website, Google profile, SEO and AI search setup, review requests, missed-call text-back and AI answering with 150 minutes. Growth (${priceOf("growth")}) adds social posts, a full site with service pages and estimate follow-ups in your job software; Growth Partner (${priceOf("partner")}) adds new town pages every month, seasonal campaigns and a strategy call every 2 weeks; and ${TOP_PLAN.name} (${priceOf("leader")}) covers every location with a weekly strategy call. Some items here, such as payments, plans or hiring pages, depend on your setup, so we confirm what's included, and any carrier, usage or card fees, in writing before you start.`],
   ["Do I have to leave Jobber or Housecall Pro?", `No. We work around ${FSM}. They run the job. We handle finding customers, answering, following up and reviews.`],
   ["Who owns the data?", "You do. Your customers, reviews, domain and content stay yours, and you can export your contacts if you leave."],
 ];
@@ -70,7 +70,7 @@ export default function Page() {
           ["What it is", "Marketing, a CRM and automations for home-service companies, set up and run for you."],
           ["Built on", "HighLevel for the CRM, plus our own review software. No training needed."],
           ["Works with", `${FSM}, or no software at all.`],
-          ["Price", <span key="p">From {priceOf("reviews")} a month for reviews to {priceOf("partner")} for {TOP_PLAN.name}, no contracts. Custom pricing on a call. See <Link href="/pricing" className="font-semibold text-primary">pricing</Link>.</span>],
+          ["Price", <span key="p">From {PRICE_TEXT.from} to {priceOf("leader")} for {TOP_PLAN.name}. {TERMS_LINE} See <Link href="/pricing" className="font-semibold text-primary">pricing</Link>.</span>],
           ["Not included", "Dispatch, routes, job costing, payroll, bookkeeping and paid ads."],
           ["First step", <span key="f">A <Link href="/free-google-maps-audit" className="font-semibold text-primary">free Google Maps audit</Link>, then one call about what to fix first.</span>],
         ]}

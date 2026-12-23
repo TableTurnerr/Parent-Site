@@ -54,7 +54,7 @@ export const guides5 = [
 <tr><td>${WORKIZ_P("Workiz")}</td><td>Field service software with phones built in</td><td>Garage door, locksmith, appliance and other call-heavy repair shops</td><td>Request pricing; phone and AI tools sold separately (Dec 1, 2026)</td></tr>
 <tr><td>HubSpot or Pipedrive</td><td>General sales CRM</td><td>Commercial contractors with long bids and several salespeople</td><td>HubSpot offers free CRM tools; paid plans by seat</td></tr>
 <tr><td>HighLevel (GoHighLevel)</td><td>Marketing CRM</td><td>Catching every lead, if you or someone on staff will set it up and run it</td><td>${HL_P("Self-serve plans")}</td></tr>
-<tr><td><strong>TableTurnerr (us)</strong>: HighLevel set up and run for you</td><td>Done-for-you marketing CRM</td><td><strong>Our pick for small to mid-size shops</strong> losing jobs to missed calls, cold quotes and thin reviews. Connects to your job software</td><td>{{PRICE:crm}}. New businesses can start on the <a href="/signup">free trial</a> and the {{PRICE:from}} Reviews package</td></tr>
+<tr><td><strong>TableTurnerr (us)</strong>: HighLevel set up and run for you</td><td>Done-for-you marketing CRM</td><td><strong>Our pick for small to mid-size shops</strong> losing jobs to missed calls, cold quotes and thin reviews. Connects to your job software</td><td>{{PRICE:crm}}. New businesses can start on the Get More Jobs plan ({{PRICE:from}})</td></tr>
 </tbody>
 </table>
 

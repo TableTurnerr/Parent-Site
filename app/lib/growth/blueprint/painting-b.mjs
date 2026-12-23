@@ -264,7 +264,7 @@ export const guides = [
 <p>If the ads work, many painters add Search ads for bigger exteriors and commercial work. The trade-offs are in ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our other packages work on what these ads rank on: Google reviews after every job, a managed Google Business Profile and calls that get answered (which of those you get depends on the package). Want to see how your reviews and profile compare with the painters you'd be bidding against? Start with a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our other plans work on what these ads rank on: Google reviews after every job, a managed Google Business Profile and calls that get answered (which of those you get depends on the plan). Want to see how your reviews and profile compare with the painters you'd be bidding against? Start with a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
 `,
     faq: [
       ["How much do Local Services Ads cost for painters?", "Google doesn't publish prices. 99 Calls measured $30.46 a painting lead in Q1 2026, The Media Captain's clients paid $40 in August 2025, and Housecall Pro gives a $20 to $80 range. Prices vary by town and season."],
@@ -389,7 +389,7 @@ export const guides = [
 <p>This is a rule of thumb, not survey data. To compare channels per booked job, see ${A("/guides/painting-leads-without-angi", "painting leads without Angi")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our prices are published: {{PRICE:plans}}, with no contract. Depending on the package, that covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}, or get a ${A("/free-google-maps-audit", "free Google Maps audit")} to see where your budget would do the most.</p>
+<p>${WHO} Our prices are published: {{PRICE:plans}}. Depending on the plan, that covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}, or get a ${A("/free-google-maps-audit", "free Google Maps audit")} to see where your budget would do the most.</p>
 `,
     faq: [
       ["How much should a painting company spend on marketing?", "Painting marketing pages quote about 3 to 10% of revenue, with top performers at 7 to 12%. Build the real number by working back from your revenue goal: jobs needed, estimates needed, leads needed, then cost per lead by channel."],

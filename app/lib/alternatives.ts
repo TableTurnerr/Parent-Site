@@ -50,19 +50,19 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     category: "Enterprise reputation platform",
     metaTitle: "Birdeye Alternatives for Home Services (2026) | TableTurnerr",
     metaDescription:
-      "A Birdeye alternative built for home-service shops, not enterprise chains. Five fixed packages, month to month, for HVAC, roofing, plumbing and electrical.",
+      "A Birdeye alternative built for home-service shops, not enterprise chains. Four fixed plans, matched to your size, for HVAC, roofing, plumbing and electrical.",
     tagline: "The Birdeye alternative built for home-service shops",
     intro:
       "Birdeye is a broad, enterprise reputation platform aimed at large multi-location brands. If you run an HVAC, roofing, plumbing or electrical business, TableTurnerr gives you the review automation you actually need, without enterprise pricing, per-location math, or an annual contract.",
     fairTake:
       "Birdeye is a capable, wide-ranging platform with a large customer base, and it makes sense for big multi-location organizations with a marketing team to run it. It's priced and packaged for that buyer: per location, typically on an annual contract with an implementation process.",
     ourAngle:
-      "TableTurnerr does one job exceptionally well for the trades: turn every completed job into a Google review request, reply to every review with AI, text back missed calls, and hand you NFC review cards and a monthly report. We run it for you. Five fixed packages, month to month.",
+      "TableTurnerr does one job exceptionally well for the trades: turn every completed job into a Google review request, reply to every review with AI, text back missed calls, and hand you NFC review cards and a monthly report. We run it for you. Four fixed plans, matched to your size.",
     termsNote:
-      "Birdeye is generally sold per location on annual contracts with an implementation fee. TableTurnerr is five fixed packages, month to month, with no contract.",
+      "Birdeye is generally sold per location on annual contracts with an implementation fee. TableTurnerr is four fixed plans, matched to your size; the two smaller plans are month to month.",
     compare: [
       { f: "Built specifically for home-service trades", us: true, them: false },
-      { f: "Fixed package prices (not per location)", us: true, them: false },
+      { f: "Fixed plan prices (not per location)", us: true, them: false },
       { f: "Month-to-month, no annual contract", us: true, them: false },
       { f: "Done for you: we set it up and run it", us: true, them: "partial" },
       { f: "AI replies to every Google review", us: true, them: true },
@@ -72,7 +72,7 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     reasons: [
       {
         t: "Priced for a shop, not a chain",
-        b: "No per-location pricing and no annual commitment. You pick one of five fixed packages, pay month to month, and can cancel anytime.",
+        b: "No per-location pricing and no annual commitment. You pick one of four fixed plans by the size of your business. Get More Jobs and Growth are month to month and can be cancelled anytime; the two larger plans start with 90 days.",
       },
       {
         t: "Set up for you, not by you",
@@ -86,7 +86,7 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     faqs: [
       {
         q: "Is TableTurnerr a good Birdeye alternative for a small home-service business?",
-        a: "Yes. Birdeye is built for enterprise and multi-location brands and priced per location. TableTurnerr is built for independent HVAC, roofing, plumbing and electrical shops, with five fixed packages, month to month, and no implementation project.",
+        a: "Yes. Birdeye is built for enterprise and multi-location brands and priced per location. TableTurnerr is built for independent HVAC, roofing, plumbing and electrical shops, with four fixed plans, matched to your size, and no implementation project.",
       },
       {
         q: "Does TableTurnerr cover as many review sites as Birdeye?",
@@ -127,7 +127,7 @@ export const ALTERNATIVES: Record<string, Alternative> = {
       { f: "Missed-call text-back included", us: true, them: false },
       { f: "Never routes unhappy customers to a private form", us: true, them: "partial" },
       { f: "Works with Jobber, Housecall Pro & ServiceTitan", us: "Yes (ServiceTitan via Zapier or Make)", them: true },
-      { f: "Month-to-month, no contract", us: true, them: true },
+      { f: "Month-to-month, no contract", us: "Smaller plans", them: true },
     ],
     reasons: [
       {
@@ -174,14 +174,14 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     ourAngle:
       "If what you really want is more 5-star reviews from every finished job, TableTurnerr is built for exactly that, for the trades. Requests triggered by completed jobs, AI replies to every review, missed-call text-back and NFC review cards, run for you, without paying for a full messaging platform you won't use.",
     termsNote:
-      "TableTurnerr is five fixed packages, month to month, with no contract, and review automation is in every package, not a paid add-on.",
+      "TableTurnerr is four fixed plans, matched to your size, and review automation is in every plan, not a paid add-on.",
     compare: [
       { f: "Built specifically for home-service trades", us: true, them: false },
       { f: "Review automation is the core product", us: true, them: "partial" },
       { f: "Done for you: we set it up and run it", us: true, them: false },
       { f: "AI replies to every Google review", us: true, them: "partial" },
       { f: "Triggered automatically by completed jobs", us: true, them: "partial" },
-      { f: "Month-to-month, no contract", us: true, them: false },
+      { f: "Month-to-month, no contract", us: "Smaller plans", them: false },
     ],
     reasons: [
       {
@@ -224,23 +224,23 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     category: "Reputation software",
     metaTitle: "GatherUp Alternatives for Home Services (2026)",
     metaDescription:
-      "A GatherUp alternative built for the trades: Google review requests run for you, AI replies, missed-call text-back and five fixed monthly packages.",
+      "A GatherUp alternative built for the trades: Google review requests run for you, AI replies, missed-call text-back and four fixed monthly plans.",
     tagline: "A GatherUp alternative built around the trades",
     intro:
       "GatherUp is a general-purpose reputation tool that works for all kinds of small and multi-location businesses. TableTurnerr is built around one buyer, the home-service shop, so the features, timing, and reporting all fit how the trades actually win work.",
     fairTake:
       "GatherUp is a feature-rich reputation platform used across many industries, with surveys and review monitoring across 100+ sites. For one location its own pricing page lists $99/mo billed annually or $124/mo month to month, with a 14-day free trial (checked December 2026). For a generalist agency or an owner who wants to run surveys themselves, it's a strong option.",
     ourAngle:
-      "TableTurnerr trades breadth for fit. You get review requests timed to the end of each job, AI replies, missed-call text-back, NFC review cards and a no-gating policy, set up and run for you, in five fixed packages.",
+      "TableTurnerr trades breadth for fit. You get review requests timed to the end of each job, AI replies, missed-call text-back, NFC review cards and a no-gating policy, set up and run for you, in four fixed plans.",
     termsNote:
-      `GatherUp is $99/mo for one location if you pay for a year, or $124/mo month to month, and you run it yourself; extra locations are priced per location. TableTurnerr's Reviews package is ${PRICE_TEXT.reviews}, month to month, and we set it up and run it for you.`,
+      `GatherUp is $99/mo for one location if you pay for a year, or $124/mo month to month, and you run it yourself; extra locations are priced per location. TableTurnerr's review requests cost ${PRICE_TEXT.reviews}, month to month, and we set it up and run it for you.`,
     compare: [
       { f: "Built specifically for home-service trades", us: true, them: false },
       { f: "Done for you: we set it up and run it", us: true, them: false },
       { f: "Missed-call text-back included", us: true, them: false },
       { f: "Works with Jobber, Housecall Pro & ServiceTitan", us: "Yes (ServiceTitan via Zapier or Make)", them: "partial" },
-      { f: "Fixed package prices, no per-location math", us: true, them: false },
-      { f: "Month-to-month, no contract", us: true, them: true },
+      { f: "Fixed plan prices, no per-location math", us: true, them: false },
+      { f: "Month-to-month, no contract", us: "Smaller plans", them: true },
     ],
     reasons: [
       {
@@ -249,7 +249,7 @@ export const ALTERNATIVES: Record<string, Alternative> = {
       },
       {
         t: "Simple, fixed pricing",
-        b: "Five fixed packages, month to month, with no per-location tiers to track as you grow.",
+        b: "Four fixed plans, with no per-location tiers to track as you grow.",
       },
       {
         t: "Your crew can ask in person too",
@@ -294,16 +294,16 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     category: "Technician-centric reviews",
     metaTitle: "PulseM Alternative Not Priced Per Technician (2026) | TableTurnerr",
     metaDescription:
-      "A PulseM alternative priced by package, not per technician: Google review requests run for you, AI replies, missed-call text-back and NFC review cards.",
+      "A PulseM alternative priced by plan, not per technician: Google review requests run for you, AI replies, missed-call text-back and NFC review cards.",
     tagline: "A PulseM alternative that doesn't charge per technician",
     intro:
-      "PulseM popularized technician-based review requests. TableTurnerr takes a different approach: requests go out after every completed job, run for you, in fixed packages whose price doesn't grow every time you hire.",
+      "PulseM popularized technician-based review requests. TableTurnerr takes a different approach: requests go out after every completed job, run for you, in fixed plans whose price doesn't grow every time you hire.",
     fairTake:
       "PulseM is well-known for technician-centric review requests with tech bios, and shops that live inside ServiceTitan often hear about it first.",
     ourAngle:
-      "TableTurnerr doesn't do technician bios or per-tech leaderboards. If that's what motivates your crew, PulseM is the better fit. What we do is run the requests for you, reply to every review with AI, text back missed calls and give your crew NFC review cards, priced by package so a bigger crew doesn't mean a bigger bill.",
+      "TableTurnerr doesn't do technician bios or per-tech leaderboards. If that's what motivates your crew, PulseM is the better fit. What we do is run the requests for you, reply to every review with AI, text back missed calls and give your crew NFC review cards, priced by plan so a bigger crew doesn't mean a bigger bill.",
     termsNote:
-      "PulseM is generally priced per technician/user, so the cost climbs as you add techs. TableTurnerr is five fixed packages, month to month, and the price doesn't change with the size of your crew.",
+      "PulseM is generally priced per technician/user, so the cost climbs as you add techs. TableTurnerr is four fixed plans, and the price doesn't change with the size of your crew.",
     compare: [
       { f: "Package price (not per technician)", us: true, them: false },
       { f: "Technician bios and leaderboards", us: false, them: true },
@@ -311,12 +311,12 @@ export const ALTERNATIVES: Record<string, Alternative> = {
       { f: "Missed-call text-back included", us: true, them: false },
       { f: "Works beyond a single CRM", us: true, them: "partial" },
       { f: "Built specifically for home-service trades", us: true, them: true },
-      { f: "Month-to-month, no contract", us: true, them: true },
+      { f: "Month-to-month, no contract", us: "Smaller plans", them: true },
     ],
     reasons: [
       {
         t: "Growth doesn't raise your bill",
-        b: "Per-technician pricing punishes hiring, a bigger crew means a bigger bill every month. TableTurnerr's package price stays the same no matter how many techs you run.",
+        b: "Per-technician pricing punishes hiring, a bigger crew means a bigger bill every month. TableTurnerr's plan price stays the same no matter how many techs you run.",
       },
       {
         t: "Your crew can still ask in person",
@@ -330,11 +330,11 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     faqs: [
       {
         q: "How is TableTurnerr different from PulseM?",
-        a: "Both use technicians to drive reviews, but PulseM is generally priced per technician, so your cost grows as you hire. TableTurnerr is five fixed packages, month to month, run for you. We don't offer technician bios or leaderboards; PulseM does.",
+        a: "Both use technicians to drive reviews, but PulseM is generally priced per technician, so your cost grows as you hire. TableTurnerr is four fixed plans, run for you. We don't offer technician bios or leaderboards; PulseM does.",
       },
       {
         q: "How much does pulseM cost?",
-        a: `pulseM doesn't publish prices on its website; you book a demo to get a quote, and it's generally priced per technician, so the bill grows as you hire (checked November 2026). TableTurnerr's Reviews package is ${PRICE_TEXT.reviews}, month to month, whatever the size of your crew.`,
+        a: `pulseM doesn't publish prices on its website; you book a demo to get a quote, and it's generally priced per technician, so the bill grows as you hire (checked November 2026). TableTurnerr's review requests cost ${PRICE_TEXT.reviews}, month to month, whatever the size of your crew.`,
       },
       {
         q: "Does TableTurnerr have technician leaderboards?",
@@ -362,22 +362,22 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     fairTake:
       "Scorpion has worked with home-service companies for years, alongside legal, healthcare and franchise brands, and it has a big in-house team for websites, SEO, ads and reporting. For an established, multi-truck or multi-location company with a real marketing budget and someone to manage the relationship, that depth can be worth a 12-month term. Its Trustpilot reviews (3.9 out of 5 from 36 reviews, checked November 2026) include owners who credit it with strong growth and responsive account managers.",
     ourAngle:
-      `TableTurnerr is built for the owner-operator. You see the price before you call: ${PRICE_TEXT.plans}. The work is done for you: review requests after every job, your website and Google Business Profile, AI answering, follow-ups, and AI search optimization in Complete (${PRICE_TEXT.aeo}). Google Ads and LSA management is ${PRICE_TEXT.ads}.`,
+      `TableTurnerr is built for the owner-operator. You see the price before you call: ${PRICE_TEXT.plans}. The work is done for you: review requests after every job, your website and Google Business Profile, AI answering, follow-ups, and AI search optimization (${PRICE_TEXT.aeo}). Google Ads and LSA management is ${PRICE_TEXT.ads}.`,
     termsNote:
-      "Scorpion doesn't publish prices, and its FAQ says it usually requires a 12-month contract for its marketing technology and services like SEO, and that you own your website after the length of your contract (checked November 2026). TableTurnerr is five fixed packages, month to month, no contract. If you cancel, you can buy your website from us for a one-time fee; our CRM, backend and automations stay with us. Whoever you hire, ask who owns the domain, website and ad accounts, and get the answer in writing.",
+      "Scorpion doesn't publish prices, and its FAQ says it usually requires a 12-month contract for its marketing technology and services like SEO, and that you own your website after the length of your contract (checked November 2026). TableTurnerr is four fixed plans, matched to your size; the two smaller plans are month to month with no contract. If you cancel, you can buy your website from us for a one-time fee; our CRM, backend and automations stay with us. Whoever you hire, ask who owns the domain, website and ad accounts, and get the answer in writing.",
     compare: [
       { f: "Prices published on the website", us: true, them: false },
       { f: "Month to month, no annual contract", us: true, them: "12 mo. typical" },
       { f: "Focused only on home-service trades", us: true, them: "partial" },
       { f: "Website, Google profile and reviews in one plan", us: true, them: true },
       { f: "Google Ads & LSA management", us: `${TOP_PLAN.name} pkg`, them: true },
-      { f: "AI search (ChatGPT, AI Mode) optimization", us: "Complete pkg", them: "Ask" },
+      { f: "AI search (ChatGPT, AI Mode) optimization", us: "Every plan", them: "Ask" },
       { f: "Large in-house team for multi-location brands", us: false, them: true },
     ],
     reasons: [
       {
         t: "Know the price before the sales call",
-        b: `We offer ${PRICE_TEXT.plans}. No custom quote to decode, and anything outside the packages is a straight "call us for custom pricing".`,
+        b: `We offer ${PRICE_TEXT.plans}. No custom quote to decode: you pick your plan by the size of your business.`,
       },
       {
         t: "No 12-month lock-in",
@@ -407,7 +407,7 @@ export const ALTERNATIVES: Record<string, Alternative> = {
       },
       {
         q: "What does TableTurnerr cost compared to Scorpion?",
-        a: `Scorpion quotes each client and doesn't publish prices. TableTurnerr offers ${PRICE_TEXT.plans}, with no contract.`,
+        a: `Scorpion quotes each client and doesn't publish prices. TableTurnerr offers ${PRICE_TEXT.plans}. ${PRICE_TEXT.terms}`,
       },
     ],
     sources: [
@@ -440,10 +440,10 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     ourAngle:
       `TableTurnerr works only with home-service businesses, so the plan is built around how trades win jobs: a review request after every finished job, missed-call text-back, your Google Business Profile and website, AI answering for calls you can't pick up, and follow-ups on open estimates. Prices are on the website: ${PRICE_TEXT.plans}.`,
     termsNote:
-      "Hibu's pricing page asks you to request custom pricing rather than listing prices (checked November 2026), so ask for the term length, renewal rule, price-increase rule and cancellation method in writing before you sign. TableTurnerr is five fixed packages, month to month, no contract. If you cancel, you can buy your website from us for a one-time fee; our CRM, backend and automations stay with us. Whoever you hire, ask who owns the domain, website and ad accounts, and get the answer in writing.",
+      "Hibu's pricing page asks you to request custom pricing rather than listing prices (checked November 2026), so ask for the term length, renewal rule, price-increase rule and cancellation method in writing before you sign. TableTurnerr is four fixed plans, matched to your size; the two smaller plans are month to month with no contract. If you cancel, you can buy your website from us for a one-time fee; our CRM, backend and automations stay with us. Whoever you hire, ask who owns the domain, website and ad accounts, and get the answer in writing.",
     compare: [
       { f: "Prices published on the website", us: true, them: false },
-      { f: "Month to month, no contract", us: true, them: "Ask" },
+      { f: "Month to month, no contract", us: "Smaller plans", them: "Ask" },
       { f: "Focused only on home-service trades", us: true, them: "partial" },
       { f: "Website, listings and Google profile handled for you", us: true, them: true },
       { f: "Review request sent after every finished job", us: true, them: "Ask" },
@@ -453,7 +453,7 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     reasons: [
       {
         t: "A price you can read today",
-        b: `We offer ${PRICE_TEXT.plans}. No quote to wait on: you can compare packages before you ever talk to us.`,
+        b: `We offer ${PRICE_TEXT.plans}. No quote to wait on: you can compare plans before you ever talk to us.`,
       },
       {
         t: "Built for jobs, not just listings",
@@ -483,7 +483,7 @@ export const ALTERNATIVES: Record<string, Alternative> = {
       },
       {
         q: "Is TableTurnerr month to month?",
-        a: `Yes. TableTurnerr is ${PRICE_TEXT.plans}, with no contract and 2 months free if you pay yearly.`,
+        a: `Yes. TableTurnerr is ${PRICE_TEXT.plans}, with 2 months free if you pay yearly. ${PRICE_TEXT.terms}`,
       },
     ],
     sources: [
@@ -515,12 +515,12 @@ export const ALTERNATIVES: Record<string, Alternative> = {
     fairTake:
       "Thryv publishes its software prices, which many competitors don't: Starter at $99 a month and Signature at $399 a month, with Signature adding an SEO and AEO website, social management and Google Business Profile help (checked November 2026). Listings go out to 60+ directories. If you're comfortable running software yourself and want one app for many kinds of local business, Thryv is a reasonable choice.",
     ourAngle:
-      `TableTurnerr is done for you and built only for home-service trades: review requests after every job, missed-call text-back, your website and Google Business Profile, AI answering, follow-ups on open estimates, and AI search optimization in Complete (${PRICE_TEXT.aeo}). It's ${PRICE_TEXT.plans}, with no contract.`,
+      `TableTurnerr is done for you and built only for home-service trades: review requests after every job, missed-call text-back, your website and Google Business Profile, AI answering, follow-ups on open estimates, and AI search optimization (${PRICE_TEXT.aeo}). It's ${PRICE_TEXT.plans}.`,
     termsNote:
-      "Thryv's terms (effective December 1, 2026) say your subscription period is set when you order and renews automatically unless you cancel at least 30 days before it ends, in writing through its contact page; disputes go to binding arbitration. Its done-for-you Boosts aren't priced on the site (checked November 2026). TableTurnerr is five fixed packages, month to month, no contract. If you cancel, you can buy your website from us for a one-time fee; our CRM, backend and automations stay with us. Whoever you hire, ask who owns the domain, website and ad accounts, and get the answer in writing.",
+      "Thryv's terms (effective December 1, 2026) say your subscription period is set when you order and renews automatically unless you cancel at least 30 days before it ends, in writing through its contact page; disputes go to binding arbitration. Its done-for-you Boosts aren't priced on the site (checked November 2026). TableTurnerr is four fixed plans, matched to your size; the two smaller plans are month to month with no contract. If you cancel, you can buy your website from us for a one-time fee; our CRM, backend and automations stay with us. Whoever you hire, ask who owns the domain, website and ad accounts, and get the answer in writing.",
     compare: [
       { f: "Prices published on the website", us: true, them: true },
-      { f: "Month to month, no contract", us: true, them: "Term set at order" },
+      { f: "Month to month, no contract", us: "Smaller plans", them: "Term set at order" },
       { f: "Renews automatically unless you cancel 30 days ahead", us: false, them: true },
       { f: "Done for you, not software you run", us: true, them: "Add-on" },
       { f: "Focused only on home-service trades", us: true, them: "partial" },

@@ -95,7 +95,7 @@ export const guides10 = [
 <li><strong>Get a ServiceTitan quote only if you have the volume.</strong> A dispatcher, several departments or 10+ techs.</li>
 <li><strong>Ask about leaving.</strong> Can you export customers, jobs and invoices if you switch later?</li>
 </ol>
-<p>For the two smaller tools head to head, read <a href="/guides/jobber-vs-housecall-pro">Jobber vs Housecall Pro</a>. Not sure you need field-service software at all? Read <a href="/guides/crm-vs-field-service-software">CRM vs field-service software</a>. Our marketing packages work with any of the three: {{PRICE:plans}}. Details on the <a href="/pricing">pricing page</a>.</p>`,
+<p>For the two smaller tools head to head, read <a href="/guides/jobber-vs-housecall-pro">Jobber vs Housecall Pro</a>. Not sure you need field-service software at all? Read <a href="/guides/crm-vs-field-service-software">CRM vs field-service software</a>. Our marketing plans work with any of the three: {{PRICE:plans}}. Details on the <a href="/pricing">pricing page</a>.</p>`,
     faq: [
       ["Is ServiceTitan better than Housecall Pro or Jobber?", "Not better, built for a different size. ServiceTitan suits larger shops with dispatchers, call centers and several departments. Jobber and Housecall Pro suit owner-operators and small to mid-size crews."],
       ["How much does ServiceTitan cost?", "ServiceTitan doesn't publish prices. When we checked in November 2026, its pricing page named four packages and asked visitors to contact sales. Ask for the per-user price, onboarding fee, contract length and year-two price."],
@@ -162,7 +162,7 @@ export const guides10 = [
 <h2>What it's worth</h2>
 <p>A quick check you can do in your head. If you get 200 calls a month, miss 20% of them, and half of those are real jobs, that's 20 lost opportunities. If you'd book half of those at a $400 average ticket, that's about $4,000 a month in jobs walking to a competitor. Try your own numbers in the <a href="/tools/missed-call-calculator">missed call calculator</a>.</p>
 <h2>What we set up</h2>
-<p>Missed-call text-back is in every package. It costs {{PRICE:textback}}. For live answering, our AI answering service costs {{PRICE:ai}}. It takes several calls at once and picks up even when you're already on the phone. Comparing options? Read <a href="/guides/missed-call-text-back-vs-ai-receptionist">text-back vs AI receptionist vs answering service</a>, and for quotes that stall later, <a href="/guides/how-to-follow-up-on-an-estimate">how to follow up on an estimate</a>.</p>`,
+<p>Missed-call text-back is in every plan. It costs {{PRICE:textback}}. For live answering, our AI answering service costs {{PRICE:ai}}. It takes several calls at once and picks up even when you're already on the phone. Comparing options? Read <a href="/guides/missed-call-text-back-vs-ai-receptionist">text-back vs AI receptionist vs answering service</a>, and for quotes that stall later, <a href="/guides/how-to-follow-up-on-an-estimate">how to follow up on an estimate</a>.</p>`,
     faq: [
       ["What is speed to lead?", "It's the time between a customer reaching out, by call, form or message, and your first real response. Shorter is better, because homeowners keep calling until someone answers."],
       ["Is the 5-minute rule real?", "It comes from Dr. James Oldroyd's lead response research, which found much higher contact and qualification odds at 5 minutes than at 30. It was based on web sales leads, not home services, but the direction holds for urgent repair calls."],

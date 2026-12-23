@@ -239,7 +239,7 @@ export const guides = [
 <p>If the ads are working, some landscapers add regular Google Search ads for install searches Local Services Ads don't cover, at a higher cost per lead.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our packages work on what these ads rank on: Google reviews after every job, a managed Google profile, and calls that get answered. Want to see how your reviews and profile compare with the landscapers you'd bid against? Start with a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our plans work on what these ads rank on: Google reviews after every job, a managed Google profile, and calls that get answered. Want to see how your reviews and profile compare with the landscapers you'd bid against? Start with a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
 `,
     faq: [
       ["Can landscaping companies use Google Local Services Ads?", "Yes. Google lists both Landscaping services and Lawn care services as Local Services Ads categories in the United States. Pick the category that covers the jobs you want, since you pay for the leads it sends."],
@@ -356,7 +356,7 @@ export const guides = [
 <p>This is our rule of thumb, not survey data. To compare channels by cost per job, see ${A("/guides/landscaping-leads-without-angi", "landscaping leads without Angi")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our prices are published: {{PRICE:plans}}, with no contract. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}.</p>
+<p>${WHO} Our prices are published: {{PRICE:plans}}. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}.</p>
 `,
     faq: [
       ["How much should a landscaping company spend on marketing?", "Published guidance runs from about 3 to 10% of revenue, with new companies often higher. Build the real number by working back from the new-customer revenue you need: jobs, estimates, leads, then cost per lead by channel."],
