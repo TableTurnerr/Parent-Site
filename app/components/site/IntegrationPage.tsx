@@ -56,7 +56,7 @@ export default function IntegrationPage({ integration }: { integration: Integrat
                 <Link href="/contact" className="btn btn-ghost">Book a 15-minute call</Link>
               </div>
               <ul className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-ink-soft">
-                {["Set up for you", "No code required", "No contracts"].map((t) => (
+                {["Set up for you", "No code required", "Month-to-month options"].map((t) => (
                   <li key={t} className="inline-flex items-center gap-2">
                     <Check className="h-4 w-4 text-success" /> {t}
                   </li>
@@ -164,7 +164,7 @@ export default function IntegrationPage({ integration }: { integration: Integrat
               <div className="stars mb-5 text-2xl" aria-hidden>★★★★★</div>
               <h2 className="display-2 text-white">Connect {integration.name} and start collecting reviews</h2>
               <p className="lead mt-4 text-white/70">
-                We connect it and run it for you. Month to month, no contracts.
+                We connect it and run it for you, on a plan matched to your size.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
                 <Link href="/free-google-maps-audit" className="btn btn-light">Get your free audit <ArrowRight className="h-4 w-4" /></Link>

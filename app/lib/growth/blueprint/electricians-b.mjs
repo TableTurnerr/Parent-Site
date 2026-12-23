@@ -252,7 +252,7 @@ export const guides = [
 <p>If the ads work, many electricians add Search ads for searches Local Services Ads don't cover. The trade-offs are in ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our other packages cover what these ads rank on: Google review requests after every job, a managed Google Business Profile, and calls that get answered. AI answering, which picks up when you're in an attic or on another call, costs {{PRICE:ai}}.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our other plans cover what these ads rank on: Google review requests after every job, a managed Google Business Profile, and calls that get answered. AI answering, which picks up when you're in an attic or on another call, costs {{PRICE:ai}}.</p>
 `,
     faq: [
       ["How much do Local Services Ads cost for electricians?", "Google doesn't publish prices. SearchLight Digital's February 2026 benchmark put electrician leads at $39, and 99 Calls reported $35.70 for Q1 2026. Prices vary by town, job type and season."],
@@ -375,7 +375,7 @@ export const guides = [
 <p>This is our rule of thumb, not survey data.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our prices are published: {{PRICE:plans}}, with no contract. Between them, they cover the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}.</p>
+<p>${WHO} Our prices are published: {{PRICE:plans}}. Between them, they cover the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}.</p>
 `,
     faq: [
       ["How much should an electrician spend on marketing?", "Agency figures for electrical contractors are usually 5 to 10% of revenue. Build the real number by working back from your goal: service calls and projects needed, leads needed at your booking rate, then cost per lead by channel."],

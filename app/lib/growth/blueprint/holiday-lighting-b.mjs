@@ -341,7 +341,7 @@ export const guides = [
 </ul>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our prices are published: {{PRICE:plans}}, with no contract. Depending on the package, that covers the always-on side: Google profile, reviews, website, quote follow-up, rebooking texts and answering. Compare on the ${A("/pricing", "pricing page")}.</p>
+<p>${WHO} Our prices are published: {{PRICE:plans}}. Depending on the plan, that covers the always-on side: Google profile, reviews, website, quote follow-up, rebooking texts and answering. Compare on the ${A("/pricing", "pricing page")}.</p>
 `,
     faq: [
       ["How much should a holiday lighting company spend on marketing?", "Build it from your season goal: installs needed, minus customers who rebook, divided by your close rate and quote rate, times cost per lead. In a $150,000 example with 70% rebooking, that came to about $15,250, or $235 per new customer."],

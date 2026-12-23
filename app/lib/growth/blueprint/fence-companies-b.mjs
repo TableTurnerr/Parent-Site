@@ -248,7 +248,7 @@ export const guides = [
 <p>Many fence companies add Search ads later for searches Local Services Ads don't cover. Trade-offs: ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every package we work on what those ads rank on: Google reviews after every install, a managed Google Business Profile, and calls that get answered while you're on a job. Want to see how your reviews and profile compare with the fence companies you'd be bidding against? Start with a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. On every plan we work on what those ads rank on: Google reviews after every install, a managed Google Business Profile, and calls that get answered while you're on a job. Want to see how your reviews and profile compare with the fence companies you'd be bidding against? Start with a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
 `,
     faq: [
       ["Can fence companies run Google Local Services Ads?", "Yes. Google's US category list includes Fencing services, covering fence design, installation, repair and maintenance. You still need to pass Google's checks, and eligibility depends on your area."],
@@ -354,7 +354,7 @@ export const guides = [
 <p>Track every lead's source from day one (${A("/guides/how-to-track-lead-sources", "how to track lead sources")}) and you'll know which line to cut.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our prices are published: {{PRICE:plans}}, with no contract. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}, or get a ${A("/free-google-maps-audit", "free Google Maps audit")} to see where your budget would do the most.</p>
+<p>${WHO} Our prices are published: {{PRICE:plans}}. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}, or get a ${A("/free-google-maps-audit", "free Google Maps audit")} to see where your budget would do the most.</p>
 `,
     faq: [
       ["How much should a fence company spend on marketing?", "There's no fence-specific survey. Tax data for specialty trades shows under 1% on advertising, and agency rules of thumb run 5 to 10%. Build your own number by working back from your revenue goal to fences, estimates and leads."],

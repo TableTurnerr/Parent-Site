@@ -230,7 +230,7 @@ export const guides = [
 <p>If the ads are working, many roofers add Google Search ads for the searches Local Services Ads don't cover. The trade-offs are in ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our packages work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered, including ${A("/services/ai-answering-service", "AI answering")} that picks up when you're on a roof or another call. Want to see how your reviews and profile stack up against the roofers you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our plans work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered, including ${A("/services/ai-answering-service", "AI answering")} that picks up when you're on a roof or another call. Want to see how your reviews and profile stack up against the roofers you'd be bidding against? Get a ${A("/free-google-maps-audit", "free Google Maps audit")} first.</p>
 `,
     faq: [
       ["How much do Google Local Services Ads cost for roofers?", "Google doesn't publish prices. Agency figures put roofing leads at about $45 to $120 (2025) and $162 in one agency's August 2025 client data. Prices rise in storm season when more roofers bid."],
@@ -349,7 +349,7 @@ export const guides = [
 <p>This is from planning with contractors, not survey data. To compare channels on cost per signed roof, see ${A("/guides/roofing-leads-without-angi", "roofing leads without Angi or HomeAdvisor")}, and track every lead's source from day one (${A("/guides/how-to-track-lead-sources", "how to track lead sources")}).</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our prices are published: {{PRICE:plans}}, with no contract. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}, or get a ${A("/free-google-maps-audit", "free Google Maps audit")} to see where your budget would do the most.</p>
+<p>${WHO} Our prices are published: {{PRICE:plans}}. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}, or get a ${A("/free-google-maps-audit", "free Google Maps audit")} to see where your budget would do the most.</p>
 `,
     faq: [
       ["How much should a roofing company spend on marketing?", "A common guideline is 5 to 7% of revenue, more during a growth push. Build the real number by working back from your revenue goal: roofs needed, estimates needed, leads needed, then cost per lead by channel."],

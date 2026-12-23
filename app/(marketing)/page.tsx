@@ -8,13 +8,12 @@ import { HERO_SHORT, clientShortSchema } from "@/app/lib/growth/video";
 import Accordion from "@/app/components/site/Accordion";
 import JsonLd from "@/app/components/site/JsonLd";
 import { generateFAQSchema, generateServiceSchema } from "@/app/lib/schema";
-import { PricingNote } from "@/app/components/growth/PricingTiers";
-import PricingExplorer from "@/app/components/growth/PricingExplorer";
+import PlanPicker from "@/app/components/growth/PlanPicker";
 import { HomeWhatWeDo } from "@/app/components/growth/HomeSections";
 import HowItWorksFlow, { type FlowStep } from "@/app/components/growth/HowItWorksFlow";
 import { growthSite } from "@/app/lib/growth";
 import { AuditPreview, MapPackShare } from "@/app/components/visuals/RankVisuals";
-import { PLANS_LIST, TOP_PLAN, priceOf } from "@/app/lib/pricing";
+import { FIRST_PLAN, PLANS_LIST, TERMS_LINE, usd } from "@/app/lib/pricing";
 
 export const metadata: Metadata = {
   // Absolute title so the root "%s | TableTurnerr" template doesn't double-brand
@@ -40,7 +39,7 @@ function Hero() {
           </h1>
           <p className="lead mx-auto mt-6 max-w-2xl lg:mx-0">
             We run your website, Google profile, reviews and follow-ups, so homeowners find you first and every lead gets an
-            answer. Done for you, month to month.
+            answer. Done for you.
           </p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">
             <Link href="/free-google-maps-audit" className="btn btn-primary">
@@ -49,7 +48,7 @@ function Hero() {
             <a href={growthSite.bookingUrl} className="btn btn-ghost">Book a 15-minute call</a>
           </div>
           <ul className="mt-7 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-ink-soft lg:justify-start">
-            {["Month to month, no contracts", "You talk to an owner, not a rep"].map((t) => (
+            {["Plans matched to your size", "You talk to an owner, not a rep"].map((t) => (
               <li key={t} className="inline-flex items-center gap-2"><Check className="h-4 w-4 text-success" /> {t}</li>
             ))}
           </ul>
@@ -98,23 +97,18 @@ function How() {
 /* ── Pricing ────────────────────────────────────────────── */
 function Pricing() {
   return (
-    <section id="pricing" data-analytics-section="pricing" className="section bg-surface">
+    <section id="pricing" data-analytics-section="pricing" className="section bg-bg">
       <div className="container-tt">
-        <div className="mx-auto max-w-2xl text-center">
-          <span className="eyebrow">Pricing</span>
-          <h2 className="display-2 mt-5 text-ink">Simple packages. No contracts.</h2>
-          <p className="lead mt-4">
-            Each one includes everything in the one before it, from {priceOf("reviews")} a month.
-          </p>
-        </div>
-        <Reveal className="mt-12">
-          <PricingExplorer />
+        <Reveal>
+          <PlanPicker
+            heading={<h2 className="display-2 text-ink">What would it cost for a business your size?</h2>}
+            intro={<p className="lead">Pick your yearly revenue to see the plan that fits and exactly what you get.</p>}
+          />
         </Reveal>
-        <PricingNote />
-        <p className="mt-4 text-center text-sm text-ink-soft">
-          Need something different? We do custom pricing on a call.{" "}
-          <Link href="/pricing" className="font-semibold text-primary hover:underline">
-            See full pricing details
+        <p className="mt-6 text-center text-sm text-ink-soft">
+          {TERMS_LINE}{" "}
+          <Link href="/pricing#compare" className="font-semibold text-primary hover:underline">
+            Compare every plan
           </Link>
         </p>
       </div>
@@ -128,8 +122,8 @@ const FAQS = [
   { q: "What does the free Google Maps audit include?", a: "A ranking heatmap across your service area, your top 5 competitors' ratings and review counts next to yours, whether AI assistants like ChatGPT recommend you, a homepage check, and what to fix first. We walk you through it on a short call and you keep the report." },
   { q: "How fast will I see new reviews?", a: "Usually as soon as the past-customer campaign goes out. For example, Presidential Roofing in Utah went from 27 to 43 Google reviews in 20 days, and new jobs keep the reviews coming after that. Every request goes to your Google review page: no gating, no fake reviews." },
   { q: "Does it work with my software?", a: "Yes. Jobber has an official integration, Housecall Pro connects on its plan that allows integrations, and any other software (ServiceTitan, Workiz, QuickBooks and more) connects through Zapier or Make. No software? We import your customer list." },
-  { q: "How much does it cost?", a: `Five packages, each with everything in the one before it: ${PLANS_LIST} a month. ${TOP_PLAN.name} is our all-inclusive in-house marketing department. Need something different? Call us for custom pricing. No contracts, and 2 months free if you pay yearly.` },
-  { q: "Do I need a contract?", a: "No. Move up or down whenever you need: drop a plan in the slow season and step back up when it gets busy. No penalties." },
+  { q: "How much does it cost?", a: `Four plans, matched to your yearly revenue: ${PLANS_LIST} a month. Get More Jobs also has a ${usd(FIRST_PLAN.setup!)} one-time setup. Each plan includes everything in the smaller plans, and you get 2 months free if you pay yearly.` },
+  { q: "Do I need a contract?", a: `${TERMS_LINE} You can move between plans as the business changes.` },
 ];
 function FAQ() {
   return (

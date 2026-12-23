@@ -228,7 +228,7 @@ export const guidesGsc4 = [
 </ol>
 
 <h2>How we do tree service SEO</h2>
-<p>TableTurnerr is a small, owner-run marketing company for home-service businesses. When you call, you talk to an owner. For tree companies we manage your Google Business Profile (you own it, we manage it), build pages for each service and town you want, ask every customer for a Google review and text back every missed call. Our local SEO is {{PRICE:seo}}, and every package is month to month. If your profile is stuck unverified, call us at ${PHONE}: we walk you through verification free, and Cooling Comfort went from months stuck to verified 3 days after one call (<a href="/results/cooling-comfort">read the story</a>).</p>
+<p>TableTurnerr is a small, owner-run marketing company for home-service businesses. When you call, you talk to an owner. For tree companies we manage your Google Business Profile (you own it, we manage it), build pages for each service and town you want, ask every customer for a Google review and text back every missed call. Our local SEO is {{PRICE:seo}}, and the two smaller plans are month to month. If your profile is stuck unverified, call us at ${PHONE}: we walk you through verification free, and Cooling Comfort went from months stuck to verified 3 days after one call (<a href="/results/cooling-comfort">read the story</a>).</p>
 <p>Start with a <a href="/free-google-maps-audit">free Google Maps audit</a>, or see our <a href="/services/local-seo">local SEO service</a> and <a href="/pricing">pricing</a>. For the website side, read <a href="/guides/tree-service-website-cost">what a tree service website costs</a>.</p>
 `,
     faq: [
@@ -805,7 +805,7 @@ export const guidesGsc4 = [
 <p>The admin gets emails 14 and 7 days before the move.</p>
 
 <h2>What we do</h2>
-<p>TableTurnerr is a small, owner-run marketing company for home-service businesses. Our packages work on what Local Services Ads rank on: Google reviews after every job, a managed Google Business Profile and calls that get answered or texted back. Review requests after every job are {{PRICE:reviews}}. If you want the ads run for you too, Google Ads and Local Services Ads are {{PRICE:ads}}. See <a href="/pricing">pricing</a>, or start with a <a href="/free-google-maps-audit">free Google Maps audit</a> to see where you stand on the free side of Google first.</p>
+<p>TableTurnerr is a small, owner-run marketing company for home-service businesses. Our plans work on what Local Services Ads rank on: Google reviews after every job, a managed Google Business Profile and calls that get answered or texted back. Review requests after every job are {{PRICE:reviews}}. If you want the ads run for you too, Google Ads and Local Services Ads are {{PRICE:ads}}. See <a href="/pricing">pricing</a>, or start with a <a href="/free-google-maps-audit">free Google Maps audit</a> to see where you stand on the free side of Google first.</p>
 `,
     faq: [
       ["How do Google Local Services Ads work for contractors?", "Your ad shows at the top of local searches for the jobs and areas you choose, and you pay per valid lead (a call, message or booking), not per click. You first pass Google's screening for your trade, then set job types, service area, hours and a budget."],

@@ -69,7 +69,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           ["What TableTurnerr does", <ul key="p" className="list-disc pl-5">{t.plan.map(([h]) => <li key={h}>{plain(h)}</li>)}</ul>],
           ["Searches we target", `${t.searches.slice(0, 4).map((q) => `"${q}"`).join(", ")} and similar searches in your towns.`],
           ["Works with", `${FSM}, or no software at all.`],
-          ["Terms", "Done for you, month to month. You talk to an owner."],
+          ["Terms", "Done for you. Month to month on Get More Jobs and Growth; the larger plans start with 90 days. You talk to an owner."],
           t.slug === "hvac" ? ["Proof", <Link key="c" href="/results/cooling-comfort" className="font-semibold text-primary">Cooling Comfort (Inglewood, CA): Google profile verified 3 days after one free call, after months stuck</Link>] : null,
           t.slug === "roofing" ? ["Proof", <Link key="r" href="/results/presidential-roofing" className="font-semibold text-primary">Presidential Roofing went from 27 to 43 Google reviews in 20 days</Link>] : null,
           ["First step", <span key="a">A <Link href={AUDIT_PATH} className="font-semibold text-primary">free Google Maps audit</Link> comparing you with the top competitors near you.</span>],

@@ -93,7 +93,7 @@ export default function LeadForm({ variant }: { variant: "trial" | "contact" }) 
         </h3>
         <p className="mt-2 text-sm text-ink-soft">
           {isTrial
-            ? "Check your inbox to finish setting up your 14-day free trial."
+            ? "Check your inbox. We'll be in touch to book your call."
             : "We'll reach out within one business day to book your demo."}
         </p>
         <Link href="/" className="btn btn-ghost mt-6">Back to home</Link>
@@ -177,7 +177,7 @@ export default function LeadForm({ variant }: { variant: "trial" | "contact" }) 
         {loading ? (
           <><Loader2 className="h-4 w-4 animate-spin" /> Sending…</>
         ) : isTrial ? (
-          "Start my free trial"
+          "Book my call"
         ) : (
           "Book my demo"
         )}
@@ -189,7 +189,7 @@ export default function LeadForm({ variant }: { variant: "trial" | "contact" }) 
       </p>
       <p className="mt-3 text-center text-xs text-muted">
         {isTrial
-          ? "14-day free trial · no credit card required · cancel anytime"
+          ? "Free call · no obligation"
           : "We'll never share your details. No spam, ever."}
       </p>
     </form>

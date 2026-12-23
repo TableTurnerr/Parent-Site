@@ -80,7 +80,7 @@ const WHERE = (t) => `
 <li><strong>${t.smallLabel}:</strong> ${t.small}</li>
 <li><strong>${t.bigLabel}:</strong> ${t.big} ${CONNECT}</li>
 </ul>
-<p>Our five packages: {{PRICE:plans}}. Details are on ${A("/pricing", "our pricing page")}. Want to hear the AI answer a call first? Ring {{DEMO}}.</p>
+<p>Our four plans: {{PRICE:plans}}. Details are on ${A("/pricing", "our pricing page")}. Want to hear the AI answer a call first? Ring {{DEMO}}.</p>
 `;
 
 export const guidesSw2 = [

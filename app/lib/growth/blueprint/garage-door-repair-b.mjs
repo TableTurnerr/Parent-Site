@@ -247,7 +247,7 @@ export const guides = [
 <p>If they're working, many companies add Google Search ads for the searches Local Services Ads don't cover. The trade-offs are in ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our packages also work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up when your techs can't. Want to see how your reviews and profile compare to the garage door companies you'd be bidding against? Start with a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our plans also work on what these ads rank on: Google reviews after every job, a managed Google Business Profile, and calls that get answered, with ${A("/services/ai-answering-service", "AI answering")} that picks up when your techs can't. Want to see how your reviews and profile compare to the garage door companies you'd be bidding against? Start with a ${A("/free-google-maps-audit", "free Google Maps audit")}.</p>
 `,
     faq: [
       ["How much do Google Local Services Ads cost for garage door companies?", "Google doesn't publish prices. SearchLight Digital's data from 12 garage door contractors, January to April 2026, averaged $49 a lead, rising from about $45 in the first quarter to $59 in April. The middle account paid $42."],
@@ -366,7 +366,7 @@ export const guides = [
 <p>This is from planning with contractors, not survey data. To compare channels on cost per paying customer, see ${A("/guides/garage-door-leads-without-angi", "garage door leads without Angi")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Our prices are published: {{PRICE:plans}}, with no contract. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}, or see ${A("/marketing/garage-door-repair", "what we do for garage door companies")}.</p>
+<p>${WHO} Our prices are published: {{PRICE:plans}}. That covers the always-on side: Google profile, reviews, website, follow-up and answering. Google Ads and Local Services Ads are {{PRICE:ads}}. Compare on the ${A("/pricing", "pricing page")}, or see ${A("/marketing/garage-door-repair", "what we do for garage door companies")}.</p>
 `,
     faq: [
       ["How much should a garage door company spend on marketing?", "One garage door marketing agency recommends 7 to 8% of gross revenue. Build the real number by working back from your goal: jobs needed, calls needed, then cost per call by channel."],

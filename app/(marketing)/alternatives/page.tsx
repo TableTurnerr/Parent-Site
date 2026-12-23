@@ -6,7 +6,7 @@ import { ALL_ALTERNATIVES } from "@/app/lib/alternatives";
 export const metadata: Metadata = {
   title: "Compare Review Automation Tools",
   description:
-    "See how TableTurnerr compares to Birdeye, NiceJob, Podium, GatherUp and PulseM: done-for-you Google review automation for home-service industries, with no contracts.",
+    "See how TableTurnerr compares to Birdeye, NiceJob, Podium, GatherUp and PulseM: done-for-you Google review automation for home-service industries, on plans matched to your size.",
   alternates: { canonical: "https://www.tableturnerr.com/alternatives" },
 };
 
@@ -25,7 +25,7 @@ export default function AlternativesIndex() {
               Most review tools are built for enterprise chains or general small
               businesses. TableTurnerr is built for home-service industries, with
               review requests run for you, AI replies, missed-call text-back,
-              and no contracts. Here&apos;s how we stack up.
+              and plans matched to your size. Here&apos;s how we stack up.
             </p>
           </div>
         </div>

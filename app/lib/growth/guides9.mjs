@@ -117,7 +117,7 @@ export const guides9 = [
 <li><strong>Pull back on paid leads first</strong> when you can't answer the phone, your backlog runs past two weeks, or a source costs more per job than the job earns.</li>
 <li><strong>Never cut the free side to zero.</strong> Reviews and your Google profile are what make every paid channel cheaper. Start with a <a href="/free-google-maps-audit">free Google Maps audit</a>.</li>
 </ul>
-<p>Our packages and what they include are on the <a href="/pricing">pricing page</a>. For the paid-lead side, see <a href="/guides/exclusive-vs-shared-leads">exclusive vs shared leads</a> and <a href="/guides/home-service-marketing-agency-cost">what agencies cost</a>.</p>`,
+<p>Our plans and what they include are on the <a href="/pricing">pricing page</a>. For the paid-lead side, see <a href="/guides/exclusive-vs-shared-leads">exclusive vs shared leads</a> and <a href="/guides/home-service-marketing-agency-cost">what agencies cost</a>.</p>`,
     faq: [
       ["What percentage of revenue should a contractor spend on marketing?", "Most guidance falls between 5% and 12% of revenue. SBA material suggests 7% to 8% for businesses under $5 million, with more when you're new or expanding."],
       ["How much should a $1 million HVAC company spend on marketing?", "At 7%, about $70,000 a year, or roughly $5,800 a month. Split it between paid leads and owned channels like your Google profile, reviews and website."],

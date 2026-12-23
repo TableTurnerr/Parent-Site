@@ -2,38 +2,43 @@ import { CallNowBand } from "@/app/components/growth/ContactCtas";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { pageTitle } from "@/app/lib/metadata";
-import { ArrowRight, BadgeCheck, Nfc, Star } from "lucide-react";
+import { ArrowRight, BadgeCheck, Star } from "lucide-react";
 import { ClientLogoStrip } from "@/app/components/growth/Proof";
-import NfcCard from "@/app/components/growth/NfcCard";
 import Accordion from "@/app/components/site/Accordion";
 import ReviewGrowthChart from "@/app/components/growth/ReviewGrowthChart";
 import { VerifyTimelineVisual } from "@/app/components/growth/ResultVisuals";
 import JsonLd from "@/app/components/site/JsonLd";
 import CrossLinks from "@/app/components/site/CrossLinks";
 import { generateFAQSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
-import { PLANS, PRICING_FAQS, PRICING_TERMS, DEMO_PHONE_DISPLAY, priceOf } from "@/app/lib/pricing";
+import { DEMO_PHONE_DISPLAY, FIRST_PLAN, PLANS, PRICING_FAQS, TOP_PLAN, usd } from "@/app/lib/pricing";
+import AiAnsweringDemo from "@/app/components/growth/AiAnsweringDemo";
+import { VideoSection } from "@/app/components/growth/Growth";
+import PlanPicker from "@/app/components/growth/PlanPicker";
+import { CompareTable, EveryPlan } from "@/app/components/growth/PlanCompare";
+import { AUDIT_PATH, getResult, growthSite } from "@/app/lib/growth";
 
-// Prices as structured data, so search and AI tools can read each package price.
+// Prices as structured data, so search and AI tools can read each plan price.
 const OFFERS = {
   "@context": "https://schema.org",
   "@type": "OfferCatalog",
   name: "TableTurnerr pricing",
   url: "https://www.tableturnerr.com/pricing",
-  itemListElement: [
-    ...PLANS.map((p) => ({ "@type": "Offer", name: `${p.name} package`, description: p.adds.join("; "), price: p.price, priceCurrency: "USD",
-      priceSpecification: { "@type": "UnitPriceSpecification", price: p.price, priceCurrency: "USD", unitCode: "MON", referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" } } })),
-  ],
+  itemListElement: PLANS.map((p) => ({
+    "@type": "Offer",
+    name: `${p.name} plan`,
+    description: `For businesses doing ${p.revenueShort} a year. ${p.terms} ${p.get.join("; ")}.`,
+    price: p.price,
+    priceCurrency: "USD",
+    priceSpecification: [
+      { "@type": "UnitPriceSpecification", price: p.price, priceCurrency: "USD", unitCode: "MON", referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" } },
+      ...(p.setup ? [{ "@type": "UnitPriceSpecification", name: "One-time setup", price: p.setup, priceCurrency: "USD" }] : []),
+    ],
+  })),
 };
-import AiAnsweringDemo from "@/app/components/growth/AiAnsweringDemo";
-import { VideoSection } from "@/app/components/growth/Growth";
-import { CustomPricingBar, PricingNote } from "@/app/components/growth/PricingTiers";
-import PricingExplorer from "@/app/components/growth/PricingExplorer";
-import { AUDIT_PATH, getResult, growthSite } from "@/app/lib/growth";
 
 export const metadata: Metadata = {
-  title: pageTitle(`Pricing: 5 Simple Packages from ${priceOf("reviews")}/mo`),
-  description:
-    `Five simple packages for home-service businesses, from ${priceOf("reviews")}/mo for reviews to ${priceOf("partner")}/mo for an all-inclusive in-house marketing department. AI answering included from ${priceOf("growth")}/mo. Need something different? Call us for custom pricing. No contracts.`,
+  title: pageTitle(`Pricing: 4 Plans from ${usd(FIRST_PLAN.price)}/mo, by Business Size`),
+  description: `Pick your yearly revenue and see the plan that fits: Get More Jobs ${usd(FIRST_PLAN.price)}/mo, Growth, Growth Partner and Market Leader ${usd(TOP_PLAN.price)}/mo. SEO, Google profile, website and 24/7 AI answering on every plan.`,
   alternates: { canonical: "https://www.tableturnerr.com/pricing" },
 };
 
@@ -53,45 +58,15 @@ export default function PricingPage() {
         ]}
       />
 
-      {/* Hero */}
-      <section className="hero-wash relative overflow-hidden pt-36 md:pt-44">
-        <div aria-hidden className="hero-grid pointer-events-none absolute inset-0" />
-        <div className="container-tt relative pb-10 md:pb-14">
-          <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">Pricing</span>
-            <h1 className="display mt-6 text-ink">Five simple packages.</h1>
-            <p className="lead mt-6">
-              Each package includes everything in the one before it, from {priceOf("reviews")} to {priceOf("partner")} a month. No contracts. Need something
-              different? Call us for custom pricing.
-            </p>
-            <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-              <a href={growthSite.bookingUrl} className="btn btn-primary">Book a call <ArrowRight className="h-4 w-4" /></a>
-              <a href={`tel:${growthSite.phoneE164}`} className="btn btn-ghost">Call {growthSite.phoneDisplay}</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* The packages */}
-      <section className="section pt-0" id="plans">
-        <div className="container-tt">
-          <PricingExplorer />
-          <div className="card mt-4 grid items-center gap-8 p-6 sm:p-8 md:grid-cols-12">
-            <div className="md:col-span-7">
-              <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.12em] text-primary">
-                <Nfc className="h-4 w-4" aria-hidden /> In the Reviews package and up
-              </p>
-              <h3 className="mt-2 text-2xl font-bold text-ink">Custom NFC review cards, free</h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-                Cards with your logo, designed and shipped free to new clients. Your crew hands one over after the job; the
-                customer taps it with their phone, or scans the QR code, and lands on your Google review page. This one is
-                Premium Holiday Lights&apos; card. Press it to flip.
-              </p>
-            </div>
-            <div className="mx-auto w-full max-w-[17rem] md:col-span-5 md:max-w-xs"><NfcCard card="holiday-lights" /></div>
-          </div>
-          <PricingNote />
-          <CustomPricingBar />
+      {/* Pick your size */}
+      <section className="pb-16 pt-32 md:pb-24 md:pt-40" id="plans">
+        <div className="container-tt flex flex-col gap-16 md:gap-20">
+          <PlanPicker
+            heading={<h1 className="display text-ink">How big is your business today?</h1>}
+            intro={<p className="lead max-w-xl">Pick your yearly revenue. We&apos;ll show you the plan that fits and exactly what you get.</p>}
+          />
+          <EveryPlan />
+          <CompareTable />
         </div>
       </section>
 
@@ -138,30 +113,7 @@ export default function PricingPage() {
             <h2 className="display-2 mt-5 text-ink">See what your AI receptionist looks like</h2>
             <p className="lead mt-4">It answers in your business name, books the job and texts you a summary. Call <span className="whitespace-nowrap">{DEMO_PHONE_DISPLAY}</span> to hear it yourself.</p>
           </div>
-          <div className="mt-12"><AiAnsweringDemo /></div>
-        </div>
-      </section>
-
-      {/* Terms */}
-      <section className="section">
-        <div className="container-tt">
-          <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow">On every plan</span>
-            <h2 className="display-2 mt-5 text-ink">No contracts. Move up or down any time.</h2>
-          </div>
-          <div className="mt-12 grid gap-5 md:grid-cols-3">
-            {PRICING_TERMS.map(([h, p]) => (
-              <div key={h} className="card p-7">
-                <h3 className="text-lg font-bold text-ink">{h}</h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-ink-soft">{p}</p>
-              </div>
-            ))}
-          </div>
-          <p className="mt-8 text-center text-sm text-ink-soft">
-            See <Link href="/services" className="font-semibold text-primary">everything we do</Link>, the{" "}
-            <Link href="/marketing" className="font-semibold text-primary">marketing plan for your trade</Link>, or the{" "}
-            <a href="/pricing.md" className="font-semibold text-primary">plain-text price list</a>.
-          </p>
+          <div className="mt-12"><AiAnsweringDemo calculator={false} /></div>
         </div>
       </section>
 

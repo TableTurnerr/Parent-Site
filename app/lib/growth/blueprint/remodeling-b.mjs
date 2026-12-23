@@ -249,7 +249,7 @@ export const guides = [
 <p>Once the ads work, many remodelers add Search ads for project searches Local Services Ads don't cover; see ${A("/blog/local-services-ads-vs-google-ads", "Local Services Ads vs Google Ads")}.</p>
 
 <h2>Where we fit</h2>
-<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our packages build what the ads rank on: Google review requests after every job, a managed Google Business Profile, and calls that get answered, with ${A("/marketing/remodeling/ai-answering-service", "AI answering for remodelers")} that picks up when you're on a job site or it's 9pm.</p>
+<p>${WHO} Google Ads and Local Services Ads are {{PRICE:ads}}. Our plans build what the ads rank on: Google review requests after every job, a managed Google Business Profile, and calls that get answered, with ${A("/marketing/remodeling/ai-answering-service", "AI answering for remodelers")} that picks up when you're on a job site or it's 9pm.</p>
 `,
     faq: [
       ["Can remodelers use Google Local Services Ads?", "Yes. Google's US category list includes bathroom remodeling, kitchen remodeling and general contractor, plus related categories such as countertop and flooring services. Choose the one that matches the work you actually sell."],

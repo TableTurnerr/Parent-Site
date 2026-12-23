@@ -76,13 +76,13 @@ export const guides14 = [
 <li>Custom animation and video headers that slow the page on a phone.</li>
 </ul>
 <p>Be honest with yourself about stage. If you have one truck and most work comes from realtors and neighbors, a $17 to $39 builder plan is a fine start. The pest pages and plan sign-up can come later.</p>
-<h2>What our pest control websites include, by package</h2>
+<h2>What our pest control websites include, by plan</h2>
 <table>
 <thead><tr><th>Package</th><th>What it adds for a pest control company</th></tr></thead>
 <tbody>
-<tr><td>Starter</td><td>We build and host the site, with pest and plan pages, and make edits when you ask. Also included: Google Business Profile management, social posting, review requests after each service, AI review replies, missed-call text-back and NFC review cards. It costs {{PRICE:website}}.</td></tr>
+<tr><td>Get More Jobs</td><td>We build and host the site, with pest and plan pages, and make edits when you ask. Also included: Google Business Profile management, review requests after each service, AI review replies, missed-call text-back and NFC review cards. It costs {{PRICE:website}}.</td></tr>
 <tr><td>Growth</td><td>Adds the CRM, so every plan sign-up or quote form gets an instant text, plus follow-ups, a spring reminder campaign to past one-time customers, one inbox and 24/7 AI answering. It costs {{PRICE:crm}}.</td></tr>
-<tr><td>Complete</td><td>Adds 4 new pest-and-town pages a month and AI search optimization, chosen from what people in your area search. It costs {{PRICE:seo}}.</td></tr>
+<tr><td>Growth Partner</td><td>Adds new pest-and-town pages every month and AI search optimization, chosen from what people in your area search. It costs {{PRICE:pricePartner}}.</td></tr>
 </tbody>
 </table>
 <p>See the details on our <a href="/marketing/pest-control/contractor-websites">pest control websites</a> page, or compare with a seasonal-plan trade in our <a href="/guides/cleaning-business-website-cost">cleaning business website cost</a> guide. Custom needs? Call us for custom pricing.</p>`,
@@ -157,9 +157,9 @@ export const guides14 = [
 <p>Use your own numbers here. These are examples only. Say your site and Google profile bring in 40 repair calls a month, and your techs are on ladders when a third of them ring. If half of those missed callers try the next company instead of waiting, that's about 7 lost jobs a month. At an example average ticket of $300, that's around $2,000 a month walking away, before counting a single new-door sale. A website can't fix that alone. It needs a phone that gets answered, or a text that goes back within a minute, which is why we pair the site with missed-call text-back and, on Growth, AI answering.</p>
 <p>To be fair to the cheap options: a one-tech shop that lives on Google Maps calls can do well with a simple builder site, as long as the call button is big and the hours are correct.</p>
 <h2>What our garage door websites include</h2>
-<p><strong>Starter</strong> ({{PRICE:website}}): we build, host and edit the site, with repair, spring, opener and new-door pages, plus Google Business Profile management, social posting, review requests, AI review replies, missed-call text-back and NFC review cards your techs can hand over at the door.</p>
-<p><strong>Growth</strong> ({{PRICE:ai}}): adds 24/7 AI answering that takes several calls at once and forwards urgent ones to your on-call tech by your rules, plus the CRM, instant texts to every web lead, estimate reminders for new-door quotes and one inbox. Hear it on our demo line: {{DEMO}}.</p>
-<p><strong>Complete</strong> ({{PRICE:seo}}): adds 4 new service-and-town pages a month and AI search optimization, so you keep spreading across your metro.</p>
+<p><strong>Get More Jobs</strong> ({{PRICE:website}}): we build, host and edit the site, with repair, spring, opener and new-door pages, plus Google Business Profile management, review requests, AI review replies, missed-call text-back and NFC review cards your techs can hand over at the door.</p>
+<p><strong>Growth</strong> ({{PRICE:crm}}): adds 24/7 AI answering that takes several calls at once and forwards urgent ones to your on-call tech by your rules, plus the CRM, instant texts to every web lead, estimate reminders for new-door quotes and one inbox. Hear it on our demo line: {{DEMO}}.</p>
+<p><strong>Growth Partner</strong> ({{PRICE:pricePartner}}): adds new service-and-town pages every month and AI search optimization, so you keep spreading across your metro.</p>
 <p>More on our <a href="/marketing/garage-door-repair/contractor-websites">garage door websites</a> page. For another urgent-call trade, read our <a href="/guides/tree-service-website-cost">tree service website cost</a> guide. Custom needs? Call us for custom pricing.</p>`,
     faq: [
       ["How much does a garage door company website cost?", "Roughly $12 to $50 a month with an AI builder, $2,000 to $7,600 one time from a freelancer, $5,000 to $15,000 or more from an agency, or about $99 a month and up done for you, based on prices checked in November 2026."],
@@ -222,13 +222,13 @@ export const guides14 = [
 <h2>Example: how many jobs does the site need to pay for itself?</h2>
 <p>Plug in your own figures. As an example, say your average exterior repaint brings in $5,000 and your margin after paint and labor is 35%, so each job leaves about $1,750. A $6,000 agency build needs roughly four extra exterior jobs to pay back. For a monthly plan, divide a year of fees by $1,750 to see how many extra jobs a year it has to bring in. The more useful question is whether the site makes you the painter homeowners call back after they've seen three estimates. Clear prep photos and fast estimate replies are what usually tip that.</p>
 <p>If you're a solo painter booked through word of mouth, a builder site with a strong gallery and your phone number is plenty for now. Spend more when you want strangers from Google to find you.</p>
-<h2>What our painting websites include, by package</h2>
+<h2>What our painting websites include, by plan</h2>
 <table>
 <thead><tr><th>Package</th><th>For a painting contractor</th></tr></thead>
 <tbody>
-<tr><td>{{PRICE:planStarter}}</td><td>Site built, hosted and edited for you, with gallery, process and estimate pages. Google Business Profile management and social posting, so new job photos show up there too. Review requests after each job, AI review replies, missed-call text-back and NFC review cards.</td></tr>
+<tr><td>{{PRICE:planStarter}}</td><td>Site built, hosted and edited for you, with gallery, process and estimate pages. Google Business Profile management, so new job photos show up there too. Review requests after each job, AI review replies, missed-call text-back and NFC review cards.</td></tr>
 <tr><td>{{PRICE:planGrowth}}</td><td>Adds the CRM: an instant text to every estimate request, estimate reminders when a quote goes quiet, a yearly campaign to past exterior customers, one inbox and 24/7 AI answering.</td></tr>
-<tr><td>{{PRICE:planComplete}}</td><td>Adds 4 new service-and-town pages a month, like "cabinet painting in [town]," and AI search optimization.</td></tr>
+<tr><td>{{PRICE:planComplete}}</td><td>Adds new service-and-town pages every month, like "cabinet painting in [town]," and AI search optimization.</td></tr>
 </tbody>
 </table>
 <p>See our <a href="/marketing/painting">marketing for painters</a> page, and our guide on <a href="/guides/how-to-follow-up-on-an-estimate">following up on an estimate</a>. If you also do larger renovation work, compare our <a href="/guides/remodeling-contractor-website-cost">remodeling contractor website cost</a> guide. Custom needs? Call us for custom pricing.</p>`,
@@ -293,11 +293,11 @@ export const guides14 = [
 <h2>The math that makes recurring booking worth the setup</h2>
 <p>Swap in your own prices. In this example, a client cleaned every two weeks at $150 a visit is 26 visits, or $3,900 a year. A one-time deep clean at $300 is $300. Even if only a few website visitors a month pick recurring service, each one is worth more than a dozen one-time jobs, and they keep coming back without new marketing. That's why the quote form should put "every two weeks" first, show the per-visit savings for recurring plans if you offer them, and send an instant text the moment someone submits it, before they fill out a competitor's form.</p>
 <p>If you're a solo cleaner with a full schedule from referrals, a $17 to $25 builder plan with a booking link is a fine place to start. Add more when you're hiring and want strangers from Google.</p>
-<h2>What our cleaning websites include, by package</h2>
+<h2>What our cleaning websites include, by plan</h2>
 <ul>
-<li><strong>Starter</strong> ({{PRICE:website}}): site built, hosted and edited, with quote, checklist, trust and hiring pages, plus Google Business Profile management, social posting, review requests after each clean, AI review replies, missed-call text-back and NFC review cards.</li>
+<li><strong>Get More Jobs</strong> ({{PRICE:website}}): site built, hosted and edited, with quote, checklist, trust and hiring pages, plus Google Business Profile management, review requests after each clean, AI review replies, missed-call text-back and NFC review cards.</li>
 <li><strong>Growth</strong> ({{PRICE:crm}}): adds the CRM, so every quote request gets an instant text and follow-ups, plus holiday and spring campaigns to past clients, one inbox and 24/7 AI answering for after-hours quote calls.</li>
-<li><strong>Complete</strong> ({{PRICE:seo}}): adds 4 new service-and-town pages a month, like "move-out cleaning in [town]," and AI search optimization.</li>
+<li><strong>Growth Partner</strong> ({{PRICE:pricePartner}}): adds new service-and-town pages every month, like "move-out cleaning in [town]," and AI search optimization.</li>
 </ul>
 <p>More on our <a href="/marketing/cleaning-services">marketing for cleaning businesses</a> page and our <a href="/services/online-booking">online booking</a> setup. Another recurring-service trade with similar math is covered in our <a href="/guides/pest-control-website-cost">pest control website cost</a> guide. Custom needs? Call us for custom pricing.</p>`,
     faq: [
@@ -368,13 +368,13 @@ export const guides14 = [
 </ol>
 <p>A cheap site with no answer to the first question can cost you more on one storm weekend than a year of monthly service.</p>
 <p>If you run a small crew that gets plenty of work from neighbors and a Google Business Profile, a simple builder site with a big phone button can carry you for a while. Just keep your hours and storm message current.</p>
-<h2>What our tree service websites include, by package</h2>
+<h2>What our tree service websites include, by plan</h2>
 <table>
 <thead><tr><th>Package</th><th>What it adds</th></tr></thead>
 <tbody>
-<tr><td>{{PRICE:planStarter}}</td><td>We build, host and edit the site, including storm, removal, pruning, stump and credentials pages, and switch the storm banner on when you ask. Google Business Profile management, social posting, review requests, AI review replies, missed-call text-back and NFC review cards are included.</td></tr>
+<tr><td>{{PRICE:planStarter}}</td><td>We build, host and edit the site, including storm, removal, pruning, stump and credentials pages, and switch the storm banner on when you ask. Google Business Profile management, review requests, AI review replies, missed-call text-back and NFC review cards are included.</td></tr>
 <tr><td>{{PRICE:planGrowth}}</td><td>Adds 24/7 AI answering that takes several storm calls at once, forwards true emergencies to your on-call person by your rules and takes details on the rest. Plus the CRM, instant texts to web leads, estimate reminders and one inbox. Try the demo line: {{DEMO}}.</td></tr>
-<tr><td>{{PRICE:planComplete}}</td><td>Adds 4 new service-and-town pages a month and AI search optimization.</td></tr>
+<tr><td>{{PRICE:planComplete}}</td><td>Adds new service-and-town pages every month and AI search optimization.</td></tr>
 </tbody>
 </table>
 <p>See our <a href="/marketing/tree-service">marketing for tree services</a> page. For another trade built around urgent calls, compare our <a href="/guides/garage-door-website-cost">garage door website cost</a> guide. Custom needs? Call us for custom pricing.</p>`,
@@ -445,10 +445,10 @@ export const guides14 = [
 <li><strong>Where do consult requests go?</strong> A form that emails one inbox gets lost on a busy week. It should land in a CRM with a follow-up plan.</li>
 </ul>
 <p>To be fair: a remodeler booked a year out on referrals may only need a tidy builder site with a few projects. The bigger budget makes sense when you want to choose better jobs, not just more of them.</p>
-<h2>What our remodeling websites include, by package</h2>
-<p><strong>Starter</strong> ({{PRICE:website}}): site built, hosted and edited for you, with galleries, process, financing and contact pages. Includes Google Business Profile management, social posting, review requests after each project, AI review replies, missed-call text-back and NFC review cards.</p>
+<h2>What our remodeling websites include, by plan</h2>
+<p><strong>Get More Jobs</strong> ({{PRICE:website}}): site built, hosted and edited for you, with galleries, process, financing and contact pages. Includes Google Business Profile management, review requests after each project, AI review replies, missed-call text-back and NFC review cards.</p>
 <p><strong>Growth</strong> ({{PRICE:crm}}): adds the CRM, so every consult request gets an instant text and follow-ups, estimate reminders on proposals that go quiet, campaigns to past clients, one inbox and 24/7 AI answering.</p>
-<p><strong>Complete</strong> ({{PRICE:seo}}): adds 4 new service-and-town pages a month, like "bathroom remodeling in [town]," and AI search optimization, guided by what people in your area search.</p>
+<p><strong>Growth Partner</strong> ({{PRICE:pricePartner}}): adds new service-and-town pages every month, like "bathroom remodeling in [town]," and AI search optimization, guided by what people in your area search.</p>
 <p>Read more on our <a href="/marketing/remodeling">marketing for remodelers</a> page, or see how galleries work for a smaller-ticket trade in our <a href="/guides/painting-contractor-website-cost">painting contractor website cost</a> guide. Custom needs? Call us for custom pricing.</p>`,
     faq: [
       ["How much does a remodeling contractor website cost?", "About $12 to $50 a month on an AI builder, $2,000 to $7,600 one time from a freelancer, $5,000 to $15,000 or more from an agency, or about $99 a month and up done for you, based on November 2026 prices."],
