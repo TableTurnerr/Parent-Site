@@ -119,7 +119,7 @@ export const guides19 = [
 <li><strong>Schema or llms.txt sold as the AI fix.</strong> Google says neither is needed for its AI features, and the Ahrefs test found no lift from schema.</li>
 <li><strong>A single "AI visibility score"</strong> with no actual answers behind it. Ask to see the answers.</li>
 </ul>
-<p>For the full how-to, read <a href="/guides/how-to-get-recommended-by-chatgpt">how to get recommended by ChatGPT</a>, or see what our <a href="/services/ai-search-optimization">AI search optimization</a> work includes. It costs {{PRICE:aeo}}. Want a no-cost starting point? Get a <a href="/free-google-maps-audit">free Google Maps audit</a>. To compare full-service agencies on price and contract terms, see <a href="/guides/home-service-marketing-companies-compared">home service marketing companies compared</a>.</p>
+<p>For the full how-to, read <a href="/guides/how-to-get-recommended-by-chatgpt">how to get recommended by ChatGPT</a>, or see what our <a href="/services/ai-search-optimization">AI search optimization</a> work includes. It costs {{PRICE:aeo}}. Want a no-cost starting point? Get a <a href="/free-google-maps-audit">free Google Maps audit</a>. To compare full-service agencies on price and contract terms, see <a href="/guides/home-service-marketing-companies-compared">home service marketing agencies compared on price and contract</a>.</p>
 <h2>Sources</h2>
 <ul>
 <li>${G_AI()}, ${CHK}</li>
@@ -141,11 +141,11 @@ export const guides19 = [
   {
     slug: "home-service-marketing-companies-compared",
     path: "/guides/home-service-marketing-companies-compared",
-    title: "Home Service Marketing Companies Compared: 2026 Prices",
-    description: "Scorpion, Hibu, Thryv, Footbridge, Hook, WebFX, Blue Corona and more compared on published price, contract, auto-renewal, ownership and public complaints.",
-    h1: "Home service marketing companies compared: prices, contracts and who fits",
-    lede: "A home services marketing agency gets a trade business more calls from Google (its Business Profile, reviews, SEO and ads) and a website that turns visits into calls. Of the agencies that publish prices, we found plans from $99 to $10,000 a month, and contracts that range from month to month to 12-month terms that renew on their own. Below: nine options side by side, with only the prices and terms each company publishes and the complaint themes on public review sites (checked November 2026). No winner crowned.",
-    eyebrow: "Choosing a marketing company", readMinutes: 11, article: { date: DATE, updated: "2026-12-05" },
+    title: "Home Service Marketing Agency Prices: 9 Compared (2026)",
+    description: "Hiring a home service marketing agency? Scorpion, Hibu, Thryv, Hook, WebFX, Blue Corona and more on published price, contract length and who owns your site.",
+    h1: "Home service marketing agencies compared: prices, contracts and who fits",
+    lede: "A home service marketing agency gets a trade business more calls from Google (its Business Profile, reviews, SEO and ads) and a website that turns visits into calls. Most agencies don't publish prices. Of those that do, we found plans from $99 to $10,000 a month, and contracts from month to month to 12-month terms that renew on their own. Below: nine options side by side, with only the prices and terms each company publishes and the complaint themes on public review sites (checked November 2026), plus what a good agency should do in your first 90 days. No winner crowned.",
+    eyebrow: "Choosing a marketing agency", readMinutes: 12, article: { date: DATE, updated: "2026-12-24" },
     ctaTitle: "Not sure which way to go? Ask us straight.",
     content: `
 <div class="callout"><p><strong>Short version:</strong> most home-service marketing companies don't publish prices. Of those that do, we found $249 a month (Footbridge Media), $99 to $399 (Thryv's plans), $3,500 to $10,000 (Blue Corona) and $3,750 for local SEO plus AEO (Hook Agency), checked November 2026. Contract terms differ more than prices: from month to month to 12-month starts and automatic renewals. Read the term, renewal and ownership lines before you look at anything else.</p></div>
@@ -160,7 +160,7 @@ export const guides19 = [
 <tr><td>Hibu</td><td>Not published</td><td>An initial term, then monthly. Hibu's own reply on BBB: "All Hibu contracts are moved to month-to-month billing after the initial term period."</td><td>Moves to monthly billing</td><td>Owners who want a local rep and bundled ads</td></tr>
 <tr><td>Hook Agency</td><td>Local SEO + AEO $3,750/mo; Google Ads + LSA from $2,000/mo (${HOOK_PRICE()})</td><td>SEO starts at 12 months (${HOOK_SEO()})</td><td>Month to month after 12 months</td><td>Bigger contractors ready to commit a year</td></tr>
 <tr><td>Scorpion</td><td>Not published</td><td>${SCORPION_FAQ()} says typically 12 months for its technology and SEO; Google Ads, LSA and Meta typically month to month</td><td>Not stated in the FAQ; check the agreement</td><td>Multi-location companies that want one large vendor and its own platform</td></tr>
-<tr><td>TableTurnerr</td><td>{{PRICE:plans}}</td><td>Month to month on the two smaller plans; 90-day start on the two larger</td><td>Monthly, or 2 months free if paid yearly</td><td>Owners who want reviews, profile, AI answering and marketing in fixed packages</td></tr>
+<tr><td>TableTurnerr</td><td>{{PRICE:plans}}</td><td>Month to month on the two smaller plans; 90-day start on the two larger</td><td>Monthly, or 2 months free if paid yearly</td><td>Owners who want reviews, Google profile, AI answering, website and follow-up run for them, on a plan sized to their yearly revenue</td></tr>
 <tr><td>Thryv</td><td>$99 and $399/mo plans; custom above that (${THRYV_PRICE()})</td><td>Set by your subscription period</td><td>Annual periods renew annually, shorter ones monthly; cancel 30+ days before the next period (${THRYV_TERMS()})</td><td>Owners who want software and marketing from one company</td></tr>
 <tr><td>WebFX</td><td>SEO from $2,900/mo (${WEBFX_PRICE()}); AI SEO from $3,000/mo (${WEBFX_AI()})</td><td>6 months</td><td>Not stated on the pricing page</td><td>Larger companies that want detailed reporting</td></tr>
 </tbody>
@@ -190,7 +190,7 @@ export const guides19 = [
 <li><strong>Scorpion:</strong> multi-location or franchise operations that want a single big vendor and its technology.</li>
 <li><strong>Thryv:</strong> owners who want software, listings and marketing from one place and will diary the renewal date.</li>
 <li><strong>A freelancer:</strong> owners who know what they need and will check the work.</li>
-<li><strong>TableTurnerr:</strong> owners who want reviews, Google profile, AI answering and marketing in fixed packages, with Jobber as an official integration and other software through Zapier or Make. Not a fit if you want one service on its own.</li>
+<li><strong>TableTurnerr:</strong> owners who want reviews, Google profile, AI answering and marketing run for them on one plan, with Jobber as an official integration and other software through Zapier or Make. Not a fit if you only want one piece, such as SEO or ads on their own (AI answering is the one service we sell by itself), or if you want an in-house team that only does what you direct.</li>
 </ul>
 <h2>Home services specialist or general agency?</h2>
 <p>A home services marketing agency only works with trades like HVAC, plumbing, roofing and electrical. A general agency works with any business. Neither is better by default, but a few things in home services are easy to get wrong if an agency hasn't done them before:</p>
@@ -232,6 +232,19 @@ export const guides19 = [
 </tbody>
 </table>
 
+<h2>What a good home service marketing agency does in your first 90 days</h2>
+<p>Whoever you hire, the first three months should look roughly like this. If a company can't tell you what happens in each stage, ask before you sign.</p>
+<table>
+<thead><tr><th>When</th><th>What should happen</th><th>What you should be able to check</th></tr></thead>
+<tbody>
+<tr><td>Week 1–2</td><td>Access set up in your name: Google Business Profile, Google Ads and Local Services Ads, domain, call tracking. Profile cleaned up: real business name, correct categories, service area, hours, photos.</td><td>You're the owner on every account; the agency is a manager, not the owner</td></tr>
+<tr><td>Week 2–4</td><td>Review requests going out after every finished job, to every customer, by text and email. Missed calls answered or texted back. A plan for the website's weakest pages.</td><td>New reviews arriving; a list of what will be fixed on the site and when</td></tr>
+<tr><td>Month 2</td><td>Service pages fixed or written for the jobs you want more of. Ads, if any, tightened to your service area and busy hours.</td><td>The pages live on your site; ad search terms that match your work</td></tr>
+<tr><td>Month 3</td><td>A first honest report: calls, form fills, booked jobs by source, reviews, and cost per booked job for anything paid.</td><td>Numbers you can compare with your own job software</td></tr>
+</tbody>
+</table>
+<p>SEO and Google Maps gains usually keep building after month 3, so judge an agency at 90 days on whether the work was done and the calls are being tracked, not on rankings alone.</p>
+
 <h2>How long until you see results?</h2>
 <p>It depends on what you buy. Ads can bring calls in the first weeks, because you pay for the top spots. SEO and Google Maps work take longer: ${G_NEED_SEO()} says that in most cases it takes four months to a year to make the improvements and start seeing the benefit. Review growth sits in between: a request to every past customer can add reviews within weeks. Be wary of any company that promises page-one rankings in 30 days, and of a 12-month contract sold as the only way to "give SEO time".</p>
 
@@ -266,6 +279,8 @@ export const guides19 = [
 <h2>How we built this</h2>
 <p>We read each company's pricing, FAQ and terms pages and their BBB and Trustpilot pages in November 2026. Scorpion's and Hibu's websites blocked our reader, so their rows use only Scorpion's FAQ text and Hibu's own written reply on BBB, and show "Not published" for price. We didn't hire any company here. Prices and terms change; confirm them in writing.</p>`,
     faq: [
+      ["What does a home service marketing agency do?", "It gets a trade business more calls and booked jobs: it runs the Google Business Profile, asks customers for reviews, builds or fixes the website, does local SEO and often manages Google Ads and Local Services Ads. Good ones also make sure calls get answered and report booked jobs, not just traffic."],
+      ["Is a home service marketing agency worth it?", "It is when the work it does brings in more booked jobs than it costs. Add the first year's fees and ad spend, then ask how many extra jobs that needs at your average ticket. Very small shops often get more from a low-cost package or doing the Google profile and reviews themselves."],
       ["How much does a home services marketing company cost?", "Of the companies that publish prices, we found $99 to $399 a month for software-led plans, about $249 for a basic website and marketing program, and $2,900 to $10,000 a month for full-service agencies, checked November 2026. Ad spend is usually on top."],
       ["How long does it take a marketing company to get results?", "Ads can bring calls within weeks. SEO and Google Maps take longer: Google's own guide to hiring an SEO says it usually takes four months to a year. Reviews can grow within weeks if every customer is asked."],
       ["Should I hire an agency or buy leads?", "Leads are faster but you own nothing when you stop paying. An agency builds your own Google profile, reviews and website, which keep working. Many owners use leads to fill gaps while their own channels grow."],
@@ -350,7 +365,7 @@ export const guides19 = [
 <li>There's a named person you can reach and a monthly report you can understand.</li>
 <li>No "#1 on Google" or "#1 in ChatGPT" guarantees.</li>
 </ul>
-<p>Hold us to the same list. Our two smaller plans are month to month with no contract, the two larger start with 90 days, and our prices are on <a href="/pricing">the pricing page</a> ({{PRICE:plans}}). Here's our answer up front: if you cancel, you can buy your website from us for a one-time fee (ask us for the amount). Our CRM, backend and automations stay with us. Comparing companies? See <a href="/guides/home-service-marketing-companies-compared">home service marketing companies compared</a> and <a href="/alternatives">alternatives</a>. A messy Google profile handover is common: Cooling Comfort's profile was stuck for months and <a href="/results/cooling-comfort">got verified 3 days after one free call</a>. For a free look at where you stand, get a <a href="/free-google-maps-audit">free Google Maps audit</a>, or call ${PHONE}.</p>`,
+<p>Hold us to the same list. Our two smaller plans are month to month with no contract, the two larger start with 90 days, and our prices are on <a href="/pricing">the pricing page</a> ({{PRICE:plans}}). Here's our answer up front: if you cancel, you can buy your website from us for a one-time fee (ask us for the amount). Our CRM, backend and automations stay with us. Comparing companies? See <a href="/guides/home-service-marketing-companies-compared">home service marketing agencies compared on price and contract</a> and <a href="/alternatives">alternatives</a>. A messy Google profile handover is common: Cooling Comfort's profile was stuck for months and <a href="/results/cooling-comfort">got verified 3 days after one free call</a>. For a free look at where you stand, get a <a href="/free-google-maps-audit">free Google Maps audit</a>, or call ${PHONE}.</p>`,
     faq: [
       ["Can a marketing agency keep my website when I cancel?", "It depends on your contract. Some agencies hand over the site, others keep the platform it runs on and give you only files and content. Read the ownership clause and get the handover terms in writing before you give notice."],
       ["How do I get my Google Business Profile back from an agency?", "Ask them to add your Google account as an owner, then transfer primary ownership after Google's 7-day wait. If they don't respond, request access through Google, which gives the current owner 3 days to reply."],
@@ -449,7 +464,7 @@ export const guides19 = [
 </table>
 <h2>What we charge to do it for you</h2>
 <p>We sell {{PRICE:plans}}. The Get More Jobs plan handles review requests, AI replies and missed-call text-back for {{PRICE:from}}. Higher packages add your website and Google profile, then AI answering, CRM and follow-ups, then local SEO pages and AI search work, then Google Ads and LSA management. One real example: Presidential Roofing <a href="/results/presidential-roofing">went from 27 to 43 Google reviews in 20 days</a>.</p>
-<p>If you'd rather keep doing it yourself, that's a good choice for plenty of owners. Start with a <a href="/free-google-maps-audit">free Google Maps audit</a> to see what to fix first. If you're weighing companies instead, see <a href="/guides/home-service-marketing-companies-compared">home service marketing companies compared</a>, <a href="/guides/how-much-should-contractors-spend-on-marketing">how much to spend on marketing</a> and <a href="/guides/best-aeo-services-for-contractors">best AEO services for contractors</a>.</p>`,
+<p>If you'd rather keep doing it yourself, that's a good choice for plenty of owners. Start with a <a href="/free-google-maps-audit">free Google Maps audit</a> to see what to fix first. If you're weighing companies instead, see <a href="/guides/home-service-marketing-companies-compared">home service marketing agencies compared on price and contract</a>, <a href="/guides/how-much-should-contractors-spend-on-marketing">how much to spend on marketing</a> and <a href="/guides/best-aeo-services-for-contractors">best AEO services for contractors</a>.</p>`,
     faq: [
       ["Can I do my own marketing as a contractor?", "Yes. A complete Google Business Profile, a review request after every job, replies to every review, weekly photos and a working website cover most of the basics, in about 2 to 3 hours a week after setup."],
       ["How long does it take to set up a Google Business Profile properly?", "Plan about 2 to 3 hours to fill in the category, services, service areas, hours, description and photos. After that, 30 to 45 minutes a week keeps it current."],

@@ -141,7 +141,7 @@ export const guidesGsc5 = [
 <li>Do you work with other handymen in my area? (If so, ask how they avoid competing for the same searches.)</li>
 <li>Can I talk to the person doing the work, not just a salesperson?</li>
 </ol>
-<p>For a side-by-side look at well-known home-service agencies, published prices and contract terms, see <a href="/guides/home-service-marketing-companies-compared">home-service marketing companies compared</a>. Already stuck with one? Check your contract for the notice period and get your logins before you give notice.</p>
+<p>For a side-by-side look at well-known home-service agencies, published prices and contract terms, see <a href="/guides/home-service-marketing-companies-compared">home service marketing agencies compared on price and contract</a>. Already stuck with one? Check your contract for the notice period and get your logins before you give notice.</p>
 
 <h2>What about handyman email marketing services?</h2>
 <p>Email and text to past customers is the cheapest handyman marketing there is, because you already paid to win those customers once. You don't need a separate email agency for it. Two or three messages a year work well: a spring "anything on your list?" note, a fall prep reminder before the holidays, and a thank-you with a referral ask. Keep them short, from your name, with a phone number and a reply option. If you text customers from a business number, carriers require registration first; ask whoever runs your texting to handle A2P 10DLC registration.</p>
