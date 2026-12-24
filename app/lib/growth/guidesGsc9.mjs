@@ -58,7 +58,7 @@ const FCC_PORT = (t = "the FCC's porting guide") => A("https://www.fcc.gov/consu
 // Shared closing facts (OWNER-FACTS.md only)
 const LEAVE = `No long contract. If you cancel, you can buy your website for a one-time fee (ask us); the CRM and automations stay with us, and we say that up front.`;
 const CONNECT = `We connect to <a href="/integrations/jobber">Jobber</a> as an official integration, to <a href="/integrations/housecall-pro">Housecall Pro</a> on its plan that allows integrations, and to <a href="/integrations/servicetitan">ServiceTitan</a>, Workiz, QuickBooks and others through Zapier or Make. No job software? We import your customer list.`;
-const COMPARE = `For named agencies side by side, see <a href="/guides/home-service-marketing-companies-compared">home-service marketing companies compared</a>; for pricing models in general, <a href="/guides/home-service-marketing-agency-cost">what a home-service marketing agency costs</a>; and if you're already stuck, <a href="/guides/how-to-leave-your-marketing-agency">how to leave your marketing agency</a> without losing your accounts.`;
+const COMPARE = `For named agencies side by side, see <a href="/guides/home-service-marketing-companies-compared">home service marketing agencies compared on price and contract</a>; for pricing models in general, <a href="/guides/home-service-marketing-agency-cost">what a home-service marketing agency costs</a>; and if you're already stuck, <a href="/guides/how-to-leave-your-marketing-agency">how to leave your marketing agency</a> without losing your accounts.`;
 
 export const guidesGsc9 = [
   // ---------------------------------------------------------------- 1. HVAC
