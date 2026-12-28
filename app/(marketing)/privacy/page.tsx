@@ -12,7 +12,7 @@ export const metadata: Metadata = createPageMetadata({
   path: "/privacy",
 });
 
-const LAST_UPDATED = "August 28, 2026";
+const LAST_UPDATED = "December 29, 2026";
 
 export default function PrivacyPolicyPage() {
   const breadcrumbSchema = generateBreadcrumbSchema([
@@ -316,6 +316,13 @@ export default function PrivacyPolicyPage() {
                     Measure the effectiveness of our marketing efforts.
                   </li>
                 </ul>
+                <p className="mt-3">
+                  If you turn on Analytics in Privacy choices, we use Google
+                  Analytics to count visits and see where they come from. It sets
+                  cookies, and we do not use it for advertising. It stays off
+                  until you choose it, and you can turn it off again at any time
+                  through the Privacy choices link at the bottom of each page.
+                </p>
                 <p className="mt-3">
                   You can control cookies through your browser settings. Disabling
                   certain cookies may affect website functionality.
