@@ -1,16 +1,16 @@
 # Analytics architecture
 
-TableTurnerr uses Cloudflare Web Analytics as its privacy-friendly traffic and performance baseline, and PostHog as the consent-gated behavioral source of truth. Vercel Analytics and Speed Insights remain installed for operational performance monitoring. GA4 is deliberately not loaded by the application: configure it only through Cloudflare Zaraz after a business need and valid measurement ID exist.
+TableTurnerr uses Cloudflare Web Analytics as its privacy-friendly traffic and performance baseline, and PostHog as the consent-gated behavioral source of truth. Vercel Analytics and Speed Insights remain installed for operational performance monitoring. GA4 (property `tableturnerr-com`, `G-9XH1E85X8S`) counts visits and their sources for the Analytics page of the internal tools, since 29 December 2026, at the owner's request. It is consent-gated like PostHog, so it counts fewer visits than Cloudflare. Do not add it in Zaraz as well, or visits count twice.
 
 ## Environment
 
-Set `NEXT_PUBLIC_ANALYTICS_ENABLED=true`, `NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN`, and `NEXT_PUBLIC_POSTHOG_HOST` in production. `NEXT_PUBLIC_ANALYTICS_DEBUG=true` permits deliberate local debugging. Browser project tokens are public by design; do not add a PostHog personal API key or server key to a `NEXT_PUBLIC_` variable.
+Set `NEXT_PUBLIC_ANALYTICS_ENABLED=true`, `NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN`, and `NEXT_PUBLIC_POSTHOG_HOST` in production. `NEXT_PUBLIC_ANALYTICS_DEBUG=true` permits deliberate local debugging. `NEXT_PUBLIC_GA_MEASUREMENT_ID` is optional and replaces the built-in Google Analytics ID. Browser project tokens are public by design; do not add a PostHog personal API key or server key to a `NEXT_PUBLIC_` variable.
 
 Use `https://www.tableturnerr.com/ingest` as `NEXT_PUBLIC_POSTHOG_HOST` only after the Cloudflare proxy below is deployed. Until then use the regional PostHog host. The CSP currently permits the US PostHog hosts; replace those directives with the first-party host after the proxy is verified.
 
 ## Consent and privacy
 
-Cloudflare Web Analytics may operate where permitted as the aggregate baseline. PostHog analytics is off until the visitor accepts Analytics; session replay/heatmaps require the separate Replay choice. Rejecting or withdrawing consent calls PostHog opt-out and stops recording. The footer’s **Privacy choices** link changes a saved preference.
+Cloudflare Web Analytics may operate where permitted as the aggregate baseline. PostHog and Google Analytics (`GoogleAnalytics.tsx`, marketing pages only, no advertising signals) are off until the visitor accepts Analytics; session replay/heatmaps require the separate Replay choice. Rejecting or withdrawing consent calls PostHog opt-out and stops recording. The footer’s **Privacy choices** link changes a saved preference.
 
 Lead forms have `data-analytics-mask`; form values, email, phone, messages, passwords, payment values, private query parameters, and raw IP addresses are never sent as application event properties. URLs are reduced to a sanitized path/query/hash, removing token-like keys, e-mail values, and IDs. IP-derived location should be described in reporting as approximate only.
 
