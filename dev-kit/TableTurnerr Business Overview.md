@@ -24,11 +24,26 @@ While clients can pick and choose services, TableTurnerr highly recommends a pro
 2. **Step 2: The Transition.** Once qualified, the client is seamlessly onboarded to a world-class, commission-free direct ordering system. TableTurnerr highly recommends and primarily suggests **Owner.com** as the complete system and current undisputed "king" of the restaurant tech industry that delivers significantly superior results. For smaller operations, ChowNow remains available as a budget-friendly order-taking alternative.  
 3. **Step 3: The Scale.** With the ultimate foundation and ordering system in place, TableTurnerr helps the client aggressively invest in revenue-driving marketing channels. This includes scaling Google Ads (paid traffic), deploying ongoing branding strategies, and implementing smart systems to consistently capture 5-star Google reviews and drive repeat direct orders.
 
-## **4\. Business & Revenue Model**
+## **Current home-service plans (since December 24, 2026)**
+
+TableTurnerr now sells mainly to home-service businesses, on four published plans chosen by yearly revenue. The live prices are in `app/lib/pricing.ts`; if this table and that file ever differ, the file is right.
+
+| Plan | Price | Terms |
+| :---- | :---- | :---- |
+| Get More Jobs | $497 a month, plus a $500 one-time setup | Month to month |
+| Growth | $1,500 a month | Month to month |
+| Growth Partner | $3,000 a month, ads management included | 90-day start, then month to month |
+| Market Leader | $5,000 a month, ads management included | 90-day start, then month to month |
+
+AI answering is also sold on its own at $197 a month. Ad spend is always billed separately. There is no free trial: never offer one.
+
+The sections below describe the original restaurant business.
+
+## **4\. Business & Revenue Model (restaurants)**
 
 TableTurnerr operates a dual-revenue business model, combining traditional agency service fees with strategic tech partnerships:
 
-* **1\. Agency Service Fees (The Build Phase):** TableTurnerr does not use rigid, fixed pricing. Because every restaurant's needs, size, and existing branding differ, **the price of services varies completely per project**. The agency provides custom quotes for the upfront heavy lifting: building the website, designing the menus, and optimizing the client's Google presence.  
+* **1\. Agency Service Fees (The Build Phase):** For restaurant projects, TableTurnerr does not use rigid, fixed pricing (home-service plans have published prices, above). Because every restaurant's needs, size, and existing branding differ, **the price of services varies completely per project**. The agency provides custom quotes for the upfront heavy lifting: building the website, designing the menus, and optimizing the client's Google presence.  
 * **2\. Strategic Partnership Perks (The Transition Phase):** As an **Official Strategic Partner of platforms like Owner.com and ChowNow**, TableTurnerr acts as a highly qualified lead generator for these tech ecosystems. For Owner.com, TableTurnerr secures exclusive financial benefits for the client (waiving the $970 setup fee). For ChowNow, they provide a streamlined setup for a budget-friendly alternative, including **1 month free** if the client signs up for an annual plan. In return, TableTurnerr earns partnership commissions and referral rewards from the tech platforms for successful client onboarding.
 
 ## **5\. Target Audience**
