@@ -311,6 +311,33 @@ const TRADE_PROOF: Record<string, { href: string; who: string; where: string; re
   },
 };
 
+/** Named clients in trades without a case study: what we do for them, with no result claimed. */
+const TRADE_CLIENT: Record<string, { who: string; where: string; detail: string }> = {
+  plumbing: {
+    who: "Waterheaters Plus Plumbing", where: "Fallbrook, CA",
+    detail: "We run their website, with pages for the services they offer and the towns they cover, along with their CRM and marketing automations.",
+  },
+};
+
+function TradeClientCard({ trade, tradeName }: { trade: string; tradeName?: string }) {
+  const c = TRADE_CLIENT[trade];
+  if (!c) return null;
+  return (
+    <section className="section pt-0" data-analytics-section="trade_client">
+      <div className="container-tt">
+        <Link href="/results#clients" className="card card-hover group grid gap-4 p-7 md:grid-cols-[1fr_auto] md:items-center md:p-8">
+          <span>
+            <span className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">{tradeName ? `A ${tradeName} client` : "One of our clients"} · {c.where}</span>
+            <span className="mt-2 block text-xl font-bold text-ink">{c.who}</span>
+            <span className="mt-2 block text-sm leading-relaxed text-ink-soft">{c.detail}</span>
+          </span>
+          <span className="inline-flex items-center gap-1 text-sm font-semibold text-primary">See our clients <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
+        </Link>
+      </div>
+    </section>
+  );
+}
+
 /** Real review results from other home-service clients, for trades without their own case study yet. */
 function HomeServiceProof() {
   const items = [TRADE_PROOF.hvac, TRADE_PROOF.roofing];
@@ -339,7 +366,7 @@ function HomeServiceProof() {
  */
 export function TradeProof({ trade, tradeName, fallback }: { trade: string; tradeName?: string; fallback?: boolean }) {
   const p = TRADE_PROOF[trade];
-  if (!p) return fallback ? <HomeServiceProof /> : null;
+  if (!p) return <><TradeClientCard trade={trade} tradeName={tradeName} />{fallback && <HomeServiceProof />}</>;
   return (
     <section className="section pt-0" data-analytics-section="trade_proof">
       <div className="container-tt">
