@@ -75,7 +75,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <h2>The result</h2>
           <p>In {r.days} days, {r.client} went from <strong>{r.reviewsBefore} to {r.reviewsAfter} Google reviews</strong>, {r.added} new reviews, a {r.pct}% increase. Since roofs last decades, every new review has to come from a customer who just finished a job, and now that happens automatically.</p>
           <h2>Where it stands now</h2>
-          <p>The reviews didn&apos;t stop when the past-customer campaign ended. On {r.now.checked}, Google showed <strong>{r.now.reviews} reviews at {r.now.rating} stars</strong> for {r.client}, {r.now.reviews - r.reviewsBefore} more than when we started. That&apos;s the part that matters: a one-time push fades, while a request after every finished job keeps the profile recent.</p>
+          <p>The reviews kept coming after those first {r.days} days. On {r.now.checked}, Google showed <strong>{r.now.reviews} reviews at {r.now.rating} stars</strong> for {r.client}, {r.now.reviews - r.reviewsBefore} more than when we started. That&apos;s the part that matters: a one-time push fades, while a request after every finished job keeps the profile recent.</p>
           {r.quote && (
             <blockquote className="callout"><p>&ldquo;{r.quote}&rdquo;</p><p className="text-sm">{r.person}, {r.client}</p></blockquote>
           )}
