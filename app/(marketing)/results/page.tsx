@@ -8,7 +8,7 @@ import { CustomersVisual, ReviewDotsVisual, VerifyTimelineVisual } from "@/app/c
 import JsonLd from "@/app/components/site/JsonLd";
 import { AuditBand, GrowthHero, NextSteps, SectionHead } from "@/app/components/growth/Growth";
 import { generateBreadcrumbSchema } from "@/app/lib/schema";
-import { results } from "@/app/lib/growth";
+import { googleNow, results } from "@/app/lib/growth";
 
 const base = "https://www.tableturnerr.com";
 
@@ -38,7 +38,7 @@ export default function Page() {
                 <span className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">{r.trade} · {r.location}</span>
                 <span className="mt-3 text-xl font-bold text-ink">{r.client}</span>
                 <span className="mt-4 font-display text-4xl font-bold text-ink">{r.reviewsBefore} → {r.reviewsAfter}</span>
-                <span className="mt-1 flex-1 text-sm text-ink-soft">Google reviews in {r.days} days (+{r.pct}%)</span>
+                <span className="mt-1 flex-1 text-sm text-ink-soft">Google reviews in {r.days} days (+{r.pct}%). Now {r.now.reviews} at {r.now.rating} stars.</span>
                 {r.slug === "presidential-roofing" && <ReviewGrowthChart id="results-card-chart" compact className="mt-5 max-w-xs" />}
                 <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">Read the case study <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
               </Link>
@@ -47,7 +47,7 @@ export default function Page() {
               <span className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">HVAC · Inglewood, California</span>
               <span className="mt-3 text-xl font-bold text-ink">Cooling Comfort Inc.</span>
               <span className="mt-4 font-display text-4xl font-bold text-ink">30 reviews</span>
-              <span className="mt-1 flex-1 text-sm text-ink-soft">on Google in 25 days, at 5.0 stars, from fewer than 100 past customers</span>
+              <span className="mt-1 flex-1 text-sm text-ink-soft">on Google in 25 days, at 5.0 stars, from fewer than 100 past customers. Now {googleNow["cooling-comfort"].reviews} at {googleNow["cooling-comfort"].rating} stars.</span>
               <ReviewDotsVisual id="results-card-review-dots" compact className="mt-5 max-w-xs" />
               <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">Read the case study <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
             </Link>

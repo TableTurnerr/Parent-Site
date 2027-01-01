@@ -1,3 +1,5 @@
+import { googleNow } from "./results.mjs";
+
 // Real clients we can name on the site. Only add a client here once they've agreed to be named, and only state
 // what we actually do for them. Facts below were confirmed by the owner on 2026-11-20 and, for review counts,
 // read from the client's own website schema the same day.
@@ -57,7 +59,7 @@ export const PORTFOLIO: PortfolioClient[] = [
   { name: "Advanced Home Repairs LLC", trade: "Handyman", place: "Inglewood, CA", href: "https://advancedhomerepairsllc.com/", logo: "/images/clients/advanced.webp", tag: "Website by TableTurnerr" },
   { name: "Nalu Window Cleaning", trade: "Window cleaning", place: "Hilo, HI", href: "https://naluwindows.com/", logo: "/images/clients/nalu.webp", tag: "Website by TableTurnerr" },
   { name: "NW Premier Tree Services", trade: "Tree service", place: "Vancouver, WA & Portland, OR", href: "https://www.vancouverwatreeservices.com/", logo: "/images/clients/nw-premier.webp", wide: true, tag: "Marketing client" },
-  { name: "Presidential Roofing", trade: "Roofing", place: "Syracuse, UT", href: "https://www.presidentialroofingutah.com/", logo: "/images/clients/presidential-roofing.webp", wide: true, tag: "27 to 43 Google reviews in 20 days" },
+  { name: "Presidential Roofing", trade: "Roofing", place: "Syracuse, UT", href: "https://www.presidentialroofingutah.com/", logo: "/images/clients/presidential-roofing.webp", wide: true, tag: `27 to ${googleNow["presidential-roofing"].reviews} Google reviews` },
   { name: "Auto Mow Co", trade: "Landscaping & lawn care", place: "Carlsbad & Albuquerque, NM", href: "https://www.automowco.com/", logo: "/images/clients/auto-mow.webp", darkLogo: true, tag: "Marketing client" },
   { name: "Cooling Comfort Inc.", trade: "HVAC", place: "Inglewood, CA", href: "https://coolingcomforthvac.com/", logo: "/images/clients/cooling-comfort.webp", tag: "Website by TableTurnerr" },
   { name: "Ready Remodeling LLC", trade: "Remodeling", place: "Port Angeles, WA", tag: "Marketing client" },

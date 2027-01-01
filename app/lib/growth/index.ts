@@ -98,7 +98,7 @@ import { guides13 } from "./guides13.mjs";
 import { services as servicesRaw } from "./services.mjs";
 import { services2 } from "./services2.mjs";
 import { services3 } from "./services3.mjs";
-import { results as resultsRaw } from "./results.mjs";
+import { googleNow as googleNowRaw, results as resultsRaw } from "./results.mjs";
 import { combos as combos1 } from "./combos.mjs";
 import { combos2 } from "./combos2.mjs";
 import { combos3 } from "./combos3.mjs";
@@ -137,8 +137,10 @@ export interface Guide {
 export interface Result {
   slug: string; path: string; client: string; person: string; trade: string; location: string;
   tradePath: string; reviewsBefore: number; reviewsAfter: number; days: number; quote: string;
-  whatWeDid: Pair[]; added: number; pct: number;
+  whatWeDid: Pair[]; added: number; pct: number; now: GoogleNow;
 }
+/** A client's public Google review count on the day it was checked. */
+export interface GoogleNow { reviews: number; rating: string; checked: string; iso: string }
 export interface Topic { name: string; pillar: string; intro: string }
 
 /** Point internal "/blog/..." and "/blog#..." links at /guides. Only touches paths that start right after a quote. */
@@ -184,6 +186,7 @@ export const guides: Guide[] = (withPrices(toGuides(withGuideUpgrades(withReview
   ...g,
   topics: (guideTopics as Record<string, string[]>)[g.slug] ?? AI_GUIDE_TOPICS[g.slug] ?? BATCH_META[g.slug]?.topics ?? BLUEPRINT_META[g.slug]?.topics ?? ["trades"],
 })) as Guide[];
+export const googleNow = googleNowRaw as Record<"presidential-roofing" | "cooling-comfort", GoogleNow>;
 export const results: Result[] = toGuides(resultsRaw) as Result[];
 
 export const getTrade = (slug: string) => trades.find((t) => t.slug === slug);
