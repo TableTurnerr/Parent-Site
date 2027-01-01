@@ -212,7 +212,7 @@ export const services2 = [
 <tr><td><a href="https://www.callrail.com/pricing" rel="noopener">CallRail</a></td><td>$50 a month plus extra usage</td><td>5 local numbers, 250 minutes, 25 texts. Form tracking starts on the $95 plan</td><td>Someone in the office who'll read the reports</td></tr>
 <tr><td><a href="https://www.whatconverts.com/pricing" rel="noopener">WhatConverts</a></td><td>$40 a month, billed $480 a year</td><td>A $30 monthly usage credit toward numbers and minutes</td><td>A small shop happy to pay yearly</td></tr>
 <tr><td><a href="https://www.nimbata.com/pricing" rel="noopener">Nimbata</a></td><td>$0 base plus usage, or $39 a month plus usage</td><td>Charged per answered call, not per minute</td><td>Few calls, or long ones</td></tr>
-<tr><td>Set up and run by us</td><td>{{PRICE:priceGrowth}}</td><td>The whole Growth plan: tracking, CRM, website, Google profile, estimate follow-up and AI answering</td><td>Owners who want the calls handled, not one more login</td></tr>
+<tr><td>Set up and run by us</td><td>{{PRICE:priceGrowth}}</td><td>The Growth plan: the CRM that tracking runs on, a website, Google profile work, estimate follow-up and AI answering. Extra numbers and call minutes are billed by use, and we confirm them first</td><td>Owners who want the calls handled, not one more login</td></tr>
 </tbody>
 </table>
 <p><strong>If tracking is all you need, buy a tool.</strong> It's cheaper than we are. We make sense when calls are also being missed, or nobody has time to act on the report.</p>
