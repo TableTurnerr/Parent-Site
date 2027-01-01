@@ -20,7 +20,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const r = getResult((await params).slug);
   if (!r) return {};
-  const description = `${r.client}, a ${r.trade.toLowerCase()} in ${r.location}, grew from ${r.reviewsBefore} to ${r.reviewsAfter} Google reviews in ${r.days} days with TableTurnerr review generation.`;
+  const description = `${r.client}, a ${r.trade.toLowerCase()} in ${r.location}, grew from ${r.reviewsBefore} to ${r.reviewsAfter} Google reviews in ${r.days} days, and has ${r.now.reviews} at ${r.now.rating} stars as of ${r.now.checked}.`;
   return {
     title: { absolute: `${r.client}: ${r.reviewsBefore} to ${r.reviewsAfter} Google Reviews in ${r.days} Days` },
     description,
@@ -39,7 +39,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     <>
       <JsonLd
         data={[
-          generateArticleSchema({ title: h1, description: `${r.client} grew from ${r.reviewsBefore} to ${r.reviewsAfter} Google reviews in ${r.days} days.`, url: `${base}${r.path}`, datePublished: "2026-11-16" }),
+          generateArticleSchema({ title: h1, description: `${r.client} grew from ${r.reviewsBefore} to ${r.reviewsAfter} Google reviews in ${r.days} days.`, url: `${base}${r.path}`, datePublished: "2026-11-16", dateModified: r.now.iso }),
           generateBreadcrumbSchema([{ name: "Home", url: base }, { name: "Results", url: `${base}/results` }, { name: r.client, url: `${base}${r.path}` }]),
         ]}
       />
@@ -52,8 +52,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <h1 className="display mt-6 text-ink">{h1}</h1>
             <p className="lead mt-6">{r.person} runs {r.client}, a {r.trade.toLowerCase()} in {r.location}. The work was good. The Google profile just didn&apos;t show it.</p>
           </div>
-          <div className="mt-10 grid max-w-3xl grid-cols-3 gap-2.5 sm:gap-4">
-            {[[String(r.reviewsBefore), "reviews when we started"], [String(r.reviewsAfter), `reviews ${r.days} days later`], [`+${r.pct}%`, "more reviews"]].map(([v, l]) => (
+          <div className="mt-10 grid max-w-4xl grid-cols-2 gap-2.5 sm:grid-cols-4 sm:gap-4">
+            {[[String(r.reviewsBefore), "reviews when we started"], [String(r.reviewsAfter), `reviews ${r.days} days later`], [`+${r.pct}%`, `more reviews in ${r.days} days`], [String(r.now.reviews), `reviews at ${r.now.rating} stars today`]].map(([v, l]) => (
               <div key={l} className="card min-w-0 p-2.5 min-[375px]:p-3.5 sm:p-5">
                 <p className="font-display text-xl font-bold text-ink min-[375px]:text-2xl sm:text-3xl md:text-4xl">{v}</p>
                 <p className="mt-1 text-xs text-ink-soft sm:text-sm">{l}</p>
@@ -74,6 +74,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </ul>
           <h2>The result</h2>
           <p>In {r.days} days, {r.client} went from <strong>{r.reviewsBefore} to {r.reviewsAfter} Google reviews</strong>, {r.added} new reviews, a {r.pct}% increase. Since roofs last decades, every new review has to come from a customer who just finished a job, and now that happens automatically.</p>
+          <h2>Where it stands now</h2>
+          <p>The reviews kept coming after those first {r.days} days. On {r.now.checked}, Google showed <strong>{r.now.reviews} reviews at {r.now.rating} stars</strong> for {r.client}, {r.now.reviews - r.reviewsBefore} more than when we started. That&apos;s the part that matters: a one-time push fades, while a request after every finished job keeps the profile recent.</p>
           {r.quote && (
             <blockquote className="callout"><p>&ldquo;{r.quote}&rdquo;</p><p className="text-sm">{r.person}, {r.client}</p></blockquote>
           )}

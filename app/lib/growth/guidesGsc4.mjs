@@ -78,6 +78,15 @@ const TREX_FIND = (t = "Trex's Find a Builder tool") => A("https://trex.com/find
 const ISA_FIND = (t = "ISA's Find an Arborist directory") => A("https://www.treesaregood.org/Find-an-Arborist", t);
 const WEBFX_TREE = (t = "WebFX's tree care SEO guide") => A("https://www.webfx.com/blog/home-services/tree-care-services-seo-guide/", t);
 
+// Prices tree service SEO companies publish, each read on the vendor's own pages on 2027-01-01.
+const TREE_SITEHIKE = (t = "SiteHike") => A("https://www.sitehike.com/tree-service-marketing", t);
+const TREE_TSD = (t = "Tree Service Digital") => A("https://treeservicedigital.com/pricing/", t);
+const TREE_TSMAI = (t = "Tree Service Marketing.AI") => A("https://treeservicemarketing.ai/pricing", t);
+const TREE_BUILTRIGHT = (t = "Built-Right Digital") => A("https://builtrightdigital.com/pricing/", t);
+const TREE_HOOK = (t = "Hook Agency") => A("https://hookagency.com/pricing/", t);
+const TREE_THRIVE = (t = "Thrive") => A("https://thriveagency.com/tree-service-seo-company", t);
+const TREE_TSSEO = (t = "treeserviceseo.com") => A("https://treeserviceseo.com/", t);
+
 // Market price table shared by the SEO-agency guides (figures as published by each source, read 2026-11-30)
 // Exported for guidesRoof1.mjs (roofing-seo), so the market figures live in one place.
 export const MARKET_ROWS = `
@@ -91,14 +100,50 @@ export const guidesGsc4 = [
   {
     slug: "tree-service-seo",
     path: "/guides/tree-service-seo",
-    title: "Tree Service SEO: Rank in the Map Pack, Plus Agency Costs",
-    description: "Tree service SEO step by step: the map pack, storm-season keywords, removal and town pages, trust signals and reviews, what agencies charge and red flags.",
-    h1: "Tree service SEO: how to rank in the map pack, and what an SEO company should cost",
-    lede: "Tree service SEO means getting into the Google Maps results (the map pack) for tree removal, trimming and emergency storm work in the towns you serve, then making sure those searches turn into answered calls. The work is a strong Google Business Profile, a page for each service, honest town pages, real photos, proof you're certified and insured, and a steady flow of reviews. Home-service SEO usually runs $1,000 to $3,500 a month at an agency, per Hook Agency's 2026 guide. Here's how each piece works, a storm-season keyword calendar, what prices look like, the red flags and what you can do yourself.",
-    eyebrow: "Tree service marketing", readMinutes: 12, article: { date: DATE, updated: "2026-12-05" },
+    title: "Tree Service SEO: 2027 Company Prices and How to Rank",
+    description: "What tree service SEO companies charge in 2027: published prices start at $247 to $3,750 a month. Compare setup fees, terms and who owns your site, then rank.",
+    h1: "Tree service SEO: what companies charge, and how to rank in the map pack",
+    lede: "Tree service SEO means getting into the Google Maps results (the map pack) for tree removal, trimming and emergency storm work in the towns you serve, then making sure those searches turn into answered calls. The work is a strong Google Business Profile, a page for each service, honest town pages, real photos, proof you're certified and insured, and a steady flow of reviews. Among tree service SEO companies that publish prices, the cheapest plan starts at $247 a month and the most expensive starts at $3,750 (checked January 1, 2027). Below: those prices side by side with setup fees and terms, how each piece of the work gets you calls, a storm-season calendar, red flags and what you can do yourself.",
+    eyebrow: "Tree service marketing", readMinutes: 14, article: { date: DATE, updated: "2027-01-01" },
     ctaTitle: "See how you rank for tree removal in your area",
     content: `
-<div class="callout"><p><strong>Short version:</strong> good tree service SEO is your Google Business Profile, a page for each main service (removal, crane work, trimming, stump grinding, emergency storm work), honest pages for the towns you really work in, lots of real photos, and a steady flow of Google reviews. Agency prices for this kind of work commonly run $1,000 to $3,500 a month. Avoid anyone who promises #1 rankings, stuffs your business name or wants a year-long contract with no way out.</p></div>
+<div class="callout"><p><strong>Short version:</strong> good tree service SEO is your Google Business Profile, a page for each main service (removal, crane work, trimming, stump grinding, emergency storm work), honest pages for the towns you really work in, lots of real photos, and a steady flow of Google reviews. Published prices start anywhere from $247 to $3,750 a month, and the gap is mostly how much gets done each month. Before you sign, ask who owns the website and how you leave. Avoid anyone who promises #1 rankings, stuffs your business name or wants a year-long contract with no way out.</p></div>
+
+<h2>Tree service SEO company prices compared</h2>
+<p>We read each company's own website on January 1, 2027. "Not stated" means we couldn't find it on the pages we read, so ask. TableTurnerr wrote this page and is one of the companies in the table.</p>
+<table>
+<thead><tr><th>Company</th><th>Published monthly price</th><th>Setup fee</th><th>Contract terms</th><th>Who owns the website</th></tr></thead>
+<tbody>
+<tr><td>${TREE_SITEHIKE()}</td><td>$247, $447 or $697</td><td>None</td><td>Not stated</td><td>Not stated</td></tr>
+<tr><td>${TREE_BUILTRIGHT()} (all home services)</td><td>Local SEO from $299; Essentials from $499</td><td>Not stated</td><td>Month to month on full-service plans</td><td>You, once every website payment is made</td></tr>
+<tr><td>${TREE_TSMAI()}</td><td>$495, $995 or $1,450</td><td>None. A custom website is $2,500 extra on the $495 plan</td><td>No long-term contract, 30 days' notice</td><td>Says it hands over assets that belong to you: ask for a list</td></tr>
+<tr><td><a href="/pricing">TableTurnerr</a> (all home services)</td><td>{{PRICE:list}}</td><td>{{PRICE:setupFee}} on the smallest plan only</td><td>Month to month on the two smaller plans, a 90-day start on the two larger</td><td>You: it's on your domain and you own the content</td></tr>
+<tr><td>${TREE_TSD()}</td><td>$1,597, $2,197 or $2,997</td><td>$1,000 onboarding</td><td>Not stated</td><td>Says you own it</td></tr>
+<tr><td>${TREE_HOOK()} (contractors)</td><td>$3,750 for local SEO and AI search</td><td>Not stated</td><td>Leave SEO in the first 12 months and the rest of the included website is due</td><td>Says you own it 100%</td></tr>
+<tr><td>${TREE_THRIVE()} (all industries)</td><td>Not published</td><td>Not stated</td><td>Month to month, no contract</td><td>Not stated</td></tr>
+<tr><td>${TREE_TSSEO()}</td><td>Not published</td><td>Not stated</td><td>Not stated. Works with one company per city</td><td>Not stated</td></tr>
+</tbody>
+</table>
+<p>Ad spend is separate almost everywhere, so ask whether a quote includes it. Prices change, so confirm on the company's page before you decide.</p>
+
+<h2>Which price level fits your tree company?</h2>
+<ul>
+<li><strong>One crew, a few towns:</strong> start with the $250 to $700 level. You need a site with a page per service, a well-kept Google profile and a review request after every job. Don't pay for ten town pages before those work.</li>
+<li><strong>Two to four crews:</strong> the $1,000 to $3,000 level makes sense if it buys new pages, follow-up on estimates and call reports every month. Ask to see last month's work for another tree company.</li>
+<li><strong>Several crews or locations, crane work:</strong> $3,000 and up, usually with ads managed alongside SEO.</li>
+<li><strong>Booked out for months already:</strong> don't buy SEO yet. Put the money into hiring, and keep asking for reviews.</li>
+</ul>
+<p>Work the number backwards. If a removal is worth $1,500 to you and half of that is left after crew, disposal and fuel, a $500 plan pays for itself with one extra removal a month and a $3,000 plan needs four. Use your own job value, and count jobs that came from Google, not clicks. Our <a href="/tools/cost-per-lead-calculator">cost per lead calculator</a> does the sums.</p>
+
+<h2>Six questions to ask before you sign</h2>
+<ol>
+<li>If I leave, do I keep the website, the domain and the phone number? Is that in the contract?</li>
+<li>Is my Google Business Profile in my name, with you added as a manager?</li>
+<li>What exactly gets done in month one, and in month six?</li>
+<li>Do you work with another tree company in my towns?</li>
+<li>Will the report show calls and booked estimates, or only rankings?</li>
+<li>How do I cancel, and what do I owe if I do?</li>
+</ol>
 
 <h2>What does a tree service SEO company actually do?</h2>
 <p>Most tree work found on Google starts in the map results, not the plain links below them. ${RANK()} says local results are ranked mainly on relevance, distance and prominence. So a tree service SEO agency's job is to make you the most relevant and trusted option for each kind of tree job, in each town you want work in. That breaks down into searches like these:</p>
@@ -184,8 +229,8 @@ export const guidesGsc4 = [
 </ul>
 <p>Put them on your Google profile and on the matching service page, with a plain caption: the job and the town. Only use your own photos: stock images of someone else's crew prove nothing, and homeowners can tell.</p>
 
-<h2>How much does a tree service SEO agency cost?</h2>
-<p>We couldn't find a published price survey just for tree companies, so here's what the broader market charges, from sources we checked on November 30, 2026:</p>
+<h2>How do those prices compare with SEO in general?</h2>
+<p>The table at the top covers companies that sell to tree services. Here's what the broader market charges, from sources we checked on November 30, 2026:</p>
 <table>
 <thead><tr><th>Source</th><th>What it says</th><th>Type of source</th></tr></thead>
 <tbody>${MARKET_ROWS}
@@ -228,12 +273,13 @@ export const guidesGsc4 = [
 </ol>
 
 <h2>How we do tree service SEO</h2>
-<p>TableTurnerr is a small, owner-run marketing company for home-service businesses. When you call, you talk to an owner. For tree companies we manage your Google Business Profile (you own it, we manage it), build pages for each service and town you want, ask every customer for a Google review and text back every missed call. Our local SEO is {{PRICE:seo}}, and the two smaller plans are month to month. If your profile is stuck unverified, call us at ${PHONE}: we walk you through verification free, and Cooling Comfort went from months stuck to verified 3 days after one call (<a href="/results/cooling-comfort">read the story</a>).</p>
+<p>TableTurnerr is a small, owner-run marketing company for home-service businesses. When you call, you talk to an owner. NW Premier Tree Services, in Vancouver, WA and Portland, OR, is one of our <a href="/results#clients">clients</a>. For tree companies we manage your Google Business Profile (you own it, we manage it), build pages for each service and town you want, ask every customer for a Google review and text back every missed call. Our local SEO is {{PRICE:seo}}, and the two smaller plans are month to month. If your profile is stuck unverified, call us at ${PHONE}: we walk you through verification free, and Cooling Comfort went from months stuck to verified 3 days after one call (<a href="/results/cooling-comfort">read the story</a>).</p>
 <p>Start with a <a href="/free-google-maps-audit">free Google Maps audit</a>, or see our <a href="/services/local-seo">local SEO service</a> and <a href="/pricing">pricing</a>. For the website side, read <a href="/guides/tree-service-website-cost">what a tree service website costs</a>.</p>
 `,
     faq: [
       ["What does a tree service SEO company do?", "It gets your business into Google Maps and search results when people near you look for tree removal, trimming, stump grinding or emergency storm work. That means managing your Google Business Profile, building a page for each service and main town, adding real job photos, earning Google reviews and reporting on calls and jobs."],
-      ["How much does tree service SEO cost?", "No survey covers tree companies alone. Across home services, Hook Agency's 2026 guide puts SEO at $1,000 to $3,500 a month, and WebFX's October 2026 guide puts monthly retainers at $1,000 to $5,000. Ours is listed on our pricing page, month to month."],
+      ["How much does tree service SEO cost?", "Companies that publish prices for tree services or contractors start at $247 to $3,750 a month, as of January 1, 2027. The lower end covers a website, a Google profile and basic local SEO. The upper end is an agency adding pages and managing more of your marketing. Some add a setup fee of around $1,000."],
+      ["Who owns my website if I leave my SEO company?", "It depends on the contract, and many companies don't say on their website. Ask for it in writing before you sign: you should keep the domain, the website, the Google Business Profile and the phone number."],
       ["Should a tree service have separate pages for removal and trimming?", "Yes. They're different searches with different buyers. Removal and crane work buyers care about safety, equipment and insurance. Trimming buyers care about tree health, timing and price. Separate pages let each one rank and answer the right questions."],
       ["How do I show up for emergency tree removal after a storm?", "Have an emergency page live all year, keep your hours accurate, post on your Google profile as soon as you can take storm work, and make sure every call gets answered or texted back. A page built the morning after a storm won't rank in time."],
       ["How many towns can I add to my Google Business Profile?", "Google allows up to 20 service areas, set by city or ZIP code, and says the overall area shouldn't be more than about 2 hours' drive from your base. A radius isn't allowed."],

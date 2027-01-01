@@ -1,5 +1,14 @@
 // Client results. Only publish numbers you can show (screenshot of the Google profile
 // before/after) and only with the client's OK to use their name.
+/**
+ * Today's public Google review counts, read from each client's live Google profile on `checked`.
+ * Update the numbers and the date together; every page that shows a current count reads it from here.
+ */
+export const googleNow = {
+  'presidential-roofing': { reviews: 62, rating: '4.8', checked: 'January 1, 2027', iso: '2027-01-01' },
+  'cooling-comfort': { reviews: 71, rating: '5.0', checked: 'January 1, 2027', iso: '2027-01-01' },
+};
+
 export const results = [
   {
     slug: 'presidential-roofing',
@@ -13,6 +22,7 @@ export const results = [
     reviewsBefore: 27,
     reviewsAfter: 43,
     days: 20,
+    now: googleNow['presidential-roofing'],
     // Paste Adrian's own words here once he gives you a quote. Leave empty to hide the quote block.
     quote: '',
     // Confirm these match what was actually done for Presidential Roofing.
