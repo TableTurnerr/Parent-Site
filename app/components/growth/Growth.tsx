@@ -8,7 +8,7 @@ import { vslSchema } from "@/app/lib/growth/video";
 import { topicIcon } from "@/app/components/visuals/icons";
 import type { Client } from "@/app/lib/growth/clients";
 import type { Tool } from "@/app/lib/growth/tools";
-import { AUDIT_PATH, growthSite, plain, topics, trades, type Guide, type Link3, type Pair } from "@/app/lib/growth";
+import { AUDIT_PATH, googleNow, growthSite, plain, topics, trades, type Guide, type Link3, type Pair } from "@/app/lib/growth";
 
 /** Visual touches for content-file HTML: "1. Step" headings get a number badge, and tables get a scrolling frame. */
 export function decorateProse(html: string): string {
@@ -294,17 +294,20 @@ export function NextSteps({ items }: { items: Link3[] }) {
   );
 }
 
+/** "Now at 62 reviews and 4.8 stars (January 1, 2027)." from results.mjs. */
+const now = (slug: keyof typeof googleNow) => `Now at ${googleNow[slug].reviews} reviews and ${googleNow[slug].rating} stars (${googleNow[slug].checked}).`;
+
 /** Owner-confirmed case studies by trade slug (OWNER-FACTS.md). Only real results; add a trade only with a real client. */
 const TRADE_PROOF: Record<string, { href: string; who: string; where: string; result: string; detail: string }> = {
   hvac: {
     href: "/results/cooling-comfort-google-reviews", who: "Cooling Comfort Inc.", where: "HVAC company · Inglewood, CA",
     result: "30 Google reviews in 25 days",
-    detail: "Their newly verified Google profile got 30 reviews in 25 days, from a list of fewer than 100 past customers. Every request went to their Google review page.",
+    detail: `Their newly verified Google profile got 30 reviews in 25 days, from a list of fewer than 100 past customers. Every request went to their Google review page. ${now("cooling-comfort")}`,
   },
   roofing: {
     href: "/results/presidential-roofing", who: "Presidential Roofing", where: "Roofing contractor · Syracuse, UT",
     result: "27 to 43 Google reviews in 20 days",
-    detail: "Review requests to past customers and after every finished job, all sent to their Google review page.",
+    detail: `Review requests to past customers and after every finished job, all sent to their Google review page. ${now("presidential-roofing")}`,
   },
 };
 

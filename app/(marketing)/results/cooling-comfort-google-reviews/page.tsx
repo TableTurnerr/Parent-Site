@@ -3,6 +3,7 @@
 // from a list of fewer than 100 past customers, on track for 100+ reviews in under 3 months; his new website (built by us)
 // brings in customers and we post on his social media. Google showed 5.0 stars and 31 reviews on 2026-11-30 (the 31st
 // predates the campaign). The review photo shows only a customer first name (owner OK, 2026-11-30); CRM screenshot names and numbers blurred. Add nothing beyond this without the owner's OK.
+// 2027-01-01: owner asked for the current count; Google showed 71 reviews at 5.0 stars that day (results.mjs googleNow).
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, Camera, Globe, MessageSquareText, Send, Share2, Star, Users } from "lucide-react";
@@ -11,12 +12,14 @@ import JsonLd from "@/app/components/site/JsonLd";
 import { CallNowBand } from "@/app/components/growth/ContactCtas";
 import { AuditBand, Crumbs, NextSteps } from "@/app/components/growth/Growth";
 import { generateArticleSchema, generateBreadcrumbSchema } from "@/app/lib/schema";
+import { googleNow } from "@/app/lib/growth";
 
 const base = "https://www.tableturnerr.com";
+const now = googleNow["cooling-comfort"];
 const path = "/results/cooling-comfort-google-reviews";
 const h1 = "30 Google reviews in 25 days for an Inglewood HVAC company";
 const description =
-  "How Cooling Comfort Inc. got 30 Google reviews in 25 days on a newly verified profile, from fewer than 100 past customers, and is on track for 100+ in 3 months.";
+  `How Cooling Comfort Inc. got 30 Google reviews in 25 days from fewer than 100 past customers, and reached ${now.reviews} at ${now.rating} stars by ${now.checked}.`;
 const IMG = "/images/results";
 
 export const metadata: Metadata = {
@@ -29,8 +32,8 @@ export const metadata: Metadata = {
 const STATS: [string, string][] = [
   ["30", "new Google reviews"],
   ["25 days", "start to 30"],
-  ["5.0", "star rating on Google"],
   ["<100", "past customers asked"],
+  [String(now.reviews), `reviews at ${now.rating} stars today`],
 ];
 
 const STEPS: { icon: typeof Users; title: string; body: React.ReactNode }[] = [
@@ -66,7 +69,7 @@ const STEPS: { icon: typeof Users; title: string; body: React.ReactNode }[] = [
   },
 ];
 
-/** "On track" bar: 30 reviews today against a 100-review goal at ~90 days. */
+/** Progress bar: today's Google count (results.mjs googleNow) against the 100-review goal. */
 function ProgressToGoal() {
   return (
     <figure className="card p-6 sm:p-8">
@@ -75,20 +78,20 @@ function ProgressToGoal() {
           <p className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">On track</p>
           <p className="mt-1 font-display text-2xl font-bold text-ink sm:text-3xl">100+ reviews in under 3 months</p>
         </div>
-        <p className="text-sm text-ink-soft"><strong className="text-ink">30</strong> of 100 in the first 25 days</p>
+        <p className="text-sm text-ink-soft"><strong className="text-ink">{now.reviews}</strong> of 100 on {now.checked}</p>
       </div>
       <div className="relative mt-8" aria-hidden>
         <div className="h-4 overflow-hidden rounded-full bg-line/70">
-          <div className="h-full w-[30%] rounded-full bg-gradient-to-r from-primary to-[#f5b400]" />
+          <div className="h-full rounded-full bg-gradient-to-r from-primary to-[#f5b400]" style={{ width: `${Math.min(now.reviews, 100)}%` }} />
         </div>
-        <div className="absolute -top-2 left-[30%] h-8 w-1 -translate-x-1/2 rounded-full bg-ink" />
+        <div className="absolute -top-2 h-8 w-1 -translate-x-1/2 rounded-full bg-ink" style={{ left: `${Math.min(now.reviews, 100)}%` }} />
       </div>
-      <div className="mt-3 grid grid-cols-3 text-xs text-ink-soft sm:text-sm">
+      <div className="mt-3 grid grid-cols-3 gap-2 text-xs text-ink-soft sm:text-sm">
         <span><strong className="block text-ink">Day 0</strong>Profile verified</span>
-        <span className="text-center"><strong className="block text-ink">Day 25</strong>30 reviews, 5.0 stars</span>
-        <span className="text-right"><strong className="block text-ink">Under 90 days</strong>100+ reviews</span>
+        <span className="text-center"><strong className="block text-ink">Day 25</strong>30 new reviews</span>
+        <span className="text-right"><strong className="block text-ink">{now.checked}</strong>{now.reviews} reviews, {now.rating} stars</span>
       </div>
-      <figcaption className="sr-only">30 Google reviews after 25 days, on track for 100 or more in under three months.</figcaption>
+      <figcaption className="sr-only">30 new Google reviews after 25 days and {now.reviews} in total on {now.checked}. The goal is 100 or more in under three months.</figcaption>
     </figure>
   );
 }
@@ -152,7 +155,7 @@ export default function Page() {
     <>
       <JsonLd
         data={[
-          generateArticleSchema({ title: h1, description, url: `${base}${path}`, datePublished: "2026-11-30" }),
+          generateArticleSchema({ title: h1, description, url: `${base}${path}`, datePublished: "2026-11-30", dateModified: now.iso }),
           generateBreadcrumbSchema([
             { name: "Home", url: base },
             { name: "Results", url: `${base}/results` },
@@ -170,7 +173,8 @@ export default function Page() {
               <h1 className="display mt-6 text-ink">{h1}</h1>
               <p className="lead mt-6">
                 First we got Cooling Comfort&apos;s Google profile verified. Then we asked his past customers for a review,
-                with a personal photo from the owner. 25 days later: 30 new Google reviews and a perfect 5.0.
+                with a personal photo from the owner. 25 days later: 30 new Google reviews. On {now.checked}, Google
+                showed {now.reviews}, still at {now.rating} stars.
               </p>
               <div className="mt-10 grid grid-cols-2 gap-2.5 sm:grid-cols-4 sm:gap-4">
                 {STATS.map(([v, l]) => (

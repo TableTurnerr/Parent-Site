@@ -265,6 +265,8 @@ export const PRICE_TEXT: Record<string, string> = {
   // {{PRICE:priceGrowth}} -> "$1,500 a month"; {{PRICE:priceJobs}} -> "$497 a month plus a $500 one-time setup".
   ...Object.fromEntries(PLANS.map((p) => [`price${cap(p.id)}`, p.setup ? FROM_TEXT : `${usd(p.price)} a month`])),
   from: FROM_TEXT,
+  // {{PRICE:setupFee}} -> "$500": the one-time setup on the smallest plan.
+  setupFee: usd(FIRST_PLAN.setup!),
 };
 
 const DEMO_LINK = `<a href="tel:${DEMO_PHONE_E164}">${DEMO_PHONE_DISPLAY}</a>`;
