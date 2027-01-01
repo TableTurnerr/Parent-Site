@@ -62,6 +62,8 @@ export const PORTFOLIO: PortfolioClient[] = [
   { name: "Presidential Roofing", trade: "Roofing", place: "Syracuse, UT", href: "https://www.presidentialroofingutah.com/", logo: "/images/clients/presidential-roofing.webp", wide: true, tag: `27 to ${googleNow["presidential-roofing"].reviews} Google reviews` },
   { name: "Auto Mow Co", trade: "Landscaping & lawn care", place: "Carlsbad & Albuquerque, NM", href: "https://www.automowco.com/", logo: "/images/clients/auto-mow.webp", darkLogo: true, tag: "Marketing client" },
   { name: "Cooling Comfort Inc.", trade: "HVAC", place: "Inglewood, CA", href: "https://coolingcomforthvac.com/", logo: "/images/clients/cooling-comfort.webp", tag: "Website by TableTurnerr" },
+  // Waterheaters Plus agreed to be named (owner, 2027-01-01). No before count on record, so don't claim review growth.
+  { name: "Waterheaters Plus Plumbing", trade: "Plumbing", place: "Fallbrook, CA", href: "https://waterheatersplusplumbing.com/", logo: "/images/clients/waterheaters-plus.webp", wide: true, tag: "Website by TableTurnerr" },
   { name: "Ready Remodeling LLC", trade: "Remodeling", place: "Port Angeles, WA", tag: "Marketing client" },
   { name: "Al-Baghdady Bakery & Café", trade: "Bakery & café", place: "Richardson, TX", href: "https://www.albaghdadybakery.com/", logo: "/images/clients/albaghdady.webp", tag: "Website by TableTurnerr" },
   { name: "WafflePop Dallas", trade: "Dessert shop", place: "Dallas, TX", href: "https://wafflepopdallas.com/", logo: "/images/clients/wafflepop.webp", tag: "Website by TableTurnerr" },
