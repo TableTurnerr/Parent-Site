@@ -184,11 +184,11 @@ export const services2 = [
   {
     slug: 'call-tracking', short: 'Call tracking & reporting',
     path: '/services/call-tracking',
-    title: 'Call Tracking for Contractors | TableTurnerr',
-    description: 'See which calls came from Google, your website, ads or yard signs, hear how they went, and get a plain monthly report. Set up for home-service companies.',
+    title: 'Call Tracking for Contractors: Cost, Setup and Reports',
+    description: 'Call tracking for contractors: which tools cost what (CallRail starts at $50 a month), where to put each number, and a plain monthly report if we run it for you.',
     eyebrow: 'Call tracking',
-    h1: 'Know which marketing makes the phone ring',
-    lede: 'If you can\'t say where last month\'s jobs came from, you can\'t tell what to stop paying for. We set up tracking numbers, call reports and one page each month that shows what brought calls and what they turned into.',
+    h1: 'Call tracking for contractors: know which marketing makes the phone ring',
+    lede: 'Call tracking gives each marketing source its own phone number, so you can see whether a call came from Google, an ad, a mailer or a truck. If you can\'t say where last month\'s jobs came from, you can\'t tell what to stop paying for. We set up tracking numbers, call reports and one page each month that shows what brought calls and what they turned into.',
     includedIntro: 'Set up without breaking your Google listing.',
     included: [
       ['A number per source', 'Google profile, website, mailers, trucks and lead sites, all ringing your phone.'],
@@ -204,11 +204,40 @@ export const services2 = [
       ['Compare', 'After a couple of months you can see cost per job by source.'],
     ],
     deepDive: `
+<h2>How much does call tracking cost?</h2>
+<p>You can run it yourself. These are the starting prices on each tool's own pricing page, read on January 1, 2027:</p>
+<table>
+<thead><tr><th>Tool</th><th>Starts at</th><th>What that includes</th><th>Good fit</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.callrail.com/pricing" rel="noopener">CallRail</a></td><td>$50 a month plus extra usage</td><td>5 local numbers, 250 minutes, 25 texts. Form tracking starts on the $95 plan</td><td>Someone in the office who'll read the reports</td></tr>
+<tr><td><a href="https://www.whatconverts.com/pricing" rel="noopener">WhatConverts</a></td><td>$40 a month, billed $480 a year</td><td>A $30 monthly usage credit toward numbers and minutes</td><td>A small shop happy to pay yearly</td></tr>
+<tr><td><a href="https://www.nimbata.com/pricing" rel="noopener">Nimbata</a></td><td>$0 base plus usage, or $39 a month plus usage</td><td>Charged per answered call, not per minute</td><td>Few calls, or long ones</td></tr>
+<tr><td>Set up and run by us</td><td>{{PRICE:priceGrowth}}</td><td>The whole Growth plan: tracking, CRM, website, Google profile, estimate follow-up and AI answering</td><td>Owners who want the calls handled, not one more login</td></tr>
+</tbody>
+</table>
+<p><strong>If tracking is all you need, buy a tool.</strong> It's cheaper than we are. We make sense when calls are also being missed, or nobody has time to act on the report.</p>
+<h2>Which number goes where</h2>
+<table>
+<thead><tr><th>Source</th><th>Number to use</th><th>What to watch</th></tr></thead>
+<tbody>
+<tr><td>Google Business Profile</td><td>One tracking number as the main phone, your real number added as an extra</td><td>Calls from people nearby who are ready to book</td></tr>
+<tr><td>Website</td><td>A number that changes with how the visitor arrived</td><td>Search visitors against ad visitors</td></tr>
+<tr><td>Google Ads</td><td>Its own number</td><td>Cost per booked job, not per call</td></tr>
+<tr><td>Trucks and yard signs</td><td>One number you own and will keep for years</td><td>Never use a number you'd lose by canceling a tool</td></tr>
+<tr><td>Mailers and door hangers</td><td>A new number for each mailing</td><td>Calls in the two weeks after it lands</td></tr>
+<tr><td>Angi, Thumbtack and other lead sites</td><td>One number each</td><td>How many calls become jobs, next to what you paid</td></tr>
+</tbody>
+</table>
+<h2>What to do with the report</h2>
+<p>Once a month, for each source, write down four numbers: what you spent, calls from new customers, jobs booked and the value of those jobs. Here's an invented example. Ads cost $1,200, brought 30 calls and 6 jobs: $200 a job. A lead site cost $600, brought 20 calls and 2 jobs: $300 a job, even though its calls were cheaper. Call counts alone would have told you to keep the wrong one.</p>
+<p>Look at missed calls by hour too. If most of them come after 5 pm, more ads won't help until <a href="/services/ai-answering-service">someone or something answers the phone</a>.</p>
 <h2>Recording calls</h2>
 <p>Some states require everyone on the call to agree to recording. The safe habit is a short announcement at the start. If you don't need recordings, leave them off.</p>
 <h2>What tracking can't tell you</h2>
 <p>No report is perfect. People see a truck, search your name and call from Google. Ask every new customer how they heard about you and compare. Then put the numbers into the <a href="/tools/cost-per-lead-calculator">cost per lead calculator</a>.</p>`,
     faq: [
+      ['What is the best call tracking for a small contractor?', 'For most small shops, CallRail or WhatConverts is enough: they start at $50 and $40 a month (January 2027). Pick on whether someone will read the reports. If nobody will, have it run for you or skip it and ask every caller how they found you.'],
+      ['How much does CallRail cost per month?', 'CallRail\'s Lead Tracking plan is $50 a month with 5 local numbers and 250 minutes, and the plan with form tracking is $95 (January 2027). Extra numbers, minutes and texts are billed on top.'],
       ['Will a tracking number hurt my Google ranking?', 'Not if it\'s set up properly: tracking number as the main number, your real number added as a second one, and the same business details everywhere else.'],
       ['Do I keep my number?', 'Yes. Tracking numbers forward to the phone you use now.'],
       ['Can I listen to calls?', 'Yes, if you turn on recording and follow your state\'s consent rules.'],
