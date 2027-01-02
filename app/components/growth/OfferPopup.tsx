@@ -7,8 +7,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Check, Phone, Star, X } from "lucide-react";
-import GhlForm, { type GhlContact } from "@/app/components/growth/GhlForm";
-import { claimReviewOffer } from "@/app/(marketing)/contact/actions";
+import GhlForm from "@/app/components/growth/GhlForm";
 import { readConsent } from "@/app/components/analytics/AnalyticsProvider";
 import { capture } from "@/app/lib/analytics/client";
 import { ANALYTICS_EVENTS } from "@/app/lib/analytics/events";
@@ -16,7 +15,7 @@ import { REVIEW_OFFER_ENDS_AT, reviewOfferActive } from "@/app/lib/review-offer"
 import { OPEN_REVIEW_OFFER_EVENT, offerKindFor } from "@/app/lib/lead-offers";
 
 // Pages where the visitor is already mid-task (or reading legal text).
-const HIDE_ON = ["/free-google-maps-audit", "/signup", "/login", "/contact", "/privacy", "/terms", "/blog/preview"];
+const HIDE_ON = ["/free-google-maps-audit", "/signup", "/contact", "/privacy", "/terms"];
 const FORM_ID = "elaw6IcIP3jh90xjsPbC";
 const KEY = "tt-offer-10-reviews"; // "claimed", or the time it was last closed
 const SHOWN_KEY = "tt-offer-shown"; // this visit; CallWidget reads it too
@@ -104,14 +103,8 @@ export default function OfferPopup() {
     setOpen(false);
   }
 
-  // GHL already has the lead; this is our own copy and the email to the owners, so it never blocks the visitor.
-  const onSubmitted = useCallback((c: GhlContact) => {
-    const fd = new FormData();
-    fd.set("business_name", c.business || c.name);
-    fd.set("name", c.business ? c.name : "");
-    fd.set("phone", c.phone);
-    fd.set("source_page_url", window.location.href);
-    void claimReviewOffer(fd).catch(() => null);
+  // GoHighLevel has the lead. Telling the owners is a workflow there, on this form.
+  const onSubmitted = useCallback(() => {
     store(() => localStorage, KEY, "claimed");
     setState("done");
     capture(ANALYTICS_EVENTS.promotionClaimCompleted, PROMO);

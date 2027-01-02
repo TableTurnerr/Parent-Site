@@ -14,7 +14,7 @@ import { ANALYTICS_EVENTS } from "@/app/lib/analytics/events";
 import { OPEN_REVIEW_OFFER_EVENT, offerFor, type OfferKind } from "@/app/lib/lead-offers";
 import { useReviewOfferAvailable } from "@/app/components/growth/useReviewOffer";
 
-const HIDE_ON = ["/free-google-maps-audit", "/signup", "/login", "/blog/preview"];
+const HIDE_ON = ["/free-google-maps-audit", "/signup"];
 const SEEN_KEY = "tt-call-widget-seen";
 const AUTO_OPEN_MS = 25000;
 const AUTO_OPEN_TOPIC_MS = 15000;

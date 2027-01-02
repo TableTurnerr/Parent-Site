@@ -2,13 +2,6 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    remotePatterns: [
-      {
-        // Supabase Storage: blog featured images + portal/admin uploads.
-        protocol: "https",
-        hostname: "*.supabase.co",
-      },
-    ],
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 31536000,
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
@@ -110,21 +103,11 @@ const nextConfig: NextConfig = {
               "script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://www.googletagmanager.com https://portalapi.tableturnerr.com https://www.clarity.ms https://*.clarity.ms https://widgets.leadconnectorhq.com https://*.leadconnectorhq.com",
               "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://widgets.leadconnectorhq.com",
               "font-src 'self' data: https://fonts.gstatic.com https://widgets.leadconnectorhq.com",
-              "connect-src 'self' https://*.supabase.co wss://*.supabase.co https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://us.i.posthog.com https://us-assets.i.posthog.com https://*.clarity.ms https://c.bing.com https://*.leadconnectorhq.com wss://*.leadconnectorhq.com https://*.msgsndr.com https://firestore.googleapis.com https://*.googleapis.com",
+              "connect-src 'self' https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://us.i.posthog.com https://us-assets.i.posthog.com https://*.clarity.ms https://c.bing.com https://*.leadconnectorhq.com wss://*.leadconnectorhq.com https://*.msgsndr.com https://firestore.googleapis.com https://*.googleapis.com",
               "frame-src 'self' https://portalapi.tableturnerr.com https://www.youtube-nocookie.com https://*.leadconnectorhq.com",
               "media-src 'self' https://widgets.leadconnectorhq.com",
             ].join("; "),
           },
-        ],
-      },
-      {
-        // Private app surfaces — never cache, never index.
-        source: "/(admin|portal)/:path*",
-        headers: [
-          { key: "X-Frame-Options", value: "DENY" },
-          { key: "X-Content-Type-Options", value: "nosniff" },
-          { key: "Cache-Control", value: "no-store, no-cache, must-revalidate" },
-          { key: "X-Robots-Tag", value: "noindex, nofollow" },
         ],
       },
       {

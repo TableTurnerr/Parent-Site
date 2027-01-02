@@ -5,9 +5,8 @@
 // The audit page itself stays reachable by URL (search traffic), with its example report and its own start button.
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { Check, Loader2, MapPin, X } from "lucide-react";
+import { Loader2, MapPin, X } from "lucide-react";
 import GhlForm, { type GhlContact } from "@/app/components/growth/GhlForm";
-import { startInstantAudit } from "@/app/(marketing)/contact/actions";
 import { capture } from "@/app/lib/analytics/client";
 import { ANALYTICS_EVENTS } from "@/app/lib/analytics/events";
 
@@ -38,7 +37,7 @@ export default function AuditGate() {
   const ref = useRef<HTMLDialogElement>(null);
   const sent = useRef(false);
   const [opened, setOpened] = useState(false); // the content and form load on first open, not with every page
-  const [state, setState] = useState<"form" | "sending" | "manual">("form");
+  const [state, setState] = useState<"form" | "sending">("form");
 
   useEffect(() => {
     const open = () => {
@@ -66,23 +65,13 @@ export default function AuditGate() {
     };
   }, []);
 
-  // GHL already has the lead, so our own bookkeeping never holds the visitor up.
-  const onSubmitted = useCallback(async (c: GhlContact) => {
+  // GoHighLevel has the lead, so go straight on to the report site.
+  const onSubmitted = useCallback((c: GhlContact) => {
     if (sent.current) return;
     sent.current = true;
     setState("sending");
     capture(ANALYTICS_EVENTS.contactFormSubmitted, { form_type: "instant_audit" });
-    const fd = new FormData();
-    fd.set("business_name", c.business);
-    fd.set("name", c.name);
-    fd.set("phone", c.phone);
-    fd.set("source_page_url", window.location.href);
-    const res = await Promise.race([
-      startInstantAudit(fd).catch(() => null),
-      new Promise<null>((resolve) => window.setTimeout(() => resolve(null), 4000)),
-    ]);
-    if (res && res.ok && !res.url) setState("manual");
-    else window.location.assign(reportUrl(c));
+    window.location.assign(reportUrl(c));
   }, []);
 
   useEffect(() => {
@@ -111,23 +100,13 @@ export default function AuditGate() {
       <div className="bg-[#11142b] px-6 pb-5 pt-6 text-white md:px-8">
         <h2 id="audit-gate-title" className="flex items-start gap-2.5 pr-8 text-[1.5rem] font-bold leading-tight text-white">
           <MapPin className="mt-0.5 h-6 w-6 shrink-0 text-[#f4a100]" aria-hidden />
-          {state === "manual" ? "Got it. We'll run your audit for you." : "See who's beating you on Google Maps"}
+          See who&apos;s beating you on Google Maps
         </h2>
-        {state !== "manual" && (
-          <p className="mt-2 text-sm leading-relaxed text-white/75">
-            Free. Tell us your business and your audit opens right after.
-          </p>
-        )}
+        <p className="mt-2 text-sm leading-relaxed text-white/75">
+          Free. Tell us your business and your audit opens right after.
+        </p>
       </div>
-      {!opened ? null : state === "manual" ? (
-        <div className="px-6 py-7 text-center md:px-8">
-          <span className="mx-auto grid h-12 w-12 place-items-center rounded-full bg-[#14733a]/15 text-[#14733a]"><Check className="h-6 w-6" /></span>
-          <p className="mt-4 text-sm leading-relaxed text-[#4a5170]">
-            This month&apos;s instant audits are used up, so a person on our team will run yours and call or text you within one business day.
-          </p>
-          <Link href={`${AUDIT_PATH}#example-report`} className="mt-5 inline-block font-semibold text-[#36408f] underline" onClick={() => ref.current?.close()}>See an example report</Link>
-        </div>
-      ) : (
+      {opened && (
         <div className="px-6 pb-5 pt-2 md:px-8">
           <div className="relative">
             <GhlForm formId={FORM_ID} title="Free Google Maps audit form" onSubmitted={onSubmitted} />
