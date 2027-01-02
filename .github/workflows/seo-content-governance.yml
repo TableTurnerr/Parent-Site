@@ -36,6 +36,9 @@ jobs:
           # actual non-merge commits while preserving the convention for every change.
           done < <(git log --no-merges --format=%s "$base..$head")
 
+          # Dependabot can't raise the version. The release pull request still asks for it.
+          if [ "${{ github.event.pull_request.user.login }}" = "dependabot[bot]" ]; then exit 0; fi
+
           base_version="$(git show "$base:package.json" | node -pe 'JSON.parse(require("fs").readFileSync(0, "utf8")).version')"
           head_version="$(node -pe 'require("./package.json").version')"
           node - "$base_version" "$head_version" <<'NODE'

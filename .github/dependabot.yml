@@ -1,0 +1,48 @@
+# GitHub's Dependabot opens the pull requests; merging them is up to us, and only when the check is green. Once a month it puts all small
+# updates in one pull request, so that it costs few of GitHub's included minutes. A package has to be a week old first, because harmful
+# versions are usually found within days. Security fixes come at once, if "Dependabot security updates" is on in the organization's settings.
+# Big updates (a new major version) need work by hand and are left out here; a security fix that needs one still comes.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+      time: "10:00"
+      timezone: Asia/Karachi
+    commit-message:
+      prefix: "chore(deps)"
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 2
+    groups:
+      small:
+        applies-to: version-updates
+        update-types: [minor, patch]
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+      time: "10:00"
+      timezone: Asia/Karachi
+    commit-message:
+      prefix: "chore(deps)"
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 2
+    groups:
+      small:
+        applies-to: version-updates
+        update-types: [minor, patch]
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
