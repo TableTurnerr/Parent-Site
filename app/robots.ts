@@ -21,14 +21,12 @@ const AI_AND_SEARCH_BOTS = [
   "MistralAI-User",
 ];
 
-const PRIVATE = ["/api/", "/admin/", "/portal/", "/login"];
-
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       // /_next/ is no longer blocked: Google needs the CSS/JS to render pages.
-      { userAgent: "*", allow: "/", disallow: PRIVATE },
-      { userAgent: AI_AND_SEARCH_BOTS, allow: "/", disallow: PRIVATE },
+      { userAgent: "*", allow: "/" },
+      { userAgent: AI_AND_SEARCH_BOTS, allow: "/" },
     ],
     sitemap: "https://www.tableturnerr.com/sitemap.xml",
     host: "https://www.tableturnerr.com",
