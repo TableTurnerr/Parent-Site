@@ -69,97 +69,12 @@ The site runs on Cloudflare Workers through the OpenNext adapter (`wrangler.json
 
 ---
 
-## Client Report Skills
+## What this repository no longer holds
 
-Two related skills cover the lifecycle of a client report:
+Until January 2027 the site also had a team admin (`/admin`), a client portal (`/portal`), a sign-in page, hosted client reports (`/report`) and an API. Their Supabase database no longer exists, so they were removed. Internal tools are at dash.tableturnerr.com, SEO reports at report.tableturnerr.com. The old code is in the history before v4.5.96.
 
-- **`/generate-client-report`** — scrape grader.owner.com, generate **two** markdown reports (client-facing + internal), push both to Supabase.
-- **`/edit-client-report <slug>`** — fetch an existing report, apply targeted edits, push back. Triggered explicitly only.
+The report skills and `scripts/` still write reports to `reports-archive/` on a PC, but the steps that push to or fetch from Supabase no longer work. `supabase/` is kept as a record of the old tables.
 
-The skill definitions live at `.claude/skills/generate-client-report/SKILL.md` and `.claude/skills/edit-client-report/SKILL.md` — Claude Code reads them automatically when you trigger the skill.
-
-### One-time setup
-
-```bash
-pnpm install
-pip install -r scripts/requirements.txt
-```
-
-Apply the database migrations against your Supabase project:
-
-```
-scripts/migrations/create-client-reports-table.sql        # base table (legacy installs)
-scripts/migrations/add-internal-and-client-reports.sql    # adds internal/client split + visibility
-```
-
-> Python deps are pinned in [`scripts/requirements.txt`](scripts/requirements.txt) (`rich`, `playwright`). Only the Playwright Python *package* is needed for CDP — you don't need to run `playwright install` since the script drives your real Chrome, not a bundled browser.
-
-Make sure `.env.local` contains:
-
-```
-NEXT_PUBLIC_SUPABASE_URL=...
-SUPABASE_SERVICE_ROLE_KEY=...
-```
-
-Google Chrome must be installed (the capture script drives the user's real Chrome to dodge bot detection — Playwright's bundled Chromium is **not** used).
-
-### Generate flow (`/generate-client-report`)
-
-Trigger with any of:
-
-- `generate a report for <Client Name>`
-- `make a report for <Client Name>`
-- `/generate-client-report`
-
-What happens:
-
-1. **Capture** — `python scripts/grader_cli.py capture --company "<Client>" --url "<site>" --query "<Brand Name>"` opens Chrome to grader.owner.com, types the brand name, you pick the location from the Google Places autocomplete, solve any CAPTCHA, submit. The script polls only its own tab and auto-saves `.grader-cache/<slug>.{html,json}`. Chrome stays open between consecutive captures.
-2. **Optional context** — if `C:\Users\Hashaam\Desktop\MyCode\<Client>-Website\` exists, Claude reads the dev-kit / prior reports for extra context. Otherwise it generates from grader data + URL alone.
-3. **Generate two reports** in `reports-archive/<slug>/`:
-   - `<slug>-client-report.md` — polished, client-facing
-   - `<slug>-internal-report.md` — full deep-dive for the TableTurnerr team (mirrors the Grumpy's internal template, with added Pitch Angle, Internal Action Plan with pricing/margin, and Risks & Caveats sections)
-4. **Share menu** — `python scripts/grader_cli.py share --slug ... --client-report ... --internal-report ... [--status draft] [--visibility public]` lets you view either MD locally or push both to Supabase.
-
-### Edit flow (`/edit-client-report`)
-
-Trigger explicitly:
-
-- `/edit-client-report <slug>`
-- "edit the client report for <Client>"
-- Pasted from the admin panel's **Talk to AI** copy button
-
-Claude runs `python scripts/grader_cli.py fetch --slug <slug>` to pull both MDs back into `reports-archive/<slug>/`, applies your instruction in place, then re-pushes via `share`. Status and visibility are preserved unless you explicitly ask to change them.
-
-### Admin panel
-
-`/admin/reports` lists every report. Click a row for the detail view:
-
-- **Client / Internal tabs** — toggle between the two variants.
-- **Edit markdown** — split-pane MD editor; saving re-renders the HTML server-side via `marked`.
-- **Status** — `draft` / `published` / `archived` (mirrors blog).
-- **Visibility** — `public` / `unlisted` / `private` (controls **client** report only; internal is always team-only via column-level RLS).
-- **Talk to AI** — describe a change, copy the generated `/edit-client-report <slug>` command, paste into Claude Code; the skill fetches → edits → pushes; refresh to see the result.
-
-### Scripts reference
-
-| Script | Purpose |
-|---|---|
-| `scripts/grader_cli.py capture` | Interactive grader.owner.com scraper. Prints `READY:<slug>:<json-path>` sentinel on success. |
-| `scripts/grader_cli.py share`   | Post-report menu: view client / view internal / push both / push + view client. |
-| `scripts/grader_cli.py fetch`   | Pull existing report from Supabase into `reports-archive/<slug>/`. Prints `FETCHED:<slug>:<archive-dir>`. |
-| `scripts/push-report.js`        | Lower-level Supabase upsert (called by `share`). Accepts `--client-report` and/or `--internal-report`. |
-| `scripts/fetch-report.js`       | Lower-level Supabase pull (called by `fetch`). |
-
-### Common errors
-
-| Problem | Fix |
-|---|---|
-| `Could not connect to Chrome on port 9222` | Close ALL Chrome windows (incl. system tray) and retry. |
-| `Could not find Google Chrome` | Install Chrome or add `chrome.exe` to `PATH`. |
-| Capture script exits without `READY:` line | Capture failed — Claude continues with `graderData = null` and notes it in both reports. |
-| `Missing dependency: rich` / `playwright` | `pip install -r scripts/requirements.txt`. |
-| `Missing NEXT_PUBLIC_SUPABASE_URL` on push | Add Supabase env vars to `.env.local`. |
-| `Report not found for slug` on edit | Slug doesn't exist — use `/generate-client-report` for new clients. |
 ## Non-technical SEO manager workflow
 
 The repository supports content and SEO updates by a non-technical teammate using a local AI coding agent. The three approved business references used to ground public copy are versioned at `dev-kit/SEO-Report.md`, `dev-kit/TableTurnerr Business Overview.md`, and `dev-kit/Overall-Plan.md`, so they are available after a normal clone. The agent must make changes locally, start or reuse the single preview at `http://localhost:3000`, and wait for an explicit “Publish these changes” or “Submit this for review” instruction before committing or opening a PR. See [Non Technical SEO Start Off Prompt](docs/Non%20Technical%20SEO%20Start%20Off%20Prompt.md) for first-time setup and the complete operating rules.

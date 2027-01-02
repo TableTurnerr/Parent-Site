@@ -14,7 +14,7 @@ import { useReviewOfferAvailable } from "@/app/components/growth/useReviewOffer"
 import { capture } from "@/app/lib/analytics/client";
 import { ANALYTICS_EVENTS } from "@/app/lib/analytics/events";
 
-const HIDE_ON = [AUDIT_PATH, "/signup", "/login", "/blog/preview"];
+const HIDE_ON = [AUDIT_PATH, "/signup"];
 
 export default function StickyCta() {
   const pathname = usePathname() ?? "/";

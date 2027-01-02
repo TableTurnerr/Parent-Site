@@ -4,7 +4,6 @@ import { FEATURE_SLUGS } from "./lib/features";
 import { INTEGRATION_SLUGS } from "./lib/integrations";
 import { ALTERNATIVE_SLUGS } from "./lib/alternatives";
 import { REVIEW_CITY_SLUGS } from "./lib/review-cities";
-import { getPublishedPostSlugs } from "./lib/blog";
 import { combos, guides, results, services, trades } from "./lib/growth";
 import { tools } from "./lib/growth/tools";
 
@@ -12,10 +11,10 @@ const baseUrl = "https://www.tableturnerr.com";
 
 // lastmod must be true. Google and Bing only trust it when it matches real edits, and a date
 // that changes every day on pages that didn't change teaches them to ignore it site-wide.
-// So only pages with a real edit date (guides, blog posts, the guides hub) send one.
+// So only pages with a real edit date (guides, the guides hub) send one.
 const guideDate = (g: (typeof guides)[number]) => new Date(`${g.article.updated ?? g.article.date}T12:00:00Z`);
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+export default function sitemap(): MetadataRoute.Sitemap {
   const entry = (
     path: string,
     priority: number,
@@ -28,7 +27,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...(lastModified ? { lastModified } : {}),
   });
 
-  const posts = await getPublishedPostSlugs();
   const newestGuide = guides.reduce<Date | undefined>((latest, g) => {
     const d = guideDate(g);
     return !latest || d > latest ? d : latest;
@@ -78,8 +76,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry("/results/seasons-taiwanese-eatery", 0.6),
     // Blog
     entry("/blog", 0.7, "weekly"),
-    ...posts.map((p) =>
-      entry(`/blog/${p.slug}`, 0.6, "monthly", p.updated_at ? new Date(p.updated_at) : undefined)
-    ),
   ];
 }
